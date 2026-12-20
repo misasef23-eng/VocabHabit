@@ -243,7 +243,9 @@ details.card p{color:var(--muted);font-size:.9rem}
 .linkb{background:none;border:0;padding:6px 0;color:var(--accent);font:inherit;font-size:.92rem;font-weight:700;cursor:pointer}
 .linkb:hover{text-decoration:underline}
 .linkb:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
-.rec{margin:0 0 8px;color:var(--muted);font-weight:600}
+.sum{margin:0 0 4px;font-size:1.12rem;line-height:1.4;color:var(--text)}
+.sum b{color:var(--hot);font-size:1.25rem}
+.rec{margin:0 0 10px;color:var(--muted);font-weight:600;font-size:.92rem}
 .rec b{color:var(--hot)}
 .words li.hl{animation:hlfade 1.8s ease-out 1}
 @keyframes hlfade{0%{background:rgba(245,179,1,.38)}100%{background:transparent}}
@@ -799,6 +801,12 @@ mathcs:["Calculus|Giải tích","Linear Algebra|Đại số tuyến tính","Disc
     return {tot:tot,act:act};
   }
 
+  function lastYearTotals(){
+    var t=new Date();t.setHours(12,0,0,0);
+    var gd=(typeof gp!=="undefined"&&gp&&gp.days)||{},v=0,g=0;
+    for(var i=0;i<365;i++){var k=dkey(t);v+=days[k]||0;g+=gd[k]||0;t.setDate(t.getDate()-1)}
+    return {v:Math.max(0,v-g),g:g};
+  }
   function renderStreak(){
     var yb=yearBounds();
     var Y=heatY==null?yb.max:Math.min(Math.max(heatY,yb.min),yb.max);heatY=Y;
@@ -806,7 +814,9 @@ mathcs:["Calculus|Giải tích","Linear Algebra|Đại số tuyến tính","Disc
     var st=streaks(),tn=days[dkey(new Date())]||0;
     var tip=st.cur&&!tn?"Hôm nay chưa học từ nào, làm vài câu để giữ chuỗi nhé!":!st.cur?"Học đúng ít nhất 1 từ mỗi ngày để bắt đầu chuỗi.":"Giữ vững phong độ nhé bạn iu!";
     $("#streakbox").innerHTML=backupReminder()+'<h2>Tiến độ học</h2>'+
-      (st.best?'<p class="rec">🏆 Kỷ lục: <b>'+st.best+'</b> ngày liên tiếp</p>':'')+
+      (function(){var ly=lastYearTotals(),fm=function(n){return n.toLocaleString("vi-VN")};
+      if(!ly.v&&!ly.g)return '<p class="sum">Chưa có hoạt động nào trong 12 tháng qua. Học 1 từ để bắt đầu biểu đồ của bạn nhé!</p>';
+      return '<p class="sum"><b>'+fm(ly.v)+'</b> từ vựng và <b>'+fm(ly.g)+'</b> bài tập ngữ pháp trong 12 tháng qua</p>'+(st.best?'<p class="rec">Chuỗi học dài nhất: <b>'+st.best+'</b> ngày liên tiếp</p>':'')})()+
       '<div class="ynav"><button type="button" class="star" id="yprev" aria-label="Năm trước"'+(Y<=yb.min?" disabled":"")+'>◀</button><b>'+Y+'</b>'+
       '<button type="button" class="star" id="ynext" aria-label="Năm sau"'+(Y>=yb.max?" disabled":"")+'>▶</button></div>'+
       '<div class="hwrap" id="hwrap">'+h.html+'</div>'+LEGEND+
@@ -2344,9 +2354,10 @@ function addUniq(arr,x){if(arr.indexOf(x)<0)arr.push(x)}
   };
 
   /* ---------- Ngữ pháp (HSK...): nội dung ở file riêng (vd hsk1.js), tiến độ ở khóa tuvung-gram-v1 ---------- */
-  var GKEY="tuvung-gram-v1",gp={done:{},wrong:{}},gBad=false,gS=null,gP=0,gK=0,gOk=0,gPick=[],gTok=[];
+  var GKEY="tuvung-gram-v1",gp={done:{},wrong:{},days:{}},gBad=false,gS=null,gP=0,gK=0,gOk=0,gPick=[],gTok=[];
   var GSETS=[{id:"hsk1",name:"HSK 1",file:"hsk1.js"},{id:"hsk2",name:"HSK 2",file:"hsk2.js"},{id:"hsk3",name:"HSK 3",file:"hsk3.js"},{id:"hsk4",name:"HSK 4",file:"hsk4.js"}];
   try{var gr=localStorage.getItem(GKEY);if(gr){var go=JSON.parse(gr);if(go&&go.done&&go.wrong)gp=go}}catch(e){gBad=true}
+  if(!gp.days||typeof gp.days!=="object")gp.days={};
   function gSave(){if(gBad)return;try{localStorage.setItem(GKEY,JSON.stringify(gp))}catch(e){}}
   function gbox(){return $("#gramBox")}
   function gBack(to){return '<button type="button" class="gback" data-g="'+to+'"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Quay lại</button>'}
@@ -2420,7 +2431,7 @@ function addUniq(arr,x){if(arr.indexOf(x)<0)arr.push(x)}
   }
   function gFinish(ok){
     var p=GRAM[gS].pts[gP],m=$("#gmsg");
-    if(ok){gOk++;addDay(1);m.textContent="Đúng rồi!";m.className="msg ok"}
+    if(ok){gOk++;addDay(1);var gk=dkey(new Date());gp.days[gk]=(gp.days[gk]||0)+1;gSave();m.textContent="Đúng rồi!";m.className="msg ok"}
     else{m.textContent="Chưa đúng. Đáp án: "+(gK===0?p.mc.o[p.mc.a]:p.od.w.join(""));m.className="msg bad";gp.wrong[p.id]=(gp.wrong[p.id]||0)+1;gSave()}
     $("#gnext").innerHTML='<button type="button" class="btn" data-g="next">'+(gK===0?"Câu tiếp":"Xong")+'</button>';
     document.querySelectorAll("#gramBox .mco,#gramBox .gchip,#gramBox [data-g=chk],#gramBox [data-g=clr]").forEach(function(b){b.disabled=true});
