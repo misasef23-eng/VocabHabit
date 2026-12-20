@@ -238,6 +238,13 @@ details.card p{color:var(--muted);font-size:.9rem}
 .tchip.on{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .tchip small{opacity:.75}
 .addbar{margin:0 0 10px}
+.sethead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.sethead h2{margin:0}
+.linkb{background:none;border:0;padding:6px 0;color:var(--accent);font:inherit;font-size:.92rem;font-weight:700;cursor:pointer}
+.linkb:hover{text-decoration:underline}
+.linkb:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.rec{margin:0 0 8px;color:var(--muted);font-weight:600}
+.rec b{color:var(--hot)}
 .words li.hl{animation:hlfade 1.8s ease-out 1}
 @keyframes hlfade{0%{background:rgba(245,179,1,.38)}100%{background:transparent}}
 @media (prefers-reduced-motion:reduce){.words li.hl{animation:none}}
@@ -354,7 +361,7 @@ input[type="checkbox"]{accent-color:var(--accent)}
   <nav class="tabs" aria-label="Chức năng">
     <button data-tab="streak" class="on">Streak</button>
     <button data-tab="learn">Học</button>
-    <button data-tab="list">Từ của tôi</button>
+    <button data-tab="list">Kho từ</button>
   </nav>
 
   <section id="streak">
@@ -407,7 +414,7 @@ input[type="checkbox"]{accent-color:var(--accent)}
   <div class="footer-container">
     <div class="footer-brand">
       <h2>VocabHabit</h2>
-      <p>Developed by Misasef & Claude Sonnet 5.5</p>
+      <p>Learn a little. Grow every day.</p>
     </div>
     <div class="footer-links">
       <nav class="footer-column" aria-label="Khám phá">
@@ -799,9 +806,7 @@ mathcs:["Calculus|Giải tích","Linear Algebra|Đại số tuyến tính","Disc
     var st=streaks(),tn=days[dkey(new Date())]||0;
     var tip=st.cur&&!tn?"Hôm nay chưa học từ nào, làm vài câu để giữ chuỗi nhé!":!st.cur?"Học đúng ít nhất 1 từ mỗi ngày để bắt đầu chuỗi.":"Giữ vững phong độ nhé bạn iu!";
     $("#streakbox").innerHTML=backupReminder()+'<h2>Tiến độ học</h2>'+
-      '<div class="stats"><div class="stat"><b class="hot">'+(st.cur?"🔥 ":"")+st.cur+'</b><span>ngày liên tiếp</span></div>'+
-      '<div class="stat"><b>'+st.best+'</b><span>chuỗi dài nhất</span></div>'+
-      '<div class="stat"><b>'+tn+'</b><span>từ hôm nay</span></div></div>'+
+      (st.best?'<p class="rec">🏆 Kỷ lục: <b>'+st.best+'</b> ngày liên tiếp</p>':'')+
       '<div class="ynav"><button type="button" class="star" id="yprev" aria-label="Năm trước"'+(Y<=yb.min?" disabled":"")+'>◀</button><b>'+Y+'</b>'+
       '<button type="button" class="star" id="ynext" aria-label="Năm sau"'+(Y>=yb.max?" disabled":"")+'>▶</button></div>'+
       '<div class="hwrap" id="hwrap">'+h.html+'</div>'+LEGEND+
@@ -1312,7 +1317,7 @@ function sndRow(canNow){
     {id:"calculus",name:"Giải tích (Calculus)",lang:"en",group:"Tiếng Anh (Chuyên ngành)"},
     {id:"mathcs",name:"Toán – Tin (Math & CS)",lang:"en",group:"Tiếng Anh (Chuyên ngành)"}
   ];
-  var SCN={all:"Tất cả","fav":"★ Yêu thích","new":"Từ mới",rev:"Cần ôn"};
+  var SCN={all:"Tất cả","fav":"★ Yêu thích",topic:"Theo chủ đề",today:"Từ học hôm nay","new":"Từ mới",rev:"Cần ôn"};
 
   function buildDecks(){
     DEFS.forEach(function(d){
@@ -1863,8 +1868,13 @@ function addUniq(arr,x){if(arr.indexOf(x)<0)arr.push(x)}
     }
     var nf=words.filter(isFav).length;
     //var scope=nf?'<div class="chips"><label><input type="radio" name="scope" value="all" checked><span>Tất cả từ</span></label><label><input type="radio" name="scope" value="fav"><span>'+STAR_ON+' Yêu thích ('+nf+')</span></label></div>':'';
-    var scope=nf?'<div class="chips"><label><input type="radio" name="scope" value="all" checked><span>Tất cả từ</span></label><label><input type="radio" name="scope" value="fav"><span>★ Yêu thích ('+nf+')</span></label></div>':'';
-    box.innerHTML='<div class="card"><h2>Chọn kiểu kiểm tra</h2>'+scope+
+    var tps=topicNames().map(function(t,k){return {k:k,t:t,c:words.filter(function(w){return w.tp&&w.tp.indexOf(t)>=0}).length}}).filter(function(x){return x.c>0});
+    var nt=scopeList("today").length;
+    var scope=(nf||nt||tps.length)?'<div class="chips"><label><input type="radio" name="scope" value="all" checked><span>Tất cả từ</span></label>'+
+      (nf?'<label><input type="radio" name="scope" value="fav"><span>★ Yêu thích ('+nf+')</span></label>':'')+
+      (nt?'<label><input type="radio" name="scope" value="today"><span>Hôm nay ('+nt+')</span></label>':'')+
+      tps.map(function(x){return '<label><input type="radio" name="scope" value="t'+x.k+'"><span># '+esc(x.t)+' ('+x.c+')</span></label>'}).join("")+'</div>':'';
+    box.innerHTML='<div class="card"><div class="sethead"><h2>Chọn kiểu kiểm tra</h2><button type="button" class="linkb" id="golist">Xem kho từ →</button></div>'+scope+
       '<div class="chips">'+
       '<label><input type="radio" name="mode" value="0" checked><span>Anh → Việt</span></label>'+
       '<label><input type="radio" name="mode" value="1"><span>Việt → Anh</span></label>'+
@@ -1872,20 +1882,27 @@ function addUniq(arr,x){if(arr.indexOf(x)<0)arr.push(x)}
       '<label class="field">Số câu (tối đa <span id="maxn">'+n+'</span>)<input type="number" id="num" min="1" max="'+n+'" value="'+Math.min(10,n)+'"></label>'+
       '<button class="btn" id="start" type="button">Bắt đầu</button></div>';
     $("#start").onclick=startQuiz;
+    $("#golist").onclick=function(){show("list")};
     document.querySelectorAll("input[name=scope]").forEach(function(r){r.onchange=function(){
-      var m=r.value==="fav"?nf:n;$("#maxn").textContent=m;$("#num").max=m;$("#num").value=Math.min(10,m);
+      var m=scopeList(r.value).length;$("#maxn").textContent=m;$("#num").max=m;$("#num").value=Math.min(10,m);
     }});
   }
 
+  function scopeList(v){
+    if(v==="fav")return words.filter(isFav);
+    if(v==="today"){var tk=dkey(new Date());return words.filter(function(w){return w.last===tk})}
+    if(/^t\d+$/.test(v||"")){var nm=topicNames()[+v.slice(1)];if(nm!=null)return words.filter(function(w){return w.tp&&w.tp.indexOf(nm)>=0})}
+    return words.slice();
+  }
   function startQuiz(){
     var mode=+document.querySelector("input[name=mode]:checked").value;
     var sc=document.querySelector("input[name=scope]:checked");
-    var list=(sc&&sc.value==="fav")?words.filter(isFav):words.slice();
+    var list=scopeList(sc?sc.value:"all");
     var num=parseInt($("#num").value,10);
     if(!(num>=1))num=list.length;
     num=Math.min(num,list.length);
     for(var i=list.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=list[i];list[i]=list[j];list[j]=t}
-    q={list:list.slice(0,num),i:0,mode:mode,score:0,okAll:0,scope:(sc&&sc.value==="fav")?"fav":"all",asked:0,wrong:[],phase:"ask"};
+    q={list:list.slice(0,num),i:0,mode:mode,score:0,okAll:0,scope:(sc&&sc.value==="fav")?"fav":(sc&&sc.value==="today")?"today":(sc&&/^t\d+$/.test(sc.value)?"topic":"all"),asked:0,wrong:[],phase:"ask"};
     $("#setup").hidden=true;$("#result").hidden=true;$("#quiz").hidden=false;$("#lsub").hidden=true;
     nextQ();
     scrollToEl($("#quiz"),12);
