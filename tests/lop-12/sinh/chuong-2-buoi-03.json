@@ -1,0 +1,179 @@
+{
+  "testId": "SINH12-C2-B03",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Di truyền nhiễm sắc thể",
+  "title": "Bài 3: Mở rộng học thuyết Mendel",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Thực chất của hiện tượng tương tác giữa các allele của cùng một gene hoặc giữa các gene khác nhau trong việc quy định tính trạng là gì?",
+      "options": [
+        "Sự tương tác giữa các sản phẩm protein (chuỗi polypeptide, enzyme...) do các allele/gene đó mã hoá.",
+        "Sự trao đổi trực tiếp các đoạn phân tử DNA giữa các gene trong nhân tế bào.",
+        "Sự dung hợp hai gene khác nhau thành một phân tử mRNA duy nhất.",
+        "Sự tác động trực tiếp của môi trường làm biến đổi trình tự nucleotide."
+      ],
+      "answer": 0,
+      "explanation": "Các gene không trực tiếp tác động vật lí vào nhau mà tương tác thông qua các sản phẩm protein của chúng."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Ở cây hoa mõm chó (<i>Antirrhinum majus</i> L.), lai cây hoa đỏ thuần chủng ($A_1A_1$) với cây hoa trắng thuần chủng ($A_2A_2$) thu được $F_1$ $100\\%$ hoa hồng ($A_1A_2$). Đây là ví dụ về kiểu tương tác nào?",
+      "options": [
+        "Trội hoàn toàn.",
+        "Trội không hoàn toàn (di truyền trung gian).",
+        "Đồng trội.",
+        "Tương tác át chế."
+      ],
+      "answer": 1,
+      "explanation": "Cây dị hợp $A_1A_2$ có kiểu hình trung gian (hoa hồng) do sản phẩm của allele $A_1$ không đủ lấn át sự biểu hiện của allele $A_2$, gọi là trội không hoàn toàn."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Trong trường hợp trội không hoàn toàn ở hoa mõm chó ($A_1$: đỏ, $A_2$: trắng), khi cho $F_1$ hoa hồng ($A_1A_2$) tự thụ phấn, tỉ lệ kiểu hình thu được ở $F_2$ là bao nhiêu?",
+      "options": [
+        "$3$ hoa đỏ : $1$ hoa trắng.",
+        "$1$ hoa đỏ : $2$ hoa hồng : $1$ hoa trắng.",
+        "$1$ hoa đỏ : $1$ hoa hồng.",
+        "$100\\%$ hoa hồng."
+      ],
+      "answer": 1,
+      "explanation": "$A_1A_2 \\times A_1A_2$ cho tỉ lệ kiểu gene $1 A_1A_1 : 2 A_1A_2 : 1 A_2A_2$, tương ứng $1$ hoa đỏ : $2$ hoa hồng : $1$ hoa trắng."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Ở người, nhóm máu hệ ABO do một gene có 3 allele ($I^A, I^B, I^O$) quy định. Người có kiểu gene $I^AI^B$ có cả kháng nguyên A và kháng nguyên B trên bề mặt hồng cầu (nhóm máu AB). Hiện tượng này gọi là gì?",
+      "options": [
+        "Trội hoàn toàn.",
+        "Trội không hoàn toàn.",
+        "Đồng trội.",
+        "Tương tác cộng gộp."
+      ],
+      "answer": 2,
+      "explanation": "Khi cả hai allele khác nhau của cùng một gene ($I^A$ và $I^B$) đều biểu hiện kiểu hình riêng trên cơ thể thì gọi là đồng trội."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Trong ví dụ về màu sắc vỏ ốc (Hình 9.2), allele $A$ quy định enzyme A chuyển hoá Chất I (không màu) thành Chất II (không màu); allele $B$ quy định enzyme B chuyển hoá Chất II thành Chất III (màu nâu). Các kiểu gene nào sau đây cho ốc có vỏ màu trắng?",
+      "options": [
+        "Chỉ có kiểu gene $aabb$.",
+        "Chỉ có kiểu gene $A\\text{-}B\\text{-}$.",
+        "Các kiểu gene $A\\text{-}bb$, $aaB\\text{-}$ và $aabb$.",
+        "Các kiểu gene $AABB$ và $AaBb$."
+      ],
+      "answer": 2,
+      "explanation": "Chỉ khi có đồng thời cả enzyme A và enzyme B (kiểu gene $A\\text{-}B\\text{-}$) thì vỏ ốc mới có màu nâu; nếu thiếu 1 trong 2 hoặc cả 2 enzyme ($A\\text{-}bb$, $aaB\\text{-}$, $aabb$) thì vỏ ốc có màu trắng."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Kiểu tương tác trong đó sản phẩm của hai gene không trực tiếp tương tác với nhau, nhưng khi một gene bị đột biến mất chức năng sẽ không có nguyên liệu cho sản phẩm của gene kia chuyển hoá làm át chế sự biểu hiện của gene kia được gọi là gì?",
+      "options": [
+        "Tương tác át chế (tương tác gián tiếp).",
+        "Tương tác cộng gộp.",
+        "Đồng trội.",
+        "Trội không hoàn toàn."
+      ],
+      "answer": 0,
+      "explanation": "Trong chuỗi phản ứng chuyển hoá (như màu vỏ ốc), đột biến mất chức năng một gene làm ngưng con đường chuyển hoá, át chế biểu hiện của gene khác gọi là tương tác át chế."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Đặc điểm nào sau đây mô tả đúng về tương tác cộng gộp (tính trạng số lượng)?",
+      "options": [
+        "Chỉ do duy nhất một cặp allele quy định và không chịu ảnh hưởng của môi trường.",
+        "Nhiều gene cùng quy định một tính trạng; mỗi allele trội góp một \"đơn vị\" nhỏ sản phẩm, tổng số allele trội quyết định mức độ biểu hiện kiểu hình.",
+        "Hai allele của cùng một gene biểu hiện đồng thời hai tính trạng riêng biệt.",
+        "Một gene lặn ở trạng thái đồng hợp sẽ át chế hoàn toàn các gene trội khác."
+      ],
+      "answer": 1,
+      "explanation": "Tương tác cộng gộp là hiện tượng nhiều gene cùng quy định một tính trạng theo kiểu cộng dồn sản phẩm của các allele trội (ví dụ màu da, chiều cao, cân nặng, năng suất)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Giả sử màu da người do 3 cặp gene phân li độc lập ($A, a; B, b; D, d$) quy định theo kiểu tương tác cộng gộp. Khi hai người đều có kiểu gene dị hợp về ba cặp gene ($AaBbDd \\times AaBbDd$) kết hôn với nhau, đời con có bao nhiêu nhóm kiểu hình màu da và tỉ lệ phân li như thế nào?",
+      "options": [
+        "$4$ nhóm kiểu hình với tỉ lệ $9:3:3:1$.",
+        "$8$ nhóm kiểu hình với tỉ lệ bằng nhau.",
+        "$7$ nhóm kiểu hình với tỉ lệ $1 : 6 : 15 : 20 : 15 : 6 : 1$.",
+        "$3$ nhóm kiểu hình với tỉ lệ $1 : 2 : 1$."
+      ],
+      "answer": 2,
+      "explanation": "$AaBbDd \\times AaBbDd$ tạo $64$ tổ hợp với số allele trội từ $0$ đến $6$ ($7$ nhóm kiểu hình), tỉ lệ phân bố theo hệ số nhị thức là $1:6:15:20:15:6:1$."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Phân tử protein hemoglobin của người được cấu tạo từ hai loại chuỗi polypeptide khác nhau là $\\alpha$ và $\\beta$. Đây có phải là một ví dụ về tương tác giữa các allele của cùng một gene hay không?",
+      "options": [
+        "Phải, vì chuỗi $\\alpha$ và $\\beta$ do hai allele trội lặn của cùng một gene quy định.",
+        "Không, vì chuỗi $\\alpha$ và chuỗi $\\beta$ do các gene khác nhau quy định rồi sản phẩm của chúng kết hợp tạo nên phân tử hemoglobin.",
+        "Phải, vì chúng đều là protein có trong tế bào hồng cầu.",
+        "Không, vì hemoglobin không phải là sản phẩm do gene quy định."
+      ],
+      "answer": 1,
+      "explanation": "Chuỗi polypeptide $\\alpha$ và $\\beta$ do các gene khác nhau mã hoá, sau đó các chuỗi này liên kết trực tiếp với nhau tạo thành phân tử hemoglobin hoàn chỉnh (tương tác giữa các gene không allele)."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Ở người, một cặp vợ chồng có người chồng nhóm máu AB ($I^AI^B$) và người vợ nhóm máu O ($I^OI^O$). Các con sinh ra có thể mang những nhóm máu nào?",
+      "options": [
+        "Nhóm máu A hoặc nhóm máu B.",
+        "Nhóm máu AB hoặc nhóm máu O.",
+        "Chỉ có nhóm máu AB.",
+        "Đủ cả 4 nhóm máu A, B, AB, O."
+      ],
+      "answer": 0,
+      "explanation": "$I^AI^B \\times I^OI^O$ chỉ tạo ra 2 kiểu gene là $I^AI^O$ (nhóm máu A) và $I^BI^O$ (nhóm máu B) với tỉ lệ $1:1$."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Trong ví dụ màu da người do 3 cặp gene phân li độc lập tương tác cộng gộp ($AaBbDd \\times AaBbDd$), xác suất sinh ra một người con có kiểu hình màu da giống bố mẹ (mang đúng $3$ allele trội trong kiểu gene) là bao nhiêu?",
+      "options": [
+        "$\\frac{1}{64}$.",
+        "$\\frac{15}{64}$.",
+        "$\\frac{20}{64}$ (tức $\\frac{5}{16}$).",
+        "$\\frac{6}{64}$."
+      ],
+      "answer": 2,
+      "explanation": "Số tổ hợp mang đúng $3$ allele trội trong $64$ tổ hợp là $C_6^3 = 20$, do đó xác suất là $\\frac{20}{64} = \\frac{5}{16}$."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Mở rộng học thuyết Mendel",
+      "question": "Cho lai hai cá thể ốc có vỏ màu nâu đều dị hợp về hai cặp gene quy định màu vỏ ($AaBb \\times AaBb$, hai cặp gene phân li độc lập, tương tác gián tiếp tạo màu nâu khi có cả $A$ và $B$). Tỉ lệ phân li kiểu hình ở đời con là bao nhiêu?",
+      "options": [
+        "$15$ vỏ nâu : $1$ vỏ trắng.",
+        "$9$ vỏ nâu : $7$ vỏ trắng.",
+        "$12$ vỏ nâu : $4$ vỏ trắng.",
+        "$13$ vỏ nâu : $3$ vỏ trắng."
+      ],
+      "answer": 1,
+      "explanation": "$AaBb \\times AaBb$ cho $9 A\\text{-}B\\text{-}$ (vỏ nâu) và $3 A\\text{-}bb + 3 aaB\\text{-} + 1 aabb = 7$ (vỏ trắng), tỉ lệ $9:7$."
+    }
+  ]
+}

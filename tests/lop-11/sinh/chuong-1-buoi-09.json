@@ -1,0 +1,319 @@
+{
+  "testId": "SINH11-C1-B09",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 9: Hô hấp ở động vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Quá trình hô hấp ở người và Thú gồm 5 giai đoạn liên quan mật thiết theo đúng trình tự nào?",
+      "options": [
+        "Thông khí $\\rightarrow$ Trao đổi khí ở phổi $\\rightarrow$ Vận chuyển khí $O_2$ và $CO_2$ $\\rightarrow$ Trao đổi khí ở mô $\\rightarrow$ Hô hấp tế bào.",
+        "Hô hấp tế bào $\\rightarrow$ Thông khí $\\rightarrow$ Trao đổi khí ở mô $\\rightarrow$ Vận chuyển khí $\\rightarrow$ Trao đổi khí ở phổi.",
+        "Thông khí $\\rightarrow$ Vận chuyển khí $\\rightarrow$ Trao đổi khí ở phổi $\\rightarrow$ Hô hấp tế bào $\\rightarrow$ Trao đổi khí ở mô.",
+        "Trao đổi khí ở phổi $\\rightarrow$ Thông khí $\\rightarrow$ Trao đổi khí ở mô $\\rightarrow$ Vận chuyển khí $\\rightarrow$ Hô hấp tế bào."
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 9.1, hô hấp ở người và Thú gồm 5 giai đoạn nối tiếp: thông khí, trao đổi khí ở phổi, vận chuyển khí qua máu, trao đổi khí ở mô và hô hấp tế bào."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Sự trao đổi khí $O_2$ và $CO_2$ qua bề mặt trao đổi khí ở động vật diễn ra dựa trên hai nguyên lí cơ bản nào?",
+      "options": [
+        "Vận chuyển chủ động cần ATP và qua bề mặt dày, khô ráo.",
+        "Khuếch tán từ nơi có phân áp cao sang nơi có phân áp thấp và khuếch tán qua bề mặt mỏng, ẩm ướt.",
+        "Thực bào khí $O_2$ và xuất bào khí $CO_2$.",
+        "Thẩm thấu ngược chiều gradient nồng độ qua lớp sừng."
+      ],
+      "answer": 1,
+      "explanation": "Trao đổi khí dựa trên 2 nguyên lí: khuếch tán thụ động theo chiều giảm phân áp khí và thực hiện qua bề mặt mỏng, ẩm ướt."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Nhóm động vật nào sau đây thực hiện trao đổi khí qua bề mặt cơ thể?",
+      "options": [
+        "Châu chấu, cá chép, chim bồ câu.",
+        "Thuỷ tức, giun dẹp, giun đất, ếch (chủ yếu qua da).",
+        "Tôm, cua, cá sụn, thỏ.",
+        "Thằn lằn, rắn, chim cánh cụt."
+      ],
+      "answer": 1,
+      "explanation": "Trao đổi khí qua bề mặt cơ thể có ở Ruột khoang, Giun dẹp (chưa có cơ quan chuyên hoá) và Giun đốt, ếch (có hệ mao mạch dưới da chuyên hoá)."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Ở giun đất, mạch máu nào đưa máu giàu $CO_2$ đến hệ thống mao mạch trên khắp bề mặt da để thực hiện trao đổi khí?",
+      "options": [
+        "Mạch lưng.",
+        "Mạch bụng.",
+        "Tĩnh mạch phổi.",
+        "Động mạch mang."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 9.2b, ở giun đất, mạch bụng đưa máu giàu $CO_2$ đến mao mạch da để trao đổi khí, còn mạch lưng nhận máu giàu $O_2$ từ da và nội quan trở về."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Đặc điểm nổi bật của hình thức trao đổi khí qua hệ thống ống khí ở côn trùng là gì?",
+      "options": [
+        "Khí $O_2$ được máu vận chuyển từ lỗ thở đến từng tế bào.",
+        "Ống khí phân nhánh nhỏ dần đến ống khí tận tiếp xúc và trao đổi khí trực tiếp với từng tế bào cơ thể, không cần máu vận chuyển khí.",
+        "Côn trùng trao đổi khí nhờ dòng chảy song song và ngược chiều qua mang.",
+        "Các lỗ thở luôn mở cố định, không có van đóng mở."
+      ],
+      "answer": 1,
+      "explanation": "Đây là kiến thức rất hay thi: ở côn trùng, hệ thống ống khí dẫn khí trực tiếp tới từng tế bào qua ống khí tận nên hệ tuần hoàn hở của côn trùng không làm nhiệm vụ vận chuyển khí hô hấp."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Sự thông khí ở côn trùng được thực hiện nhờ cơ chế nào?",
+      "options": [
+        "Sự nâng hạ nền khoang miệng và đóng mở nắp mang.",
+        "Sự co dãn của cơ hoành và cơ liên sườn.",
+        "Hoạt động của các cơ hô hấp làm thay đổi thể tích khoang thân phối hợp với đóng, mở các van lỗ thở.",
+        "Sự co bóp của hệ thống túi khí trước và sau."
+      ],
+      "answer": 2,
+      "explanation": "Ở côn trùng, các cơ hô hấp co dãn làm thay đổi thể tích khoang thân kết hợp đóng mở van lỗ thở giúp không khí lưu thông vào ra hệ thống ống khí."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Cấu trúc nào trên mang cá xương là nơi trực tiếp diễn ra sự trao đổi khí $O_2$ và $CO_2$ giữa máu mao mạch với dòng nước?",
+      "options": [
+        "Nắp mang.",
+        "Cung mang.",
+        "Hệ thống mao mạch trên các phiến mang.",
+        "Khoang miệng."
+      ],
+      "answer": 2,
+      "explanation": "Mỗi mang cá xương gồm các cung mang $\\rightarrow$ hàng trăm sợi mang $\\rightarrow$ nhiều phiến mang chứa hệ mao mạch dày đặc trực tiếp trao đổi khí với nước."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Hiện tượng \"dòng chảy song song và ngược chiều\" ở mang cá xương có ý nghĩa gì?",
+      "options": [
+        "Giúp cá bơi ngược dòng nước nhanh hơn.",
+        "Máu trong mao mạch chảy song song và ngược chiều với dòng nước qua phiến mang, duy trì sự chênh lệch phân áp $O_2$ liên tục giúp tối ưu hoá trao đổi khí.",
+        "Ngăn không cho nước đi qua khe mang khi cá há miệng.",
+        "Làm cho khí $CO_2$ khuếch tán từ nước vào máu nhanh hơn."
+      ],
+      "answer": 1,
+      "explanation": "Nhờ dòng máu chảy ngược chiều dòng nước, ở mọi điểm dọc phiến mang phân áp $O_2$ trong nước luôn cao hơn trong máu, tối đa hoá lượng $O_2$ khuếch tán vào máu."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Trong hoạt động thông khí ở cá xương, khi cá \"hít vào\" thì trạng thái của miệng, nền khoang miệng và nắp mang như thế nào?",
+      "options": [
+        "Miệng mở ra, nắp mang đóng, nền khoang miệng hạ xuống làm khoang miệng và khoang mang rộng ra, nước tràn vào.",
+        "Miệng ngậm lại, nắp mang mở ra, nền khoang miệng nâng lên đẩy nước ra.",
+        "Cả miệng và nắp mang đều mở cùng lúc, nền khoang miệng nâng lên.",
+        "Cả miệng và nắp mang đều đóng kín để giữ nước trong mang."
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 9.5a, khi hít vào: miệng mở, nắp mang đóng, nền khoang miệng hạ xuống làm giảm áp suất kéo nước giàu $O_2$ vào khoang miệng."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Vì sao lưỡng cư (như ếch) đã có phổi nhưng trao đổi khí vẫn diễn ra chủ yếu qua da?",
+      "options": [
+        "Vì phổi ếch không có đường dẫn khí thông với miệng.",
+        "Vì phổi lưỡng cư có cấu tạo đơn giản, rất ít phế nang nên diện tích trao đổi khí nhỏ.",
+        "Vì da ếch có lớp sừng dày giúp giữ khí $O_2$.",
+        "Vì ếch sống hoàn toàn dưới nước suốt đời."
+      ],
+      "answer": 1,
+      "explanation": "Phổi lưỡng cư ít phế nang nên hiệu quả trao đổi khí thấp; da mỏng, ẩm ướt và giàu mao mạch đảm nhiệm phần lớn việc trao đổi khí."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Khi nuôi ếch và giun đất, vì sao người nuôi phải luôn giữ cho môi trường nuôi ẩm ướt?",
+      "options": [
+        "Để chúng uống nước qua miệng liên tục.",
+        "Vì bề mặt trao đổi khí (da) phải luôn ẩm ướt để $O_2$ và $CO_2$ hoà tan và khuếch tán qua được; nếu da khô chúng sẽ chết ngạt.",
+        "Để tăng nhiệt độ cơ thể cho chúng.",
+        "Để ngăn vi khuẩn sống trên da phát triển."
+      ],
+      "answer": 1,
+      "explanation": "Khí $O_2$ và $CO_2$ chỉ khuếch tán được qua bề mặt ẩm ướt; da khô làm ngừng quá trình trao đổi khí qua da khiến ếch và giun đất chết ngạt."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Tổng diện tích bề mặt trao đổi khí của hàng triệu phế nang trong phổi người đạt khoảng bao nhiêu?",
+      "options": [
+        "10 – $20\\ m^2$.",
+        "40 – $50\\ m^2$.",
+        "100 – $120\\ m^2$ (gấp hơn 50 lần diện tích da).",
+        "500 – $700\\ m^2$."
+      ],
+      "answer": 2,
+      "explanation": "Phổi người gồm hàng triệu phế nang tạo diện tích trao đổi khí từ 100 – $120\\ m^2$, gấp hơn 50 lần diện tích da (lưu ý tránh nhầm 500 – $700\\ m^2$ là diện tích mao mạch toàn cơ thể)."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Kiểu thông khí nhờ áp suất âm (khi hít vào lồng ngực và phổi dãn rộng kéo không khí từ ngoài vào phổi) gặp ở những nhóm động vật nào?",
+      "options": [
+        "Cá xương, Lưỡng cư và Bò sát.",
+        "Bò sát, Chim và Thú.",
+        "Chỉ gặp ở người và linh trưởng.",
+        "Côn trùng, Cá và Lưỡng cư."
+      ],
+      "answer": 1,
+      "explanation": "Bò sát, Chim và Thú đều thông khí nhờ áp suất âm (khác với lưỡng cư thông khí nhờ áp suất dương bằng cách nuốt khí)."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Trong động tác hít vào bình thường ở người, hoạt động của cơ liên sườn và cơ hoành diễn ra như thế nào?",
+      "options": [
+        "Cơ liên sườn co và cơ hoành co, làm lồng ngực và phổi dãn rộng, không khí đi vào phổi.",
+        "Cơ liên sườn dãn và cơ hoành dãn, làm lồng ngực hẹp lại.",
+        "Cơ liên sườn co còn cơ hoành dãn.",
+        "Cơ liên sườn dãn còn cơ hoành co."
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 9.7a, khi hít vào: cơ liên sườn co và cơ hoành co $\\rightarrow$ thể tích lồng ngực và phổi tăng $\\rightarrow$ áp suất giảm $\\rightarrow$ không khí đi vào."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Đặc điểm cấu tạo phổi nào sau đây chỉ có ở Chim mà KHÔNG có ở Thú?",
+      "options": [
+        "Có hàng triệu phế nang bao quanh bởi mao mạch máu.",
+        "Không có phế nang, gồm hệ thống mao mạch khí thông với hệ thống túi khí trước và túi khí sau.",
+        "Trao đổi khí diễn ra qua cơ hoành co dãn.",
+        "Luôn tồn tại một lượng lớn khí cặn trong phổi sau mỗi lần thở ra."
+      ],
+      "answer": 1,
+      "explanation": "Phổi chim không có phế nang mà phân nhánh thành các mao mạch khí, thông với nhóm túi khí trước và sau, có dòng chảy song song ngược chiều và không có khí cặn."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Vì sao chim là động vật có hiệu quả trao đổi khí trên cạn cao nhất trong các loài động vật có xương sống?",
+      "options": [
+        "Vì chim trao đổi khí qua cả phổi và da.",
+        "Vì cả khi hít vào và khi thở ra đều có không khí giàu $O_2$ đi qua phổi theo một chiều liên tục, không có khí cặn và có hiện tượng dòng chảy song song ngược chiều.",
+        "Vì thể tích phổi chim lớn gấp 10 lần thể tích toàn bộ cơ thể.",
+        "Vì máu chim chảy cùng chiều với dòng khí trong phế nang."
+      ],
+      "answer": 1,
+      "explanation": "Nhờ hệ thống túi khí hoạt động như bơm đẩy khí một chiều qua phổi cả lúc hít vào lẫn thở ra (từ túi khí sau vào phổi), không có khí cặn và máu chảy ngược chiều khí trong mao mạch khí."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Khi chim thở ra, luồng không khí giàu $O_2$ đi vào phổi chim có nguồn gốc từ đâu?",
+      "options": [
+        "Trực tiếp từ khí quyển bên ngoài qua khí quản.",
+        "Từ nhóm túi khí trước đẩy ngược lại phổi.",
+        "Từ nhóm túi khí sau đẩy vào phổi.",
+        "Từ các phế nang ở đáy phổi."
+      ],
+      "answer": 2,
+      "explanation": "Khi hít vào, không khí giàu $O_2$ đi vào phổi và túi khí sau; khi thở ra, không khí giàu $O_2$ từ nhóm túi khí sau được đẩy vào phổi để trao đổi khí tiếp."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Vì sao cá heo và cá voi sống hoàn toàn trong nước biển nhưng vẫn phải thường xuyên nhô lên mặt nước để thở?",
+      "options": [
+        "Vì mang của chúng bị thoái hoá một phần nên cần thêm khí trời.",
+        "Vì cá heo và cá voi thuộc lớp Thú, hô hấp hoàn toàn bằng phổi nên phải lấy $O_2$ từ không khí.",
+        "Vì nước biển không có khí $O_2$ hoà tan.",
+        "Vì chúng chỉ hô hấp qua da khi tiếp xúc với ánh nắng."
+      ],
+      "answer": 1,
+      "explanation": "Cá heo, cá voi là động vật lớp Thú thích nghi đời sống thuỷ sinh nhưng vẫn hô hấp bằng phổi như các loài Thú khác."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Chất độc nào trong khói thuốc lá kết hợp chặt với hemoglobin làm giảm khả năng vận chuyển $O_2$ của máu?",
+      "options": [
+        "Nicotin.",
+        "Carbon monoxide ($CO$).",
+        "Tar (nhựa thuốc lá).",
+        "Acrolein."
+      ],
+      "answer": 1,
+      "explanation": "Theo Bảng 9.1, khí $CO$ trong khói thuốc lá gắn với hemoglobin tạo phức bền làm giảm khả năng vận chuyển $O_2$ của máu."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Trong khói thuốc lá, chất nào gây nghiện, làm tăng nhịp tim, tăng huyết áp và tăng nguy cơ hình thành cục máu đông?",
+      "options": [
+        "Nicotin.",
+        "Carbon monoxide ($CO$).",
+        "Hydrogen cyanide.",
+        "Tar."
+      ],
+      "answer": 0,
+      "explanation": "Nicotin gây nghiện, kích thích tăng nhịp tim, tăng huyết áp và tăng nguy cơ hình thành cục máu đông; còn Tar gây ung thư phổi, họng, miệng và liệt lông rung."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Luyện tập thể dục, thể thao thường xuyên tác động như thế nào đến các chỉ số hô hấp ở người lúc nghỉ ngơi?",
+      "options": [
+        "Giảm thể tích khí lưu thông, tăng nhịp thở.",
+        "Tăng thể tích khí lưu thông, tăng thông khí phổi/phút và giảm nhịp thở.",
+        "Giảm thông khí phổi/phút và giảm sức co cơ hô hấp.",
+        "Không làm thay đổi thể tích khí lưu thông nhưng tăng nhịp thở."
+      ],
+      "answer": 1,
+      "explanation": "Luyện tập làm cơ hô hấp phát triển khoẻ hơn $\\rightarrow$ tăng thể tích khí lưu thông, tăng thông khí phổi/phút và giảm nhịp thở (hít thở sâu hơn, chậm hơn)."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Hô hấp ở động vật",
+      "question": "Trong nuôi trồng thuỷ sản, tại sao khi nuôi tôm, cá với mật độ cao người ta thường phải lắp đặt máy sục khí hoặc quạt nước?",
+      "options": [
+        "Để tăng nhiệt độ nước ao lên trên $40^\\circ C$.",
+        "Để tăng hàm lượng khí $O_2$ hoà tan trong nước, đáp ứng nhu cầu hô hấp cao của tôm cá mật độ dày.",
+        "Để đẩy hết khí $O_2$ ra khỏi nước tránh ngộ độc cho cá.",
+        "Để tạo dòng nước chảy cùng chiều với máu trong mang cá."
+      ],
+      "answer": 1,
+      "explanation": "Khi nuôi mật độ cao, tôm cá và vi sinh vật tiêu thụ nhiều $O_2$ hoà tan; sục khí/quạt nước giúp tăng tiếp xúc không khí – nước, bổ sung $O_2$ tránh cá chết ngạt."
+    }
+  ]
+}

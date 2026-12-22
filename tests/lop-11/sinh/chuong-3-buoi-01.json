@@ -1,0 +1,263 @@
+{
+  "testId": "SINH11-C3-B01",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 3: Sinh trưởng và phát triển ở sinh vật",
+  "title": "Bài 19: Khái quát về sinh trưởng và phát triển ở sinh vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Sinh trưởng ở sinh vật được định nghĩa là gì?",
+      "options": [
+        "Quá trình tăng kích thước và khối lượng của cơ thể theo thời gian.",
+        "Toàn bộ những biến đổi về hình thái và chức năng sinh lí trong chu kì sống.",
+        "Quá trình tạo ra các cá thể mới để duy trì nòi giống.",
+        "Quá trình cơ thể tiếp nhận và phản ứng với kích thích từ môi trường."
+      ],
+      "answer": 0,
+      "explanation": "Sinh trưởng là quá trình tăng kích thước và khối lượng của cơ thể nhờ sự phân bào và tổng hợp, tích luỹ các chất."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Dấu hiệu đặc trưng của quá trình sinh trưởng ở sinh vật là gì?",
+      "options": [
+        "Hình thành các cơ quan sinh sản mới.",
+        "Tăng số lượng tế bào (nhờ phân bào), tăng kích thước và khối lượng tế bào (nhờ tổng hợp và tích luỹ các chất).",
+        "Chuyển hoá toàn bộ các tế bào đã chuyên hoá thành tế bào gốc.",
+        "Thay đổi hình dạng cơ thể mà không thay đổi khối lượng."
+      ],
+      "answer": 1,
+      "explanation": "Sự phân bào làm tăng số lượng tế bào, còn sự tổng hợp và tích luỹ vật chất làm tăng kích thước và khối lượng tế bào."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Quá trình phát triển ở cơ thể sinh vật bao gồm ba quá trình liên quan mật thiết nào sau đây?",
+      "options": [
+        "Sinh trưởng, phân hoá tế bào và phát sinh hình thái cơ quan, cơ thể.",
+        "Quang hợp, hô hấp và thoát hơi nước.",
+        "Nguyên phân, giảm phân và thụ tinh.",
+        "Tiêu hoá, hấp thụ và bài tiết."
+      ],
+      "answer": 0,
+      "explanation": "Phát triển là toàn bộ những biến đổi trong chu kì sống, gồm 3 quá trình đan xen không tách rời: sinh trưởng, phân hoá tế bào và phát sinh hình thái cơ quan, cơ thể."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Quá trình các tế bào thay đổi cấu trúc và chuyên hoá về chức năng (ví dụ ở thực vật có hoa tế bào phân hoá thành tế bào tạo hoa, quả) được gọi là gì?",
+      "options": [
+        "Sinh trưởng sơ cấp.",
+        "Phân hoá tế bào.",
+        "Phát sinh đột biến.",
+        "Tuổi thọ sinh lí."
+      ],
+      "answer": 1,
+      "explanation": "Phân hoá tế bào là quá trình các tế bào biến đổi cấu trúc và chuyên hoá chức năng để hình thành các mô, cơ quan chuyên biệt."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Nhờ quá trình nào mà hình dạng cơ thể của chim bồ câu khác biệt rõ rệt với hình dạng của các loài động vật khác?",
+      "options": [
+        "Quá trình sinh trưởng thuần tuý.",
+        "Quá trình hô hấp tế bào.",
+        "Quá trình phát sinh hình thái cơ quan, cơ thể.",
+        "Quá trình trao đổi nước và khoáng."
+      ],
+      "answer": 2,
+      "explanation": "Thông qua quá trình phát sinh hình thái, mỗi cơ quan và cơ thể sinh vật có được hình dạng và chức năng sinh lí đặc trưng cho loài."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Học sinh thường nhầm lẫn rằng \"sinh trưởng và phát triển diễn ra hoàn toàn tách biệt, hết sinh trưởng rồi mới phát triển\". Phát biểu nào sau đây đúng?",
+      "options": [
+        "Đúng, sinh vật lớn đến kích thước tối đa rồi mới bắt đầu phân hoá tế bào.",
+        "Sai, sinh trưởng, phân hoá tế bào và phát sinh hình thái có quan hệ mật thiết, không tách rời nhau và đan xen với nhau trong suốt chu kì sống.",
+        "Sai, chỉ có phát triển mới xảy ra trước, còn sinh trưởng chỉ xảy ra ở giai đoạn già.",
+        "Đúng, nhưng chỉ đúng đối với động vật có xương sống."
+      ],
+      "answer": 1,
+      "explanation": "Trong thực tế, sinh trưởng và phát triển luôn gắn bó, làm tiền đề cho nhau và diễn ra đan xen trong chu kì sống của cá thể."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Ở thực vật có hoa, khi cây đạt đến kích thước và khối lượng nhất định thì một nhóm tế bào phân hoá hình thành hoa (cơ sở tạo giao tử và hợp tử). Đây là minh hoạ cho mối quan hệ nào?",
+      "options": [
+        "Sinh trưởng tạo tiền đề về lượng để dẫn đến sự biến đổi về chất (phân hoá tế bào chuyển sang giai đoạn sinh sản trong phát triển).",
+        "Phát triển diễn ra độc lập hoàn toàn với sinh trưởng.",
+        "Cây ngừng hoàn toàn mọi hoạt động phân bào khi ra hoa.",
+        "Sinh trưởng chỉ xảy ra sau khi cây đã tạo quả."
+      ],
+      "answer": 0,
+      "explanation": "Sinh trưởng giúp cây tích luỹ đủ kích thước và khối lượng (lượng), tạo điều kiện cho sự phân hoá hình thành cơ quan sinh sản (chất)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Vòng đời của các loài sinh vật sinh sản hữu tính bắt đầu từ giai đoạn nào?",
+      "options": [
+        "Giai đoạn cơ thể trưởng thành.",
+        "Hợp tử.",
+        "Giai đoạn cây con hoặc con non đã biết đi.",
+        "Giai đoạn già."
+      ],
+      "answer": 1,
+      "explanation": "Vòng đời của loài sinh sản hữu tính bắt đầu từ hợp tử $\\rightarrow$ phôi $\\rightarrow$ con non/cây non $\\rightarrow$ trưởng thành có khả năng sinh sản $\\rightarrow$ già rồi chết."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Điểm khác biệt về giai đoạn khởi đầu vòng đời giữa loài sinh sản vô tính và loài sinh sản hữu tính là gì?",
+      "options": [
+        "Vòng đời của loài sinh sản vô tính không có giai đoạn trưởng thành.",
+        "Vòng đời loài sinh sản hữu tính bắt đầu từ hợp tử; còn loài sinh sản vô tính bắt đầu từ cá thể non do mẹ sinh ra theo phương thức nguyên phân.",
+        "Loài sinh sản vô tính không có giai đoạn già và chết.",
+        "Vòng đời của loài sinh sản vô tính luôn dài hơn loài sinh sản hữu tính."
+      ],
+      "answer": 1,
+      "explanation": "Ở sinh sản vô tính không có thụ tinh tạo hợp tử nên vòng đời bắt đầu từ cá thể non sinh ra từ cơ thể mẹ qua nguyên phân."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Cho ăn cùng một lượng thức ăn như nhau, nhưng nuôi gà ở giai đoạn từ gà con đến trưởng thành cho khối lượng thịt tăng thêm nhiều hơn so với nuôi gà ở giai đoạn đã trưởng thành. Cơ sở khoa học của hiện tượng này là gì?",
+      "options": [
+        "Gà đã trưởng thành không còn khả năng tiêu hoá thức ăn.",
+        "Gà ở giai đoạn từ con non đến trưởng thành đang có tốc độ sinh trưởng mạnh nhất nên chuyển hoá phần lớn dinh dưỡng thành sinh khối (thịt); gà trưởng thành sinh trưởng chậm lại.",
+        "Gà con có khả năng tự tổng hợp chất hữu cơ bằng quang hợp.",
+        "Gà trưởng thành có tuổi thọ ngắn hơn gà con."
+      ],
+      "answer": 1,
+      "explanation": "Hiểu biết vòng đời giúp chọn thời điểm đầu tư thức ăn và xuất chuồng vào giai đoạn sinh trưởng nhanh nhất để đạt hiệu quả kinh tế cao nhất."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Việc loại bỏ các vũng nước đọng quanh nhà hoặc thả cá vào bể nước để tiêu diệt muỗi là ứng dụng hiểu biết về vòng đời nhằm tác động vào giai đoạn nào?",
+      "options": [
+        "Giai đoạn muỗi trưởng thành đang bay đi hút máu.",
+        "Giai đoạn đẻ trứng và ấu trùng (bọ gậy) sống trong nước – giai đoạn dễ tổn thương và dễ tiêu diệt tập trung nhất.",
+        "Giai đoạn muỗi già chuẩn bị chết.",
+        "Giai đoạn muỗi đang ngủ đông trên cây."
+      ],
+      "answer": 1,
+      "explanation": "Muỗi đẻ trứng và phát triển giai đoạn bọ gậy trong nước đọng; tiêu diệt ở giai đoạn này hiệu quả cao và ngăn bùng phát muỗi trưởng thành truyền bệnh."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Tuổi thọ của một loài sinh vật được định nghĩa là gì?",
+      "options": [
+        "Thời gian sống của cá thể sống lâu nhất trong loài.",
+        "Thời gian sống trung bình của các cá thể trong loài.",
+        "Khoảng thời gian từ lúc hợp tử hình thành đến lúc sinh ra.",
+        "Thời gian từ lúc trưởng thành đến lúc sinh sản lần đầu."
+      ],
+      "answer": 1,
+      "explanation": "Tuổi thọ của một sinh vật là thời gian sống của nó; còn tuổi thọ của một loài là thời gian sống trung bình của các cá thể thuộc loài đó."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Yếu tố nào đóng vai trò quyết định sự khác nhau rất lớn về tuổi thọ giữa các loài sinh vật (ví dụ phù du sống vài giờ đến vài ngày, muỗi 1 – 3 tháng, lúa 1 năm, rùa khoảng 150 năm, cây thông 100 – 300 năm)?",
+      "options": [
+        "Kiểu gene của loài quy định.",
+        "Chỉ do lượng nước loài đó uống hằng ngày.",
+        "Chỉ do kích thước hạt giống hoặc quả trứng.",
+        "Do sự có mặt hay vắng mặt của ánh sáng mặt trời."
+      ],
+      "answer": 0,
+      "explanation": "Giới hạn tuổi thọ đặc trưng của từng loài sinh vật trước hết do kiểu gene (yếu tố di truyền) của loài đó quy định."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Yếu tố nào sau đây là yếu tố BÊN TRONG ảnh hưởng đến tuổi thọ của con người?",
+      "options": [
+        "Chế độ ăn uống cân đối, lành mạnh.",
+        "Tập luyện thể dục, thể thao thường xuyên.",
+        "Yếu tố di truyền (nếu bố mẹ sống lâu, con cũng có khả năng sống lâu).",
+        "Môi trường sống không bị ô nhiễm bởi khói bụi, hoá chất."
+      ],
+      "answer": 2,
+      "explanation": "Các yếu tố ảnh hưởng tuổi thọ con người gồm yếu tố bên trong (di truyền) và các yếu tố bên ngoài (chế độ ăn, vận động, lối sống, môi trường sống)."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Biện pháp nào sau đây KHÔNG giúp nâng cao sức khoẻ và kéo dài tuổi thọ ở con người?",
+      "options": [
+        "Ăn uống khoa học, giàu rau củ, trái cây, đủ chất và đủ lượng.",
+        "Tập luyện thể dục thể thao đều đặn, giữ tinh thần lạc quan.",
+        "Không nghiện rượu bia, thuốc lá, ma tuý và sống trong môi trường trong lành.",
+        "Ít vận động, thức khuya kéo dài và ăn nhiều thực phẩm chế biến sẵn nhiều muối, mỡ."
+      ],
+      "answer": 3,
+      "explanation": "Ít vận động khiến cơ thể trì trệ, dễ mắc bệnh tim mạch và chuyển hoá, làm suy giảm tuổi thọ."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Sự khác biệt giữa khái niệm \"vòng đời\" và khái niệm \"tuổi thọ\" của sinh vật là gì?",
+      "options": [
+        "Hai khái niệm này hoàn toàn đồng nhất với nhau.",
+        "Vòng đời là trình tự các giai đoạn biến đổi lặp lại mà cá thể trải qua từ lúc sinh ra đến lúc chết; tuổi thọ là khoảng thời gian sống (thời gian tồn tại) của cá thể hoặc trung bình của loài.",
+        "Vòng đời chỉ có ở động vật, tuổi thọ chỉ có ở thực vật.",
+        "Tuổi thọ không phụ thuộc vào di truyền, còn vòng đời hoàn toàn do môi trường quyết định."
+      ],
+      "answer": 1,
+      "explanation": "Vòng đời nhấn mạnh chuỗi giai đoạn phát triển kế tiếp (chất lượng/trình tự biến đổi), còn tuổi thọ nhấn mạnh độ dài thời gian tồn tại."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Dựa vào Hình 19.1a (Vòng đời của ếch), giai đoạn nào đánh dấu sự thay đổi mạnh mẽ về hình thái và cấu tạo giúp ếch chuyển từ đời sống dưới nước lên cạn?",
+      "options": [
+        "Hợp tử bắt đầu phân cắt.",
+        "Nòng nọc mọc chân, tiêu biến đuôi và phát triển thành ếch con rồi ếch trưởng thành.",
+        "Trứng mới được thụ tinh trong nước.",
+        "Ếch trưởng thành bước vào giai đoạn già."
+      ],
+      "answer": 1,
+      "explanation": "Nòng nọc sống trong nước có đuôi, thở mang; khi mọc chân và tiêu biến đuôi chuyển sang ếch sống trên cạn thở bằng phổi và da."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Khái quát ST & PT",
+      "question": "Trong sản xuất trồng trọt, việc bón đủ nước giữ ẩm đất lúc mới gieo hạt và tăng cường phân đạm, ánh sáng lúc cây còn non là ứng dụng của kiến thức nào?",
+      "options": [
+        "Hiểu biết về nhu cầu sinh lí ở từng giai đoạn trong vòng đời của thực vật để chăm sóc phù hợp, đạt năng suất cao.",
+        "Ức chế hoàn toàn quá trình phân hoá tế bào của cây.",
+        "Rút ngắn tuổi thọ của cây trồng xuống còn vài ngày.",
+        "Biến đổi cây một năm thành cây lâu năm."
+      ],
+      "answer": 0,
+      "explanation": "Mỗi giai đoạn trong vòng đời cây trồng (nảy mầm, cây non, ra hoa, kết quả) có nhu cầu nước, khoáng, ánh sáng khác nhau nên cần chăm sóc đúng giai đoạn."
+    }
+  ]
+}

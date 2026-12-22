@@ -1,0 +1,515 @@
+{
+  "testId": "SINH11-C2-B05",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Cảm ứng ở sinh vật",
+  "title": "Bài 18: Tập tính ở động vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 45,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Tập tính ở động vật được định nghĩa là gì?",
+      "options": [
+        "Những hành động của động vật trả lời lại kích thích từ môi trường trong và ngoài, đảm bảo cho động vật tồn tại và phát triển.",
+        "Quá trình biến đổi hình thái từ ấu trùng thành con trưởng thành.",
+        "Chỉ những hành động do con người dạy cho động vật làm xiếc.",
+        "Sự thay đổi nhịp tim khi động vật chạy nhanh."
+      ],
+      "answer": 0,
+      "explanation": "Tập tính là chuỗi các hành động trả lời kích thích trong và ngoài, giúp động vật thích nghi, sinh tồn và phát triển."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Hành động thằn lằn (động vật biến nhiệt) di chuyển ra nơi có ánh nắng để phơi nắng khi trời lạnh thể hiện vai trò nào của tập tính?",
+      "options": [
+        "Đảm bảo thành công sinh sản.",
+        "Là một cơ chế cân bằng nội môi (duy trì thân nhiệt về mức tối ưu).",
+        "Tập tính bảo vệ lãnh thổ.",
+        "Tập tính học xã hội."
+      ],
+      "answer": 1,
+      "explanation": "Khi trời lạnh, thụ thể lạnh báo về não thằn lằn ra quyết định di chuyển ra chỗ nắng để thu nhiệt, đưa thân nhiệt trở về mức tối ưu — thể hiện vai trò cân bằng nội môi."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Hành động hươu đực \"giao đấu\" với nhau vào mùa sinh sản để giành quyền giao phối với hươu cái có ý nghĩa sinh học gì?",
+      "options": [
+        "Làm giảm số lượng cá thể của quần thể hươu.",
+        "Chọn ra con đực khoẻ mạnh hơn để truyền gene cho thế hệ sau, đảm bảo sự thành công sinh sản và tăng sức sống của đời con.",
+        "Là tập tính kiếm ăn của hươu đực.",
+        "Giúp hươu đực rèn luyện tập tính quen nhờn."
+      ],
+      "answer": 1,
+      "explanation": "Giao đấu vào mùa sinh sản giúp chọn lọc những cá thể đực khoẻ mạnh nhất truyền gene cho thế hệ sau, nâng cao khả năng sống sót của con non."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Tập tính bẩm sinh có những đặc điểm nào sau đây?",
+      "options": [
+        "Hình thành trong đời sống cá thể, không di truyền, dễ thay đổi.",
+        "Sinh ra đã có, di truyền từ bố mẹ, đặc trưng cho loài, thường bền vững và rất khó thay đổi.",
+        "Chỉ gặp ở các loài Thú có vỏ não phát triển.",
+        "Được hình thành hoàn toàn nhờ điều kiện hoá của Pavlov và Skinner."
+      ],
+      "answer": 1,
+      "explanation": "Tập tính bẩm sinh do gene quy định sẵn từ khi sinh ra (di truyền), đặc trưng cho loài và rất bền vững."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Chấm đỏ trên đầu mỏ của chim hải âu mẹ kích thích chim hải âu mới sinh mổ lên mỏ mẹ để đòi ăn được gọi là gì?",
+      "options": [
+        "Pheromone sinh sản.",
+        "Kích thích dấu hiệu (kích thích đơn giản khởi phát tập tính bẩm sinh).",
+        "Bản đồ nhận thức.",
+        "Điều kiện hoá hành động."
+      ],
+      "answer": 1,
+      "explanation": "Nhiều tập tính bẩm sinh được khởi phát bởi kích thích đơn giản gọi là kích thích dấu hiệu (như chấm đỏ trên mỏ chim hải âu mẹ)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Tập tính đan lưới tơ phức tạp ngay lần đầu tiên của nhện mà không cần được dạy là ví dụ điển hình của:",
+      "options": [
+        "Học xã hội.",
+        "Bản năng (chuỗi hành động bẩm sinh theo trình tự nhất định do hệ thần kinh được gene quy định sẵn).",
+        "Học nhận thức và giải quyết vấn đề.",
+        "Quen nhờn."
+      ],
+      "answer": 1,
+      "explanation": "Bản năng là tập tính bẩm sinh gồm chuỗi hành động theo trình tự cố định đã được gene lập trình sẵn trong hệ thần kinh (như nhện giăng tơ)."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Vì sao tập tính làm tổ của nhiều loài chim được xem là tập tính hỗn hợp?",
+      "options": [
+        "Vì chim chỉ làm tổ vào ban đêm.",
+        "Vì nó vừa có nguồn gốc bẩm sinh (di truyền khả năng xây tổ), vừa có sự tham gia của học tập từ đồng loại và rút kinh nghiệm qua các mùa sinh sản.",
+        "Vì chim xây tổ bằng cả gỗ và kim loại.",
+        "Vì chỉ có chim đực mới biết làm tổ."
+      ],
+      "answer": 1,
+      "explanation": "Rất nhiều tập tính trong tự nhiên (như làm tổ ở chim, săn mồi ở thú) có sự phối hợp giữa yếu tố bẩm sinh và học tập."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Khi phân tích tập tính kiếm ăn của động vật (ví dụ thỏ rừng rời nơi ẩn nấp tìm lá cây), mặt lợi ích và mặt bất lợi song hành của tập tính này là gì?",
+      "options": [
+        "Lợi ích là thu được chất dinh dưỡng; bất lợi là tiêu tốn năng lượng tìm kiếm và tăng nguy cơ bị thương hoặc bị kẻ săn mồi ăn thịt.",
+        "Chỉ có lợi ích tuyệt đối, không có bất kì bất lợi nào.",
+        "Lợi ích là tăng thân nhiệt; bất lợi là mất lãnh thổ.",
+        "Lợi ích là tìm được bạn tình; bất lợi là mất khả năng di cư."
+      ],
+      "answer": 0,
+      "explanation": "Tập tính kiếm ăn luôn có sự đánh đổi giữa năng lượng/dinh dưỡng thu được với năng lượng tiêu tốn và rủi ro gặp kẻ săn mồi."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Mục đích chính của tập tính bảo vệ lãnh thổ ở động vật là gì?",
+      "options": [
+        "Để tránh phải sống chung với bất kì loài thực vật nào.",
+        "Kiểm soát một khu vực sống nhất định chống lại các cá thể khác (thường cùng loài) để bảo vệ nguồn thức ăn, nơi ở và nơi sinh sản.",
+        "Để tiêu diệt toàn bộ các loài động vật ăn cỏ trong rừng.",
+        "Để chuẩn bị cho tập tính ngủ đông."
+      ],
+      "answer": 1,
+      "explanation": "Bảo vệ lãnh thổ giúp cá thể hoặc nhóm cá thể giữ vững nguồn thức ăn, nơi trú ẩn và nơi sinh sản trước sự cạnh tranh của các cá thể khác."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Nguyên nhân chủ yếu gây ra tập tính di cư theo mùa ở nhiều loài chim, thú và côn trùng là gì?",
+      "options": [
+        "Để tìm nơi có trọng lực thấp hơn.",
+        "Do sự khan hiếm thức ăn và thời tiết khắc nghiệt (lạnh giá...) theo mùa; ở một số loài cá biển còn liên quan đến sinh sản.",
+        "Do bị mất khả năng học tập.",
+        "Do nồng độ $O_2$ trong khí quyển giảm xuống dưới 5%."
+      ],
+      "answer": 1,
+      "explanation": "Động vật di cư (hai chiều hoặc một chiều) chủ yếu để tránh thời tiết khắc nghiệt, tìm nguồn thức ăn dồi dào hoặc tìm nơi sinh sản thuận lợi (như cá hồi, cá biển)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Khi di cư trên những quãng đường dài, chim bồ câu và các loài cá lần lượt định hướng chủ yếu nhờ những yếu tố nào?",
+      "options": [
+        "Chim bồ câu nhờ dòng nước chảy; cá nhờ vị trí các vì sao.",
+        "Chim bồ câu định hướng nhờ từ trường Trái Đất; cá định hướng nhờ thành phần hoá học của nước và hướng dòng nước chảy.",
+        "Cả hai đều chỉ định hướng bằng tiếng kêu siêu âm.",
+        "Cả hai đều dựa hoàn toàn vào trí nhớ hình ảnh của con người."
+      ],
+      "answer": 1,
+      "explanation": "Động vật trên cạn định hướng nhờ mặt trời, trăng, sao, địa hình; chim bồ câu nhờ từ trường Trái Đất; cá nhờ thành phần hoá học nước và hướng dòng chảy."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Tập tính xã hội (sống theo bầy đàn ở ong, kiến, chó sói, sư tử, hồng hạc...) bao gồm những dạng tập tính thành phần nào?",
+      "options": [
+        "Tập tính thứ bậc, tập tính hợp tác và tập tính vị tha.",
+        "Chỉ có tập tính di cư và ngủ đông.",
+        "Chỉ có tập tính quen nhờn và in vết.",
+        "Tập tính hướng sáng và hướng hoá."
+      ],
+      "answer": 0,
+      "explanation": "Sống theo bầy đàn tạo nên tập tính xã hội gồm các mối quan hệ thứ bậc, hợp tác (săn mồi, chống kẻ thù) và vị tha (hi sinh lợi ích cá nhân vì lợi ích đàn)."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Pheromone là gì và vì sao nó được coi là tín hiệu hoá học đặc trưng cho loài?",
+      "options": [
+        "Là hormone lưu hành trong máu giúp điều hoà đường huyết.",
+        "Là chất hoá học do động vật sản sinh và giải phóng ra môi trường ngoài; do cấu tạo phân tử đặc thù nên chỉ các cá thể cùng loài mới có thụ thể cảm giác tiếp nhận tương ứng.",
+        "Là chất độc do vi khuẩn tiết ra gây bệnh cho mọi loài động vật.",
+        "Là sắc tố tạo màu sắc sặc sỡ trên cánh chim."
+      ],
+      "answer": 1,
+      "explanation": "Pheromone giải phóng ra môi trường ngoài và chỉ tác động lên các cá thể cùng loài có thụ thể đặc hiệu tương ứng, đóng vai trò giao tiếp hoá học nội loài."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Ở bướm tằm (<i>Bombyx mori</i>), bộ phận tiết pheromone của con cái và bộ phận tiếp nhận pheromone của con đực lần lượt là gì?",
+      "options": [
+        "Tuyến ở cuối bụng bướm cái tiết pheromone; anten (râu) của bướm đực có thụ thể tiếp nhận pheromone.",
+        "Anten bướm cái tiết pheromone; cánh bướm đực tiếp nhận.",
+        "Mắt kép bướm cái tiết pheromone; chân bướm đực tiếp nhận.",
+        "Tuyến nước bọt bướm cái tiết pheromone; bụng bướm đực tiếp nhận."
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 18.7, bướm tằm cái tiết pheromone ở tuyến cuối bụng để thu hút bạn tình; bướm đực tiếp nhận qua anten từ khoảng cách tới vài km xuôi chiều gió."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Ví dụ nào sau đây minh hoạ vai trò của pheromone trong tập tính KHÔNG liên quan đến sinh sản?",
+      "options": [
+        "Bướm tằm cái tiết pheromone thu hút bướm đực đến giao phối.",
+        "Một con cá trê bị thương tiết chất cảnh báo từ da khuếch tán trong nước làm các con cá trê khác cảnh giác, tập trung xuống gần đáy bể.",
+        "Ve sầu đực phát tiếng kêu gọi bạn tình vào mùa hè.",
+        "Hươu đực giao đấu giành quyền giao phối."
+      ],
+      "answer": 1,
+      "explanation": "Pheromone cảnh báo từ da cá trê bị thương là tín hiệu hoá học giúp đồng loại phòng vệ, không liên quan đến sinh sản."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Hình thức học tập đơn giản nhất ở động vật, trong đó động vật phớt lờ không đáp ứng lại những kích thích lặp đi lặp lại nhiều lần không kèm nguy hiểm (như thả hòn đá nhỏ cạnh rùa nhiều lần, hoặc chó không sủa người quen), được gọi là gì?",
+      "options": [
+        "Quen nhờn.",
+        "In vết.",
+        "Học xã hội.",
+        "Nhận thức và giải quyết vấn đề."
+      ],
+      "answer": 0,
+      "explanation": "Quen nhờn giúp động vật không tốn năng lượng phản ứng vô ích trước những kích thích lặp lại vô hại."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Đặc điểm khác biệt quan trọng nhất của hình thức học tập \"in vết\" so với các kiểu học tập khác là gì?",
+      "options": [
+        "Chỉ xảy ra khi động vật đã già.",
+        "Diễn ra rất nhanh trong một \"giai đoạn then chốt\" (giai đoạn quyết định) rất ngắn ngay sau khi sinh hoặc nở (ví dụ ở chim từ lúc mới nở đến 2 ngày).",
+        "Đòi hỏi động vật phải suy luận logic phức tạp.",
+        "Luôn cần có phần thưởng thức ăn lặp lại 30 lần."
+      ],
+      "answer": 1,
+      "explanation": "In vết chỉ đạt hiệu quả trong giai đoạn then chốt rất ngắn sau sinh/nở; trong giai đoạn này con non \"in\" vào não hình dạng bố mẹ (vật chuyển động đầu tiên nhìn thấy) và bám theo."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Khi nhân giống và ấp trứng nhân tạo một số loài sếu có nguy cơ tuyệt chủng, người ta phải cách li sếu non mới nở khỏi con người và cho chúng tiếp xúc với hình ảnh, âm thanh của đồng loại. Cơ sở khoa học của việc làm này là gì?",
+      "options": [
+        "Tránh để sếu non học tập tính quen nhờn với thức ăn.",
+        "Do tập tính in vết trong giai đoạn then chốt sau khi nở; nếu nhìn thấy người đầu tiên sếu non sẽ in vết theo người, mất khả năng nhận diện đồng loại và không thể hoà nhập, sinh sản khi thả về tự nhiên.",
+        "Để sếu non không bị nhiễm virus từ không khí.",
+        "Để sếu non học cách xếp hộp lấy thức ăn."
+      ],
+      "answer": 1,
+      "explanation": "Đây là câu vận dụng rất hay: sếu non có tập tính in vết rất mạnh ngay sau nở; cách li người và cho tiếp xúc hình ảnh/âm thanh đồng loại (hoặc dùng mô hình sếu mẹ) giúp chúng nhận diện đúng loài mình để tái thả tự nhiên."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Khả năng động vật hình dung trong hệ thần kinh về mối quan hệ không gian giữa các vật thể và định vị vị trí linh hoạt nhờ liên hệ nhiều vị trí mốc được gọi là gì?",
+      "options": [
+        "In vết.",
+        "Quen nhờn.",
+        "Học cách nhận biết không gian và các bản đồ nhận thức.",
+        "Điều kiện hoá đáp ứng."
+      ],
+      "answer": 2,
+      "explanation": "Bản đồ nhận thức là sự hình dung trong hệ thần kinh về mối quan hệ không gian giữa các vị trí mốc, giúp động vật định vị tổ, nguồn thức ăn hiệu quả."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Học liên hệ ở động vật được chia thành hai kiểu nào sau đây?",
+      "options": [
+        "Điều kiện hoá đáp ứng (kiểu Pavlov) và điều kiện hoá hành động (kiểu Skinner, gồm cả kiểu \"thử và sai\").",
+        "Quen nhờn và in vết.",
+        "Học xã hội và nhận thức giải quyết vấn đề.",
+        "Bản năng và phản xạ không điều kiện."
+      ],
+      "answer": 0,
+      "explanation": "Học liên hệ gồm điều kiện hoá đáp ứng (liên kết kích thích bất kì với tập tính vốn có) và điều kiện hoá hành động (liên kết hành vi với thưởng/phạt, bao gồm kiểu thử và sai)."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Chim ăn côn trùng thử ăn nhiều loại côn trùng có màu sắc khác nhau; sau khi bị ngộ độc một vài lần với loài côn trùng có màu sắc sặc sỡ, chúng sẽ không bao giờ ăn loài đó nữa. Đây là ví dụ của hình thức học tập nào?",
+      "options": [
+        "Quen nhờn.",
+        "In vết.",
+        "Điều kiện hoá hành động (kiểu \"thử và sai\").",
+        "Học xã hội."
+      ],
+      "answer": 2,
+      "explanation": "Chim liên kết hành vi ăn côn trùng màu sắc nhất định với hậu quả xấu (ngộ độc - hình phạt) nên tránh lặp lại hành vi đó — đây là kiểu thử và sai thuộc điều kiện hoá hành động."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Chó săn bắt được thỏ mang về cho người nuôi dạy và nhận được phần thưởng là thức ăn. Hành vi này được hình thành chủ yếu nhờ kiểu học nào?",
+      "options": [
+        "In vết.",
+        "Điều kiện hoá hành động.",
+        "Quen nhờn.",
+        "Bản năng di cư."
+      ],
+      "answer": 1,
+      "explanation": "Chó liên kết hành vi bắt và mang mồi về với phần thưởng từ người nuôi dạy, thuộc điều kiện hoá hành động."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Một con mèo đang đói, khi nghe tiếng bày bát đũa lách cách liền chạy ngay xuống phòng ăn. Hành vi này thuộc hình thức học tập nào?",
+      "options": [
+        "Điều kiện hoá đáp ứng.",
+        "In vết.",
+        "Học xã hội.",
+        "Tập tính bẩm sinh."
+      ],
+      "answer": 0,
+      "explanation": "Mèo đã liên kết kích thích ban đầu trung tính (tiếng bát đũa lách cách) với thức ăn giống thí nghiệm Pavlov, thuộc điều kiện hoá đáp ứng."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Tinh tinh con học được cách dùng hai hòn đá đập vỡ quả cọ dầu để lấy nhân nhờ quan sát và bắt chước các con trưởng thành trong đàn. Đây là ví dụ của hình thức học tập nào?",
+      "options": [
+        "Quen nhờn.",
+        "In vết.",
+        "Học xã hội.",
+        "Điều kiện hoá đáp ứng."
+      ],
+      "answer": 2,
+      "explanation": "Học xã hội là hình thức động vật học bằng cách quan sát và bắt chước hành vi của các cá thể khác."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Dạng học tập phức tạp nhất ở động vật (thường gặp ở linh trưởng và người), như tinh tinh biết xếp chồng các hộp lên nhau để lấy quả chuối treo cao hoặc dùng lá cây múc nước suối uống, được gọi là gì?",
+      "options": [
+        "Điều kiện hoá hành động.",
+        "Quen nhờn.",
+        "Nhận thức và giải quyết vấn đề.",
+        "In vết."
+      ],
+      "answer": 2,
+      "explanation": "Nhận thức và giải quyết vấn đề là dạng học tập phức tạp nhất, liên quan đến khả năng phân tích, tổng hợp thông tin và sử dụng công cụ để vượt qua trở ngại mới."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Quá trình học tập ở người diễn ra qua hai giai đoạn chính nào?",
+      "options": [
+        "Giai đoạn tiếp nhận và xử lí thông tin; giai đoạn tăng cường và củng cố.",
+        "Giai đoạn in vết; giai đoạn quen nhờn.",
+        "Giai đoạn đồng hoá; giai đoạn dị hoá.",
+        "Giai đoạn khử cực; giai đoạn đảo cực."
+      ],
+      "answer": 0,
+      "explanation": "Học tập ở người gồm tiếp nhận – xử lí thông tin (chuyển hoá thành nhận thức, kĩ năng, thái độ) và tăng cường – củng cố (ghi nhớ, sắp xếp ổn định)."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Cơ sở thần kinh ở cấp độ tế bào và phân tử của quá trình học tập ở người là gì?",
+      "options": [
+        "Làm giảm số lượng synapse trong vỏ não.",
+        "Làm tăng cường liên kết thần kinh trong vỏ não, thay đổi cấu trúc và hoạt động ở synapse, gây hoạt hoá gene và tổng hợp protein.",
+        "Làm phân giải toàn bộ bao myelin ở tuỷ sống.",
+        "Chỉ làm tăng nhịp tim mà không ảnh hưởng cấu trúc não."
+      ],
+      "answer": 1,
+      "explanation": "Học tập làm tăng cường liên kết thần kinh trên vỏ não, biến đổi cấu trúc – chức năng synapse, đồng thời hoạt hoá gene và tổng hợp protein mới phục vụ lưu giữ trí nhớ."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Trong nông nghiệp, biện pháp nào sau đây là ứng dụng hiểu biết về pheromone của côn trùng để bảo vệ mùa màng?",
+      "options": [
+        "Đặt bù nhìn hình người trong ruộng lúa để đuổi chim.",
+        "Huấn luyện trâu bò về chuồng khi nghe tiếng kẻng.",
+        "Dùng pheromone nhân tạo làm chất dẫn dụ giới tính để bẫy và tiêu diệt côn trùng gây hại cây ăn quả.",
+        "Thả ong mắt đỏ đẻ trứng vào sâu đục thân."
+      ],
+      "answer": 2,
+      "explanation": "Pheromone nhân tạo bắt chước tín hiệu giới tính đặc trưng loài giúp thu hút hàng loạt côn trùng hại vào bẫy mà không gây ô nhiễm hoá học."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Cơ chế diệt trừ sâu hại khi nuôi thả ong mắt đỏ (<i>Trichogramma</i>) ngoài đồng ruộng là gì?",
+      "options": [
+        "Ong mắt đỏ tiết pheromone làm sâu hại tự chết đói.",
+        "Dựa vào tập tính sinh sản kí sinh của thiên địch: ong mắt đỏ đẻ trứng vào sâu đục thân, sâu xanh, sâu tơ; ong non nở ra ăn thịt sâu hại.",
+        "Ong mắt đỏ phát ra tiếng kêu xua đuổi sâu hại sang ruộng khác.",
+        "Ong mắt đỏ cạnh tranh ăn lá cây với sâu hại."
+      ],
+      "answer": 1,
+      "explanation": "Sử dụng thiên địch ong mắt đỏ tận dụng tập tính đẻ trứng kí sinh của ong để tiêu diệt sâu hại an toàn, hiệu quả."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Vì sao biện pháp tạo ra hàng loạt cá thể đực bất thụ rồi thả vào tự nhiên lại có thể làm suy giảm nhanh và tiêu diệt quần thể côn trùng gây hại?",
+      "options": [
+        "Vì các con đực bất thụ ăn thịt hết các con cái.",
+        "Vì các con đực bất thụ vẫn giao phối bình thường với con cái theo tập tính giao phối nhưng không tạo ra đời con, làm giảm mạnh tỉ lệ sinh sản của quần thể.",
+        "Vì các con đực bất thụ làm con cái mất tập tính kiếm ăn.",
+        "Vì con đực bất thụ truyền bệnh ung thư cho con cái."
+      ],
+      "answer": 1,
+      "explanation": "Lợi dụng tập tính giao phối (nhiều loài cái chỉ giao phối một hoặc ít lần), con đực bất thụ cạnh tranh giao phối khiến trứng không được thụ tinh, làm quần thể sâu hại suy giảm mạnh."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Đặt bù nhìn hình người trên ruộng lúa để đuổi chim phá hoại mùa màng thường chỉ có hiệu quả trong một thời gian ngắn rồi chim lại bay xuống ăn lúa bình thường. Hiện tượng chim không còn sợ bù nhìn nữa là do hình thức học tập nào?",
+      "options": [
+        "Quen nhờn (kích thích hình bù nhìn lặp lại liên tục nhưng không kèm nguy hiểm thực sự nên chim phớt lờ).",
+        "In vết.",
+        "Học xã hội.",
+        "Điều kiện hoá đáp ứng."
+      ],
+      "answer": 0,
+      "explanation": "Câu vận dụng rất hay gặp: bù nhìn đứng yên không gây nguy hiểm nên sau vài ngày chim hình thành tập tính quen nhờn và không còn sợ nữa."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "So sánh giữa động vật không xương sống và động vật có xương sống, nhóm nào có nhiều tập tính học được hơn và vì sao?",
+      "options": [
+        "Động vật không xương sống có nhiều tập tính học được hơn vì chúng có số lượng loài đông hơn.",
+        "Động vật có xương sống có nhiều tập tính học được hơn vì có hệ thần kinh ống (đặc biệt là não bộ) phát triển và tuổi thọ thường dài hơn để tích luỹ kinh nghiệm.",
+        "Hai nhóm có tỉ lệ tập tính học được hoàn toàn bằng nhau.",
+        "Động vật có xương sống chỉ có tập tính học được, không có tập tính bẩm sinh."
+      ],
+      "answer": 1,
+      "explanation": "Hệ thần kinh càng phát triển và tuổi thọ càng dài thì khả năng học tập, hình thành liên kết thần kinh mới càng phong phú nên động vật có xương sống có nhiều tập tính học được hơn."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Tiếng kêu của ve sầu đực vào mùa sinh sản có bản chất và vai trò gì?",
+      "options": [
+        "Là tín hiệu hoá học (pheromone) để báo động kẻ thù.",
+        "Là tín hiệu âm thanh đặc trưng cho từng loài ve sầu nhằm mời gọi ve sầu cái cùng loài đến làm bạn tình.",
+        "Là kết quả của tập tính học xã hội từ các loài chim.",
+        "Là phản ứng ứng động với độ ẩm không khí."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục Em có biết Bài 18, tiếng kêu của ve sầu đực là tín hiệu âm thanh đặc trưng loài dùng trong tập tính sinh sản để thu hút bạn tình."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Hiện tượng con mọt gỗ (<i>Geneus oniscus</i>) chuyển động rất nhanh để rời khỏi vùng khô và chuyển động chậm lại khi đi vào vùng ẩm ướt là ví dụ về:",
+      "options": [
+        "Tập tính bẩm sinh giúp động vật tìm đến môi trường sống ẩm ướt thuận lợi hơn để tồn tại.",
+        "Tập tính học xã hội.",
+        "Bản đồ nhận thức không gian.",
+        "Tập tính bảo vệ lãnh thổ."
+      ],
+      "answer": 0,
+      "explanation": "Độ ẩm thay đổi làm thay đổi mức tăng động của mọt gỗ là một tập tính bẩm sinh giúp chúng rời vùng khô bất lợi và ở lại vùng ẩm có lợi cho sinh tồn."
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Trong quá trình quan sát và mô tả tập tính động vật ngoài tự nhiên hoặc nuôi nhốt (mục VIII Bài 18), lưu ý nào sau đây là SAI?",
+      "options": [
+        "Tránh sự hiện diện quá gần của con người làm động vật hoảng sợ không thể hiện tập tính tự nhiên.",
+        "Không quan sát trực tiếp động vật nghi nhiễm bệnh, có độc tố hoặc động vật hung dữ ngoài khu vực bảo vệ an toàn.",
+        "Nên bắt nhốt động vật hoang dã từ tự nhiên vào lồng chật rồi lập tức quan sát ngay để thấy đủ các tập tính tự nhiên của chúng.",
+        "Cẩn thận đảm bảo an toàn khi nghiên cứu tập tính động vật ở ao, hồ."
+      ],
+      "answer": 2,
+      "explanation": "Động vật hoang dã mới bị bắt nhốt sẽ rơi vào trạng thái hoảng loạn, stress và không thể hiện đúng các tập tính tự nhiên bình thường."
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "tag": "Tập tính ở động vật",
+      "question": "Việc huấn luyện trâu, bò tự động trở về chuồng mỗi khi nghe thấy tiếng kẻng là ứng dụng của hình thức học tập nào ở động vật?",
+      "options": [
+        "In vết.",
+        "Quen nhờn.",
+        "Học liên hệ (điều kiện hoá).",
+        "Nhận thức và giải quyết vấn đề."
+      ],
+      "answer": 2,
+      "explanation": "Khi kết hợp lặp lại tiếng kẻng với việc dẫn về chuồng cho ăn, trâu bò hình thành liên kết thần kinh giữa tín hiệu âm thanh tiếng kẻng với việc về chuồng (học liên hệ / điều kiện hoá)."
+    }
+  ]
+}

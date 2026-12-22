@@ -1,0 +1,431 @@
+{
+  "testId": "SINH11-C1-B04",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 4: Quang hợp ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 38,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Phương trình tổng quát đầy đủ của quá trình quang hợp ở thực vật là gì?",
+      "options": [
+        "$6CO_2 + 12H_2O \\xrightarrow[\\text{lục lạp}]{\\text{Ánh sáng}} C_6H_{12}O_6 + 6O_2 + 6H_2O$.",
+        "$6CO_2 + 6H_2O \\xrightarrow[\\text{ti thể}]{\\text{Ánh sáng}} C_6H_{12}O_6 + 6O_2$.",
+        "$C_6H_{12}O_6 + 6O_2 \\xrightarrow{\\text{lục lạp}} 6CO_2 + 6H_2O + \\text{ATP}$.",
+        "$6CO_2 + 12O_2 \\xrightarrow[\\text{lục lạp}]{\\text{Ánh sáng}} C_6H_{12}O_6 + 6H_2O + 6O_2$."
+      ],
+      "answer": 0,
+      "explanation": "Phương trình tổng quát đầy đủ phản ánh đúng bản chất $O_2$ giải phóng ra có nguồn gốc hoàn toàn từ $H_2O$: $6CO_2 + 12H_2O \\rightarrow C_6H_{12}O_6 + 6O_2 + 6H_2O$."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Trong hệ sắc tố quang hợp ở cây xanh, loại sắc tố chủ đạo mà thiếu nó cây không thể quang hợp được là gì?",
+      "options": [
+        "Diệp lục b.",
+        "Diệp lục a.",
+        "Xanthophyll.",
+        "$\\beta$-carotene."
+      ],
+      "answer": 1,
+      "explanation": "Trong khoảng 10 loại diệp lục, diệp lục a là sắc tố chủ đạo duy nhất trực tiếp tham gia biến đổi quang năng thành hoá năng ở trung tâm phản ứng."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Nhóm sắc tố carotenoid bao gồm hai loại nào sau đây?",
+      "options": [
+        "Diệp lục a và diệp lục b.",
+        "Xanthophyll (loại có oxygen) và carotene (loại không có oxygen).",
+        "Anthocyanin và phycobilin.",
+        "Carotene (loại có oxygen) và xanthophyll (loại không có oxygen)."
+      ],
+      "answer": 1,
+      "explanation": "Carotenoid gồm xanthophyll (có oxygen) và carotene (không có oxygen), tạo màu vàng, đỏ, cam cho lá, hoa, củ, quả."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Khi bị thuỷ phân trong cơ thể động vật và người, một phân tử $\\beta$-carotene tách thành bao nhiêu phân tử vitamin A?",
+      "options": [
+        "1 phân tử vitamin A.",
+        "2 phân tử vitamin A.",
+        "3 phân tử vitamin A.",
+        "4 phân tử vitamin A."
+      ],
+      "answer": 1,
+      "explanation": "Khi thuỷ phân, $\\beta$-carotene tách thành 2 phân tử vitamin A (trong khi các carotene khác chỉ cho 1 phân tử vitamin A), nên có giá trị dinh dưỡng cao hơn hẳn."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Sơ đồ truyền năng lượng ánh sáng giữa các sắc tố quang hợp trên màng thylakoid diễn ra theo đúng trình tự nào?",
+      "options": [
+        "Diệp lục a $\\rightarrow$ Diệp lục b $\\rightarrow$ Carotenoid $\\rightarrow$ Diệp lục a ở trung tâm phản ứng.",
+        "Carotenoid $\\rightarrow$ Diệp lục a $\\rightarrow$ Diệp lục b $\\rightarrow$ Diệp lục b ở trung tâm phản ứng.",
+        "Carotenoid $\\rightarrow$ Diệp lục b $\\rightarrow$ Diệp lục a $\\rightarrow$ Diệp lục a ở trung tâm phản ứng.",
+        "Diệp lục b $\\rightarrow$ Carotenoid $\\rightarrow$ Diệp lục a $\\rightarrow$ Diệp lục a ở trung tâm phản ứng."
+      ],
+      "answer": 2,
+      "explanation": "Năng lượng photon ánh sáng được truyền cộng hưởng theo chiều: Carotenoid $\\rightarrow$ Diệp lục b $\\rightarrow$ Diệp lục a $\\rightarrow$ Diệp lục a ở trung tâm phản ứng."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Một số loài thực vật có lá màu đỏ (như rau dền đỏ, tía tô, huyết dụ) có thực hiện quang hợp được không?",
+      "options": [
+        "Không, vì lá màu đỏ hoàn toàn không có diệp lục.",
+        "Không, vì chỉ có sắc tố đỏ mới hấp thụ ánh sáng nhưng không chuyển hoá được thành ATP.",
+        "Có, vì trong lá vẫn có diệp lục nhưng bị hàm lượng lớn sắc tố màu đỏ (carotenoid/anthocyanin) che khuất.",
+        "Có, vì chúng quang hợp hoàn toàn bằng năng lượng hoá học từ đất."
+      ],
+      "answer": 2,
+      "explanation": "Đây là câu hỏi học sinh hay nhầm. Lá màu đỏ vẫn chứa diệp lục bình thường để quang hợp, chỉ là tỉ lệ sắc tố phụ màu đỏ cao che lấp màu xanh của diệp lục."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Pha sáng của quang hợp ở thực vật diễn ra tại vị trí nào của lục lạp?",
+      "options": [
+        "Chất nền (stroma) của lục lạp.",
+        "Màng thylakoid.",
+        "Màng ngoài của lục lạp.",
+        "Khoảng không gian giữa hai lớp màng lục lạp."
+      ],
+      "answer": 1,
+      "explanation": "Hệ sắc tố quang hợp phân bố trên màng thylakoid nên pha sáng diễn ra trên màng thylakoid; pha tối diễn ra trong chất nền lục lạp."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Phát biểu nào sau đây đúng khi so sánh pha sáng ở ba nhóm thực vật $C_3$, $C_4$ và CAM?",
+      "options": [
+        "Diễn biến pha sáng giống nhau ở cả ba nhóm thực vật $C_3$, $C_4$ và CAM.",
+        "Thực vật CAM thực hiện pha sáng vào ban đêm còn $C_3$ và $C_4$ thực hiện vào ban ngày.",
+        "Thực vật $C_4$ chỉ tạo ra ATP mà không tạo ra NADPH trong pha sáng.",
+        "Khí $O_2$ giải phóng ở pha sáng của thực vật $C_3$ có nguồn gốc từ $CO_2$."
+      ],
+      "answer": 0,
+      "explanation": "Pha sáng cần ánh sáng và diễn ra giống nhau ở tất cả các nhóm thực vật ($C_3$, $C_4$, CAM); sự khác biệt giữa 3 nhóm nằm ở pha tối (con đường cố định $CO_2$)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Sản phẩm của pha sáng quang hợp gồm những chất nào?",
+      "options": [
+        "$CO_2$, ATP và NADPH.",
+        "$O_2$, ATP và NADPH.",
+        "Glucose, $O_2$ và ATP.",
+        "$H_2O$, $NADP^+$ và ADP."
+      ],
+      "answer": 1,
+      "explanation": "Qua quang phân li nước ($2H_2O \\rightarrow 4H^+ + 4e + O_2$) và truyền electron, pha sáng tạo ra $O_2$, ATP và NADPH."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Trong pha sáng quang hợp, các electron sinh ra từ quá trình quang phân li nước được dùng trực tiếp để làm gì?",
+      "options": [
+        "Khử trực tiếp $CO_2$ thành đường glucose.",
+        "Bù lại cho phân tử diệp lục a đã bị mất electron khi ở trạng thái kích động.",
+        "Kết hợp với $O_2$ để tạo thành phân tử nước mới.",
+        "Phá vỡ cấu trúc của phân tử RuBP trong chất nền lục lạp."
+      ],
+      "answer": 1,
+      "explanation": "Diệp lục a hấp thụ ánh sáng bật electron ra khỏi quỹ đạo, và electron từ quang phân li nước bù lại cho phân tử diệp lục a đã mất electron."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Trong chu trình Calvin (con đường $C_3$), chất nhận $CO_2$ đầu tiên và sản phẩm ổn định đầu tiên lần lượt là gì?",
+      "options": [
+        "PEP và OAA.",
+        "RuBP (hợp chất 5C) và 3-PGA (hợp chất 3C).",
+        "3-PGA và G3P.",
+        "RuBP và glucose."
+      ],
+      "answer": 1,
+      "explanation": "Ở thực vật $C_3$, Ribulose 1,5-biphosphate (RuBP) nhận $CO_2$ tạo hợp chất 3 carbon đầu tiên là 3-Phosphoglyceric acid (3-PGA)."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Trong chu trình Calvin, để tạo ra 1 phân tử G3P (3C) đi ra khỏi chu trình dùng tổng hợp glucose và các chất hữu cơ khác, cần cố định bao nhiêu phân tử $CO_2$?",
+      "options": [
+        "1 phân tử $CO_2$.",
+        "2 phân tử $CO_2$.",
+        "3 phân tử $CO_2$.",
+        "6 phân tử $CO_2$."
+      ],
+      "answer": 2,
+      "explanation": "Theo Hình 4.3, $3CO_2$ kết hợp với 3 RuBP tạo 6 phân tử 3-PGA $\\rightarrow$ khử thành 6 G3P, trong đó 5 G3P tái tạo 3 RuBP và 1 G3P đi ra khỏi chu trình."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Nhóm loài thực vật nào sau đây đều thuộc thực vật $C_4$?",
+      "options": [
+        "Lúa, khoai, sắn, đậu tương.",
+        "Mía, ngô, rau dền, cao lương, cỏ gấu.",
+        "Dứa, xương rồng, thuốc bỏng, thanh long.",
+        "Lúa mì, mía, xương rồng, rau cải."
+      ],
+      "answer": 1,
+      "explanation": "Mía, ngô, rau dền, kê, cao lương, cỏ gấu là các đại diện điển hình của thực vật $C_4$ sống ở vùng nhiệt đới và cận nhiệt đới."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Ở thực vật $C_4$, chất nhận $CO_2$ đầu tiên trong tế bào mô giậu và sản phẩm cố định $CO_2$ đầu tiên lần lượt là gì?",
+      "options": [
+        "RuBP và 3-PGA.",
+        "PEP (phosphoenol pyruvate) và OAA (oxaloacetic acid).",
+        "OAA và malate.",
+        "Pyruvate và malate."
+      ],
+      "answer": 1,
+      "explanation": "Ở thực vật $C_4$, trong tế bào mô giậu, PEP (3C) nhận $CO_2$ tạo hợp chất 4C đầu tiên là OAA, sau đó chuyển thành malate đi sang tế bào bao bó mạch."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Ở thực vật $C_4$, chu trình cố định $CO_2$ sơ bộ và chu trình Calvin diễn ra tách biệt nhau về mặt nào?",
+      "options": [
+        "Tách biệt về không gian: cố định sơ bộ ở tế bào mô giậu, chu trình Calvin ở tế bào bao bó mạch.",
+        "Tách biệt về thời gian: cố định sơ bộ vào ban đêm, chu trình Calvin vào ban ngày.",
+        "Tách biệt về bào quan: cố định sơ bộ ở ti thể, chu trình Calvin ở lục lạp.",
+        "Không tách biệt, cả hai đều diễn ra đồng thời trong cùng tế bào bao bó mạch."
+      ],
+      "answer": 0,
+      "explanation": "Học sinh hay nhầm giữa $C_4$ và CAM. Thực vật $C_4$ tách biệt về không gian (tế bào mô giậu và tế bào bao bó mạch), còn thực vật CAM tách biệt về thời gian (đêm và ngày)."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Ở thực vật CAM (dứa, xương rồng, thuốc bỏng), vì sao khí khổng mở vào ban đêm và đóng vào ban ngày?",
+      "options": [
+        "Vì vào ban đêm ánh sáng yếu giúp enzyme PEP-carboxylase không bị phân huỷ.",
+        "Để hạn chế tối đa sự thoát hơi nước trong điều kiện khô hạn ban ngày, đồng thời vẫn lấy được $CO_2$ vào ban đêm.",
+        "Vì thực vật CAM chỉ thực hiện pha sáng vào ban đêm.",
+        "Vì ban ngày nồng độ $CO_2$ ngoài không khí bằng 0."
+      ],
+      "answer": 1,
+      "explanation": "Sống ở môi trường khô hạn/sa mạc, thực vật CAM đóng khí khổng ban ngày để tránh mất nước, mở khí khổng ban đêm để cố định $CO_2$ thành acid malic dự trữ."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Ở thực vật $C_4$ và CAM, enzyme nào có ái lực rất cao với $CO_2$ giúp cây cố định nhanh $CO_2$ ngay cả khi nồng độ $CO_2$ trong gian bào rất thấp?",
+      "options": [
+        "Rubisco.",
+        "PEP-carboxylase.",
+        "Nitrate reductase.",
+        "ATP synthase."
+      ],
+      "answer": 1,
+      "explanation": "Enzyme PEP-carboxylase có ái lực cao với $CO_2$, giúp cây $C_4$ và CAM cố định $CO_2$ hiệu quả ngay khi khí khổng đóng một phần và nồng độ $CO_2$ gian bào thấp."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Vì sao thực vật CAM thường sinh trưởng và phát triển chậm hơn so với thực vật $C_3$ và $C_4$?",
+      "options": [
+        "Vì thực vật CAM không có chu trình Calvin.",
+        "Vì thực vật CAM không có diệp lục a ở trung tâm phản ứng.",
+        "Vì lượng $CO_2$ tích luỹ được trong ban đêm bị giới hạn bởi dung tích không bào và khí khổng đóng ban ngày nên tốc độ tích luỹ chất hữu cơ chậm.",
+        "Vì thực vật CAM tiêu tốn 90% năng lượng cho hô hấp sáng."
+      ],
+      "answer": 2,
+      "explanation": "Thực vật CAM ưu tiên tiết kiệm nước, chỉ lấy $CO_2$ vào ban đêm và dự trữ dạng acid hữu cơ với lượng hạn chế nên cường độ quang hợp và tốc độ sinh trưởng chậm."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Hợp chất 3 carbon nào là sản phẩm trực tiếp của chu trình Calvin ở cả ba nhóm thực vật $C_3$, $C_4$, CAM và là nguyên liệu để tổng hợp carbohydrate, protein, lipid?",
+      "options": [
+        "Pyruvate.",
+        "Glyceraldehyde 3-phosphate (G3P).",
+        "Oxaloacetic acid (OAA).",
+        "Acetyl-CoA."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 4.6, G3P là sản phẩm chung từ chu trình $C_3$ (ở cả cây $C_3, C_4, CAM$), từ đó tổng hợp nên glucose (carbohydrate), amino acid (protein) và acid béo (lipid)."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Điểm bù ánh sáng ($I_0$) được định nghĩa là cường độ ánh sáng mà tại đó:",
+      "options": [
+        "Cường độ quang hợp bằng cường độ hô hấp ($I_{qh} = I_{hh}$).",
+        "Cường độ quang hợp đạt giá trị cực đại.",
+        "Cây ngừng hoàn toàn quá trình hô hấp tế bào.",
+        "Cường độ quang hợp bằng 0."
+      ],
+      "answer": 0,
+      "explanation": "Điểm bù ánh sáng ($I_0$) là cường độ ánh sáng tại đó lượng $CO_2$ hấp thụ trong quang hợp bằng lượng $CO_2$ thải ra trong hô hấp ($I_{qh} = I_{hh}$)."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Khi so sánh cây ưa bóng và cây ưa sáng, nhận định nào sau đây đúng về điểm bù ánh sáng?",
+      "options": [
+        "Cây ưa bóng có điểm bù ánh sáng thấp hơn cây ưa sáng.",
+        "Cây ưa bóng có điểm bù ánh sáng cao hơn cây ưa sáng.",
+        "Cây ưa bóng và cây ưa sáng luôn có điểm bù ánh sáng bằng nhau.",
+        "Cây ưa bóng không có điểm bù ánh sáng."
+      ],
+      "answer": 0,
+      "explanation": "Cây ưa bóng thích nghi với điều kiện ánh sáng yếu nên chỉ cần cường độ ánh sáng thấp hơn đã đạt cân bằng giữa quang hợp và hô hấp (điểm bù ánh sáng thấp hơn)."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Trong vùng ánh sáng khả kiến (400 – 700 nm), quang hợp diễn ra chủ yếu và đạt hiệu quả cao nhất ở miền ánh sáng nào?",
+      "options": [
+        "Ánh sáng xanh lục và ánh sáng vàng.",
+        "Chủ yếu ở ánh sáng đỏ và xanh tím, trong đó mạnh nhất ở miền ánh sáng đỏ.",
+        "Chỉ diễn ra ở ánh sáng vàng và da cam.",
+        "Mạnh nhất ở ánh sáng xanh lục vì lá có màu xanh lục."
+      ],
+      "answer": 1,
+      "explanation": "Diệp lục hấp thụ mạnh ánh sáng đỏ và xanh tím (phản xạ xanh lục nên lá có màu xanh). Cùng cường độ ánh sáng, hiệu quả quang hợp của ánh sáng đỏ cao hơn ánh sáng xanh tím."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Thành phần quang phổ ánh sáng ảnh hưởng như thế nào đến sự chuyển hoá sản phẩm quang hợp ở thực vật?",
+      "options": [
+        "Ánh sáng đỏ kích thích tổng hợp protein, ánh sáng xanh tím kích thích tổng hợp carbohydrate.",
+        "Ánh sáng xanh tím kích thích tổng hợp amino acid, protein; ánh sáng đỏ thúc đẩy hình thành carbohydrate.",
+        "Ánh sáng xanh lục kích thích tổng hợp lipid nhiều nhất.",
+        "Thành phần ánh sáng không ảnh hưởng đến tỉ lệ các sản phẩm quang hợp."
+      ],
+      "answer": 1,
+      "explanation": "Ánh sáng xanh tím kích thích tổng hợp amino acid và protein, còn ánh sáng đỏ thúc đẩy sự hình thành carbohydrate."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Khi so sánh điểm bù $CO_2$ giữa các nhóm thực vật, phát biểu nào sau đây chính xác?",
+      "options": [
+        "Điểm bù $CO_2$ của thực vật $C_3$ thấp hơn thực vật $C_4$ và CAM.",
+        "Điểm bù $CO_2$ của thực vật $C_4$ và CAM thấp hơn thực vật $C_3$.",
+        "Ba nhóm thực vật $C_3$, $C_4$ và CAM có điểm bù $CO_2$ giống hệt nhau.",
+        "Thực vật $C_4$ có điểm bù $CO_2$ cao nhất vì chúng cho năng suất cao nhất."
+      ],
+      "answer": 1,
+      "explanation": "Nhờ enzyme PEP-carboxylase có ái lực rất cao với $CO_2$, thực vật $C_4$ và CAM có thể quang hợp ở nồng độ $CO_2$ rất thấp nên điểm bù $CO_2$ thấp hơn nhiều so với cây $C_3$."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Nồng độ $CO_2$ trong không khí tăng lên mức quá cao (khoảng 0,2%) sẽ gây ra tác động nào đối với cây trồng?",
+      "options": [
+        "Cường độ quang hợp tiếp tục tăng gấp đôi không giới hạn.",
+        "Có thể làm cây bị ngộ độc và chết.",
+        "Không gây bất kì ảnh hưởng nào đến sinh trưởng của cây.",
+        "Làm tăng tốc độ quang phân li nước lên cực đại."
+      ],
+      "answer": 1,
+      "explanation": "Điểm bão hoà $CO_2$ của cây trồng khoảng 0,06 – 0,1%; nếu nồng độ $CO_2$ tăng quá cao (khoảng 0,2%) sẽ làm cây chết vì ngộ độc."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Nhiệt độ tối ưu cho hoạt động quang hợp của đa số thực vật nhiệt đới nằm trong khoảng nào?",
+      "options": [
+        "5 – $7^\\circ C$.",
+        "8 – $15^\\circ C$.",
+        "25 – $30^\\circ C$.",
+        "40 – $45^\\circ C$."
+      ],
+      "answer": 2,
+      "explanation": "Đa số thực vật nhiệt đới bắt đầu quang hợp ở 5 – $7^\\circ C$ và đạt tối ưu ở 25 – $30^\\circ C$ (cây vùng ôn đới tối ưu ở 8 – $15^\\circ C$)."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Tổng số chất khô do quá trình quang hợp tạo ra chiếm khoảng bao nhiêu phần trăm tổng số chất khô của cơ thể thực vật?",
+      "options": [
+        "5 – 10%.",
+        "40 – 50%.",
+        "70 – 80%.",
+        "90 – 95%."
+      ],
+      "answer": 3,
+      "explanation": "Quang hợp quyết định 90 – 95% tổng số chất khô (năng suất cây trồng); 5 – 10% còn lại do dinh dưỡng khoáng quyết định."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Trong trồng trọt, để tăng kích thước củ và hàm lượng tinh bột, đường ở các cây lấy củ như khoai tây, sắn, củ cải, người ta chú trọng bón đầy đủ loại phân nào?",
+      "options": [
+        "Chỉ bón phân đạm liều cao.",
+        "Phân kali ($K$).",
+        "Chỉ bón vôi bột.",
+        "Phân vi lượng chứa $Mo$."
+      ],
+      "answer": 1,
+      "explanation": "Kali thúc đẩy mạnh quá trình vận chuyển sản phẩm quang hợp (đường) từ lá về cơ quan dự trữ (củ), làm củ to, giàu tinh bột và đường."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Vì sao trồng khoai tây ở miền Bắc nước ta vào vụ đông (nhiệt độ khoảng 18 – $23^\\circ C$) lại cho năng suất củ cao hơn hẳn so với vụ xuân hè dù tưới nước và bón phân đầy đủ?",
+      "options": [
+        "Vì vụ đông có cường độ ánh sáng mạnh hơn vụ hè.",
+        "Vì 18 – $23^\\circ C$ là nhiệt độ thích hợp cho khoai tây quang hợp tích luỹ chất hữu cơ và hình thành củ; nhiệt độ cao ở vụ hè ức chế sự tạo củ.",
+        "Vì vào vụ đông cây khoai tây không thực hiện hô hấp.",
+        "Vì vào vụ đông nồng độ $CO_2$ không khí tăng lên 0,2%."
+      ],
+      "answer": 1,
+      "explanation": "Gieo trồng đúng thời vụ đảm bảo yếu tố nhiệt độ thuận lợi; khoai tây hình thành củ tốt nhất ở 18 – $23^\\circ C$."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Quang hợp ở thực vật",
+      "question": "Trong công nghệ trồng rau trong nhà kính không cần ánh sáng mặt trời, việc sử dụng đèn LED phát ra ánh sáng màu đỏ và xanh tím mang lại ưu điểm chính nào?",
+      "options": [
+        "Tiêu diệt toàn bộ vi khuẩn cố định đạm trong rễ cây.",
+        "Chủ động cung cấp đúng thành phần quang phổ và cường độ ánh sáng phù hợp nhất với quang hợp của từng loài, rút ngắn thời gian sinh trưởng và khắc phục thời tiết bất lợi.",
+        "Thay thế hoàn toàn nhu cầu cung cấp nước và khí $CO_2$ cho cây.",
+        "Biến đổi cây $C_3$ thành cây $C_4$ để tăng năng suất."
+      ],
+      "answer": 1,
+      "explanation": "Đèn LED giúp chủ động điều chỉnh cường độ và quang phổ (đỏ, xanh tím) tối ưu cho quang hợp, tiết kiệm không gian, rút ngắn thời gian sinh trưởng và không phụ thuộc thời tiết."
+    }
+  ]
+}

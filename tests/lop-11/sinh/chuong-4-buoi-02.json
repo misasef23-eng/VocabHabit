@@ -1,0 +1,963 @@
+{
+  "testId": "SINH11-C4-B02",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 4: Sinh sản ở sinh vật",
+  "title": "Bài 25: Sinh sản ở thực vật",
+  "date": "2026-12-22",
+  "timeLimitMinutes": 85,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong sinh sản bằng bào tử ở dương xỉ, bào tử được hình thành từ quá trình nào và có bộ nhiễm sắc thể là bao nhiêu?",
+      "options": [
+        "Nguyên phân, bộ nhiễm sắc thể $2n$.",
+        "Giảm phân, bộ nhiễm sắc thể $n$.",
+        "Thụ tinh, bộ nhiễm sắc thể $2n$.",
+        "Nguyên phân, bộ nhiễm sắc thể $n$."
+      ],
+      "answer": 1,
+      "explanation": "Ở thực vật có bào tử (rêu, dương xỉ), thể bào tử ($2n$) giảm phân trong túi bào tử tạo ra các bào tử đơn bội ($n$)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Thực vật nào sau đây sinh sản vô tính bằng bào tử?",
+      "options": [
+        "Cây lúa và cây ngô.",
+        "Cây bưởi và cây cam.",
+        "Rêu và dương xỉ.",
+        "Khoai tây và khoai lang."
+      ],
+      "answer": 2,
+      "explanation": "Rêu và dương xỉ là các nhóm thực vật sinh sản bằng bào tử."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Sinh sản sinh dưỡng ở thực vật là hình thức tạo ra cây mới từ",
+      "options": [
+        "hạt phấn và noãn sau thụ tinh.",
+        "bào tử nằm trong túi bào tử ở mặt dưới lá.",
+        "một bộ phận cơ quan sinh dưỡng của cây mẹ (rễ, thân, lá).",
+        "tế bào trứng không qua thụ tinh trong bầu nhụy."
+      ],
+      "answer": 2,
+      "explanation": "Sinh sản sinh dưỡng hình thành cơ thể mới từ rễ, thân hoặc lá của cây mẹ nhờ nguyên phân."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Cây khoai tây sinh sản sinh dưỡng tự nhiên bằng cơ quan nào sau đây?",
+      "options": [
+        "Rễ củ.",
+        "Thân củ.",
+        "Thân hành.",
+        "Lá."
+      ],
+      "answer": 1,
+      "explanation": "Củ khoai tây là thân củ (có các mắt mang chồi mầm); học sinh rất hay nhầm khoai tây là rễ củ giống khoai lang."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Cây nào sau đây sinh sản sinh dưỡng bằng thân rễ?",
+      "options": [
+        "Cây thuốc bỏng.",
+        "Cây khoai tây.",
+        "Cây gừng và cây cỏ tranh.",
+        "Cây hành và cây tỏi."
+      ],
+      "answer": 2,
+      "explanation": "Gừng, nghệ, cỏ tranh có thân rễ mọc ngầm dưới đất, từ các đốt thân rễ mọc lên cây mới."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Cặp cây nào sau đây tương ứng đúng với cơ quan sinh sản sinh dưỡng tự nhiên của chúng?",
+      "options": [
+        "Rau má - thân bò; thuốc bỏng - lá; hành - thân hành.",
+        "Khoai tây - rễ củ; khoai lang - thân củ; gừng - thân bò.",
+        "Dâu tây - thân hành; tỏi - thân rễ; khoai tây - lá.",
+        "Thuốc bỏng - thân củ; cỏ tranh - lá; rau má - rễ củ."
+      ],
+      "answer": 0,
+      "explanation": "Rau má, dâu tây sinh sản bằng thân bò; thuốc bỏng bằng lá; hành, tỏi bằng thân hành."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong sinh sản sinh dưỡng bằng lá ở cây thuốc bỏng (sống đời), cây con mọc ra từ vị trí nào?",
+      "options": [
+        "Phần cuống lá gắn vào thân chính.",
+        "Các vết khía ở mép lá.",
+        "Chính giữa gân chính của mặt trên lá.",
+        "Chỉ ở đầu chóp nhọn của phiến lá."
+      ],
+      "answer": 1,
+      "explanation": "Mép lá cây thuốc bỏng có các vết khía chứa mô phân sinh, khi gặp ẩm sẽ nảy mầm thành cây con."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Điểm khác biệt cơ bản giữa củ khoai tây và củ khoai lang về mặt hình thái thực vật là",
+      "options": [
+        "khoai tây là rễ củ, còn khoai lang là thân củ.",
+        "khoai tây là thân củ (có mắt chứa chồi), còn khoai lang là rễ củ (rễ phình to dự trữ).",
+        "khoai tây là thân hành, còn khoai lang là thân rễ.",
+        "cả hai đều là thân củ nhưng khoai lang mọc trên mặt đất."
+      ],
+      "answer": 1,
+      "explanation": "Đây là câu hỏi học sinh hay nhầm: khoai tây biến dạng từ thân (thân củ), còn khoai lang biến dạng từ rễ (rễ củ)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong vòng đời của cây dương xỉ, nguyên tản phát triển trực tiếp từ",
+      "options": [
+        "hợp tử ($2n$).",
+        "bào tử ($n$).",
+        "giao tử đực ($n$).",
+        "rễ giả của cây trưởng thành."
+      ],
+      "answer": 1,
+      "explanation": "Bào tử đơn bội ($n$) rơi xuống đất ẩm nảy mầm và nguyên phân tạo thành nguyên tản ($n$)."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Phương pháp nhân giống vô tính nào sau đây sử dụng một đoạn cành, lá hoặc rễ tách khỏi cây mẹ cắm vào giá thể ẩm để ra rễ tạo cây mới?",
+      "options": [
+        "Giâm cành.",
+        "Chiết cành.",
+        "Ghép mắt.",
+        "Lai hữu tính."
+      ],
+      "answer": 0,
+      "explanation": "Giâm cành là cắt rời đoạn cơ quan sinh dưỡng (cành, lá, rễ) đem trồng vào giá thể ẩm để tái sinh rễ và chồi."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Tại sao khi chiết cành cây ăn quả (cam, bưởi, nhãn), người ta phải khoanh bỏ một đoạn vỏ (bao gồm cả mạch rây) trước khi bó bầu đất?",
+      "options": [
+        "Để cắt đứt hoàn toàn dòng nước từ rễ lên cành chiết.",
+        "Để ngăn chất hữu cơ vận chuyển xuống gốc, làm chúng tích tụ ở mép trên vết cắt kích thích ra rễ.",
+        "Để giúp ánh sáng chiếu trực tiếp vào phần gỗ bên trong cành.",
+        "Để loại bỏ hết hormone auxin tập trung ở cành chiết."
+      ],
+      "answer": 1,
+      "explanation": "Mạch rây nằm ở lớp vỏ có chức năng vận chuyển chất hữu cơ từ lá xuống; khoanh vỏ làm ứ đọng chất hữu cơ và auxin tại mép trên giúp hình thành rễ bất định."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Nếu khi chiết cành mà người thực hiện cắt sâu đứt luôn cả phần mạch gỗ bên trong thân thì hậu quả nào sẽ xảy ra?",
+      "options": [
+        "Cành chiết ra rễ nhanh gấp đôi bình thường.",
+        "Cành chiết sẽ chuyển thành cành ghép tự nhiên.",
+        "Cành chiết bị héo và chết do không được cung cấp nước và ion khoáng từ rễ lên.",
+        "Chất hữu cơ vẫn lưu thông bình thường nên không ảnh hưởng."
+      ],
+      "answer": 2,
+      "explanation": "Mạch gỗ nằm phía trong có vai trò vận chuyển nước và khoáng từ rễ lên lá; cắt đứt mạch gỗ sẽ làm cành phía trên khô héo chết."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Ưu điểm chung của các phương pháp giâm cành, chiết cành và ghép cành so với trồng cây bằng hạt là gì?",
+      "options": [
+        "Tạo ra nhiều biến dị tổ hợp giúp cây thích nghi tốt hơn.",
+        "Cây có bộ rễ cọc ăn sâu, chống chịu gió bão tốt hơn.",
+        "Giữ nguyên được các đặc tính quý của cây mẹ và rút ngắn thời gian cho thu hoạch.",
+        "Có thể tạo ra loài thực vật hoàn toàn mới không có trong tự nhiên."
+      ],
+      "answer": 2,
+      "explanation": "Nhân giống vô tính giữ nguyên kiểu gene cây mẹ, cây nhanh ra hoa kết quả hơn cây trồng từ hạt."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Nhược điểm của cây ăn quả trồng bằng phương pháp chiết cành so với cây trồng từ hạt là",
+      "options": [
+        "thời gian từ lúc trồng đến khi ra quả kéo dài hơn nhiều.",
+        "quả bị biến chất, không giống hương vị của cây mẹ.",
+        "không có rễ cọc nên dễ đổ ngã, tuổi thọ thường ngắn hơn và hệ số nhân giống thấp.",
+        "không thể ra hoa kết quả nếu không có gốc ghép đi kèm."
+      ],
+      "answer": 2,
+      "explanation": "Cành chiết chỉ phát sinh rễ chùm ăn nông nên kém vững chắc và mau thoái hóa hơn cây trồng từ hạt có rễ cọc."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong phương pháp ghép cây, điều kiện kĩ thuật quan trọng nhất để cành ghép (hoặc mắt ghép) dính liền và sống được trên gốc ghép là",
+      "options": [
+        "mô phân sinh (tầng sinh mạch) của cành ghép và gốc ghép phải áp sát vào nhau và hai cây có quan hệ họ hàng gần.",
+        "gốc ghép phải luôn lớn tuổi hơn cành ghép ít nhất 10 năm.",
+        "cành ghép và gốc ghép phải thuộc hai ngành thực vật khác nhau hoàn toàn.",
+        "phải bóc bỏ toàn bộ lá của gốc ghép trước khi ghép 1 tháng."
+      ],
+      "answer": 0,
+      "explanation": "Tầng sinh mạch tiếp xúc khít giúp các tế bào phân chia tạo mô sẹo và nối liền hệ thống mạch dẫn giữa gốc ghép và cành ghép."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Ý nghĩa nổi bật nhất của phương pháp ghép cây so với giâm cành và chiết cành là",
+      "options": [
+        "tạo ra hệ số nhân giống lên tới hàng triệu cây trong vài tháng.",
+        "kết hợp được ưu điểm của gốc ghép (rễ khỏe, kháng bệnh, chịu hạn) với ưu điểm của cành ghép (quả ngon, năng suất cao).",
+        "làm thay đổi bộ nhiễm sắc thể của cành ghép thành đa bội.",
+        "giúp cây ghép không bao giờ cần tưới nước hay bón phân."
+      ],
+      "answer": 1,
+      "explanation": "Ghép tận dụng bộ rễ khỏe thích nghi tốt của gốc ghép để nuôi cành ghép có chất lượng nông sản tốt."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Cây \"Tomtato\" (mục Em có biết trong SGK) vừa cho quả cà chua ở trên vừa cho củ khoai tây ở dưới đất được tạo ra bằng phương pháp nào?",
+      "options": [
+        "Lai hữu tính giữa hoa cà chua và hoa khoai tây.",
+        "Giâm cành cà chua vào trong củ khoai tây.",
+        "Ghép cành cà chua lên gốc ghép khoai tây (hai loài cùng họ Cà).",
+        "Nuôi cấy hạt phấn cà chua trên môi trường chứa dịch chiết khoai tây."
+      ],
+      "answer": 2,
+      "explanation": "Cà chua và khoai tây cùng thuộc họ Cà (Solanaceae) nên có thể ghép cành cà chua lên gốc khoai tây tạo cây Tomtato."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Khi ghép cành xoài cát Hòa Lộc (quả ngọt) lên gốc xoài dại (quả chua, rễ khỏe), quả thu được trên cành ghép sẽ có đặc điểm như thế nào?",
+      "options": [
+        "Có vị ngọt và đặc tính di truyền của xoài cát Hòa Lộc.",
+        "Có vị nửa ngọt nửa chua do lai trộn vật chất di truyền hai cây.",
+        "Có vị chua hoàn toàn giống gốc xoài dại.",
+        "Không có hạt do hai giống không cùng kiểu gene."
+      ],
+      "answer": 0,
+      "explanation": "Đây là câu học sinh hay sai: ghép chỉ nối liền hệ mạch dẫn trao đổi nước và dinh dưỡng, KHÔNG làm trộn lẫn vật chất di truyền giữa gốc ghép và cành ghép."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Cơ sở khoa học của phương pháp nuôi cấy mô tế bào thực vật (nhân giống in vitro) là",
+      "options": [
+        "khả năng thụ tinh kép của thực vật hạt kín.",
+        "tính toàn năng của tế bào thực vật.",
+        "khả năng biến đổi kiểu gene trực tiếp dưới tác dụng của hormone.",
+        "sự phân chia bằng hình thức giảm phân của tế bào sinh dưỡng."
+      ],
+      "answer": 1,
+      "explanation": "Tính toàn năng là khả năng một tế bào tách rời có thể phân chia và biệt hóa thành một cơ thể thực vật hoàn chỉnh trong điều kiện nuôi cấy thích hợp."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trình tự đúng của 5 bước trong quy trình nhân giống cây trồng bằng nuôi cấy mô (in vitro) là",
+      "options": [
+        "Chọn mẫu và khử trùng $\\to$ Tạo rễ $\\to$ Tạo chồi $\\to$ Trồng ngoài đồng ruộng $\\to$ Trồng trong vườn ươm.",
+        "Chọn vật liệu nuôi cấy và khử trùng $\\to$ Tạo chồi $\\to$ Tạo rễ $\\to$ Trồng cây trong vườn ươm $\\to$ Trồng cây ngoài đồng ruộng.",
+        "Chọn mẫu $\\to$ Trồng trong vườn ươm $\\to$ Tạo chồi $\\to$ Tạo rễ $\\to$ Khử trùng.",
+        "Tạo rễ $\\to$ Tạo chồi $\\to$ Khử trùng $\\to$ Trồng ngoài đồng ruộng $\\to$ Chọn vật liệu."
+      ],
+      "answer": 1,
+      "explanation": "Quy trình in vitro đi từ khử trùng mẫu $\\to$ nhân nhanh tạo chồi $\\to$ tạo rễ thành cây hoàn chỉnh $\\to$ huấn luyện ở vườn ươm $\\to$ trồng đại trà ngoài đồng ruộng."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong nuôi cấy mô thực vật, để điều khiển mẫu cấy phát sinh chồi hay phát sinh rễ, người ta chủ yếu điều chỉnh tỉ lệ giữa hai nhóm hormone nào?",
+      "options": [
+        "Ethylene và abscisic acid (ABA).",
+        "Gibberellin và ethylene.",
+        "Auxin và cytokinin.",
+        "Abscisic acid và gibberellin."
+      ],
+      "answer": 2,
+      "explanation": "Tỉ lệ cytokinin/auxin cao kích thích tạo chồi; tỉ lệ auxin/cytokinin cao kích thích tạo rễ."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Vì sao trong quy trình nhân giống in vitro cần có bước trồng cây con trong vườn ươm trước khi đưa ra trồng ngoài đồng ruộng?",
+      "options": [
+        "Để cây con thực hiện thụ tinh chéo tạo hạt giống mới.",
+        "Để huấn luyện cây con thích nghi dần với điều kiện tự nhiên (ánh sáng, độ ẩm, nhiệt độ) ngoài ống nghiệm.",
+        "Để bổ sung thêm hormone kích thích tạo mô sẹo mới.",
+        "Để khử trùng lại cây con bằng dung dịch cồn và javel."
+      ],
+      "answer": 1,
+      "explanation": "Cây trong ống nghiệm sống trong môi trường vô trùng, độ ẩm bão hòa và có sẵn đường nên cần giai đoạn vườn ươm để tập thích nghi dần."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Ưu điểm vượt trội nhất của phương pháp nuôi cấy mô tế bào (in vitro) so với giâm, chiết, ghép là",
+      "options": [
+        "chi phí đầu tư thiết bị ban đầu cực kì thấp, không cần phòng thí nghiệm.",
+        "không cần sử dụng chất điều hòa sinh trưởng thực vật.",
+        "hệ số nhân giống rất cao, tạo lượng lớn cây đồng đều, sạch bệnh và có thể nhân nhanh loài quý hiếm.",
+        "tạo ra các giống cây lai mới có sức sống vượt trội hơn cây mẹ."
+      ],
+      "answer": 2,
+      "explanation": "Từ một mảnh mô nhỏ (đỉnh sinh trưởng sạch virus), nuôi cấy mô tạo ra hàng nghìn đến hàng triệu cây con đồng nhất và sạch bệnh trong thời gian ngắn."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Để tạo ra các cây khoai tây hoặc lan hồ điệp sạch bệnh virus bằng nuôi cấy mô, người ta thường lấy mẫu mô từ bộ phận nào của cây mẹ?",
+      "options": [
+        "Lá già ở phía dưới gốc.",
+        "Phần vỏ thân đã hóa gỗ.",
+        "Mô phân sinh đỉnh sinh trưởng (đỉnh chồi).",
+        "Vỏ hạt đã chín khô."
+      ],
+      "answer": 2,
+      "explanation": "Tế bào ở đỉnh sinh trưởng phân chia rất nhanh và chưa có hệ mạch dẫn phát triển hoàn chỉnh nên hầu như không bị virus xâm nhập."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Ở thực vật có hoa, cơ quan sinh sản hữu tính là",
+      "options": [
+        "rễ và thân.",
+        "lá và chồi nách.",
+        "hoa.",
+        "bào tử và nguyên tản."
+      ],
+      "answer": 2,
+      "explanation": "Hoa là cơ quan sinh sản hữu tính đặc trưng của thực vật hạt kín (thực vật có hoa)."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Một hoa lưỡng tính đầy đủ gồm các bộ phận chính từ ngoài vào trong là",
+      "options": [
+        "nhị, nhụy, cánh hoa, lá đài.",
+        "đài hoa (lá đài), tràng hoa (cánh hoa), nhị hoa, nhụy hoa.",
+        "bầu nhụy, bao phấn, cánh hoa, cuống hoa.",
+        "hạt phấn, túi phôi, lá đài, đế hoa."
+      ],
+      "answer": 1,
+      "explanation": "Từ ngoài vào trong trên đế hoa gồm: đài hoa, tràng hoa, nhị hoa và trong cùng là nhụy hoa."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Cấu tạo của một nhị hoa điển hình gồm hai phần chính là",
+      "options": [
+        "đầu nhụy và vòi nhụy.",
+        "bầu nhụy và noãn.",
+        "chỉ nhị và bao phấn.",
+        "đài hoa và cánh hoa."
+      ],
+      "answer": 2,
+      "explanation": "Nhị hoa gồm chỉ nhị nâng đỡ bao phấn ở đỉnh; bên trong bao phấn chứa các hạt phấn."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Cấu tạo của nhụy hoa gồm 3 phần theo thứ tự từ trên xuống dưới là",
+      "options": [
+        "đầu nhụy, vòi nhụy, bầu nhụy (chứa noãn).",
+        "bầu nhụy, vòi nhụy, đầu nhụy.",
+        "bao phấn, chỉ nhị, bầu nhụy.",
+        "lỗ noãn, vòi nhụy, đế hoa."
+      ],
+      "answer": 0,
+      "explanation": "Nhụy hoa gồm đầu nhụy (tiếp nhận hạt phấn), vòi nhụy và bầu nhụy (chứa một hoặc nhiều noãn)."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Hoa đơn tính là hoa",
+      "options": [
+        "chỉ có một cánh hoa và một lá đài duy nhất.",
+        "chỉ có nhị (hoa đực) hoặc chỉ có nhụy (hoa cái).",
+        "có cả nhị và nhụy nhưng không thể tự thụ phấn.",
+        "chỉ mọc đơn lẻ từng bông trên một cành cây."
+      ],
+      "answer": 1,
+      "explanation": "Hoa đơn tính chỉ mang một loại cơ quan sinh sản (nhị hoặc nhụy), ví dụ hoa bầu, bí, mướp, ngô, đu đủ."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong quá trình hình thành hạt phấn ở thực vật có hoa, từ 1 tế bào mẹ hạt phấn ($2n$) qua giảm phân tạo thành",
+      "options": [
+        "1 tiểu bào tử ($n$) và 3 thể cực tiêu biến.",
+        "2 tiểu bào tử ($2n$).",
+        "4 tiểu bào tử đơn bội ($n$).",
+        "8 tiểu bào tử đơn bội ($n$)."
+      ],
+      "answer": 2,
+      "explanation": "1 tế bào mẹ hạt phấn ($2n$) giảm phân tạo 4 tiểu bào tử ($n$), cả 4 tiểu bào tử đều sống sót và phát triển thành 4 hạt phấn."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Mỗi tiểu bào tử ($n$) trải qua bao nhiêu lần nguyên phân để tạo thành hạt phấn (thể giao tử đực) chứa 2 tế bào?",
+      "options": [
+        "1 lần nguyên phân.",
+        "2 lần nguyên phân.",
+        "3 lần nguyên phân.",
+        "4 lần nguyên phân."
+      ],
+      "answer": 0,
+      "explanation": "Mỗi tiểu bào tử nguyên phân 1 lần tạo thành hạt phấn gồm 1 tế bào ống phấn (tế bào sinh dưỡng) và 1 tế bào sinh sản."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Hạt phấn trưởng thành (trước khi nảy mầm) ở hầu hết thực vật có hoa chứa",
+      "options": [
+        "1 tế bào trứng và 2 tế bào kèm.",
+        "1 tế bào ống phấn (tế bào sinh dưỡng) và 1 tế bào sinh sản.",
+        "4 giao tử đực đã hoàn chỉnh.",
+        "8 nhân đơn bội xếp thành 3 nhóm."
+      ],
+      "answer": 1,
+      "explanation": "Hạt phấn gồm 2 tế bào: tế bào ống phấn (tạo ống phấn khi nảy mầm) và tế bào sinh sản (sau đó nguyên phân tạo 2 tinh tử)."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Khi hạt phấn nảy mầm trên đầu nhụy, 2 giao tử đực (tinh tử $n$) được tạo ra trực tiếp từ quá trình nào?",
+      "options": [
+        "Tế bào ống phấn giảm phân 1 lần.",
+        "Tế bào mẹ hạt phấn nguyên phân 2 lần.",
+        "Tế bào sinh sản trong hạt phấn nguyên phân 1 lần.",
+        "Nhân cực trong túi phôi phân chia."
+      ],
+      "answer": 2,
+      "explanation": "Khi ống phấn mọc dài ra, tế bào sinh sản nguyên phân 1 lần tạo ra 2 tinh tử (giao tử đực) đều có bộ NST $n$."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Tính tổng số giao tử đực (tinh tử) được tạo ra từ 1 tế bào mẹ hạt phấn ($2n$) sau khi hoàn tất quá trình hình thành hạt phấn và nảy mầm ống phấn?",
+      "options": [
+        "2 tinh tử.",
+        "4 tinh tử.",
+        "8 tinh tử.",
+        "16 tinh tử."
+      ],
+      "answer": 2,
+      "explanation": "1 tế bào mẹ ($2n$) $\\to$ 4 tiểu bào tử $\\to$ 4 hạt phấn $\\to$ mỗi hạt phấn tạo 2 tinh tử $\\Rightarrow 4 \\times 2 = 8$ tinh tử."
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong quá trình hình thành túi phôi ở noãn, 1 tế bào mẹ đại bào tử ($2n$) giảm phân tạo ra 4 đại bào tử ($n$), sau đó",
+      "options": [
+        "cả 4 đại bào tử đều nguyên phân tạo 4 túi phôi.",
+        "2 đại bào tử tiêu biến, 2 đại bào tử tạo 2 túi phôi.",
+        "3 đại bào tử tiêu biến, chỉ 1 đại bào tử sống sót phát triển thành túi phôi.",
+        "cả 4 đại bào tử hợp nhất lại thành một nhân tứ bội ($4n$)."
+      ],
+      "answer": 2,
+      "explanation": "Trong noãn, 3 đại bào tử tiêu biến, 1 đại bào tử duy nhất sống sót nguyên phân tạo túi phôi."
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Để hình thành một túi phôi trưởng thành gồm 8 nhân (7 tế bào), đại bào tử sống sót ($n$) phải trải qua bao nhiêu lần nguyên phân liên tiếp?",
+      "options": [
+        "1 lần.",
+        "2 lần.",
+        "3 lần.",
+        "4 lần."
+      ],
+      "answer": 2,
+      "explanation": "1 đại bào tử nguyên phân 3 lần liên tiếp tạo ra $2^3 = 8$ nhân đơn bội trong túi phôi."
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Cấu tạo một túi phôi trưởng thành (thể giao tử cái) ở thực vật có hoa gồm 7 tế bào (8 nhân) là",
+      "options": [
+        "1 tế bào trứng, 2 tế bào kèm, 3 tế bào đối cực và 1 tế bào trung tâm chứa 2 nhân cực.",
+        "2 tế bào trứng, 2 tế bào kèm, 2 tế bào đối cực và 2 tế bào nhân cực.",
+        "1 tế bào trứng, 3 tế bào kèm, 3 tế bào đối cực và 1 tế bào ống phấn.",
+        "4 tế bào trứng và 4 tế bào dinh dưỡng."
+      ],
+      "answer": 0,
+      "explanation": "Túi phôi gồm cực lỗ noãn (1 trứng + 2 tế bào kèm), cực đối diện (3 tế bào đối cực) và ở giữa là 1 tế bào trung tâm chứa 2 nhân cực ($n+n$ hay $2n$)."
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Học sinh hay nhầm lẫn về số lần nguyên phân tạo hạt phấn và túi phôi. Tổng số lần nguyên phân cần thiết để từ 1 tiểu bào tử tạo ra 2 tinh tử (khi ống phấn mọc) và từ 1 đại bào tử tạo ra túi phôi trưởng thành lần lượt là",
+      "options": [
+        "1 lần và 2 lần.",
+        "2 lần và 3 lần.",
+        "3 lần và 3 lần.",
+        "1 lần và 3 lần."
+      ],
+      "answer": 1,
+      "explanation": "Tiểu bào tử nguyên phân lần 1 tạo 2 tế bào (ống phấn + sinh sản), tế bào sinh sản nguyên phân lần 2 tạo 2 tinh tử (tổng 2 lần); đại bào tử nguyên phân 3 lần tạo túi phôi 8 nhân."
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Nếu một loài thực vật có hoa có bộ NST lưỡng bội $2n = 24$, thì số lượng NST có trong tế bào trứng, tế bào nhân cực (sau khi 2 nhân cực hợp nhất) và tế bào nội nhũ lần lượt là",
+      "options": [
+        "12, 12, 24.",
+        "24, 24, 36.",
+        "12, 24, 36.",
+        "12, 36, 24."
+      ],
+      "answer": 2,
+      "explanation": "Tế bào trứng có $n = 12$; 2 nhân cực hợp nhất có $2n = 24$; nội nhũ tam bội có $3n = 36$."
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong một bao phấn có 100 tế bào mẹ hạt phấn ($2n$) tiến hành giảm phân bình thường tạo hạt phấn. Tổng số hạt phấn được tạo ra là",
+      "options": [
+        "100 hạt phấn.",
+        "200 hạt phấn.",
+        "400 hạt phấn.",
+        "800 hạt phấn."
+      ],
+      "answer": 2,
+      "explanation": "Mỗi tế bào mẹ hạt phấn tạo 4 hạt phấn $\\Rightarrow 100 \\times 4 = 400$ hạt phấn."
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong một bầu nhụy có 50 noãn, mỗi noãn chứa 1 tế bào mẹ đại bào tử ($2n$). Nếu tất cả đều giảm phân và phát triển bình thường thì số tế bào trứng được tạo thành là",
+      "options": [
+        "50 tế bào trứng.",
+        "100 tế bào trứng.",
+        "200 tế bào trứng.",
+        "400 tế bào trứng."
+      ],
+      "answer": 0,
+      "explanation": "Mỗi tế bào mẹ đại bào tử chỉ tạo 1 đại bào tử sống sót $\\to$ 1 túi phôi $\\to$ 1 tế bào trứng. Vậy 50 noãn tạo 50 tế bào trứng."
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Thụ phấn là quá trình",
+      "options": [
+        "hợp nhất giữa giao tử đực và giao tử cái trong túi phôi.",
+        "vận chuyển hạt phấn từ nhị đến đầu nhụy.",
+        "ống phấn mọc dài xuyên qua vòi nhụy vào bầu nhụy.",
+        "noãn biến đổi thành hạt và bầu nhụy biến đổi thành quả."
+      ],
+      "answer": 1,
+      "explanation": "Thụ phấn là bước đưa hạt phấn tiếp xúc với đầu nhụy, xảy ra trước quá trình thụ tinh."
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Tự thụ phấn là hiện tượng hạt phấn rơi trên đầu nhụy của",
+      "options": [
+        "một hoa thuộc cây khác cùng loài.",
+        "một hoa thuộc loài thực vật khác.",
+        "chính hoa đó hoặc hoa khác trên cùng một cây.",
+        "bất kì hoa nào được gió thổi tới."
+      ],
+      "answer": 2,
+      "explanation": "Tự thụ phấn xảy ra trong cùng một hoa lưỡng tính hoặc giữa các hoa khác nhau nhưng trên cùng một cơ thể cây (cùng kiểu gene)."
+    },
+    {
+      "id": "q44",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Đặc điểm nào sau đây thường thấy ở các loài hoa thụ phấn nhờ côn trùng?",
+      "options": [
+        "Hoa nhỏ, không màu, không mùi mật, hạt phấn rất nhẹ.",
+        "Cánh hoa màu sắc sặc sỡ, có hương thơm, tuyến mật và hạt phấn có gai hoặc chất dính.",
+        "Đầu nhụy dài, xòe rộng có nhiều lông mịn thò ra ngoài hoa.",
+        "Không có cánh hoa và luôn nở vào ban đêm trong gió mạnh."
+      ],
+      "answer": 1,
+      "explanation": "Màu sắc sặc sỡ, hương thơm và mật ngọt giúp thu hút côn trùng; hạt phấn dính/có gai dễ bám vào cơ thể côn trùng."
+    },
+    {
+      "id": "q45",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Đặc điểm thích nghi của hoa thụ phấn nhờ gió (như cây lúa, cây ngô) là",
+      "options": [
+        "cánh hoa to, rực rỡ và tiết nhiều mật ngọt.",
+        "số lượng hạt phấn rất ít nhưng kích thước mỗi hạt rất lớn.",
+        "hạt phấn số lượng rất nhiều, nhẹ, khô; chỉ nhị dài, đầu nhụy thò ra ngoài có lông giúp giữ phấn.",
+        "bao phấn luôn đóng kín bên trong bầu nhụy."
+      ],
+      "answer": 2,
+      "explanation": "Hoa thụ phấn nhờ gió cần nhiều hạt phấn nhẹ dễ bay xa và đầu nhụy có lông để dễ bắt hạt phấn trong không khí."
+    },
+    {
+      "id": "q46",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Thụ tinh kép là hiện tượng chỉ có ở nhóm sinh vật nào sau đây?",
+      "options": [
+        "Tất cả các loài thực vật từ rêu đến thực vật có hoa.",
+        "Thực vật hạt trần (thông, tuế) và thực vật hạt kín.",
+        "Thực vật hạt kín (thực vật có hoa).",
+        "Dương xỉ và thực vật hạt kín."
+      ],
+      "answer": 2,
+      "explanation": "Thụ tinh kép là đặc điểm tiến hóa độc đáo chỉ có ở thực vật hạt kín."
+    },
+    {
+      "id": "q47",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Bản chất của quá trình thụ tinh kép ở thực vật có hoa là",
+      "options": [
+        "hai tinh tử cùng thụ tinh với một tế bào trứng tạo hợp tử tam bội ($3n$).",
+        "hai tinh tử thụ tinh với hai tế bào trứng khác nhau trong cùng một túi phôi.",
+        "một tinh tử ($n$) thụ tinh với tế bào trứng ($n$) tạo hợp tử ($2n$), tinh tử còn lại ($n$) thụ tinh với nhân cực ($2n$) tạo nhân nội nhũ ($3n$).",
+        "một tinh tử thụ tinh với tế bào trứng, tinh tử còn lại thụ tinh với tế bào kèm."
+      ],
+      "answer": 2,
+      "explanation": "Trong thụ tinh kép, cả hai tinh tử đều tham gia thụ tinh: 1 tạo hợp tử ($2n$) và 1 tạo nhân tam bội ($3n$)."
+    },
+    {
+      "id": "q48",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Ý nghĩa sinh học của quá trình thụ tinh kép ở thực vật hạt kín là",
+      "options": [
+        "đảm bảo nội nhũ dự trữ dinh dưỡng chỉ được hình thành khi trứng đã thụ tinh, giúp tiết kiệm năng lượng cho cây.",
+        "giúp tạo ra hai phôi sinh đôi từ mỗi một noãn.",
+        "làm tăng gấp đôi số lượng hạt trên mỗi quả.",
+        "rút ngắn thời gian nảy mầm của hạt phấn trên đầu nhụy."
+      ],
+      "answer": 0,
+      "explanation": "Nếu không thụ tinh thì nội nhũ không hình thành, tránh lãng phí chất dinh dưỡng của cây mẹ; đồng thời nội nhũ $3n$ giàu dinh dưỡng nuôi phôi phát triển tốt."
+    },
+    {
+      "id": "q49",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Giả sử một cây ngô có kiểu gene $Aa$ tự thụ phấn. Trong số các hạt tạo ra, phôi mang kiểu gene $aa$ thì tế bào nội nhũ của hạt đó có kiểu gene là",
+      "options": [
+        "$AAA$.",
+        "$AAa$.",
+        "$Aaa$.",
+        "$aaa$."
+      ],
+      "answer": 3,
+      "explanation": "Hai tinh tử trong cùng 1 hạt phấn đều hình thành từ nguyên phân nên cùng mang allele $a$; tế bào trứng và 2 nhân cực trong cùng 1 túi phôi đều hình thành từ nguyên phân nên cùng mang allele $a$. Do đó hợp tử là $aa$ thì nội nhũ là $a + aa = aaa$."
+    },
+    {
+      "id": "q50",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Một cây bố có kiểu gene đồng hợp trội $AA$ thụ phấn cho cây mẹ có kiểu gene đồng hợp lặn $aa$. Kiểu gene của phôi và tế bào nội nhũ trong các hạt F1 thu được lần lượt là",
+      "options": [
+        "$Aa$ và $AAa$.",
+        "$Aa$ và $Aaa$.",
+        "$AA$ và $Aaa$.",
+        "$Aa$ và $aaa$."
+      ],
+      "answer": 1,
+      "explanation": "Tinh tử từ bố mang $A$, trứng và 2 nhân cực từ mẹ mang $a$. Phôi $= A + a = Aa$; nội nhũ $= A + a + a = Aaa$."
+    },
+    {
+      "id": "q51",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Câu bẫy kinh điển: Ở một loài thực vật, lấy hạt phấn của cây có kiểu gene $aa$ thụ phấn cho cây có kiểu gene $AA$. Kiểu gene của vỏ hạt, phôi và nội nhũ của hạt thu được lần lượt là",
+      "options": [
+        "$AA$, $Aa$, $AAa$.",
+        "$Aa$, $Aa$, $Aaa$.",
+        "$aa$, $Aa$, $AAa$.",
+        "$AA$, $AA$, $AAA$."
+      ],
+      "answer": 0,
+      "explanation": "Vỏ hạt phát triển từ vỏ noãn của cây mẹ nên luôn có kiểu gene giống cây mẹ ($AA$). Phôi $= a + A = Aa$; nội nhũ $= a + A + A = AAa$."
+    },
+    {
+      "id": "q52",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Sau khi thụ tinh kép kết thúc, các bộ phận của noãn và bầu nhụy biến đổi như thế nào?",
+      "options": [
+        "Vỏ noãn thành vỏ quả, bầu nhụy thành hạt.",
+        "Noãn phát triển thành hạt (vỏ noãn thành vỏ hạt), bầu nhụy phát triển thành quả.",
+        "Đài hoa thành hạt, tràng hoa thành vỏ quả.",
+        "Tế bào đối cực thành phôi, tế bào kèm thành nội nhũ."
+      ],
+      "answer": 1,
+      "explanation": "Noãn sau thụ tinh biến đổi thành hạt, còn bầu nhụy dày lên biến đổi thành quả chứa hạt."
+    },
+    {
+      "id": "q53",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Hạt của thực vật Hai lá mầm (như hạt đậu, hạt lạc) thường là hạt không có nội nhũ vì",
+      "options": [
+        "thực vật Hai lá mầm không có quá trình thụ tinh kép.",
+        "nhân nội nhũ ($3n$) bị chết ngay sau khi vừa mới hình thành.",
+        "chất dinh dưỡng trong nội nhũ đã được hấp thụ và tích trữ vào hai lá mầm trong quá trình phát triển hạt.",
+        "thực vật Hai lá mầm nuôi phôi trực tiếp bằng ánh sáng mặt trời."
+      ],
+      "answer": 2,
+      "explanation": "Thực vật Hai lá mầm vẫn có thụ tinh kép tạo nội nhũ $3n$, nhưng khi hạt chín thì nội nhũ đã tiêu biến do dinh dưỡng chuyển hết vào 2 lá mầm."
+    },
+    {
+      "id": "q54",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Nhóm cây nào sau đây có hạt chứa nội nhũ khi chín?",
+      "options": [
+        "Lúa, ngô, dừa (thực vật Một lá mầm).",
+        "Đậu xanh, đậu tương, lạc (thực vật Hai lá mầm).",
+        "Bưởi, cam, chanh.",
+        "Đậu đen, bí đỏ, dưa hấu."
+      ],
+      "answer": 0,
+      "explanation": "Hạt của thực vật Một lá mầm (lúa, ngô, dừa...) giữ lại nội nhũ để nuôi phôi khi hạt nảy mầm."
+    },
+    {
+      "id": "q55",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Để tạo ra 100 hạt ngô trên một bắp ngô, về mặt lí thuyết cần tối thiểu bao nhiêu hạt phấn tham gia thụ tinh và bao nhiêu tinh tử tham gia vào các phản ứng thụ tinh kép?",
+      "options": [
+        "100 hạt phấn và 100 tinh tử.",
+        "100 hạt phấn và 200 tinh tử.",
+        "200 hạt phấn và 200 tinh tử.",
+        "50 hạt phấn và 100 tinh tử."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi hạt hình thành từ 1 noãn được thụ tinh kép bởi 1 hạt phấn (mang 2 tinh tử). Vậy 100 hạt cần 100 hạt phấn và $100 \\times 2 = 200$ tinh tử."
+    },
+    {
+      "id": "q56",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Quả đơn tính (quả không hạt tự nhiên như chuối, dứa hoặc tạo nhân tạo ở nho, cà chua) có đặc điểm hình thành như thế nào?",
+      "options": [
+        "Hình thành từ noãn đã thụ tinh nhưng hạt bị rụng ra ngoài trước khi chín.",
+        "Bầu nhụy phát triển thành quả mà không cần qua quá trình thụ tinh noãn.",
+        "Quả chỉ có vỏ hạt mà không có thịt quả.",
+        "Hình thành do tế bào trứng tự nhân đôi thành thịt quả."
+      ],
+      "answer": 1,
+      "explanation": "Quả không hạt hình thành khi bầu nhụy phát triển thành quả mà noãn không được thụ tinh."
+    },
+    {
+      "id": "q57",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Để kích thích tạo quả không hạt nhân tạo ở một số loài cây (như cà chua, nho, dưa hấu), người ta thường phun loại hormone nào lên hoa trước khi thụ phấn?",
+      "options": [
+        "Auxin hoặc gibberellin (GA).",
+        "Abscisic acid (ABA).",
+        "Ethylene nồng độ cao.",
+        "Cytokinin kết hợp với ABA."
+      ],
+      "answer": 0,
+      "explanation": "Auxin và GA kích thích bầu nhụy phát triển thành quả không hạt dù không có sự thụ tinh."
+    },
+    {
+      "id": "q58",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong một quả có nhiều hạt (như quả cà chua, dưa hấu, đu đủ), nguyên nhân là do",
+      "options": [
+        "một noãn duy nhất sau thụ tinh phân cắt thành hàng trăm hạt.",
+        "một hạt phấn có thể thụ tinh đồng thời cho hàng trăm noãn.",
+        "trong bầu nhụy của hoa có rất nhiều noãn và mỗi noãn được thụ tinh bởi một hạt phấn riêng.",
+        "quả đó hình thành từ sự gộp lại của hàng trăm bầu nhụy."
+      ],
+      "answer": 2,
+      "explanation": "Số lượng hạt tối đa trong một quả phụ thuộc vào số lượng noãn có trong bầu nhụy của hoa đó."
+    },
+    {
+      "id": "q59",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Quả giả (như quả táo tây, quả lê, quả dâu tây) khác với quả thật ở điểm nào?",
+      "options": [
+        "Không có khả năng chứa hạt bên trong.",
+        "Ngoài bầu nhụy, còn có sự tham gia phát triển của các bộ phận khác của hoa như đế hoa, đài hoa.",
+        "Hình thành từ cành lá biến dạng mà không cần hoa.",
+        "Chỉ được tạo ra bằng phương pháp nuôi cấy mô."
+      ],
+      "answer": 1,
+      "explanation": "Quả thật chỉ phát triển từ bầu nhụy, còn quả giả có thêm sự phình to của đế hoa hoặc đài hoa."
+    },
+    {
+      "id": "q60",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Hormone thực vật nào giữ vai trò chủ đạo thúc đẩy quá trình chín của quả?",
+      "options": [
+        "Auxin.",
+        "Cytokinin.",
+        "Ethylene.",
+        "Gibberellin."
+      ],
+      "answer": 2,
+      "explanation": "Ethylene kích thích quá trình chín của quả thông qua việc tăng cường hô hấp và hoạt hóa các enzyme biến đổi sinh hóa."
+    },
+    {
+      "id": "q61",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong quá trình chín của quả, biến đổi sinh lí - sinh hóa nào sau đây KHÔNG xảy ra?",
+      "options": [
+        "Diệp lục bị phân hủy, các sắc tố carotenoid hoặc anthocyanin tăng lên làm quả đổi màu.",
+        "Tinh bột chuyển hóa thành đường làm tăng độ ngọt, giảm acid hữu cơ và tannin.",
+        "Enzyme phân giải pectin ở thành tế bào làm quả mềm dần.",
+        "Hàm lượng tinh bột và chất chát (tannin) tăng mạnh, cường độ hô hấp giảm về 0."
+      ],
+      "answer": 3,
+      "explanation": "Khi quả chín, tinh bột chuyển thành đường, giảm chất chát và nhiều loài quả có hiện tượng hô hấp đột biến (tăng mạnh hô hấp)."
+    },
+    {
+      "id": "q62",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Trong bảo quản nông sản sau thu hoạch (chuối, xoài, bơ) để vận chuyển đi xa mà không bị chín nẫu sớm, biện pháp nào sau đây hiệu quả nhất?",
+      "options": [
+        "Xếp chung quả xanh với nhiều quả đã chín rục trong thùng kín.",
+        "Bảo quản ở nhiệt độ thấp thích hợp, thoáng khí hoặc dùng chất hấp thụ khí ethylene.",
+        "Tưới dung dịch chứa đất đèn (giải phóng acetylene) lên bề mặt quả.",
+        "Phơi quả dưới nắng nóng để tăng tốc độ hô hấp của quả."
+      ],
+      "answer": 1,
+      "explanation": "Giảm nhiệt độ làm chậm hô hấp và loại bỏ ethylene giúp ức chế quá trình chín sớm của quả."
+    },
+    {
+      "id": "q63",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Vì sao khi đặt một quả chuối chín vào thùng đựng chuối xanh đậy kín, cả thùng chuối xanh sẽ chín rất nhanh và đồng loạt?",
+      "options": [
+        "Quả chuối chín giải phóng khí ethylene kích thích các quả chuối xanh xung quanh nhanh chín.",
+        "Quả chuối chín tỏa nhiệt độ cao làm chín thịt của các quả chuối xanh.",
+        "Quả chuối chín truyền trực tiếp đường glucose sang các quả chuối xanh qua vỏ.",
+        "Quả chuối chín hút hết khí $O_2$ khiến chuối xanh lên men rượu nhanh."
+      ],
+      "answer": 0,
+      "explanation": "Ethylene là hormone dạng khí dễ khuếch tán; quả chín tiết ethylene kích thích mạnh các quả xanh bên cạnh cùng chín."
+    },
+    {
+      "id": "q64",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Khi trồng cây bầu, bí, mướp, nhiều người thấy cây ra rất nhiều hoa nhưng tỉ lệ đậu quả rất thấp. Nguyên nhân sinh học nào sau đây là hợp lí nhất?",
+      "options": [
+        "Cây bầu bí chỉ có hoa lưỡng tính nên không thể tự thụ phấn.",
+        "Cây bầu bí có hoa đơn tính (hoa đực và hoa cái riêng); nếu thiếu côn trùng thụ phấn hoặc ra quá nhiều hoa đực thì ít đậu quả.",
+        "Cây bầu bí không có quá trình thụ tinh kép.",
+        "Hoa cái bầu bí không có bầu nhụy."
+      ],
+      "answer": 1,
+      "explanation": "Bầu, bí, mướp là cây đơn tính cùng gốc, hoa đực và hoa cái tách biệt nên cần côn trùng hoặc con người thụ phấn."
+    },
+    {
+      "id": "q65",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Nếu cắt bỏ toàn bộ nhị của một bông hoa lưỡng tính (hoa đậu Hà Lan) khi hoa còn nụ rồi bao túi nilon kín lại, hiện tượng gì sẽ xảy ra?",
+      "options": [
+        "Hoa vẫn tự thụ phấn bình thường và tạo quả có hạt.",
+        "Hoa không được thụ phấn và thụ tinh nên bầu nhụy thường héo rụng, không tạo hạt.",
+        "Tế bào trứng tự nguyên phân tạo thành hạt có phôi đơn bội.",
+        "Bầu nhụy lập tức phát triển thành quả có nhiều hạt $3n$."
+      ],
+      "answer": 1,
+      "explanation": "Khi khử đực và bao túi ngăn phấn từ ngoài vào, hoa không được thụ phấn nên không xảy ra thụ tinh tạo hạt."
+    },
+    {
+      "id": "q66",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Ở thực vật có hoa, vai trò của ống phấn là",
+      "options": [
+        "hấp thụ nước và muối khoáng từ đất nuôi hoa.",
+        "sản sinh ra tế bào trứng và nhân cực.",
+        "dẫn đường đưa 2 giao tử đực từ đầu nhụy xuyên qua vòi nhụy vào túi phôi để thụ tinh.",
+        "bảo vệ hạt chống lại côn trùng ăn hạt."
+      ],
+      "answer": 2,
+      "explanation": "Ống phấn mọc dài từ tế bào ống phấn, dẫn 2 tinh tử tiếp cận lỗ noãn và giải phóng vào túi phôi."
+    },
+    {
+      "id": "q67",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Một học sinh phát biểu: \"Ở thực vật có hoa, giao tử đực được hình thành trực tiếp từ quá trình giảm phân của tế bào mẹ hạt phấn\". Phát biểu này đúng hay sai?",
+      "options": [
+        "Đúng, vì mọi giao tử ở sinh vật nhân thực đều tạo ra trực tiếp từ giảm phân.",
+        "Sai, vì giảm phân chỉ tạo tiểu bào tử; sau đó tiểu bào tử và tế bào sinh sản phải nguyên phân mới tạo ra 2 giao tử đực.",
+        "Đúng, vì hạt phấn không bao giờ thực hiện nguyên phân.",
+        "Sai, vì giao tử đực tạo ra từ quá trình giảm phân của tế bào ống phấn."
+      ],
+      "answer": 1,
+      "explanation": "Đây là lỗi sai rất phổ biến trong thi THPT/HSG: ở thực vật, giảm phân tạo bào tử ($n$), còn giao tử ($n$) được tạo ra từ nguyên phân của thể giao tử (hạt phấn/túi phôi)."
+    },
+    {
+      "id": "q68",
+      "type": "mcq",
+      "tag": "Sinh sản ở TV",
+      "question": "Loài thực vật nào sau đây là cây đơn tính khác gốc (cây đực riêng, cây cái riêng)?",
+      "options": [
+        "Cây lúa và cây ngô.",
+        "Cây bầu và cây bí.",
+        "Cây đu đủ (đa số giống tự nhiên) và cây chà là.",
+        "Cây đậu Hà Lan và cây bưởi."
+      ],
+      "answer": 2,
+      "explanation": "Ngô, bầu, bí là cây đơn tính cùng gốc (hoa đực và hoa cái trên cùng 1 cây); đu đủ thường có cây đực riêng và cây cái riêng."
+    }
+  ]
+}

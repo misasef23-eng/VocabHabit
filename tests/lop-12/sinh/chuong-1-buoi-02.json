@@ -1,0 +1,179 @@
+{
+  "testId": "SINH12-C1-B02",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Di truyền phân tử",
+  "title": "Bài 2: Gene và hệ gene",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Theo khái niệm sinh học phân tử, gene là gì?",
+      "options": [
+        "Một đoạn của phân tử DNA mang thông tin quy định một loại sản phẩm là chuỗi polypeptide hoặc RNA.",
+        "Toàn bộ phân tử DNA nằm trong nhân của một tế bào sinh vật.",
+        "Một đoạn của phân tử mRNA trực tiếp tham gia dịch mã tại ribosome.",
+        "Tập hợp tất cả các phân tử protein có chức năng cấu trúc trong tế bào."
+      ],
+      "answer": 0,
+      "explanation": "Gene là một đoạn của phân tử DNA mang thông tin quy định một loại sản phẩm là chuỗi polypeptide hoặc RNA."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Trong hai mạch polynucleotide của một gene, mạch được sử dụng làm khuôn để tổng hợp nên phân tử mRNA được gọi là gì?",
+      "options": [
+        "Mạch mã hoá.",
+        "Mạch khuôn.",
+        "Mạch gián đoạn.",
+        "Mạch không phiên mã."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi gene có hai mạch, nhưng chỉ có một mạch gọi là mạch khuôn được dùng làm khuôn tổng hợp mRNA; mạch còn lại gọi là mạch mã hoá."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Cấu trúc chung của một gene mã hoá cho protein bao gồm ba vùng theo thứ tự từ đầu $3'$ đến đầu $5'$ trên mạch khuôn là gì?",
+      "options": [
+        "Vùng kết thúc $\\rightarrow$ vùng mã hoá $\\rightarrow$ vùng điều hoà.",
+        "Vùng mã hoá $\\rightarrow$ vùng điều hoà $\\rightarrow$ vùng kết thúc.",
+        "Vùng điều hoà $\\rightarrow$ vùng mã hoá $\\rightarrow$ vùng kết thúc.",
+        "Vùng điều hoà $\\rightarrow$ vùng kết thúc $\\rightarrow$ vùng mã hoá."
+      ],
+      "answer": 2,
+      "explanation": "Trên mạch khuôn của gene, vùng điều hoà nằm ở đầu $3'$, tiếp đến là vùng mã hoá và cuối cùng là vùng kết thúc nằm ở đầu $5'$."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Trình tự nucleotide đặc biệt nằm trong vùng điều hoà của gene, nơi enzyme phiên mã liên kết để khởi đầu phiên mã gọi là gì?",
+      "options": [
+        "Exon.",
+        "Intron.",
+        "Codon mở đầu.",
+        "Promoter."
+      ],
+      "answer": 3,
+      "explanation": "Vùng điều hoà nằm ở đầu $3'$ mạch khuôn có trình tự promoter, nơi enzyme RNA polymerase liên kết để tiến hành phiên mã."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Đặc điểm nào sau đây chỉ có ở phần lớn các gene quy định protein của sinh vật nhân thực mà không có ở sinh vật nhân sơ?",
+      "options": [
+        "Vùng mã hoá bắt đầu bằng bộ ba mở đầu và kết thúc bằng bộ ba kết thúc.",
+        "Vùng mã hoá được chia thành các đoạn exon xen kẽ với các đoạn intron.",
+        "Các gene thường tồn tại thành nhóm nằm liền kề nhau có chung một vùng điều hoà.",
+        "Có ba vùng cấu trúc là vùng điều hoà, vùng mã hoá và vùng kết thúc."
+      ],
+      "answer": 1,
+      "explanation": "Ở sinh vật nhân thực, phần lớn gene mã hoá protein là gene phân mảnh (vùng mã hoá gồm các đoạn exon được dịch mã xen kẽ các đoạn intron không được dịch mã)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Dựa vào chức năng, các gene trong tế bào được phân chia thành hai loại nào sau đây?",
+      "options": [
+        "Gene cấu trúc và gene điều hoà.",
+        "Gene phân mảnh và gene không phân mảnh.",
+        "Gene trội và gene lặn.",
+        "Gene trong nhân và gene ngoài nhân."
+      ],
+      "answer": 0,
+      "explanation": "Theo chức năng, gene được chia thành gene cấu trúc (tạo sản phẩm cấu tạo nên thành phần tế bào) và gene điều hoà (tạo sản phẩm điều hoà sự biểu hiện của các gene khác)."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Khái niệm \"hệ gene\" (genome) được định nghĩa chính xác là gì?",
+      "options": [
+        "Tập hợp tất cả các đoạn exon mã hoá protein trong nhân tế bào.",
+        "Tập hợp tất cả các phân tử mRNA có mặt trong tế bào ở một thời điểm.",
+        "Tập hợp tất cả vật chất di truyền (DNA) trong tế bào của một sinh vật.",
+        "Tập hợp tất cả các gene cấu trúc nằm trên các nhiễm sắc thể thường."
+      ],
+      "answer": 2,
+      "explanation": "Hệ gene là tập hợp tất cả vật chất di truyền (DNA) trong tế bào của một sinh vật (bao gồm cả các gene và các trình tự DNA không phải gene)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Theo thành tựu giải trình tự hệ gene người năm 2004, hệ gene người gồm hơn $3,2$ tỉ cặp nucleotide trên $23$ cặp NST với số lượng gene mã hoá protein ước tính khoảng bao nhiêu?",
+      "options": [
+        "Khoảng $100\\,000$ gene.",
+        "Gần $21\\,300$ gene.",
+        "Khoảng $5\\,000$ gene.",
+        "Khoảng $3,2$ triệu gene."
+      ],
+      "answer": 1,
+      "explanation": "Hệ gene người có hơn $3,2$ tỉ cặp nucleotide và tổng số gene mã hoá protein ước tính khoảng gần $21\\,300$ gene."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Trong hệ gene người, tỉ lệ phần trăm số lượng nucleotide thuộc các exon mã hoá protein cùng vùng mã hoá rRNA, tRNA chiếm khoảng bao nhiêu phần trăm?",
+      "options": [
+        "Khoảng $20\\%$.",
+        "Khoảng $5\\%$.",
+        "Khoảng $1,5\\%$.",
+        "Khoảng $50\\%$."
+      ],
+      "answer": 2,
+      "explanation": "Trong hệ gene người, các exon ở gene quy định protein và vùng mã hoá rRNA, tRNA chỉ chiếm $1,5\\%$; vùng điều hoà chiếm khoảng $5\\%$; còn các intron chiếm xấp xỉ $20\\%$."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Việc giải trình tự hệ gene người giúp bác sĩ biết bệnh nhân mang loại gene ung thư nào để chọn thuốc đặc trị ức chế sản phẩm của gene đó (thuốc hướng đích) là ứng dụng trong lĩnh vực nào?",
+      "options": [
+        "Y học.",
+        "Nghiên cứu tiến hoá.",
+        "Chọn giống cây trồng.",
+        "Công nghiệp thực phẩm."
+      ],
+      "answer": 0,
+      "explanation": "Xác định gene gây bệnh ung thư để lựa chọn thuốc hướng đích làm tăng hiệu quả điều trị là ứng dụng nổi bật của giải trình tự hệ gene người trong y học."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Khi so sánh trình tự nucleotide trong hệ gene người với hệ gene của các loài linh trưởng khác, các nhà khoa học nhận thấy loài nào có quan hệ họ hàng gần gũi nhất với loài người?",
+      "options": [
+        "Khỉ đột (Gorilla).",
+        "Đười ươi (Orangutan).",
+        "Tinh tinh.",
+        "Vượn."
+      ],
+      "answer": 2,
+      "explanation": "Các loài có cấu trúc hệ gene càng giống nhau thì quan hệ họ hàng càng gần; so sánh hệ gene cho thấy tinh tinh có quan hệ họ hàng gần gũi nhất với loài người."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Gene và hệ gene",
+      "question": "Nếu một bạn học sinh nói rằng \"Tập hợp tất cả các gene trong tế bào của cơ thể sinh vật chính là hệ gene\", phát biểu này đúng hay sai?",
+      "options": [
+        "Đúng, vì toàn bộ phân tử DNA trong tế bào đều là các gene mã hoá protein.",
+        "Sai, vì hệ gene bao gồm toàn bộ DNA trong tế bào, gồm cả các gene và những vùng DNA không phải là gene.",
+        "Đúng, vì chỉ có các gene mới mang thông tin di truyền.",
+        "Sai, vì hệ gene chỉ tính các gene nằm trong ti thể và lục lạp."
+      ],
+      "answer": 1,
+      "explanation": "Hệ gene là tập hợp tất cả DNA trong tế bào, trong đó các vùng mã hoá của gene chỉ chiếm một phần nhỏ, phần lớn còn lại là các trình tự không mã hoá."
+    }
+  ]
+}

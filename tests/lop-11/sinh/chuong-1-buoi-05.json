@@ -1,0 +1,123 @@
+{
+  "testId": "SINH11-C1-B05",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 5: Thực hành quang hợp ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành quang hợp ở TV",
+      "question": "Trong thí nghiệm tách chiết sắc tố từ lá cây, người ta dùng acetone 80% ngâm lá cắt nhỏ dựa trên nguyên lí nào?",
+      "options": [
+        "Nước cất hoà tan trực tiếp diệp lục mạnh hơn dung môi hữu cơ.",
+        "Dung môi hữu cơ có khả năng phá vỡ liên kết giữa diệp lục, lipid và protein trong lá để tách chiết sắc tố vào dung dịch.",
+        "Acetone làm phân huỷ hoàn toàn carotenoid, chỉ giữ lại tinh bột.",
+        "Acetone chuyển hoá diệp lục b thành diệp lục a."
+      ],
+      "answer": 1,
+      "explanation": "Sắc tố quang hợp tan trong dung môi hữu cơ (acetone 80%) nhờ khả năng phá vỡ liên kết giữa diệp lục với lipid và protein trong màng thylakoid."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành quang hợp ở TV",
+      "question": "Trong thí nghiệm sắc kí giấy tách các sắc tố lá cây, dung môi chạy sắc kí được pha chế gồm hỗn hợp nào?",
+      "options": [
+        "Nước cất và cồn $90^\\circ$ tỉ lệ 1 : 1.",
+        "Petroleum ether và ethanol theo tỉ lệ 14 : 1.",
+        "Acetone 80% và dung dịch iodine tỉ lệ 10 : 1.",
+        "Nước vôi trong và ethanol tỉ lệ 14 : 1."
+      ],
+      "answer": 1,
+      "explanation": "Theo quy trình Bài 5, dung môi chạy sắc kí là hỗn hợp petroleum ether và ethanol tỉ lệ 14 : 1."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành quang hợp ở TV",
+      "question": "Khi đặt bản sắc kí vào bình sắc kí chứa dung môi, cần lưu ý thao tác bắt buộc nào sau đây?",
+      "options": [
+        "Nhúng ngập hoàn toàn vệt chấm sắc tố vào trong dung môi.",
+        "Đặt thẳng đứng sao cho vệt chấm sắc tố nằm phía trên và không chạm vào bề mặt dung môi.",
+        "Mở nắp bình sắc kí hoàn toàn để dung môi bay hơi nhanh.",
+        "Đun sôi bình sắc kí ở $100^\\circ C$ trong 10 phút."
+      ],
+      "answer": 1,
+      "explanation": "Nếu vệt sắc tố chạm trực tiếp vào dung môi, sắc tố sẽ hoà tan xuống dung môi thay vì di chuyển lên trên cùng dòng dung môi mao dẫn để tách thành 4 vạch riêng biệt."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành quang hợp ở TV",
+      "question": "Trong thí nghiệm chứng minh sự tạo thành tinh bột trong quang hợp, vì sao trước khi bịt băng giấy đen lên lá phải đặt chậu cây khoai tây trong bóng tối 2 ngày?",
+      "options": [
+        "Để làm chết toàn bộ tế bào biểu bì lá.",
+        "Để lá tiêu thụ và vận chuyển hết lượng tinh bột đã tích luỹ trước đó, đảm bảo tinh bột phát hiện sau thí nghiệm mới được tạo ra.",
+        "Để diệp lục trong lá chuyển hết thành carotenoid.",
+        "Để khí khổng mở hoàn toàn suốt quá trình thí nghiệm."
+      ],
+      "answer": 1,
+      "explanation": "Đặt cây trong tối 2 ngày giúp loại bỏ tinh bột cũ có sẵn trong lá; nếu không làm bước này thì cả phần bị bịt đen vẫn bắt màu xanh tím với iodine, làm sai lệch kết quả."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành quang hợp ở TV",
+      "question": "Trong thí nghiệm chứng minh tạo thành tinh bột ở lá, mục đích của bước đun sôi cách thuỷ lá trong cồn $90^\\circ$ là gì?",
+      "options": [
+        "Để tinh bột tan hết vào cồn.",
+        "Để hoà tan và loại bỏ sắc tố diệp lục (tẩy màu xanh của lá), giúp dễ quan sát màu xanh tím khi nhỏ thuốc thử iodine.",
+        "Để tổng hợp thêm tinh bột từ khí $CO_2$ trong cồn.",
+        "Để chuyển hoá tinh bột thành đường glucose."
+      ],
+      "answer": 1,
+      "explanation": "Đun cách thuỷ trong cồn $90^\\circ$ giúp tách diệp lục làm lá mất màu xanh, nhờ đó phản ứng đặc trưng của iodine với tinh bột (chuyển màu xanh tím) hiện lên rõ ràng."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành quang hợp ở TV",
+      "question": "Sau khi nhúng chiếc lá thí nghiệm (đã bịt một phần bằng băng giấy đen rồi phơi nắng 4 – 6 giờ, tẩy diệp lục) vào dung dịch iodine, hiện tượng quan sát được là gì?",
+      "options": [
+        "Phần bị bịt giấy đen chuyển xanh tím, phần không bịt không đổi màu.",
+        "Phần không bị bịt giấy đen chuyển màu xanh tím, phần bị bịt giấy đen không chuyển màu xanh tím.",
+        "Toàn bộ chiếc lá đều chuyển màu đỏ gạch.",
+        "Cả hai phần đều không có sự thay đổi màu sắc."
+      ],
+      "answer": 1,
+      "explanation": "Chỉ phần lá được chiếu sáng mới quang hợp tạo ra tinh bột nên bắt màu xanh tím với iodine; phần bị bịt đen không quang hợp nên không có tinh bột."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Thực hành quang hợp ở TV",
+      "question": "Trong thí nghiệm chứng minh sự thải oxygen trong quang hợp bằng cành rong đuôi chó úp trong phễu thuỷ tinh, hiện tượng xảy ra sau 30 phút ở cốc để ngoài sáng so với cốc để trong tối là gì?",
+      "options": [
+        "Cốc để ngoài sáng xuất hiện nhiều bọt khí nổi lên tập trung ở đáy ống nghiệm, cốc trong tối không có bọt khí.",
+        "Cốc trong tối xuất hiện nhiều bọt khí hơn cốc ngoài sáng.",
+        "Cả hai cốc đều tạo ra lượng bọt khí $O_2$ như nhau.",
+        "Cốc ngoài sáng làm nước chuyển màu xanh tím."
+      ],
+      "answer": 0,
+      "explanation": "Dưới tác dụng của ánh sáng, rong đuôi chó quang hợp giải phóng khí $O_2$ dưới dạng bọt khí; khi đưa tàn đóm đỏ vào miệng ống nghiệm sẽ thấy tàn đóm bùng sáng."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Thực hành quang hợp ở TV",
+      "question": "Việc thả rong hoặc trồng cây thuỷ sinh trong bể nuôi cá cảnh có tác dụng sinh học quan trọng nào sau đây?",
+      "options": [
+        "Cung cấp khí $CO_2$ cho cá hô hấp.",
+        "Quang hợp hấp thụ $CO_2$ do cá thải ra và giải phóng $O_2$ hoà tan vào nước cung cấp cho cá hô hấp.",
+        "Làm giảm hoàn toàn ánh sáng chiếu vào bể cá.",
+        "Ngăn cản quá trình hô hấp của vi sinh vật hiếu khí."
+      ],
+      "answer": 1,
+      "explanation": "Cây thuỷ sinh quang hợp lấy $CO_2$ từ hô hấp của cá và thải ra $O_2$ hoà tan trong nước, giúp duy trì dưỡng khí cho cá."
+    }
+  ]
+}

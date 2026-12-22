@@ -1,0 +1,179 @@
+{
+  "testId": "SINH12-C1-B06",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Di truyền phân tử",
+  "title": "Bài 6: Công nghệ gene",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Công nghệ DNA tái tổ hợp là quy trình kĩ thuật thực hiện điều gì?",
+      "options": [
+        "Lai hữu tính giữa hai cá thể khác giống trong cùng một loài.",
+        "Tạo ra phân tử DNA từ hai nguồn khác nhau (thường từ hai loài) rồi chuyển vào tế bào nhận.",
+        "Gây đột biến nhân tạo bằng tia phóng xạ lên hạt giống cây trồng.",
+        "Tách chiết các phân tử protein trực tiếp từ mô động vật mà không tác động vào DNA."
+      ],
+      "answer": 1,
+      "explanation": "Công nghệ DNA tái tổ hợp tạo ra phân tử DNA từ hai nguồn khác nhau (gene chuyển và vector) rồi chuyển vào tế bào nhận để biểu hiện tạo sản phẩm protein."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Đoạn DNA dùng làm vector (thể truyền) trong công nghệ DNA tái tổ hợp cần đáp ứng yêu cầu quan trọng nào?",
+      "options": [
+        "Phải có nguồn gốc từ động vật có vú mới chuyển được vào vi khuẩn.",
+        "Phải không có khả năng tự tái bản để tránh làm vỡ tế bào nhận.",
+        "Phải có khả năng tái bản và đảm bảo cho gene chuyển được phiên mã, dịch mã tạo sản phẩm protein trong tế bào nhận.",
+        "Phải chứa đầy đủ các đoạn intron giống như hệ gene người."
+      ],
+      "answer": 2,
+      "explanation": "Vector (như plasmid) phải có khả năng tái bản độc lập và có vùng điều hoà phù hợp để gene chuyển phiên mã, dịch mã tạo sản phẩm trong tế bào nhận."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Trong quy trình tạo DNA tái tổ hợp, hai loại enzyme chủ chốt dùng để cắt mở vector/tách gene chuyển và gắn nối chúng lại với nhau lần lượt là gì?",
+      "options": [
+        "Enzyme cắt giới hạn (restrictase) và enzyme nối (ligase).",
+        "Enzyme RNA polymerase và enzyme DNA polymerase.",
+        "Enzyme protease và enzyme telomerase.",
+        "Enzyme phiên mã ngược và enzyme $\\beta$-galactosidase."
+      ],
+      "answer": 0,
+      "explanation": "Enzyme cắt giới hạn (restrictase) cắt vector và DNA chứa gene chuyển tạo các đầu dính bổ sung, sau đó enzyme nối (ligase) gắn chúng lại tạo DNA tái tổ hợp."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Thành tựu y học nổi bật năm 1979 của công ty Eli Lilly ứng dụng công nghệ DNA tái tổ hợp là gì?",
+      "options": [
+        "Tạo ra giống lúa vàng giàu tiền chất vitamin A.",
+        "Sản xuất và bán ra thị trường thuốc insulin người từ vi khuẩn chuyển gene.",
+        "Tạo ra giống cá hồi mang gene hormone sinh trưởng.",
+        "Tạo ra cừu chuyển gene tiết protein antithrombin trong sữa."
+      ],
+      "answer": 1,
+      "explanation": "Năm 1979, công ty Eli Lilly đã sản xuất thành công thuốc insulin người nhờ chuyển gene mã hoá insulin (đã loại bỏ intron) vào plasmid rồi đưa vào vi khuẩn."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Trước khi gắn gene quy định hormone insulin của người vào plasmid để chuyển vào tế bào vi khuẩn <i>E. coli</i>, các nhà khoa học bắt buộc phải thực hiện thao tác nào đối với gene này?",
+      "options": [
+        "Gắn thêm nhiều đoạn intron mới để tăng chiều dài gene.",
+        "Chuyển toàn bộ NST chứa gene insulin vào tế bào vi khuẩn.",
+        "Loại bỏ các đoạn intron khỏi gene insulin.",
+        "Thay đổi toàn bộ các cặp $\\text{A}-\\text{T}$ thành $\\text{G}-\\text{C}$."
+      ],
+      "answer": 2,
+      "explanation": "Gene người là gene phân mảnh (có intron), còn vi khuẩn <i>E. coli</i> không có bộ máy cắt bỏ intron; nếu không loại bỏ intron trước khi chuyển thì vi khuẩn không thể tạo ra protein insulin đúng chức năng."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Trong nguyên lí tạo động vật biến đổi gene (chuyển gene), thời điểm thích hợp nhất để tiêm gene chuyển vào tế bào nhận là khi nào?",
+      "options": [
+        "Khi phôi đã phát triển thành phôi nang nhiều tế bào.",
+        "Trứng vừa mới thụ tinh, khi nhân của tinh trùng và nhân của trứng chưa hoà nhập với nhau.",
+        "Khi con vật đã được sinh ra và trưởng thành.",
+        "Khi tế bào trứng chưa tiếp xúc với tinh trùng."
+      ],
+      "answer": 1,
+      "explanation": "Trứng vừa mới thụ tinh khi hai nhân giao tử đực và cái chưa hoà nhập là thời điểm thích hợp nhất để tiêm hàng trăm bản sao gene chuyển giúp gene tích hợp vào hệ gene."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Sau khi sàng lọc được các cá thể đời con mang gene chuyển (ví dụ cừu C cái và cừu E đực ở Hình 5.2), bước tiếp theo các nhà khoa học thực hiện để tạo dòng động vật đồng hợp tử về gene chuyển là gì?",
+      "options": [
+        "Tiêm thêm plasmid trực tiếp vào máu của cừu C và cừu E.",
+        "Tách nhân tế bào của cừu C cấy vào trứng của loài khác.",
+        "Cho các cá thể đã sàng lọc mang gene chuyển lai với nhau.",
+        "Nuôi cấy tế bào da của cừu C trong môi trường có kháng sinh."
+      ],
+      "answer": 2,
+      "explanation": "Các cá thể đời con mang gene chuyển (dị hợp) được sàng lọc và cho lai với nhau để tạo ra cá thể đồng hợp tử về gene chuyển."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Vì tế bào thực vật có thành tế bào vững chắc, việc chuyển DNA tái tổ hợp vào tế bào thực vật thường được thực hiện bằng phương pháp nào?",
+      "options": [
+        "Dùng súng bắn gene (bắn các hạt bọc vàng hoặc vonfram mang DNA tái tổ hợp) hoặc dùng virus.",
+        "Dùng kim tiêm siêu nhỏ bơm trực tiếp vào trứng mới thụ tinh.",
+        "Ngâm hạt giống khô trong dung dịch chứa plasmid trần.",
+        "Đun sôi tế bào thực vật ở nhiệt độ cao để mở rộng thành tế bào."
+      ],
+      "answer": 0,
+      "explanation": "Do tế bào thực vật có thành tế bào nên thường dùng súng bắn gene (hạt vàng/vonfram bọc DNA tái tổ hợp) hoặc virus để đưa DNA tái tổ hợp vào tế bào, sau đó nuôi cấy tái sinh cây."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Giống \"lúa vàng\" được tạo ra bằng công nghệ chuyển gene mang lại lợi ích dinh dưỡng cụ thể nào cho con người?",
+      "options": [
+        "Kháng hoàn toàn sâu đục thân mà không cần thuốc trừ sâu.",
+        "Bổ sung gene tổng hợp tiền chất của vitamin A, giúp phòng tránh thiếu hụt vitamin A.",
+        "Tổng hợp được hormone insulin người ngay trong hạt gạo.",
+        "Chứa hàm lượng protein antithrombin chống đông máu cao."
+      ],
+      "answer": 1,
+      "explanation": "Giống lúa vàng được chuyển thêm gene tổng hợp tiền chất vitamin A, giúp con người khắc phục tình trạng thiếu hụt vitamin A."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Ở cừu chuyển gene mang gene quy định protein antithrombin của người, ưu điểm nổi bật giúp việc thu nhận sản phẩm làm thuốc chống đông máu trở nên dễ dàng là gì?",
+      "options": [
+        "Protein antithrombin được tích tụ ngay trên bộ lông của cừu.",
+        "Protein antithrombin được bài tiết trực tiếp ra mồ hôi.",
+        "Protein antithrombin được tổng hợp và tiết vào sữa cừu nên dễ dàng tách chiết.",
+        "Chỉ cần cho bệnh nhân ăn thịt cừu chuyển gene là chữa khỏi bệnh."
+      ],
+      "answer": 2,
+      "explanation": "Cừu chuyển gene tổng hợp và tiết protein antithrombin vào trong sữa, giúp các nhà khoa học tách chiết dễ dàng với số lượng lớn để dùng trong các ca phẫu thuật."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Nguy cơ sinh thái nào sau đây là một trong những quan ngại lớn khi trồng đại trà cây trồng biến đổi gene kháng thuốc diệt cỏ, kháng sâu bệnh?",
+      "options": [
+        "Cây biến đổi gene không thể thực hiện quá trình quang hợp.",
+        "Gene chuyển có thể phát tán qua thụ phấn sang cây hoang dại, tạo nên các \"siêu cỏ dại\" khó tiêu diệt.",
+        "Làm mất hoàn toàn lượng nitrogen trong khí quyển Trái Đất.",
+        "Biến đổi toàn bộ hệ gene của đất trồng thành DNA tái tổ hợp."
+      ],
+      "answer": 1,
+      "explanation": "Cây trồng mang gene kháng thuốc diệt cỏ, kháng côn trùng có thể lai với cây hoang dại và truyền gene này vào chúng, tạo ra các \"siêu cỏ dại\" khó kiểm soát."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Công nghệ gene",
+      "question": "Vì sao việc ứng dụng công nghệ DNA tái tổ hợp để chỉnh sửa hệ gene người hiện nay bị coi là vi phạm đạo đức sinh học và bị cấm nghiên cứu ở nhiều quốc gia?",
+      "options": [
+        "Vì phân tử DNA của người không thể cắt được bằng enzyme giới hạn.",
+        "Vì chi phí mua hoá chất tách chiết DNA người quá cao.",
+        "Vì nhiều nước cho rằng không được tuỳ tiện phá bỏ/điều chỉnh phôi thai người và chưa đảm bảo gene thay thế không gây ảnh hưởng xấu đến các gene khác.",
+        "Vì công nghệ này làm giảm hoàn toàn năng suất của các giống cây trồng."
+      ],
+      "answer": 2,
+      "explanation": "Chỉnh sửa hệ gene người vấp phải rào cản đạo đức (liên quan đến phôi thai người) và rủi ro an toàn (chưa đảm bảo gene thay thế hoạt động bình thường và không ảnh hưởng các gene khác)."
+    }
+  ]
+}

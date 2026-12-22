@@ -1,0 +1,501 @@
+{
+  "testId": "SINH12-C3-B01",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 3: Mở rộng học thuyết di truyền nhiễm sắc thể",
+  "title": "Bài 1: Di truyền gene ngoài nhân",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 44,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Năm 1909, nhà khoa học nào đã phát hiện hiện tượng di truyền khác thường ở loài cây hoa bốn giờ (Mirabilis jalapa), mở đầu cho nghiên cứu di truyền gene ngoài nhân?",
+      "options": [
+        "Gregor Johann Mendel.",
+        "Carl Correns.",
+        "Hugo de Vries.",
+        "Erich von Tschermak."
+      ],
+      "answer": 1,
+      "explanation": "Năm 1909, Carl Correns phát hiện sự di truyền màu sắc lá ở cây hoa bốn giờ không tuân theo quy luật Mendel mà di truyền theo dòng mẹ."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Trong thí nghiệm của Correns trên cây hoa bốn giờ (Mirabilis jalapa), trên cùng một cây có thể xuất hiện những loại nhánh có màu sắc lá nào?",
+      "options": [
+        "Nhánh toàn lá xanh và nhánh toàn lá vàng.",
+        "Nhánh toàn lá xanh và nhánh toàn lá trắng.",
+        "Nhánh toàn lá xanh, nhánh toàn lá trắng và nhánh có lá khảm.",
+        "Nhánh toàn lá đỏ, nhánh toàn lá trắng và nhánh có lá khảm."
+      ],
+      "answer": 2,
+      "explanation": "Trên cùng một cây Mirabilis jalapa có thể có ba loại nhánh: nhánh toàn lá xanh, nhánh toàn lá trắng và nhánh có lá khảm (có vệt trắng trên nền lá xanh)."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Trong thí nghiệm lai trên cây hoa bốn giờ của Correns, khi lấy hạt phấn từ hoa trên cành lá trắng thụ phấn cho hoa trên cành lá xanh thì đời con $F_1$ thu được kiểu hình nào?",
+      "options": [
+        "$100\\%$ cây lá xanh.",
+        "$100\\%$ cây lá trắng.",
+        "$50\\%$ cây lá xanh : $50\\%$ cây lá trắng.",
+        "Gồm cây lá xanh, lá trắng và lá khảm."
+      ],
+      "answer": 0,
+      "explanation": "Màu lá đời con hoàn toàn phụ thuộc vào cây mẹ; mẹ lá xanh nên $100\\%$ $F_1$ có lá xanh."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Trong thí nghiệm của Correns trên cây hoa bốn giờ, phép lai nào sau đây cho đời con $F_1$ gồm cả ba loại kiểu hình lá xanh, lá trắng và lá khảm?",
+      "options": [
+        "P: ♀ Lá xanh $\\times$ ♂ Lá khảm.",
+        "P: ♀ Lá trắng $\\times$ ♂ Lá khảm.",
+        "P: ♀ Lá khảm $\\times$ ♂ Lá xanh.",
+        "P: ♀ Lá xanh $\\times$ ♂ Lá trắng."
+      ],
+      "answer": 2,
+      "explanation": "Khi cây mẹ có lá khảm, tế bào trứng có thể nhận được lục lạp bình thường, lục lạp đột biến hoặc cả hai loại nên $F_1$ xuất hiện cả lá xanh, lá trắng và lá khảm."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Ở sinh vật nhân thực, gene ngoài nhân chủ yếu nằm trong các bào quan nào sau đây?",
+      "options": [
+        "Ribosome và lưới nội chất.",
+        "Ti thể và lục lạp.",
+        "Bộ máy Golgi và lysosome.",
+        "Trung thể và không bào."
+      ],
+      "answer": 1,
+      "explanation": "Gene ngoài nhân tồn tại trên các phân tử DNA dạng vòng nhỏ nằm trong ti thể và lục lạp ở tế bào chất."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Đặc điểm nào sau đây không đúng với sự di truyền của các tính trạng do gene ngoài nhân quy định?",
+      "options": [
+        "Kết quả phép lai thuận và phép lai nghịch khác nhau.",
+        "Tính trạng di truyền theo dòng mẹ và biểu hiện ở cả hai giới.",
+        "Không có sự tái tổ hợp gene ngoài nhân trong quá trình thụ tinh.",
+        "Gene tồn tại thành từng cặp allele nên chỉ biểu hiện khi ở trạng thái đồng hợp."
+      ],
+      "answer": 3,
+      "explanation": "Gene ngoài nhân nằm trên DNA vòng nhỏ trong ti thể, lục lạp, không tồn tại thành cặp allele như gene trong nhân nên chỉ cần một allele là đã biểu hiện ra kiểu hình."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Nguyên nhân chủ yếu khiến các tính trạng do gene ngoài nhân quy định được di truyền theo dòng mẹ là gì?",
+      "options": [
+        "Giao tử đực không chứa DNA trong nhân.",
+        "Hợp tử hầu như chỉ nhận tế bào chất từ tế bào trứng của mẹ mà không nhận tế bào chất từ tinh trùng của bố.",
+        "DNA ti thể và lục lạp của bố bị tiêu biến ngay trước khi giảm phân.",
+        "Các gene ngoài nhân chỉ hoạt động khi nằm trong tế bào mang cặp NST giới tính XX."
+      ],
+      "answer": 1,
+      "explanation": "Khi thụ tinh, hợp tử hầu hết chỉ nhận tế bào chất từ trứng của mẹ, không nhận tế bào chất từ tinh trùng của bố nên đời con mang tính trạng giống mẹ."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Trong thí nghiệm trên cây hoa bốn giờ, tế bào ở vùng lá trắng chứa loại lục lạp nào?",
+      "options": [
+        "$100\\%$ lục lạp bình thường nhưng bị bất hoạt do thiếu ánh sáng.",
+        "Cả lục lạp bình thường và lục lạp mang allele đột biến.",
+        "Lục lạp mang allele bị đột biến khiến diệp lục không được tạo ra.",
+        "Không có bào quan lục lạp trong tế bào chất."
+      ],
+      "answer": 2,
+      "explanation": "Cây lá trắng do tế bào chứa lục lạp mang allele bị đột biến làm mất khả năng tổng hợp enzyme xúc tác tạo diệp lục, khiến lá có màu trắng."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Cơ chế tế bào học nào giải thích hiện tượng từ một tế bào mang cả lục lạp bình thường và lục lạp đột biến có thể tạo ra các tế bào con chỉ chứa $100\\%$ lục lạp bình thường hoặc $100\\%$ lục lạp đột biến?",
+      "options": [
+        "Sự phân li độc lập của các cặp NST tương đồng trong giảm phân I.",
+        "Sự trao đổi chéo giữa các chromatid khác nguồn gốc ở kì đầu giảm phân I.",
+        "Sự phân chia ngẫu nhiên và không đồng đều các lục lạp về hai tế bào con trong nguyên phân.",
+        "Sự nhân đôi không đồng đều của DNA trong nhân tế bào ở pha S."
+      ],
+      "answer": 2,
+      "explanation": "Trong phân bào, các bào quan lục lạp phân chia ngẫu nhiên và không đồng đều về các tế bào con, dẫn đến các tế bào con có số lượng và kiểu lục lạp khác nhau."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Ở người, bệnh di truyền nào sau đây do gene nằm trong ti thể quy định?",
+      "options": [
+        "Bệnh bạch tạng.",
+        "Bệnh máu khó đông.",
+        "Bệnh phenylketonuria.",
+        "Hội chứng Leigh."
+      ],
+      "answer": 3,
+      "explanation": "Một số bệnh hiếm gặp ở người do gene trong ti thể quy định như bệnh cơ ti thể, tiểu đường, tim mạch, Alzheimer, hội chứng Leigh (thoái hoá hệ thần kinh sớm)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Năm 2016, các nhà khoa học ở Mexico đã ứng dụng thành công kĩ thuật loại trừ gene gây bệnh trong ti thể để giúp người mẹ mang gene đột biến quy định bệnh nào sau đây sinh con khoẻ mạnh?",
+      "options": [
+        "Hội chứng Leigh.",
+        "Bệnh mù màu.",
+        "Bệnh hồng cầu hình liềm.",
+        "Hội chứng Down."
+      ],
+      "answer": 0,
+      "explanation": "Năm 2016, các nhà khoa học ở Mexico đã áp dụng kĩ thuật chuyển nhân trứng giúp người mẹ mang gene đột biến ti thể gây hội chứng Leigh sinh con khoẻ mạnh."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Trong kĩ thuật loại trừ gene gây bệnh trong ti thể ở đời con (kĩ thuật chuyển nhân tế bào trứng), tế bào trứng được dùng để thụ tinh với tinh trùng của người chồng chứa thành phần nào sau đây?",
+      "options": [
+        "Nhân của người cho trứng và ti thể của người vợ mắc bệnh.",
+        "Nhân tế bào trứng của người vợ mắc bệnh và ti thể bình thường của người cho trứng.",
+        "Nhân tế bào trứng của người cho trứng và ti thể bình thường của người cho trứng.",
+        "Nhân của tinh trùng người chồng ghép với ti thể của người vợ mắc bệnh."
+      ],
+      "answer": 1,
+      "explanation": "Các nhà khoa học lấy nhân tế bào trứng của người vợ mắc bệnh chuyển vào tế bào trứng đã loại bỏ nhân (chứa ti thể bình thường) của người cho trứng, sau đó thụ tinh với tinh trùng của người chồng."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Trong nông nghiệp, hiện tượng bất dục đực tế bào chất ở thực vật là do nguyên nhân nào gây ra?",
+      "options": [
+        "Đột biến gene lặn trên NST thường làm hạt phấn không nảy mầm.",
+        "Đột biến mất đoạn NST giới tính làm hoa không có nhị.",
+        "Nhiều đột biến gene nằm trong ti thể làm cây không tạo được hạt phấn hữu thụ nhưng vẫn hình thành trứng bình thường.",
+        "Đột biến gene nằm trong lục lạp làm cây không quang hợp được để nuôi hạt phấn."
+      ],
+      "answer": 2,
+      "explanation": "Bất dục đực tế bào chất do nhiều đột biến gene nằm trong ti thể gây ra, khiến cây không tạo được hạt phấn hữu thụ nhưng không ảnh hưởng đến việc hình thành trứng."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Hiện tượng bất dục đực tế bào chất đã được các nhà khoa học tìm thấy ở khoảng bao nhiêu loài thực vật và được ứng dụng trực tiếp để tạo ra các giống lúa lai nào sau đây ở Việt Nam?",
+      "options": [
+        "Khoảng 40 loài; giống lúa ST25, Đài thơm 8.",
+        "Trên 140 loài; giống lúa lai VT 505, MV2, Long Hương 8117.",
+        "Trên 240 loài; giống lúa CD20, KC06-1.",
+        "Khoảng 14 loài; giống lúa IR8, Bắc thơm 7."
+      ],
+      "answer": 1,
+      "explanation": "Hiện tượng bất dục đực tế bào chất được tìm thấy trên 140 loài thực vật, ứng dụng tạo dòng lúa bất dục đực để lai tạo các giống lúa lai như VT 505, MV2, Long Hương 8117."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Vì sao hiện tượng bất dục đực tế bào chất có ý nghĩa đặc biệt lớn trong công tác lai tạo giống lúa?",
+      "options": [
+        "Giúp cây lúa tăng cường khả năng quang hợp và chịu hạn tốt hơn.",
+        "Giúp cây lúa tự thụ phấn nghiêm ngặt để tạo dòng thuần chủng nhanh hơn.",
+        "Giúp tiến hành lai giữa các giống lúa đại trà mà không phải tốn công sức, thời gian khử bao phấn ở cây mẹ.",
+        "Giúp tăng số lượng hạt phấn hữu thụ gấp đôi so với cây lúa bình thường."
+      ],
+      "answer": 2,
+      "explanation": "Lúa là cây lưỡng tính tự thụ phấn nên lai thủ công phải khử bao phấn rất tốn công và khó làm đại trà; dòng bất dục đực tế bào chất khắc phục hoàn toàn nhược điểm này."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Vì sao trong nghiên cứu tiến hoá và pháp y, các nhà khoa học thường ưu tiên giải trình tự DNA ti thể khi phân tích các mẫu vật lâu năm như xương hoá thạch hoặc hài cốt?",
+      "options": [
+        "Vì DNA ti thể có kích thước lớn hơn rất nhiều so với DNA nhân.",
+        "Vì DNA ti thể có sự tái tổ hợp mạnh mẽ giữa bố và mẹ qua mỗi thế hệ.",
+        "Vì mỗi gene trong ti thể có số lượng bản sao rất lớn trong tế bào và di truyền theo dòng mẹ.",
+        "Vì DNA ti thể được bao bọc bởi protein histone bền vững hơn DNA nhân."
+      ],
+      "answer": 2,
+      "explanation": "Mỗi tế bào có rất nhiều ti thể nên số lượng bản sao DNA ti thể lớn, dễ thu được trình tự còn nguyên vẹn từ mẫu vật bị phân huỷ một phần; đồng thời di truyền theo dòng mẹ giúp truy tìm nguồn gốc chủng tộc và quan hệ huyết thống."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Kết quả so sánh trình tự nucleotide trên DNA ti thể của các hoá thạch loài người đã tuyệt chủng với DNA ti thể của các chủng tộc người đang sống cho thấy loài người hiện đại xuất hiện đầu tiên ở châu lục nào?",
+      "options": [
+        "Châu Phi.",
+        "Châu Á.",
+        "Châu Âu.",
+        "Châu Mỹ."
+      ],
+      "answer": 0,
+      "explanation": "Nghiên cứu so sánh DNA ti thể cho thấy loài người xuất hiện đầu tiên ở châu Phi, sau đó phát tán ra các châu lục khác."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Ở người, một bà mẹ mắc bệnh cơ ti thể (do đột biến gene trong ti thể) kết hôn với người bố hoàn toàn bình thường. Theo lí thuyết, khả năng sinh con mắc bệnh của cặp vợ chồng này như thế nào?",
+      "options": [
+        "Chỉ các con trai mắc bệnh, con gái bình thường.",
+        "Chỉ các con gái mắc bệnh, con trai bình thường.",
+        "Tất cả các con sinh ra (cả trai và gái) đều có nguy cơ mắc bệnh.",
+        "$50\\%$ con trai và $50\\%$ con gái mắc bệnh."
+      ],
+      "answer": 2,
+      "explanation": "Bệnh do gene trong ti thể di truyền theo dòng mẹ nên khi mẹ bị bệnh, các con (cả hai giới) đều nhận ti thể từ trứng của mẹ và đều bị bệnh bất kể bố có bị bệnh hay không."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Xét một cặp vợ chồng: người chồng mắc bệnh cơ ti thể do đột biến gene trong ti thể, người vợ hoàn toàn bình thường (không mang đột biến ti thể). Xác suất để cặp vợ chồng này sinh ra một đứa con bị bệnh cơ ti thể là bao nhiêu (biết không phát sinh đột biến mới)?",
+      "options": [
+        "$0\\%$.",
+        "$25\\%$.",
+        "$50\\%$.",
+        "$100\\%$."
+      ],
+      "answer": 0,
+      "explanation": "Gene ti thể chỉ truyền qua tế bào chất của trứng từ mẹ sang con; người mẹ bình thường nên $100\\%$ các con sinh ra đều không nhận gene bệnh từ bố."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Điểm khác biệt cơ bản giữa hiện tượng di truyền gene ngoài nhân với hiện tượng di truyền liên kết NST giới tính X là gì?",
+      "options": [
+        "Phép lai thuận và phép lai nghịch cho kết quả giống nhau.",
+        "Di truyền gene ngoài nhân luôn cho đời con có kiểu hình giống mẹ ở cả hai giới và không phụ thuộc vào kiểu gene của bố.",
+        "Di truyền liên kết NST X không có sự khác nhau giữa phép lai thuận và phép lai nghịch.",
+        "Di truyền gene ngoài nhân luôn có hiện tượng di truyền chéo từ bố sang con gái và từ mẹ sang con trai."
+      ],
+      "answer": 1,
+      "explanation": "Di truyền liên kết NST X cho tỉ lệ kiểu hình khác nhau giữa hai giới (hoặc di truyền chéo), còn di truyền gene ngoài nhân truyền theo dòng mẹ và biểu hiện như nhau ở cả hai giới."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Khi tiến hành hai phép lai thuận nghịch trên cùng một cặp tính trạng ở thực vật, thu được kết quả như sau:\n• Phép lai thuận: ♀ Cây A $\\times$ ♂ Cây B $\\rightarrow F_1$: $100\\%$ kiểu hình giống cây A.\n• Phép lai nghịch: ♀ Cây B $\\times$ ♂ Cây A $\\rightarrow F_1$: $100\\%$ kiểu hình giống cây B.\n• Kết luận chính xác nhất về quy luật di truyền chi phối tính trạng này là gì?",
+      "options": [
+        "Gene nằm trên NST thường, trội hoàn toàn.",
+        "Gene nằm trên vùng không tương đồng của NST X.",
+        "Gene nằm ngoài nhân (trong tế bào chất).",
+        "Tương tác cộng gộp giữa hai cặp gene không allele."
+      ],
+      "answer": 2,
+      "explanation": "Lai thuận nghịch cho kết quả khác nhau và ở cả hai phép lai đời con đều đồng loạt biểu hiện kiểu hình giống cây mẹ là dấu hiệu đặc trưng của di truyền gene ngoài nhân."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Trong thực tế lâm sàng, hai người con sinh ra từ cùng một bà mẹ mang đột biến gene trong ti thể có thể biểu hiện mức độ bệnh nặng nhẹ khác nhau, thậm chí có người bình thường. Cơ chế nào giải thích hiện tượng này?",
+      "options": [
+        "Do sự trao đổi chéo giữa DNA ti thể của bố và mẹ trong quá trình thụ tinh.",
+        "Do hiện tượng bất hoạt ngẫu nhiên một trong hai NST giới tính ở phôi sớm.",
+        "Do các ti thể mang allele bình thường và allele đột biến được phân chia ngẫu nhiên, không đồng đều vào các tế bào trứng và tế bào phôi.",
+        "Do gene ti thể chỉ biểu hiện khi tương tác với các allele lặn trên NST thường của bố."
+      ],
+      "answer": 2,
+      "explanation": "Trong quá trình phân bào, các ti thể phân chia ngẫu nhiên và không đồng đều nên các cá thể con cùng mẹ có thể nhận số lượng allele đột biến khác nhau, dẫn đến kiểu hình khác nhau."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Một em bé được sinh ra nhờ kĩ thuật chuyển nhân trứng để phòng tránh hội chứng Leigh (như Hình 15.3). Xét về mặt vật chất di truyền trong tế bào sinh dưỡng của em bé này, phát biểu nào sau đây là đúng?",
+      "options": [
+        "Toàn bộ DNA trong nhân và DNA trong ti thể đều có nguồn gốc từ người cho trứng.",
+        "Toàn bộ DNA trong nhân có nguồn gốc từ người vợ mắc bệnh, DNA ti thể có nguồn gốc từ người chồng.",
+        "DNA trong nhân có nguồn gốc từ người vợ mắc bệnh và người chồng, còn DNA ti thể có nguồn gốc từ người cho trứng.",
+        "DNA trong nhân có nguồn gốc từ ba người, còn DNA ti thể chỉ có nguồn gốc từ người vợ mắc bệnh."
+      ],
+      "answer": 2,
+      "explanation": "Hợp tử nhận nhân trứng của người vợ + nhân tinh trùng của người chồng (tạo DNA nhân của em bé) và nhận tế bào chất chứa ti thể bình thường của người cho trứng."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Một người con gái sinh ra từ kĩ thuật chuyển nhân trứng (mang nhân của bố mẹ đẻ và ti thể bình thường của người phụ nữ cho trứng) lớn lên kết hôn với một người đàn ông bình thường. Các con của cô ấy sẽ mang DNA ti thể có nguồn gốc từ ai?",
+      "options": [
+        "Từ người mẹ đẻ (bà ngoại mắc hội chứng Leigh).",
+        "Từ người phụ nữ cho trứng.",
+        "Từ người chồng của cô ấy.",
+        "Một nửa từ bà ngoại và một nửa từ người cho trứng."
+      ],
+      "answer": 1,
+      "explanation": "Cô gái mang ti thể bình thường của người cho trứng và truyền trực tiếp ti thể này qua tế bào trứng cho tất cả các con của mình."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Một nhà chọn giống sử dụng dòng lúa mẹ bất dục đực tế bào chất (kí hiệu [S]) đem lai với dòng lúa bố hữu thụ (kí hiệu [N]). Giả sử tính trạng bất dục đực chỉ do gene trong ti thể quy định (không chịu ảnh hưởng của gene phục hồi trong nhân). Đời con $F_1$ thu được có đặc điểm nào sau đây?",
+      "options": [
+        "$100\\%$ cây hữu thụ.",
+        "$100\\%$ cây bất dục đực.",
+        "$50\\%$ cây bất dục đực : $50\\%$ cây hữu thụ.",
+        "$75\\%$ cây bất dục đực : $25\\%$ cây hữu thụ."
+      ],
+      "answer": 1,
+      "explanation": "Cây mẹ mang tế bào chất [S] bất dục đực truyền toàn bộ ti thể mang gene đột biến cho hợp tử nên $100\\%$ $F_1$ đều bất dục đực."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Nếu lấy hạt phấn của một cây lúa có kiểu gene nhân $aa$ thụ phấn cho hoa của cây lúa bất dục đực tế bào chất có kiểu gene nhân $AA$, sau đó cho cây $F_1$ tiếp tục thụ phấn bởi hạt phấn của cây $aa$ qua nhiều thế hệ liên tiếp (lai trở lại). Qua nhiều thế hệ, hệ gene của các cây đời sau sẽ thay đổi như thế nào?",
+      "options": [
+        "Cả gene nhân và gene ti thể đều dần giống hoàn toàn cây bố ($aa$).",
+        "Cả gene nhân và gene ti thể đều giữ nguyên giống hoàn toàn cây mẹ ban đầu ($AA$).",
+        "Gene nhân dần tiến tới đồng hợp $aa$ giống cây bố, nhưng gene ti thể vẫn giữ nguyên của cây mẹ ban đầu.",
+        "Gene nhân giữ nguyên trạng thái dị hợp $Aa$, còn gene ti thể dần giống cây bố."
+      ],
+      "answer": 2,
+      "explanation": "Lai trở lại nhiều thế hệ với bố $aa$ làm thay thế dần bộ NST trong nhân bằng kiểu gene $aa$, nhưng tế bào chất (ti thể) luôn nhận từ dòng mẹ nên vẫn giữ nguyên bất dục đực tế bào chất."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Một cành lá khảm của cây hoa bốn giờ được tự thụ phấn (lấy hạt phấn từ hoa trên cành lá khảm thụ phấn cho chính hoa đó). Giả sử trong tế bào noãn của cành lá khảm có $30\\%$ tế bào trứng chỉ chứa lục lạp bình thường, $20\\%$ tế bào trứng chỉ chứa lục lạp đột biến và $50\\%$ tế bào trứng chứa cả hai loại lục lạp. Theo lí thuyết, tỉ lệ hạt nảy mầm cho cây con có lá khảm ở đời sau là bao nhiêu?",
+      "options": [
+        "$20\\%$.",
+        "$30\\%$.",
+        "$50\\%$.",
+        "$100\\%$."
+      ],
+      "answer": 2,
+      "explanation": "Hạt phấn không truyền lục lạp cho hợp tử; kiểu hình đời con hoàn toàn phụ thuộc vào loại lục lạp trong tế bào trứng của mẹ, do đó có $50\\%$ hợp tử chứa cả hai loại lục lạp và phát triển thành cây lá khảm."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Một nhà nghiên cứu lai hai dòng ruồi giấm thuần chủng khác nhau về khả năng chịu nhiệt độ cao. Lai thuận: ♀ Chịu nhiệt $\\times$ ♂ Không chịu nhiệt $\\rightarrow F_1$: $100\\%$ chịu nhiệt. Lai nghịch: ♀ Không chịu nhiệt $\\times$ ♂ Chịu nhiệt $\\rightarrow F_1$: $100\\%$ không chịu nhiệt. Cho $F_1$ của phép lai thuận giao phối với con đực không chịu nhiệt thì đời con $F_2$ thu được tỉ lệ kiểu hình nào?",
+      "options": [
+        "$100\\%$ chịu nhiệt.",
+        "$100\\%$ không chịu nhiệt.",
+        "$50\\%$ chịu nhiệt : $50\\%$ không chịu nhiệt.",
+        "$75\\%$ chịu nhiệt : $25\\%$ không chịu nhiệt."
+      ],
+      "answer": 0,
+      "explanation": "Kết quả lai thuận nghịch chứng tỏ tính trạng do gene ngoài nhân quy định. Con cái $F_1$ của phép lai thuận mang tế bào chất chịu nhiệt nên truyền cho $100\\%$ đời con $F_2$ có kiểu hình chịu nhiệt."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Trong một dòng họ, ông ngoại mắc một bệnh di truyền hiếm gặp do đột biến gene trong ti thể, bà ngoại bình thường. Con gái của họ kết hôn với một người đàn ông bình thường. Xác suất để đứa cháu ngoại đầu lòng của ông bà mắc bệnh này là bao nhiêu (không có đột biến mới)?",
+      "options": [
+        "$0$.",
+        "$\\frac{1}{4}$.",
+        "$\\frac{1}{2}$.",
+        "$1$."
+      ],
+      "answer": 0,
+      "explanation": "Bệnh do gene ti thể chỉ truyền theo dòng mẹ; ông ngoại bị bệnh không truyền ti thể cho con gái, nên con gái và cháu ngoại đều không nhận gene bệnh từ ông ngoại."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Một gia đình có mẹ bị bệnh di truyền do đột biến gene ti thể, bố bình thường. Họ sinh được một người con trai và một người con gái. Người con trai lớn lên lấy vợ bình thường, người con gái lớn lên lấy chồng bình thường. Khẳng định nào sau đây là đúng về thế hệ cháu (biết không có đột biến mới)?",
+      "options": [
+        "Các con của người con trai đều bị bệnh, các con của người con gái đều bình thường.",
+        "Các con của người con gái đều có nguy cơ bị bệnh, còn các con của người con trai đều bình thường.",
+        "Cả con của người con trai và con của người con gái đều bị bệnh.",
+        "Chỉ các cháu trai bị bệnh, các cháu gái bình thường."
+      ],
+      "answer": 1,
+      "explanation": "Cả con trai và con gái đều nhận gene bệnh ti thể từ mẹ, nhưng sau đó chỉ người con gái truyền tế bào chất (ti thể) cho thế hệ cháu, còn người con trai không truyền ti thể cho con của mình."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Khi tách chiết DNA từ một mẫu xương hoá thạch người cổ đại để so sánh với DNA của các chủng tộc người hiện đại, tại sao kết quả phân tích DNA ti thể chỉ giúp truy tìm nguồn gốc theo dòng mẹ mà không phản ánh đầy đủ lịch sử pha trộn theo dòng bố?",
+      "options": [
+        "Vì DNA ti thể chỉ có ở tế bào nữ giới, không có ở tế bào nam giới.",
+        "Vì DNA ti thể không bao giờ xảy ra đột biến qua các thế hệ.",
+        "Vì DNA ti thể không tái tổ hợp trong thụ tinh và chỉ được truyền trực tiếp từ mẹ sang con.",
+        "Vì DNA ti thể nằm trên NST X nên chỉ truyền qua dòng nữ."
+      ],
+      "answer": 2,
+      "explanation": "DNA ti thể không tái tổ hợp giữa bố và mẹ khi thụ tinh mà chỉ truyền nguyên vẹn (trừ đột biến phát sinh) theo dòng mẹ."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Cho các phát biểu sau về gene ngoài nhân:\n(1) Nằm trên các phân tử DNA dạng vòng nhỏ trong ti thể và lục lạp.\n(2) Phân chia đồng đều về các tế bào con trong nguyên phân như NST trong nhân.\n(3) Biểu hiện ra kiểu hình ngay cả khi chỉ có một allele.\n(4) Không xảy ra tái tổ hợp trong quá trình thụ tinh.\nSố phát biểu đúng là bao nhiêu?",
+      "options": [
+        "$1$.",
+        "$2$.",
+        "$3$.",
+        "$4$."
+      ],
+      "answer": 2,
+      "explanation": "Các phát biểu đúng là (1), (3), (4); phát biểu (2) sai vì các bào quan chứa gene ngoài nhân phân chia ngẫu nhiên và không đồng đều trong nguyên phân."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Ở thực vật, khi quan sát một tế bào đang nguyên phân có chứa $4$ lục lạp bình thường và $4$ lục lạp đột biến. Sau $1$ lần nguyên phân, sự phân bố lục lạp ở hai tế bào con không thể rơi vào trường hợp nào sau đây (giả sử mỗi lục lạp nhân đôi $1$ lần trước khi phân bào)?",
+      "options": [
+        "Một tế bào chứa $8$ lục lạp bình thường, tế bào kia chứa $8$ lục lạp đột biến.",
+        "Cả hai tế bào con đều chứa $4$ lục lạp bình thường và $4$ lục lạp đột biến.",
+        "Một tế bào chứa $6$ lục lạp bình thường + $2$ lục lạp đột biến, tế bào kia chứa $2$ lục lạp bình thường + $6$ lục lạp đột biến.",
+        "Cả hai tế bào con đều chứa $8$ lục lạp bình thường và $0$ lục lạp đột biến."
+      ],
+      "answer": 3,
+      "explanation": "Trước phân bào, tổng số lục lạp sau nhân đôi gồm $8$ bình thường và $8$ đột biến; dù phân chia ngẫu nhiên thế nào tổng số lục lạp đột biến ở hai tế bào con vẫn phải bằng $8$, không thể biến mất thành $0$."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Một bệnh di truyền hiếm gặp ở người có biểu hiện trên phả hệ như sau: mọi người con của mẹ bị bệnh đều bị bệnh; mọi người con của bố bị bệnh (với mẹ bình thường) đều không bị bệnh; bệnh xuất hiện ở cả nam và nữ với tỉ lệ ngang nhau. Gene quy định bệnh này nằm ở đâu?",
+      "options": [
+        "Trên NST thường.",
+        "Trên vùng không tương đồng của NST X.",
+        "Trên vùng không tương đồng của NST Y.",
+        "Trong ti thể ở tế bào chất."
+      ],
+      "answer": 3,
+      "explanation": "Mẹ bệnh truyền cho $100\\%$ con (cả nam và nữ), bố bệnh không truyền cho con nào là dấu hiệu điển hình của di truyền theo dòng mẹ do gene ti thể."
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "tag": "Di truyền gene ngoài nhân",
+      "question": "Trong quá trình xác định danh tính hài cốt liệt sĩ bằng phương pháp giải trình tự DNA ti thể, để so sánh đối chứng tìm thân nhân của một liệt sĩ nam, mẫu sinh phẩm đối chứng nào sau đây là phù hợp nhất?",
+      "options": [
+        "Mẫu máu của con trai hoặc con gái của liệt sĩ đó.",
+        "Mẫu máu của anh trai của bố liệt sĩ (bác ruột bên nội).",
+        "Mẫu máu của mẹ đẻ hoặc anh/chị/em cùng mẹ với liệt sĩ đó.",
+        "Mẫu máu của bố đẻ liệt sĩ đó."
+      ],
+      "answer": 2,
+      "explanation": "Liệt sĩ nhận DNA ti thể từ mẹ đẻ nên có cùng trình tự DNA ti thể với mẹ đẻ và anh, chị, em cùng mẹ; còn bố và các con của liệt sĩ nam không cùng dòng DNA ti thể với liệt sĩ."
+    }
+  ]
+}

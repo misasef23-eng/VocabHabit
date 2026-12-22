@@ -1,0 +1,347 @@
+{
+  "testId": "SINH12-C4-B02",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 4: Di truyền quần thể",
+  "title": "Bài 2: Quần thể ngẫu phối và định luật Hardy - Weinberg",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Quần thể ngẫu phối là quần thể có đặc điểm nào sau đây?",
+      "options": [
+        "Các cá thể có quan hệ họ hàng gần gũi thường xuyên giao phối với nhau.",
+        "Các cá thể giao phối với nhau một cách hoàn toàn ngẫu nhiên.",
+        "Các cá thể có kiểu hình giống nhau chỉ giao phối với nhau.",
+        "Chỉ sinh sản bằng hình thức tự thụ phấn hoặc sinh sản vô tính."
+      ],
+      "answer": 1,
+      "explanation": "Quần thể ngẫu phối là quần thể mà các cá thể giao phối với nhau một cách hoàn toàn ngẫu nhiên (ví dụ: cây ngô thụ phấn nhờ gió)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Tại sao trong quần thể ngẫu phối, các đột biến gene lặn có hại mới xuất hiện thường ít biểu hiện thành kiểu hình gây hại?",
+      "options": [
+        "Vì đột biến lặn bị loại bỏ ngay ở giai đoạn tạo giao tử.",
+        "Vì các đột biến lặn mới xuất hiện chủ yếu tồn tại ở trạng thái dị hợp tử, ít có khả năng gặp nhau để trở về trạng thái đồng hợp lặn.",
+        "Vì ngẫu phối làm biến đổi allele lặn thành allele trội.",
+        "Vì trong quần thể ngẫu phối không bao giờ phát sinh đột biến."
+      ],
+      "answer": 1,
+      "explanation": "Trong quần thể ngẫu phối, allele lặn mới xuất hiện có tần số rất nhỏ nên chủ yếu tồn tại ở trạng thái dị hợp tử ($Aa$), ít biểu hiện ra kiểu hình."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Định luật Hardy – Weinberg được hai nhà khoa học Hardy và Weinberg phát hiện độc lập vào năm nào?",
+      "options": [
+        "Năm 1865.",
+        "Năm 1900.",
+        "Năm 1908.",
+        "Năm 1953."
+      ],
+      "answer": 2,
+      "explanation": "Năm 1908, Hardy (nhà toán học người Anh) và Weinberg (bác sĩ người Đức) đã phát hiện độc lập định luật cân bằng di truyền của quần thể."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Điều kiện nào sau đây không phải là điều kiện nghiệm đúng của định luật Hardy – Weinberg?",
+      "options": [
+        "Quần thể có kích thước lớn và các cá thể giao phối ngẫu nhiên.",
+        "Không có đột biến xảy ra trong quần thể.",
+        "Các cá thể có sức sống và khả năng sinh sản như nhau (không có chọn lọc tự nhiên).",
+        "Có sự di – nhập cư mạnh mẽ giữa quần thể này với các quần thể khác."
+      ],
+      "answer": 3,
+      "explanation": "Định luật Hardy – Weinberg yêu cầu quần thể phải cách li với các quần thể khác (không có di – nhập gene)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Phương trình tổng quát của định luật Hardy – Weinberg đối với một gene có $2$ allele $A$ (tần số $p$) và $a$ (tần số $q$, với $p + q = 1$) nằm trên NST thường là gì?",
+      "options": [
+        "$p^2 + pq + q^2 = 1$.",
+        "$(p + q)^2 = p^2 + 2pq + q^2 = 1$.",
+        "$p^2 + 2pq - q^2 = 1$.",
+        "$(p - q)^2 = p^2 - 2pq + q^2 = 1$."
+      ],
+      "answer": 1,
+      "explanation": "Trong quần thể cân bằng di truyền, thành phần kiểu gene thoả mãn phương trình $(p + q)^2 = p^2\\,AA + 2pq\\,Aa + q^2\\,aa = 1$."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Khi một gene nằm trên NST thường và tần số allele ở giao tử đực và giao tử cái là như nhau, một quần thể chưa cân bằng (đáp ứng đủ các điều kiện nghiệm đúng của định luật Hardy – Weinberg) cần tối thiểu bao nhiêu thế hệ ngẫu phối để đạt trạng thái cân bằng di truyền?",
+      "options": [
+        "$1$ thế hệ.",
+        "$2$ thế hệ.",
+        "$3$ thế hệ.",
+        "Không bao giờ đạt trạng thái cân bằng."
+      ],
+      "answer": 0,
+      "explanation": "Nếu gene nằm trên NST thường và tần số allele ở hai giới bằng nhau thì chỉ cần sau $1$ lần ngẫu phối, quần thể đã đạt trạng thái cân bằng Hardy – Weinberg."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Cấu trúc di truyền nào sau đây đang ở trạng thái cân bằng Hardy – Weinberg?",
+      "options": [
+        "$0,25\\,AA : 0,25\\,Aa : 0,50\\,aa$.",
+        "$0,60\\,AA : 0,20\\,Aa : 0,20\\,aa$.",
+        "$0,16\\,AA : 0,48\\,Aa : 0,36\\,aa$.",
+        "$0,40\\,AA : 0,40\\,Aa : 0,20\\,aa$."
+      ],
+      "answer": 2,
+      "explanation": "Kiểm tra điều kiện $2\\sqrt{AA \\cdot aa} = Aa$: ta có $2\\sqrt{0,16 \\times 0,36} = 2 \\times 0,4 \\times 0,6 = 0,48$, thoả mãn cân bằng Hardy – Weinberg ($p = 0,4;\\; q = 0,6$)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Trong các quần thể có cấu trúc di truyền sau đây, quần thể nào không ở trạng thái cân bằng di truyền?",
+      "options": [
+        "$100\\%\\,AA$.",
+        "$100\\%\\,aa$.",
+        "$0,49\\,AA : 0,42\\,Aa : 0,09\\,aa$.",
+        "$100\\%\\,Aa$."
+      ],
+      "answer": 3,
+      "explanation": "Quần thể $100\\%\\,Aa$ có $p = 0,5;\\; q = 0,5$, nếu cân bằng phải là $0,25\\,AA : 0,50\\,Aa : 0,25\\,aa$. Còn $100\\%\\,AA$ ($p=1, q=0$) và $100\\%\\,aa$ ($p=0, q=1$) đều thoả mãn phương trình $(p+q)^2 = 1$."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Một quần thể ngẫu phối có cấu trúc di truyền ở thế hệ xuất phát $P$ là $0,2\\,AA : 0,6\\,Aa : 0,2\\,aa$. Nếu quần thể thoả mãn các điều kiện của định luật Hardy – Weinberg, cấu trúc di truyền ở thế hệ $F_1$ là gì?",
+      "options": [
+        "$0,20\\,AA : 0,60\\,Aa : 0,20\\,aa$.",
+        "$0,25\\,AA : 0,50\\,Aa : 0,25\\,aa$.",
+        "$0,35\\,AA : 0,30\\,Aa : 0,35\\,aa$.",
+        "$0,36\\,AA : 0,48\\,Aa : 0,16\\,aa$."
+      ],
+      "answer": 1,
+      "explanation": "Ở thế hệ $P$, $p(A) = 0,2 + \\frac{0,6}{2} = 0,5;\\; q(a) = 0,5$. Sau $1$ thế hệ ngẫu phối, $F_1$ đạt cân bằng: $0,5^2\\,AA : 2(0,5)(0,5)\\,Aa : 0,5^2\\,aa = 0,25\\,AA : 0,50\\,Aa : 0,25\\,aa$."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Trong một quần thể ngẫu phối đang cân bằng di truyền, tần số allele $A$ là $0,7$, tần số allele $a$ là $0,3$. Tỉ lệ cá thể có kiểu hình trội ($A$ trội hoàn toàn so với $a$) trong quần thể là bao nhiêu?",
+      "options": [
+        "$49\\%$.",
+        "$42\\%$.",
+        "$91\\%$.",
+        "$70\\%$."
+      ],
+      "answer": 2,
+      "explanation": "Tỉ lệ kiểu hình lặn $aa = q^2 = 0,3^2 = 0,09 = 9\\%$. Suy ra tỉ lệ kiểu hình trội $= 1 - 0,09 = 0,91 = 91\\%$."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Ở một quần thể người đang cân bằng di truyền, bệnh bạch tạng do allele lặn $a$ trên NST thường quy định có tỉ lệ người mắc bệnh là $\\frac{1}{10\\,000}$. Tần số allele $a$ và tỉ lệ người dị hợp mang gene bệnh trong quần thể lần lượt là bao nhiêu?",
+      "options": [
+        "$q(a) = 0,01$; tỉ lệ người dị hợp $= 1,98\\%$.",
+        "$q(a) = 0,0001$; tỉ lệ người dị hợp $= 0,02\\%$.",
+        "$q(a) = 0,1$; tỉ lệ người dị hợp $= 18\\%$.",
+        "$q(a) = 0,01$; tỉ lệ người dị hợp $= 0,99\\%$."
+      ],
+      "answer": 0,
+      "explanation": "$q^2 = 10^{-4} \\Rightarrow q = 0,01 \\Rightarrow p = 0,99$. Tỉ lệ người dị hợp $Aa = 2pq = 2 \\times 0,99 \\times 0,01 = 0,0198 = 1,98\\%$."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Trong một quần thể ngẫu phối đang ở trạng thái cân bằng di truyền, số cá thể mang kiểu hình lặn ($aa$) chiếm $16\\%$. Trong số các cá thể mang kiểu hình trội của quần thể, tỉ lệ cá thể có kiểu gene dị hợp ($Aa$) là bao nhiêu?",
+      "options": [
+        "$\\frac{4}{21}$.",
+        "$\\frac{9}{21}$.",
+        "$\\frac{4}{7}$.",
+        "$\\frac{3}{7}$."
+      ],
+      "answer": 2,
+      "explanation": "$q^2 = 0,16 \\Rightarrow q = 0,4;\\; p = 0,6$. Ta có $AA = 0,36;\\; Aa = 0,48$. Tỉ lệ dị hợp trong nhóm trội $= \\frac{0,48}{0,36 + 0,48} = \\frac{0,48}{0,84} = \\frac{4}{7}$."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Ở một quần thể người đang cân bằng di truyền, tỉ lệ người mắc bệnh phenylketonuria (do gene lặn $a$ trên NST thường) là $\\frac{1}{2500}$. Một cặp vợ chồng đều có kiểu hình bình thường trong quần thể này kết hôn với nhau. Xác suất để họ sinh đứa con đầu lòng bị bệnh là bao nhiêu?",
+      "options": [
+        "$\\frac{1}{2500}$.",
+        "$\\frac{1}{2601}$.",
+        "$\\frac{1}{50}$.",
+        "$\\frac{1}{100}$."
+      ],
+      "answer": 1,
+      "explanation": "$q^2 = \\frac{1}{2500} \\Rightarrow q = \\frac{1}{50};\\; p = \\frac{49}{50}$. Xác suất mỗi người bình thường có kiểu gene $Aa$ là $\\frac{2q}{1+q} = \\frac{2/50}{51/50} = \\frac{2}{51}$. Xác suất sinh con bị bệnh $aa$ là $\\frac{2}{51} \\times \\frac{2}{51} \\times \\frac{1}{4} = \\frac{1}{2601}$."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Trong quần thể cân bằng Hardy – Weinberg xét một gene có $2$ allele $A$ và $a$, tần số kiểu gene dị hợp $Aa$ đạt giá trị cực đại bằng bao nhiêu và khi nào?",
+      "options": [
+        "Đạt cực đại bằng $0,25$ khi $p = 0,5;\\; q = 0,5$.",
+        "Đạt cực đại bằng $0,50$ khi $p = 0,5;\\; q = 0,5$.",
+        "Đạt cực đại bằng $0,75$ khi $p = 0,75;\\; q = 0,25$.",
+        "Đạt cực đại bằng $1,00$ khi $p = 0,5;\\; q = 0,5$."
+      ],
+      "answer": 1,
+      "explanation": "Theo bất đẳng thức Cauchy, $2pq \\le 2\\left(\\frac{p+q}{2}\\right)^2 = 0,50$, dấu bằng xảy ra khi $p = q = 0,5$."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Một quần thể thực vật ngẫu phối đang ở trạng thái cân bằng di truyền có tỉ lệ cá thể mang kiểu hình trội bằng $15$ lần tỉ lệ cá thể mang kiểu hình lặn (biết $A$ trội hoàn toàn so với $a$). Tần số allele $A$ của quần thể này là bao nhiêu?",
+      "options": [
+        "$0,25$.",
+        "$0,50$.",
+        "$0,75$.",
+        "$0,80$."
+      ],
+      "answer": 2,
+      "explanation": "Gọi tỉ lệ lặn $aa = q^2 \\Rightarrow$ tỉ lệ trội $= 15q^2$. Ta có $15q^2 + q^2 = 1 \\Rightarrow q^2 = \\frac{1}{16} \\Rightarrow q = 0,25 \\Rightarrow p(A) = 0,75$."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Xét một quần thể ngẫu phối ở trạng thái cân bằng di truyền về tính trạng nhóm máu ABO ở người (do $3$ allele $I^A, I^B, I^O$ quy định). Biết tần số các allele là $p(I^A) = 0,3;\\; q(I^B) = 0,2;\\; r(I^O) = 0,5$. Tỉ lệ người có nhóm máu A trong quần thể là bao nhiêu?",
+      "options": [
+        "$9\\%$.",
+        "$30\\%$.",
+        "$39\\%$.",
+        "$50\\%$."
+      ],
+      "answer": 2,
+      "explanation": "Nhóm máu A gồm $I^AI^A$ và $I^AI^O$, có tỉ lệ $= p^2 + 2pr = 0,3^2 + 2(0,3)(0,5) = 0,09 + 0,30 = 0,39 = 39\\%$."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Một quần thể người cân bằng di truyền về hệ nhóm máu ABO có $4\\%$ người nhóm máu O và $21\\%$ người nhóm máu B. Tỉ lệ người có nhóm máu AB trong quần thể là bao nhiêu?",
+      "options": [
+        "$10\\%$.",
+        "$30\\%$.",
+        "$15\\%$.",
+        "$25\\%$."
+      ],
+      "answer": 1,
+      "explanation": "$r^2 = 0,04 \\Rightarrow r(I^O) = 0,2$. Nhóm máu B + O $= (q+r)^2 = 0,21 + 0,04 = 0,25 \\Rightarrow q + r = 0,5 \\Rightarrow q(I^B) = 0,3$. Suy ra $p(I^A) = 1 - 0,5 = 0,5$. Nhóm máu AB $= 2pq = 2(0,5)(0,3) = 0,30 = 30\\%$."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Một quần thể thực vật giao phấn có cấu trúc di truyền ở thế hệ $P$: giới cái có $0,6\\,AA : 0,4\\,aa$; giới đực có $0,2\\,AA : 0,8\\,aa$. Quần thể ngẫu phối không chịu tác động của các nhân tố tiến hoá. Cấu trúc di truyền ở $F_1$ và $F_2$ lần lượt là bao nhiêu?",
+      "options": [
+        "$F_1$: $0,16\\,AA : 0,48\\,Aa : 0,36\\,aa$; $F_2$: $0,16\\,AA : 0,48\\,Aa : 0,36\\,aa$.",
+        "$F_1$: $0,12\\,AA : 0,56\\,Aa : 0,32\\,aa$; $F_2$: $0,16\\,AA : 0,48\\,Aa : 0,36\\,aa$.",
+        "$F_1$: $0,12\\,AA : 0,56\\,Aa : 0,32\\,aa$; $F_2$: $0,12\\,AA : 0,56\\,Aa : 0,32\\,aa$.",
+        "$F_1$: $0,40\\,AA : 0,48\\,Aa : 0,12\\,aa$; $F_2$: $0,16\\,AA : 0,48\\,Aa : 0,36\\,aa$."
+      ],
+      "answer": 1,
+      "explanation": "Ở $P$: cái tạo $0,6\\,A : 0,4\\,a$; đực tạo $0,2\\,A : 0,8\\,a$. $F_1 = (0,6A + 0,4a)(0,2A + 0,8a) = 0,12\\,AA : 0,56\\,Aa : 0,32\\,aa$ (chưa cân bằng, $p = 0,4;\\; q = 0,6$ ở cả 2 giới). Sang $F_2$ đạt cân bằng: $0,16\\,AA : 0,48\\,Aa : 0,36\\,aa$."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Ở một quần thể ngẫu phối có kích thước lớn, xét một gene có $2$ allele $A$ và $a$ trên NST thường. Thế hệ $P$ có cấu trúc di truyền $0,4\\,AA : 0,4\\,Aa : 0,2\\,aa$. Giả sử kiểu gene $aa$ gây chết ở giai đoạn phôi (không trưởng thành và không sinh sản được). Nếu không có đột biến và di – nhập gene, tần số allele $a$ ở thế hệ $F_1$ (tính ở giai đoạn phôi trước khi chết) là bao nhiêu?",
+      "options": [
+        "$0,40$.",
+        "$0,25$.",
+        "$0,30$.",
+        "$0,20$."
+      ],
+      "answer": 1,
+      "explanation": "Các cá thể trưởng thành tham gia sinh sản ở $P$ có tỉ lệ $\\frac{0,4}{0,8}\\,AA : \\frac{0,4}{0,8}\\,Aa = 0,5\\,AA : 0,5\\,Aa$. Tần số giao tử $a$ sinh ra từ $P$ là $\\frac{0,5}{2} = 0,25$, chính là tần số allele $a$ ở giai đoạn phôi $F_1$."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Ở một quần thể động vật ngẫu phối đang cân bằng di truyền, xét gene nằm trên vùng không tương đồng của NST X có $2$ allele $A$ (mắt đỏ) trội hoàn toàn so với $a$ (mắt trắng). Biết trong giới đực, tỉ lệ con mắt trắng chiếm $20\\%$. Theo lí thuyết, trong giới cái, tỉ lệ con mắt trắng là bao nhiêu?",
+      "options": [
+        "$4\\%$.",
+        "$16\\%$.",
+        "$20\\%$.",
+        "$32\\%$."
+      ],
+      "answer": 0,
+      "explanation": "Ở giới đực, $X^aY = q = 0,2$. Do quần thể cân bằng nên ở giới cái $X^aX^a = q^2 = 0,2^2 = 0,04 = 4\\%$."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Một quần thể người cân bằng di truyền về bệnh mù màu đỏ – lục (do allele lặn $a$ nằm trên vùng không tương đồng của NST X). Biết tỉ lệ nam giới bị mù màu là $8\\%$. Theo lí thuyết, tỉ lệ nữ giới bình thường nhưng mang allele gây bệnh (dị hợp $X^AX^a$) trong quần thể nữ là bao nhiêu?",
+      "options": [
+        "$0,64\\%$.",
+        "$7,36\\%$.",
+        "$14,72\\%$.",
+        "$84,64\\%$."
+      ],
+      "answer": 2,
+      "explanation": "Tần số $q(X^a) = 0,08 \\Rightarrow p(X^A) = 0,92$. Tỉ lệ nữ dị hợp $X^AX^a = 2pq = 2 \\times 0,92 \\times 0,08 = 0,1472 = 14,72\\%$."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Ở một loài thực vật, xét $2$ cặp gene $(A, a)$ và $(B, b)$ nằm trên $2$ cặp NST thường khác nhau. Một quần thể đang cân bằng di truyền ở cả hai locus có tần số $p(A) = 0,6$ và $p(B) = 0,5$. Tỉ lệ cá thể có kiểu gene dị hợp về cả hai cặp gene ($AaBb$) trong quần thể là bao nhiêu?",
+      "options": [
+        "$12\\%$.",
+        "$24\\%$.",
+        "$48\\%$.",
+        "$50\\%$."
+      ],
+      "answer": 1,
+      "explanation": "Tỉ lệ $Aa = 2(0,6)(0,4) = 0,48$; tỉ lệ $Bb = 2(0,5)(0,5) = 0,50$. Vì $2$ gene phân li độc lập nên $AaBb = 0,48 \\times 0,50 = 0,24 = 24\\%$."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Trong một quần thể ngẫu phối đang ở trạng thái cân bằng di truyền, xét một gene có $2$ allele $A$ và $a$ trên NST thường. Biết số cá thể dị hợp $Aa$ gấp $2$ lần số cá thể đồng hợp trội $AA$. Tần số allele $A$ và $a$ lần lượt là bao nhiêu?",
+      "options": [
+        "$p = 0,25;\\; q = 0,75$.",
+        "$p = 0,75;\\; q = 0,25$.",
+        "$p = 0,50;\\; q = 0,50$.",
+        "$p = 0,40;\\; q = 0,60$."
+      ],
+      "answer": 2,
+      "explanation": "Ta có $2pq = 2p^2 \\Rightarrow q = p$. Mà $p + q = 1 \\Rightarrow p = q = 0,50$."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Quần thể ngẫu phối và định luật Hardy - Weinberg",
+      "question": "Ý nghĩa thực tiễn quan trọng của định luật Hardy – Weinberg trong y học tư vấn là gì?",
+      "options": [
+        "Giúp làm thay đổi tần số allele gây bệnh trong quần thể một cách nhanh chóng.",
+        "Từ tỉ lệ người mắc bệnh di truyền lặn trong quần thể cân bằng, có thể ước tính tần số allele gây bệnh, tỉ lệ người mang gene bệnh và xác suất sinh con bị bệnh.",
+        "Chứng minh rằng mọi quần thể người đều không bao giờ tiến hoá.",
+        "Thay thế hoàn toàn các xét nghiệm sinh hoá và phân tích bộ NST trước sinh."
+      ],
+      "answer": 1,
+      "explanation": "Dựa vào tỉ lệ kiểu hình đồng hợp lặn ($q^2$), định luật Hardy – Weinberg giúp tính $q, p, 2pq$ và dự đoán xác suất mắc bệnh ở đời con của các cặp vợ chồng."
+    }
+  ]
+}

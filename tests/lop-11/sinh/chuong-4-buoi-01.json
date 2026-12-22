@@ -1,0 +1,319 @@
+{
+  "testId": "SINH11-C4-B01",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 4: Sinh sản ở sinh vật",
+  "title": "Bài 24: Khái quát về sinh sản ở sinh vật",
+  "date": "2026-12-22",
+  "timeLimitMinutes": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Sinh sản ở sinh vật được định nghĩa là quá trình",
+      "options": [
+        "tăng kích thước và khối lượng cơ thể thông qua sự phân chia tế bào.",
+        "tạo ra những cơ thể mới đảm bảo sự phát triển liên tục của loài.",
+        "biến đổi vật chất và năng lượng giúp sinh vật thích nghi với môi trường.",
+        "tiếp nhận và phản ứng lại các kích thích từ môi trường bên ngoài."
+      ],
+      "answer": 1,
+      "explanation": "Sinh sản là quá trình tạo ra những cơ thể mới, đảm bảo sự tồn tại và phát triển liên tục của loài."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Vai trò quan trọng nhất của sinh sản đối với loài là",
+      "options": [
+        "duy trì sự tồn tại và phát triển liên tục của loài qua các thế hệ.",
+        "giúp từng cá thể kéo dài tuổi thọ tối đa trong tự nhiên.",
+        "làm tăng tốc độ trao đổi chất ở mọi cơ quan trong cơ thể mẹ.",
+        "loại bỏ hoàn toàn các đột biến có hại trong quần thể."
+      ],
+      "answer": 0,
+      "explanation": "Sinh sản tạo thế hệ mới thay thế các cá thể già yếu, chết đi, đảm bảo loài không bị tuyệt chủng."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Dấu hiệu nào sau đây KHÔNG phải là dấu hiệu đặc trưng của sinh sản ở sinh vật?",
+      "options": [
+        "Có sự truyền đạt vật chất di truyền từ thế hệ trước sang thế hệ sau.",
+        "Hình thành cơ thể mới từ một phần cơ thể mẹ hoặc từ hợp tử.",
+        "Chịu sự điều hòa bởi các yếu tố bên trong (hormone) và môi trường.",
+        "Luôn đòi hỏi sự tham gia của hai cá thể khác giới đực và cái."
+      ],
+      "answer": 3,
+      "explanation": "Sinh sản vô tính và một số loài lưỡng tính tự thụ tinh không cần hai cá thể khác giới."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Cơ sở tế bào học chủ yếu của hình thức sinh sản vô tính là quá trình",
+      "options": [
+        "nguyên phân.",
+        "giảm phân và thụ tinh.",
+        "giảm phân tạo giao tử.",
+        "tiếp hợp và trao đổi chéo."
+      ],
+      "answer": 0,
+      "explanation": "Sinh sản vô tính tạo cơ thể mới từ tế bào sinh dưỡng hoặc bào tử nguyên phân, không có sự kết hợp giao tử."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Cơ sở tế bào học của hình thức sinh sản hữu tính bao gồm các quá trình nào sau đây?",
+      "options": [
+        "Nguyên phân và trực phân.",
+        "Giảm phân và phân đôi.",
+        "Giảm phân, thụ tinh và nguyên phân.",
+        "Nguyên phân và nảy chồi."
+      ],
+      "answer": 2,
+      "explanation": "Sinh sản hữu tính gồm giảm phân tạo giao tử, thụ tinh tạo hợp tử và nguyên phân giúp hợp tử phát triển thành cơ thể mới."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Đặc điểm nào sau đây chỉ có ở sinh sản hữu tính mà KHÔNG có ở sinh sản vô tính?",
+      "options": [
+        "Tạo ra thế hệ con có vật chất di truyền lấy từ cơ thể mẹ.",
+        "Có sự hình thành và hợp nhất giữa giao tử đực và giao tử cái.",
+        "Có thể tạo ra số lượng lớn cá thể mới trong một thời gian ngắn.",
+        "Quá trình sinh sản chịu sự điều hòa của hệ thống hormone."
+      ],
+      "answer": 1,
+      "explanation": "Sự kết hợp giữa giao tử đực ($n$) và giao tử cái ($n$) tạo hợp tử ($2n$) là dấu hiệu đặc trưng của sinh sản hữu tính."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Trong sinh sản vô tính, các cá thể con sinh ra có đặc điểm di truyền như thế nào (khi không có đột biến)?",
+      "options": [
+        "Rất đa dạng về kiểu gene và kiểu hình.",
+        "Khác hoàn toàn so với cơ thể mẹ ban đầu.",
+        "Giống nhau và giống hệt cơ thể mẹ.",
+        "Chỉ mang một nửa bộ nhiễm sắc thể của cơ thể mẹ."
+      ],
+      "answer": 2,
+      "explanation": "Do dựa trên cơ chế nguyên phân, bộ gene của cơ thể mẹ được truyền đạt nguyên vẹn cho các cá thể con."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Ưu điểm nổi bật của sinh sản vô tính so với sinh sản hữu tính trong điều kiện môi trường sống ổn định là",
+      "options": [
+        "tạo ra nhiều biến dị tổ hợp giúp quần thể thích nghi nhanh.",
+        "tạo nhanh số lượng lớn cá thể con có kiểu gene thích nghi giống mẹ, ít tốn năng lượng.",
+        "giúp cơ thể con có sức sống mạnh mẽ hơn nhờ ưu thế lai.",
+        "loại bỏ nhanh chóng các allele lặn có hại khỏi quần thể."
+      ],
+      "answer": 1,
+      "explanation": "Trong môi trường ổn định, sinh sản vô tính giúp nhân nhanh số lượng cá thể giữ nguyên kiểu gene đang thích nghi tốt."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Nhược điểm lớn nhất của sinh sản vô tính là gì?",
+      "options": [
+        "Tốn nhiều năng lượng để tìm kiếm bạn tình và hình thành giao tử.",
+        "Tốc độ tăng số lượng cá thể của quần thể diễn ra quá chậm.",
+        "Tạo ra thế hệ con đồng nhất về di truyền nên kém thích nghi khi môi trường thay đổi.",
+        "Phụ thuộc hoàn toàn vào mật độ cá thể trong quần thể."
+      ],
+      "answer": 2,
+      "explanation": "Vì ít đa dạng di truyền, khi môi trường biến đổi bất lợi hoặc có dịch bệnh, cả quần thể sinh sản vô tính dễ bị chết hàng loạt."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Vì sao sinh sản hữu tính có ưu thế tiến hóa hơn sinh sản vô tính khi điều kiện môi trường sống thường xuyên thay đổi?",
+      "options": [
+        "Tốc độ sinh sản nhanh hơn và không cần giao phối.",
+        "Giữ nguyên vẹn mọi đặc điểm tốt của cơ thể mẹ.",
+        "Tiêu tốn ít năng lượng hơn cho mỗi lần sinh sản.",
+        "Tạo ra nhiều biến dị tổ hợp, tăng khả năng thích nghi với môi trường mới."
+      ],
+      "answer": 3,
+      "explanation": "Quá trình giảm phân và thụ tinh tạo nguồn biến dị tổ hợp phong phú, là nguyên liệu cho chọn lọc tự nhiên."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Nhược điểm của sinh sản hữu tính so với sinh sản vô tính là",
+      "options": [
+        "tốn nhiều năng lượng, thời gian và phụ thuộc vào sự gặp gỡ của giao tử.",
+        "không tạo ra sự đa dạng di truyền ở đời con.",
+        "chỉ xảy ra được ở các loài động vật bậc thấp.",
+        "không thể duy trì được bộ nhiễm sắc thể đặc trưng của loài."
+      ],
+      "answer": 0,
+      "explanation": "Sinh sản hữu tính đòi hỏi cơ chế tạo giao tử, tìm bạn tình hoặc tác nhân thụ phấn, tốn nhiều năng lượng hơn sinh sản vô tính."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Hình thức nào sau đây thuộc sinh sản vô tính?",
+      "options": [
+        "Đẻ trứng thụ tinh ngoài ở cá chép.",
+        "Thụ tinh kép ở cây lúa.",
+        "Nảy chồi ở thủy tức.",
+        "Đẻ trứng thai ở rắn lục."
+      ],
+      "answer": 2,
+      "explanation": "Nảy chồi là hình thức sinh sản vô tính ở động vật, không có sự kết hợp giao tử."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Câu nào sau đây là SAI khi so sánh sinh sản vô tính và sinh sản hữu tính?",
+      "options": [
+        "Sinh sản vô tính giúp cá thể sống độc lập vẫn có thể tạo ra con cháu.",
+        "Sinh sản hữu tính phổ biến ở hầu hết thực vật và động vật.",
+        "Cả hai hình thức đều góp phần duy trì sự tồn tại của loài.",
+        "Sinh sản vô tính luôn tạo ra đời con có bộ nhiễm sắc thể đơn bội ($n$)."
+      ],
+      "answer": 3,
+      "explanation": "Sinh sản vô tính ở cơ thể lưỡng bội (như giâm cành, nảy chồi, phân mảnh) tạo đời con lưỡng bội ($2n$); chỉ một số trường hợp đặc biệt như trinh sinh ở ong mới tạo con $n$."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Học sinh thường nhầm lẫn rằng sinh sản hữu tính luôn cần hai cá thể đực và cái riêng biệt. Trường hợp nào sau đây bác bỏ nhận định đó?",
+      "options": [
+        "Cây đậu Hà Lan tự thụ phấn trên cùng một hoa lưỡng tính.",
+        "Con ong chúa giao phối với ong đực trên không trung.",
+        "Cây đu đủ đực thụ phấn cho cây đu đủ cái nhờ côn trùng.",
+        "Cá hồi cái đẻ trứng vào nước để cá hồi đực tưới tinh dịch lên."
+      ],
+      "answer": 0,
+      "explanation": "Tự thụ phấn trên hoa lưỡng tính chỉ cần một cá thể nhưng vẫn có giảm phân tạo giao tử đực, cái và thụ tinh tạo hợp tử nên vẫn là sinh sản hữu tính."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Yếu tố nào sau đây đóng vai trò trực tiếp điều hòa quá trình sinh sản ở động vật có xương sống?",
+      "options": [
+        "Áp suất khí quyển và độ mặn của nước.",
+        "Các hormone sinh sản (GnRH, FSH, LH, testosterone, estrogen, progesterone).",
+        "Các enzyme tiêu hóa trong dạ dày và ruột non.",
+        "Các sắc tố quang hợp nằm trong tế bào biểu bì."
+      ],
+      "answer": 1,
+      "explanation": "Quá trình sinh sản ở động vật được điều hòa chặt chẽ theo cơ chế thần kinh - thể dịch thông qua hệ thống hormone sinh sản."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Ở thực vật, các hình thức sinh sản vô tính tự nhiên gồm",
+      "options": [
+        "phân đôi và phân mảnh.",
+        "nảy chồi và trinh sinh.",
+        "sinh sản sinh dưỡng và sinh sản bằng bào tử.",
+        "thụ phấn tự nhiên và thụ tinh kép."
+      ],
+      "answer": 2,
+      "explanation": "Thực vật có hai hình thức sinh sản vô tính tự nhiên là sinh sản sinh dưỡng và sinh sản bằng bào tử."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Ở động vật, các hình thức sinh sản hữu tính gồm",
+      "options": [
+        "phân đôi, nảy chồi và phân mảnh.",
+        "đẻ trứng, đẻ trứng thai và đẻ con.",
+        "sinh sản sinh dưỡng, trinh sinh và đẻ trứng.",
+        "thụ tinh ngoài, trinh sinh và đẻ con."
+      ],
+      "answer": 1,
+      "explanation": "Động vật sinh sản hữu tính theo 3 hình thức: đẻ trứng, đẻ trứng thai (noãn thai sinh) và đẻ con (thai sinh)."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Nếu một quần thể thực vật chỉ sinh sản vô tính sống ở vùng khí hậu đột ngột xuất hiện một chủng nấm gây bệnh mới, điều gì có khả năng xảy ra cao nhất?",
+      "options": [
+        "Một nửa số cá thể lập tức biến đổi kiểu gene để kháng nấm.",
+        "Quần thể tăng trưởng mạnh hơn do không tốn năng lượng ra hoa.",
+        "Toàn bộ quần thể có nguy cơ bị nhiễm bệnh nặng và suy giảm nhanh chóng.",
+        "Quần thể chuyển sang hình thức phân đôi để tạo biến dị tổ hợp."
+      ],
+      "answer": 2,
+      "explanation": "Do đồng nhất về di truyền, nếu cây mẹ nhạy cảm với nấm bệnh thì toàn bộ đời con sinh sản vô tính đều dễ bị tiêu diệt."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Sự truyền đạt vật chất di truyền từ thế hệ trước sang thế hệ sau trong sinh sản hữu tính giúp",
+      "options": [
+        "duy trì ổn định bộ nhiễm sắc thể đặc trưng của loài qua các thế hệ đồng thời tạo biến dị tổ hợp.",
+        "nhân đôi số lượng nhiễm sắc thể của loài sau mỗi thế hệ sinh sản.",
+        "giữ nguyên tuyệt đối tổ hợp gene của bố hoặc của mẹ ở đời con.",
+        "ngăn chặn hoàn toàn mọi dạng đột biến gene trong tế bào sinh dục."
+      ],
+      "answer": 0,
+      "explanation": "Giảm phân làm giảm một nửa bộ NST ($2n \\to n$), thụ tinh khôi phục lại bộ NST lưỡng bội ($n + n \\to 2n$) và tạo biến dị tổ hợp."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Điều kiện nào sau đây là lợi thế giúp một cá thể thực vật sống đơn độc ở một hòn đảo hoang mới hình thành có thể nhanh chóng thiết lập quần thể?",
+      "options": [
+        "Chỉ sinh sản bằng hình thức thụ phấn chéo nhờ gió.",
+        "Có khả năng sinh sản vô tính mạnh (như bằng thân rễ, thân bò).",
+        "Có thời gian sinh trưởng dài hàng chục năm mới ra hoa.",
+        "Phụ thuộc hoàn toàn vào một loài côn trùng thụ phấn đặc hiệu."
+      ],
+      "answer": 1,
+      "explanation": "Sinh sản vô tính không cần cá thể khác giới hay tác nhân thụ phấn, giúp 1 cá thể đơn lẻ nhanh chóng nhân lên thành quần thể lớn."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Trong các loài sinh vật sau, nhóm nào có thể thực hiện cả sinh sản vô tính và sinh sản hữu tính trong vòng đời?",
+      "options": [
+        "Con người và thú có nhau thai.",
+        "Chim bồ câu và cá sấu.",
+        "Rêu, dương xỉ, thủy tức và ong mật.",
+        "Chỉ có vi khuẩn và virus."
+      ],
+      "answer": 2,
+      "explanation": "Rêu, dương xỉ xen kẽ thế hệ vô tính (bào tử) và hữu tính; thủy tức vừa nảy chồi vừa thụ tinh; ong mật vừa trinh sinh (tạo ong đực) vừa hữu tính (tạo ong cái)."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Khái quát sinh sản",
+      "question": "Phát biểu nào sau đây đúng về mối liên hệ giữa sinh sản và mật độ quần thể?",
+      "options": [
+        "Khi mật độ quần thể quá thấp, sinh sản vô tính giúp duy trì số lượng dễ dàng hơn sinh sản hữu tính giao phối.",
+        "Mật độ quần thể càng thấp thì sinh sản hữu tính có hiệu suất thụ tinh càng cao.",
+        "Sinh sản vô tính chỉ diễn ra khi mật độ quần thể đạt mức bão hòa.",
+        "Sinh sản hữu tính không bao giờ bị ảnh hưởng bởi mật độ cá thể."
+      ],
+      "answer": 0,
+      "explanation": "Ở mật độ quá thấp, việc tìm kiếm bạn tình trong sinh sản hữu tính rất khó khăn, trong khi sinh sản vô tính không cần bạn tình."
+    }
+  ]
+}

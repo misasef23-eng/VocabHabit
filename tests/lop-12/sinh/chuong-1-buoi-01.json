@@ -1,0 +1,235 @@
+{
+  "testId": "SINH12-C1-B01",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Di truyền phân tử",
+  "title": "Bài 1: DNA và tái bản DNA",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Chức năng chính của phân tử DNA trong tế bào là gì?",
+      "options": [
+        "Mang, bảo quản và truyền đạt thông tin di truyền.",
+        "Trực tiếp xúc tác cho các phản ứng sinh hoá trong tế bào.",
+        "Vận chuyển các amino acid tới ribosome để tổng hợp protein.",
+        "Dự trữ và cung cấp năng lượng trực tiếp cho mọi hoạt động sống."
+      ],
+      "answer": 0,
+      "explanation": "DNA có chức năng mang, bảo quản và truyền đạt thông tin di truyền qua các thế hệ tế bào và cơ thể."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Đặc điểm cấu trúc nào của DNA giúp phân tử này có khả năng \"ghi mã\" đủ mọi thông tin di truyền về cấu trúc và chức năng của tế bào?",
+      "options": [
+        "Cấu trúc dạng mạch đơn linh hoạt, dễ dàng biến đổi hình dạng.",
+        "Cấu trúc theo nguyên tắc đa phân gồm 4 loại đơn phân là A, T, G và C.",
+        "Chỉ chứa một loại liên kết hoá học duy nhất giữa các nucleotide.",
+        "Có khối lượng phân tử nhỏ và chỉ tồn tại ở trong nhân tế bào."
+      ],
+      "answer": 1,
+      "explanation": "DNA được cấu tạo theo nguyên tắc đa phân từ 4 loại nucleotide (A, T, G, C), đóng vai trò như các \"chữ cái\" sắp xếp theo nhiều trình tự khác nhau để mã hoá thông tin di truyền."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Theo mô hình cấu trúc DNA của Watson và Crick, đường kính của vòng xoắn kép DNA và chiều dài của một chu kì xoắn lần lượt là bao nhiêu?",
+      "options": [
+        "$0,34\\text{ nm}$ và $3,4\\text{ nm}$.",
+        "$2\\text{ nm}$ và $3,4\\text{ nm}$.",
+        "$2\\text{ nm}$ và $0,34\\text{ nm}$.",
+        "$3,4\\text{ nm}$ và $2\\text{ nm}$."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 1.1, chuỗi xoắn kép DNA có đường kính $2\\text{ nm}$, khoảng cách giữa hai cặp nucleotide kế tiếp là $0,34\\text{ nm}$ và một chu kì xoắn dài $3,4\\text{ nm}$."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Trong cấu trúc chuỗi xoắn kép của phân tử DNA, các cặp base nitrogen liên kết bổ sung đặc hiệu với nhau theo nguyên tắc nào?",
+      "options": [
+        "A liên kết với U, G liên kết với C.",
+        "A liên kết với G, T liên kết với C.",
+        "A liên kết với T, G liên kết với C.",
+        "A liên kết với C, T liên kết với G."
+      ],
+      "answer": 2,
+      "explanation": "Trong DNA, các nucleotide trên hai mạch liên kết theo nguyên tắc bổ sung đặc hiệu: A – T và G – C."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Quá trình tái bản DNA được bắt đầu từ một vị trí xác định trên phân tử DNA gọi là gì?",
+      "options": [
+        "Vùng kết thúc phiên mã.",
+        "Đoạn Okazaki.",
+        "Vùng mã hoá.",
+        "Điểm khởi đầu sao chép (Ori)."
+      ],
+      "answer": 3,
+      "explanation": "Quá trình tái bản DNA bắt đầu từ điểm khởi đầu sao chép (Ori) và tiến hành theo hai hướng ngược nhau tạo nên một đơn vị tái bản."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Trong giai đoạn khởi đầu sao chép DNA, enzyme RNA polymerase thực hiện vai trò gì?",
+      "options": [
+        "Tổng hợp đoạn RNA ngắn (đoạn mồi) cung cấp đầu $3'\\text{-OH}$ cho DNA polymerase.",
+        "Tháo xoắn và cắt đứt các liên kết hydrogen giữa hai mạch đơn DNA.",
+        "Nối các đoạn Okazaki trên mạch gián đoạn thành mạch DNA hoàn chỉnh.",
+        "Loại bỏ các đoạn mồi RNA và thay thế bằng các nucleotide loại DNA."
+      ],
+      "answer": 0,
+      "explanation": "Enzyme RNA polymerase sử dụng mạch DNA làm khuôn tổng hợp đoạn mồi RNA ngắn, cung cấp đầu $3'\\text{-OH}$ để DNA polymerase tổng hợp mạch mới."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Trong quá trình tái bản DNA, enzyme DNA polymerase tổng hợp mạch mới theo chiều nào?",
+      "options": [
+        "Chiều $3' \\rightarrow 5'$ trên cả hai mạch khuôn.",
+        "Chiều $5' \\rightarrow 3'$ bằng cách gắn thêm nucleotide vào đầu $3'$ của mạch đang tổng hợp.",
+        "Chiều $5' \\rightarrow 3'$ trên mạch liên tục và $3' \\rightarrow 5'$ trên mạch gián đoạn.",
+        "Ngẫu nhiên theo cả hai chiều tuỳ thuộc vào vị trí chạc sao chép."
+      ],
+      "answer": 1,
+      "explanation": "Enzyme DNA polymerase chỉ có thể gắn thêm nucleotide mới vào đầu $3'$ nên mạch DNA mới luôn được tổng hợp theo chiều $5' \\rightarrow 3'$."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Tại mỗi chạc sao chép hình chữ Y, vì sao một mạch DNA mới được tổng hợp liên tục còn mạch kia được tổng hợp gián đoạn?",
+      "options": [
+        "Vì hai mạch khuôn của DNA có thành phần các loại nucleotide khác nhau.",
+        "Vì enzyme RNA polymerase chỉ tổng hợp được một đoạn mồi duy nhất trên cả hai mạch.",
+        "Vì hai mạch của DNA ngược chiều nhau và DNA polymerase chỉ tổng hợp mạch mới theo chiều $5' \\rightarrow 3'$.",
+        "Vì quá trình tháo xoắn diễn ra không đồng đều ở hai phía của điểm khởi đầu sao chép."
+      ],
+      "answer": 2,
+      "explanation": "Hai mạch DNA song song ngược chiều nhau, trong khi DNA polymerase chỉ kéo dài mạch mới theo chiều $5' \\rightarrow 3'$ nên một mạch tổng hợp liên tục theo chiều tháo xoắn, mạch còn lại tổng hợp gián đoạn thành các đoạn Okazaki."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Trên mạch tổng hợp gián đoạn trong tái bản DNA, sau khi các đoạn Okazaki được tổng hợp, bước tiếp theo diễn ra như thế nào?",
+      "options": [
+        "Các đoạn Okazaki tự liên kết với nhau bằng liên kết hydrogen để tạo mạch hoàn chỉnh.",
+        "Enzyme RNA polymerase loại bỏ đoạn mồi và nối trực tiếp các đoạn Okazaki.",
+        "Các đoạn mồi RNA được giữ nguyên làm một phần cấu trúc của phân tử DNA con.",
+        "DNA polymerase loại bỏ đoạn mồi, tổng hợp đoạn DNA thay thế rồi enzyme nối gắn các đoạn Okazaki lại với nhau."
+      ],
+      "answer": 3,
+      "explanation": "Sau khi tổng hợp các đoạn Okazaki, DNA polymerase loại bỏ đoạn mồi và tổng hợp đoạn DNA thay thế, sau đó enzyme nối (ligase) gắn các đoạn Okazaki thành mạch hoàn chỉnh."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Điểm khác biệt cơ bản giữa quá trình tái bản DNA ở sinh vật nhân thực so với sinh vật nhân sơ là gì?",
+      "options": [
+        "DNA nhân thực có nhiều điểm khởi đầu sao chép và nhiều loại DNA polymerase hơn.",
+        "DNA nhân thực không cần sử dụng đoạn mồi RNA trong quá trình khởi đầu sao chép.",
+        "DNA nhân thực chỉ diễn ra theo nguyên tắc bổ sung, không theo nguyên tắc bán bảo toàn.",
+        "DNA nhân thực chỉ có mạch tổng hợp liên tục, không tạo ra các đoạn Okazaki."
+      ],
+      "answer": 0,
+      "explanation": "Ở sinh vật nhân sơ mỗi phân tử DNA chỉ có 1 điểm khởi đầu sao chép, còn ở sinh vật nhân thực có nhiều điểm khởi đầu sao chép và nhiều loại DNA polymerase hơn."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Ý nghĩa của nguyên tắc bán bảo toàn và nguyên tắc bổ sung trong quá trình tái bản DNA là gì?",
+      "options": [
+        "Tạo ra hai phân tử DNA con có trình tự nucleotide hoàn toàn khác với DNA mẹ.",
+        "Giúp tế bào nhân nhanh số lượng phân tử mRNA để tăng tốc độ tổng hợp protein.",
+        "Đảm bảo thông tin di truyền được truyền đạt gần như nguyên vẹn qua các thế hệ tế bào và cơ thể.",
+        "Tạo ra các biến dị tổ hợp phong phú ngay trong quá trình nhân đôi của một phân tử DNA."
+      ],
+      "answer": 2,
+      "explanation": "Nhờ nguyên tắc bán bảo toàn và NTBS, từ một phân tử DNA mẹ tạo ra hai phân tử DNA con giống nhau và giống hệt DNA mẹ, giúp bảo toàn thông tin di truyền."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Xét hai phân tử DNA có cùng chiều dài, phân tử DNA thứ nhất có tỉ lệ cặp $\\text{G}-\\text{C}$ cao hơn phân tử DNA thứ hai. Nhận định nào sau đây là đúng về độ bền vững của hai phân tử này?",
+      "options": [
+        "Phân tử DNA thứ hai bền vững hơn vì liên kết giữa A và T nhiều hơn.",
+        "Phân tử DNA thứ nhất bền vững hơn vì giữa G và C có 3 liên kết hydrogen, còn giữa A và T chỉ có 2 liên kết hydrogen.",
+        "Hai phân tử có độ bền vững như nhau vì có tổng số cặp nucleotide bằng nhau.",
+        "Tỉ lệ cặp $\\text{G}-\\text{C}$ không ảnh hưởng đến độ bền vững nhiệt của phân tử DNA."
+      ],
+      "answer": 1,
+      "explanation": "Cặp $\\text{G}-\\text{C}$ liên kết bằng 3 liên kết hydrogen, còn cặp $\\text{A}-\\text{T}$ chỉ có 2 liên kết hydrogen nên DNA có tỉ lệ $\\text{G}-\\text{C}$ càng cao thì tổng số liên kết hydrogen càng lớn và phân tử càng bền vững."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Trong hình ảnh minh hoạ quá trình tái bản DNA, tại sao protein tạo nên các tính trạng của sinh vật nhưng không thể đảm nhận chức năng của một vật chất di truyền?",
+      "options": [
+        "Vì protein không được cấu tạo theo nguyên tắc đa phân.",
+        "Vì protein không có mặt trong nhân của tế bào nhân thực.",
+        "Vì protein không có khả năng tự tái bản chính xác để truyền thông tin di truyền qua các thế hệ.",
+        "Vì protein chỉ gồm một loại đơn phân duy nhất nên không đủ đa dạng thông tin."
+      ],
+      "answer": 2,
+      "explanation": "Vật chất di truyền cần có khả năng tự sao chép chính xác (như cơ chế NTBS của DNA), trong khi protein không có cơ chế tự nhân đôi nguyên vẹn để truyền đạt thông tin."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Dựa trên thông tin rằng nhiều enzyme và protein trong bộ máy tái bản DNA ở vi khuẩn khác biệt với tế bào người, hướng ứng dụng hợp lí để sản xuất thuốc kháng sinh là gì?",
+      "options": [
+        "Thiết kế thuốc phá huỷ toàn bộ phân tử DNA trong cả tế bào vi khuẩn và tế bào người.",
+        "Thiết kế thuốc kích thích enzyme DNA polymerase của vi khuẩn hoạt động nhanh hơn.",
+        "Thiết kế thuốc ức chế đặc hiệu các enzyme tham gia tái bản DNA của vi khuẩn mà không ảnh hưởng đến enzyme của người.",
+        "Thiết kế thuốc bổ sung thêm đoạn mồi RNA để ngăn cản vi khuẩn tổng hợp protein."
+      ],
+      "answer": 2,
+      "explanation": "Ức chế đặc hiệu enzyme tái bản DNA của vi khuẩn giúp ngăn vi khuẩn nhân lên mà giảm thiểu tối đa tác dụng không mong muốn đối với tế bào người."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Một phân tử DNA tiến hành tái bản liên tiếp 4 lần trong môi trường nội bào bình thường. Số phân tử DNA con được tạo thành và số phân tử DNA con còn chứa mạch cũ của phân tử DNA mẹ ban đầu lần lượt là bao nhiêu?",
+      "options": [
+        "$16$ và $4$.",
+        "$16$ và $2$.",
+        "$8$ và $2$.",
+        "$16$ và $1$."
+      ],
+      "answer": 1,
+      "explanation": "Sau $k = 4$ lần tái bản, tổng số phân tử DNA con là $2^4 = 16$. Theo nguyên tắc bán bảo toàn, hai mạch cũ của DNA mẹ ban đầu luôn nằm trong đúng $2$ phân tử DNA con."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "DNA và tái bản DNA",
+      "question": "Một đoạn phân tử DNA mạch kép có trình tự một mạch là $5'\\text{-ATG GGC CTA-3'}$. Trình tự của mạch DNA bổ sung với mạch này là gì?",
+      "options": [
+        "$5'\\text{-TAC CCG GAT-3'}$.",
+        "$3'\\text{-UAC CCG GAU-5'}$.",
+        "$3'\\text{-TAC CCG GAT-5'}$.",
+        "$3'\\text{-ATG GGC CTA-5'}$."
+      ],
+      "answer": 2,
+      "explanation": "Hai mạch DNA ngược chiều nhau và liên kết theo NTBS ($\\text{A}-\\text{T}$, $\\text{G}-\\text{C}$), do đó mạch bổ sung với $5'\\text{-ATG GGC CTA-3'}$ là $3'\\text{-TAC CCG GAT-5'}$."
+    }
+  ]
+}

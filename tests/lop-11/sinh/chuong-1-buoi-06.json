@@ -1,0 +1,347 @@
+{
+  "testId": "SINH11-C1-B06",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 6: Hô hấp ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Khái niệm nào sau đây diễn tả đúng nhất về quá trình hô hấp ở thực vật?",
+      "options": [
+        "Quá trình tổng hợp carbohydrate từ $CO_2$ và nước nhờ quang năng.",
+        "Quá trình phân giải các hợp chất hữu cơ phức tạp (phổ biến là carbohydrate) thành các chất đơn giản, đồng thời tạo ATP và nhiệt năng.",
+        "Quá trình trao đổi khí $O_2$ và $CO_2$ qua khí khổng mà không tạo năng lượng.",
+        "Quá trình chuyển hoá nước thành $O_2$ ở màng thylakoid."
+      ],
+      "answer": 1,
+      "explanation": "Hô hấp là quá trình phân giải các hợp chất hữu cơ phức tạp thành chất đơn giản, đồng thời giải phóng năng lượng dưới dạng ATP và nhiệt năng."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Phương trình tổng quát của quá trình hô hấp hiếu khí ở thực vật là gì?",
+      "options": [
+        "$C_6H_{12}O_6 + 6O_2 \\rightarrow 6CO_2 + 6H_2O + \\text{Năng lượng (nhiệt + ATP)}$.",
+        "$6CO_2 + 6H_2O \\rightarrow C_6H_{12}O_6 + 6O_2 + \\text{ATP}$.",
+        "$C_6H_{12}O_6 \\rightarrow 2C_2H_5OH + 2CO_2 + \\text{ATP}$.",
+        "$C_6H_{12}O_6 + 6H_2O \\rightarrow 6CO_2 + 6O_2 + \\text{Nhiệt}$."
+      ],
+      "answer": 0,
+      "explanation": "Hô hấp hiếu khí oxi hoá hoàn toàn 1 phân tử glucose với $6O_2$ tạo $6CO_2$, $6H_2O$ và năng lượng (nhiệt + ATP)."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Vai trò nào sau đây KHÔNG phải là vai trò của quá trình hô hấp ở thực vật?",
+      "options": [
+        "Cung cấp năng lượng ATP cho các hoạt động sống của cây.",
+        "Tạo nhiệt năng giúp duy trì nhiệt độ cơ thể thực vật.",
+        "Tạo ra các sản phẩm trung gian làm nguyên liệu tổng hợp protein, acid béo...",
+        "Trực tiếp cố định khí $CO_2$ khí quyển thành tinh bột dự trữ."
+      ],
+      "answer": 3,
+      "explanation": "Cố định $CO_2$ thành tinh bột là vai trò của quang hợp, không phải của hô hấp."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Con đường hô hấp hiếu khí và con đường lên men ở thực vật có chung giai đoạn nào sau đây?",
+      "options": [
+        "Đường phân (xảy ra ở tế bào chất, trong điều kiện không có $O_2$).",
+        "Chu trình Krebs (xảy ra ở chất nền ti thể).",
+        "Chuỗi truyền electron hô hấp (xảy ra ở màng trong ti thể).",
+        "Oxi hoá pyruvate thành acetyl-CoA."
+      ],
+      "answer": 0,
+      "explanation": "Cả hô hấp hiếu khí và lên men đều bắt đầu bằng giai đoạn đường phân diễn ra ở tế bào chất, không cần $O_2$."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Kết thúc giai đoạn đường phân, từ 1 phân tử glucose tế bào thu được những sản phẩm nào?",
+      "options": [
+        "2 acetyl-CoA, $2CO_2$, 2 NADH.",
+        "2 phân tử pyruvate, 2 ATP và 2 NADH.",
+        "$6CO_2$, $6H_2O$ và 30 – 32 ATP.",
+        "2 ethanol và 2 ATP."
+      ],
+      "answer": 1,
+      "explanation": "Trong đường phân ở tế bào chất, 1 phân tử glucose phân giải thành 2 phân tử pyruvate và thu được 2 ATP, 2 NADH."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Giai đoạn oxi hoá pyruvate và chu trình Krebs trong hô hấp hiếu khí diễn ra tại vị trí nào của tế bào?",
+      "options": [
+        "Tế bào chất.",
+        "Chất nền của ti thể.",
+        "Màng trong của ti thể.",
+        "Màng thylakoid của lục lạp."
+      ],
+      "answer": 1,
+      "explanation": "Hai phân tử pyruvate chuyển vào chất nền ti thể để oxi hoá thành acetyl-CoA và đi vào chu trình Krebs tại đây."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Khi 2 phân tử acetyl-CoA đi vào và chuyển hoá hoàn toàn qua chu trình Krebs, tổng sản phẩm thu được là gì?",
+      "options": [
+        "$2CO_2$, 3 NADH, 1 $FADH_2$, 1 ATP.",
+        "$4CO_2$, 6 NADH, 2 $FADH_2$, 2 ATP.",
+        "$6CO_2$, 10 NADH, 2 $FADH_2$, 4 ATP.",
+        "$2CO_2$, 2 NADH, 2 $FADH_2$, 2 ATP."
+      ],
+      "answer": 1,
+      "explanation": "Học sinh rất hay quên nhân đôi! Mỗi phân tử acetyl-CoA qua chu trình Krebs tạo $2CO_2$, 3 NADH, 1 $FADH_2$, 1 ATP; nên 2 acetyl-CoA tạo $4CO_2$, 6 NADH, 2 $FADH_2$ và 2 ATP."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Giai đoạn nào trong hô hấp hiếu khí tạo ra nhiều phân tử ATP nhất và diễn ra ở đâu?",
+      "options": [
+        "Đường phân, ở tế bào chất.",
+        "Chu trình Krebs, ở chất nền ti thể.",
+        "Chuỗi truyền electron, ở màng trong ti thể (tạo 26 – 28 ATP).",
+        "Oxi hoá pyruvate, ở màng ngoài ti thể."
+      ],
+      "answer": 2,
+      "explanation": "Chuỗi truyền electron phân bố ở màng trong ti thể nhận electron từ NADH và $FADH_2$ truyền tới $O_2$, tạo ra 26 – 28 ATP (nhiều nhất) và nước."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Theo SGK Sinh học 11 Kết nối tri thức, phân giải hoàn toàn 1 phân tử glucose theo con đường hô hấp hiếu khí tạo ra tổng cộng bao nhiêu phân tử ATP?",
+      "options": [
+        "2 ATP.",
+        "18 – 20 ATP.",
+        "30 – 32 ATP.",
+        "38 – 40 ATP."
+      ],
+      "answer": 2,
+      "explanation": "Theo SGK KNTT (trang 40), 1 phân tử glucose qua hô hấp hiếu khí tạo ra 30 – 32 ATP (gồm 2 ATP đường phân + 2 ATP chu trình Krebs + 26–28 ATP chuỗi truyền electron)."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Trong điều kiện thiếu $O_2$, 1 phân tử glucose phân giải theo con đường lên men ở thực vật tạo ra sản phẩm và năng lượng nào?",
+      "options": [
+        "$CO_2$, $H_2O$ và 30 – 32 ATP.",
+        "Ethanol hoặc lactate và chỉ thu được 2 ATP.",
+        "Acetyl-CoA và 4 ATP.",
+        "Chỉ tạo nhiệt năng, không tạo ATP."
+      ],
+      "answer": 1,
+      "explanation": "Ở con đường lên men, pyruvate từ đường phân lên men thành ethanol hoặc lactate, không tạo thêm ATP nên tổng chỉ thu được 2 ATP từ đường phân."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Hô hấp hiếu khí diễn ra mạnh nhất ở những cơ quan, bộ phận nào của thực vật?",
+      "options": [
+        "Hạt khô đang ở trạng thái ngủ nghỉ.",
+        "Hạt đang nảy mầm, cây đang ra hoa, tạo quả.",
+        "Các tế bào mạch gỗ đã hoá gỗ hoàn toàn.",
+        "Lớp bần già ở vỏ thân cây gỗ."
+      ],
+      "answer": 1,
+      "explanation": "Hô hấp hiếu khí diễn ra mạnh ở các tế bào, mô, cơ quan đang có hoạt động sinh lí mạnh, cần nhiều năng lượng như hạt nảy mầm, đỉnh sinh trưởng, hoa, quả đang phát triển."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Khi hàm lượng nước trong hạt ngô, hạt thóc phơi khô tăng từ 11 – 12% lên 30 – 35% thì cường độ hô hấp của hạt thay đổi như thế nào?",
+      "options": [
+        "Giảm đi một nửa.",
+        "Không thay đổi.",
+        "Tăng nhẹ khoảng 1,5 lần.",
+        "Tăng lên hàng nghìn lần."
+      ],
+      "answer": 3,
+      "explanation": "Nước là dung môi và hoạt hoá enzyme hô hấp; tăng ẩm hạt lên 14 – 15% hô hấp tăng 4 – 5 lần, tăng lên 30 – 35% cường độ hô hấp tăng hàng nghìn lần."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Hàm lượng $O_2$ trong không khí giảm xuống dưới mức nào thì cây chuyển sang con đường lên men?",
+      "options": [
+        "Dưới 21%.",
+        "Dưới 15%.",
+        "Dưới 10%.",
+        "Dưới 5%."
+      ],
+      "answer": 3,
+      "explanation": "Khi hàm lượng $O_2$ giảm xuống dưới 10% thì hô hấp bắt đầu bị ảnh hưởng; giảm xuống dưới 5% thì cây chuyển sang con đường lên men."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Khi hàm lượng $CO_2$ trong không khí tăng thêm 35% so với điều kiện bình thường thì hiện tượng nào xảy ra đối với hạt giống?",
+      "options": [
+        "Hạt giống nảy mầm nhanh gấp đôi.",
+        "Hầu hết các hạt giống đều mất khả năng nảy mầm.",
+        "Hạt giống tăng cường hô hấp hiếu khí tạo nhiều ATP hơn.",
+        "Không ảnh hưởng đến sức sống của hạt giống."
+      ],
+      "answer": 1,
+      "explanation": "Hàm lượng $CO_2$ cao ức chế hô hấp hiếu khí, chuyển sang lên men tạo chất độc; tăng 35% $CO_2$ làm hầu hết hạt giống mất khả năng nảy mầm."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Nguyên tắc chung trong bảo quản nông sản sau thu hoạch nhằm giữ được cả số lượng và chất lượng là gì?",
+      "options": [
+        "Tăng cường độ hô hấp lên mức tối đa để nông sản luôn tươi.",
+        "Đưa cường độ hô hấp của nông sản về mức tối thiểu bằng cách khống chế nước, nhiệt độ và thành phần khí ($CO_2$, $O_2$).",
+        "Làm chết hoàn toàn tất cả các tế bào của nông sản bằng nhiệt độ $100^\\circ C$.",
+        "Ngâm tất cả các loại hạt vào nước ấm trước khi cất vào kho."
+      ],
+      "answer": 1,
+      "explanation": "Hô hấp tiêu hao chất hữu cơ làm giảm khối lượng và chất lượng nông sản, do đó bảo quản phải khống chế ngoại cảnh để giảm cường độ hô hấp xuống mức tối thiểu."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Để bảo quản hiệu quả các loại hạt (lúa, ngô, đậu) lâu dài, cần phơi hoặc sấy khô để đưa độ ẩm của hạt về mức khoảng bao nhiêu?",
+      "options": [
+        "1 – 2%.",
+        "10 – 13%.",
+        "30 – 35%.",
+        "80 – 90%."
+      ],
+      "answer": 1,
+      "explanation": "Đưa độ ẩm hạt về 10 – 13% rồi cất trong dụng cụ kín giúp giảm tối đa cường độ hô hấp mà vẫn giữ được sức sống của hạt."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Vì sao rau tươi bán trong siêu thị thường được đựng trong túi nylon có đục lỗ nhỏ và bảo quản trong tủ mát?",
+      "options": [
+        "Để tăng cường độ quang hợp của rau trong tủ mát.",
+        "Nhiệt độ thấp làm giảm hô hấp và ức chế vi sinh vật; túi nylon giữ độ ẩm tránh héo còn lỗ đục giúp thoát bớt $CO_2$, tránh thiếu $O_2$ gây lên men thối hỏng rau.",
+        "Để nước trong rau bay hơi hết như cách phơi khô hạt.",
+        "Để ngăn ánh sáng làm biến đổi tinh bột trong rau."
+      ],
+      "answer": 1,
+      "explanation": "Bảo quản rau cần nhiệt độ mát (giảm hô hấp) và độ ẩm cao (90 – 95%), túi đục lỗ vừa giữ ẩm vừa đảm bảo trao đổi khí, tránh hô hấp kị khí gây thối."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Khi bảo quản rau bằng biện pháp điều chỉnh thành phần khí quyển (tăng $CO_2$ lên 10%, giảm $O_2$ còn 11%, $N_2$ chiếm 79%), thời gian bảo quản có thể kéo dài thêm bao nhiêu so với thông thường?",
+      "options": [
+        "5 – 10%.",
+        "30 – 40%.",
+        "80 – 90%.",
+        "Không kéo dài thêm được thời gian."
+      ],
+      "answer": 1,
+      "explanation": "Tăng $CO_2$ hợp lí (10%) và giảm $O_2$ (11%) làm ức chế hô hấp hiếu khí mà chưa gây lên men độc, kéo dài thời gian bảo quản rau thêm 30 – 40%."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Trong trồng trọt, các biện pháp canh tác như cày, bừa, xới đất, làm cỏ sục bùn có tác dụng trực tiếp nào đối với hô hấp của cây?",
+      "options": [
+        "Làm giảm lượng $O_2$ trong đất để kích thích lên men.",
+        "Tạo môi trường đất thoáng khí, cung cấp đủ $O_2$ cho rễ cây hô hấp hiếu khí.",
+        "Hạ thấp nhiệt độ đất xuống dưới $5^\\circ C$.",
+        "Ngăn cản rễ cây hấp thụ các ion khoáng."
+      ],
+      "answer": 1,
+      "explanation": "Đất tơi xốp, thoáng khí giúp cung cấp $O_2$ cho rễ hô hấp hiếu khí tạo nhiều ATP, thúc đẩy hút khoáng chủ động và sinh trưởng rễ."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Mối quan hệ giữa quang hợp và hô hấp ở thực vật được thể hiện như thế nào?",
+      "options": [
+        "Hai quá trình hoàn toàn độc lập, không liên quan đến nhau.",
+        "Phụ thuộc chặt chẽ lẫn nhau: sản phẩm của quang hợp ($C_6H_{12}O_6$, $O_2$) là nguyên liệu của hô hấp và ngược lại ($CO_2$, $H_2O$ cùng các sản phẩm trung gian).",
+        "Quang hợp chỉ diễn ra ở rễ để cung cấp nguyên liệu cho hô hấp ở lá.",
+        "Hô hấp luôn tạo ra năng lượng lớn hơn năng lượng ánh sáng mà quang hợp hấp thụ."
+      ],
+      "answer": 1,
+      "explanation": "Quang hợp tạo chất hữu cơ và $O_2$ cho hô hấp; hô hấp tạo $CO_2$, $H_2O$ cho quang hợp và tạo chất tan giúp rễ hút nước cung cấp cho quang hợp."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Ngoài việc cung cấp năng lượng ATP cho hấp thụ khoáng chủ động, hô hấp ở rễ còn hỗ trợ quá trình hấp thụ nước của cây thông qua cơ chế nào?",
+      "options": [
+        "Phân giải lớp cutin trên tế bào lông hút.",
+        "Tạo ra các sản phẩm trung gian làm tăng áp suất thẩm thấu của tế bào rễ, tạo điều kiện cho rễ hút nước.",
+        "Bơm trực tiếp nước từ đất vào mạch gỗ không cần chênh lệch nồng độ.",
+        "Làm đóng toàn bộ khí khổng ở lá."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục V Bài 6, hô hấp tạo ra các sản phẩm trung gian làm tăng áp suất thẩm thấu của tế bào rễ, giúp rễ hút nước thuận lợi hơn."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Hô hấp sáng (quang hô hấp) thường xảy ra ở nhóm thực vật nào và gây hậu quả gì đối với năng suất cây trồng?",
+      "options": [
+        "Xảy ra ở thực vật $C_4$, giúp tăng năng suất lên 30 – 50%.",
+        "Xảy ra ở thực vật $C_3$ trong điều kiện cường độ ánh sáng cao, không tạo ATP mà tiêu tốn 30 – 50% sản phẩm quang hợp làm giảm năng suất.",
+        "Xảy ra ở thực vật CAM vào ban đêm, tạo thêm nhiều ATP.",
+        "Xảy ra ở mọi loài thực vật và giúp cây chống chịu hạn hán tốt hơn."
+      ],
+      "answer": 1,
+      "explanation": "Hô hấp sáng ở thực vật $C_3$ (lúa, đậu, khoai, sắn...) oxi hoá chất hữu cơ thải $CO_2$, không tạo ATP mà còn tiêu tốn ATP và 30 – 50% sản phẩm quang hợp."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Khi so sánh nhiệt độ tối ưu cho sự nảy mầm của hạt ngô, lúa và dưa hấu (Bảng 6.1), khoảng nhiệt độ tối ưu chung của cả ba loại hạt này nằm quanh mức nào?",
+      "options": [
+        "10 – $15^\\circ C$.",
+        "20 – $25^\\circ C$.",
+        "35 – $37^\\circ C$.",
+        "45 – $50^\\circ C$."
+      ],
+      "answer": 2,
+      "explanation": "Theo Bảng 6.1, nhiệt độ tối ưu nảy mầm của ngô là $35^\\circ C$, dưa hấu là $35^\\circ C$ và lúa là 35 – $37^\\circ C$."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Hô hấp ở thực vật",
+      "question": "Cơ sở khoa học của việc ngâm hạt giống vào nước ấm rồi ủ ấm trước khi gieo trồng là gì?",
+      "options": [
+        "Để tiêu diệt hoàn toàn phôi hạt trước khi gieo.",
+        "Cung cấp đủ nước và nhiệt độ thích hợp để hoạt hoá enzyme, kích thích hô hấp mạnh giúp hạt nhanh nảy mầm.",
+        "Để tạo môi trường kị khí cho hạt chuyển sang lên men hoàn toàn.",
+        "Để rửa sạch toàn bộ chất dự trữ trong nội nhũ hạt."
+      ],
+      "answer": 1,
+      "explanation": "Hạt khô hô hấp rất yếu; ngâm nước ấm và ủ ấm cung cấp đủ nước và nhiệt độ tối ưu hoạt hoá enzyme hô hấp, tạo năng lượng cho phôi nảy mầm."
+    }
+  ]
+}

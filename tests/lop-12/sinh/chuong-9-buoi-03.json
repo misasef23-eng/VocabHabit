@@ -1,0 +1,151 @@
+{
+  "testId": "SINH12-C9-B03",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 9: Sinh quyển, bảo tồn và phát triển bền vững",
+  "title": "Bài 3: Phát triển bền vững",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Phát triển bền vững được xây dựng dựa trên sự hài hòa của 3 trụ cột cơ bản nào?",
+      "options": [
+        "Công nghiệp nặng, khai thác khoáng sản và đô thị hóa.",
+        "Kinh tế, xã hội và môi trường.",
+        "Nông nghiệp, ngư nghiệp và lâm nghiệp.",
+        "Khoa học, thể thao và du lịch."
+      ],
+      "answer": 1,
+      "explanation": "Phát triển bền vững đòi hỏi tăng trưởng kinh tế đi đôi với tiến bộ, công bằng xã hội và bảo vệ tài nguyên, môi trường cho các thế hệ tương lai."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Trong phân loại tài nguyên thiên nhiên, nhóm tài nguyên nào sau đây thuộc loại tài nguyên không tái sinh?",
+      "options": [
+        "Nước ngọt, đất trồng, rừng gỗ và thủy sản.",
+        "Than đá, dầu mỏ, khí đốt tự nhiên và quặng kim loại.",
+        "Năng lượng Mặt Trời, năng lượng gió và thủy triều.",
+        "Sinh vật rừng và nguồn lợi cá biển."
+      ],
+      "answer": 1,
+      "explanation": "Tài nguyên không tái sinh hình thành qua hàng triệu năm địa chất; khi khai thác cạn kiệt sẽ không thể phục hồi trong thang thời gian của con người."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Nguồn năng lượng nào sau đây được xếp vào nhóm năng lượng tái tạo (năng lượng sạch), góp phần giảm phát thải khí nhà kính?",
+      "options": [
+        "Nhiệt điện chạy than đá.",
+        "Động cơ đốt trong sử dụng dầu diesel.",
+        "Năng lượng Mặt Trời, năng lượng gió và năng lượng địa nhiệt.",
+        "Đốt rác thải nhựa không qua xử lí."
+      ],
+      "answer": 2,
+      "explanation": "Năng lượng Mặt Trời, gió, địa nhiệt là năng lượng tái tạo, ít phát thải $CO_2$ và các khí độc gây ô nhiễm không khí."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Biện pháp quản lí dịch hại tổng hợp (IPM) trong nông nghiệp bền vững ưu tiên cách tiếp cận nào sau đây?",
+      "options": [
+        "Phun thuốc trừ sâu hóa học liều cao định kì hằng tuần bất kể có sâu hay không.",
+        "Kết hợp hài hòa biện pháp canh tác, giống kháng bệnh, thiên địch sinh học và chỉ dùng thuốc hóa học khi thật sự cần thiết ở ngưỡng an toàn.",
+        "Đốt toàn bộ rơm rạ và thảm thực vật quanh ruộng sau mỗi vụ thu hoạch.",
+        "Chỉ trồng độc canh một giống cây duy nhất trên diện tích rộng lớn liên tục nhiều năm."
+      ],
+      "answer": 1,
+      "explanation": "IPM nhằm kiểm soát sâu hại hiệu quả nhưng hạn chế tối đa ô nhiễm môi trường, bảo vệ thiên địch và sức khỏe con người."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Hiện tượng phú dưỡng hóa (nước hồ chuyển màu xanh đục, tảo nở hoa rồi chết gây thiếu $O_2$ làm cá chết hàng loạt) chủ yếu do nguyên nhân nào?",
+      "options": [
+        "Lượng dư thừa hợp chất chứa nitrogen ($N$) và phosphorus ($P$) từ phân bón nông nghiệp và nước thải sinh hoạt đổ xuống thủy vực.",
+        "Thiếu hoàn toàn ánh sáng Mặt Trời chiếu xuống mặt hồ.",
+        "Nhiệt độ nước hồ giảm xuống dưới $0^\\circ\text{C}$.",
+        "Quá nhiều cá ăn thực vật được thả vào hồ."
+      ],
+      "answer": 0,
+      "explanation": "Dư thừa $N, P$ kích thích tảo và vi khuẩn lam bùng phát; khi tảo chết, vi khuẩn phân giải tiêu thụ mạnh $O_2$ hòa tan gây chết ngạt sinh vật thủy sinh."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Nguyên tắc \"3R\" trong quản lí chất thải rắn hướng tới phát triển bền vững bao gồm những hành động nào?",
+      "options": [
+        "Khai thác (Remove) – Đốt bỏ (Roast) – Chôn lấp (Rest).",
+        "Tiết giảm (Reduce) – Tái sử dụng (Reuse) – Tái chế (Recycle).",
+        "Sản xuất nhanh (Rush) – Tiêu thụ nhiều (Raise) – Thải bỏ (Release).",
+        "Phân mảnh (Rip) – Chôn sâu (Root) – Rửa trôi (Rinse)."
+      ],
+      "answer": 1,
+      "explanation": "Nguyên tắc 3R giúp giảm lượng rác thải phát sinh (đặc biệt là rác thải nhựa), tiết kiệm tài nguyên và hạn chế ô nhiễm môi trường."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Vì sao gia tăng dân số quá nhanh và vượt quá khả năng chịu tải của hệ sinh thái lại là thách thức lớn đối với phát triển bền vững?",
+      "options": [
+        "Vì làm giảm nhu cầu tiêu thụ lương thực và năng lượng trên toàn cầu.",
+        "Vì làm tăng áp lực khai thác tài nguyên, thu hẹp sinh cảnh tự nhiên, gia tăng rác thải, ô nhiễm môi trường và bất bình đẳng xã hội.",
+        "Vì làm tăng ngay lập tức diện tích rừng nguyên sinh trên Trái Đất.",
+        "Vì làm ngừng hoàn toàn chu trình nước trong sinh quyển."
+      ],
+      "answer": 1,
+      "explanation": "Dân số tăng quá nhanh kéo theo nhu cầu đất ở, lương thực, nước sạch, năng lượng tăng mạnh, vượt ngưỡng phục hồi của tự nhiên."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Trong canh tác nông nghiệp trên đất dốc ở vùng đồi núi, biện pháp làm ruộng bậc thang và trồng cây theo đường đồng mức có tác dụng trực tiếp nào?",
+      "options": [
+        "Giảm tốc độ dòng chảy bề mặt, chống xói mòn rửa trôi đất và giữ ẩm cho cây trồng.",
+        "Làm tăng nhanh quá trình phản nitrat hóa trong đất.",
+        "Tăng lượng khí $CO_2$ phát thải từ đất lên khí quyển.",
+        "Thúc đẩy sự xâm lấn của các loài thực vật ngoại lai."
+      ],
+      "answer": 0,
+      "explanation": "Ruộng bậc thang và trồng theo đường đồng mức ngăn dòng nước chảy xiết, bảo vệ tầng đất mặt giàu dinh dưỡng và sử dụng bền vững tài nguyên đất."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Khi thực hiện dự án tìm hiểu thực trạng bảo tồn và phục hồi hệ sinh thái tại địa phương, trình tự các bước tiến hành hợp lí nhất là gì?",
+      "options": [
+        "Đề xuất giải pháp $",
+        "Xác định vấn đề và lập kế hoạch $",
+        "Viết báo cáo trước $",
+        "Chỉ tìm kiếm thông tin chung trên mạng mà không cần khảo sát thực trạng địa phương."
+      ],
+      "answer": 1,
+      "explanation": "Quy trình nghiên cứu dự án khoa học đi từ lập kế hoạch, khảo sát thu thập bằng chứng thực tế, phân tích nguyên nhân – giải pháp đến báo cáo, lan tỏa cộng đồng."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Phát triển bền vững",
+      "question": "Cho các biện pháp sau nhằm hướng tới phát triển bền vững:\n(1) Chuyển đổi dần từ năng lượng hóa thạch sang năng lượng tái tạo (điện mặt trời, điện gió).\n(2) Mở rộng hệ thống vườn quốc gia, khu bảo tồn biển và phục hồi rừng ngập mặn ven biển.\n(3) Tăng cường khai thác thủy sản bằng lưới mắt nhỏ và xung điện để tối đa hóa sản lượng trước mắt.\n(4) Phân loại rác thải tại nguồn, giảm sử dụng đồ nhựa dùng một lần và phát triển kinh tế tuần hoàn.\nSố biện pháp đúng là:",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": 2,
+      "explanation": "Các biện pháp đúng là (1), (2) và (4); biện pháp (3) hủy diệt nguồn lợi thủy sản non và phá vỡ cân bằng hệ sinh thái nên đi ngược lại mục tiêu phát triển bền vững."
+    }
+  ]
+}

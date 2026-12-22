@@ -1,0 +1,263 @@
+{
+  "testId": "SINH11-C1-B01",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 1: Khái quát về trao đổi chất và chuyển hoá năng lượng",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Vai trò cơ bản nhất của quá trình trao đổi chất và chuyển hoá năng lượng đối với sinh vật là gì?",
+      "options": [
+        "Giúp sinh vật tồn tại, sinh trưởng, phát triển và duy trì các hoạt động sống.",
+        "Giúp sinh vật tự tổng hợp toàn bộ chất hữu cơ từ ánh sáng mặt trời.",
+        "Giúp sinh vật tách biệt hoàn toàn với những biến đổi của môi trường sống.",
+        "Giúp sinh vật chỉ thực hiện quá trình phân giải các hợp chất hữu cơ phức tạp."
+      ],
+      "answer": 0,
+      "explanation": "Trao đổi chất và chuyển hoá năng lượng cung cấp vật chất xây dựng cơ thể, tích luỹ và giải phóng năng lượng cho mọi hoạt động sống, đồng thời thải chất độc hại ra ngoài."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Dấu hiệu đặc trưng của trao đổi chất và chuyển hoá năng lượng ở sinh vật KHÔNG bao gồm quá trình nào sau đây?",
+      "options": [
+        "Tiếp nhận các chất từ môi trường và vận chuyển các chất trong cơ thể.",
+        "Biến đổi các chất kèm theo chuyển hoá năng lượng ở tế bào.",
+        "Thải các chất không sử dụng, dư thừa hoặc độc hại ra môi trường.",
+        "Duy trì trạng thái khép kín hoàn toàn, không trao đổi năng lượng với môi trường."
+      ],
+      "answer": 3,
+      "explanation": "Cơ thể sinh vật là một hệ thống mở, không ngừng trao đổi chất và năng lượng với môi trường sống."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Trong cơ thể sinh vật, quá trình đồng hoá có đặc điểm nào sau đây?",
+      "options": [
+        "Phân giải chất hữu cơ phức tạp thành chất đơn giản và giải phóng năng lượng.",
+        "Tổng hợp chất hữu cơ phức tạp từ các chất đơn giản và tích luỹ năng lượng trong liên kết hoá học.",
+        "Chuyển hoá toàn bộ năng lượng hoá học trong ATP thành nhiệt năng toả ra môi trường.",
+        "Vận chuyển các chất thải từ tế bào ra ngoài cơ thể qua hệ bài tiết."
+      ],
+      "answer": 1,
+      "explanation": "Đồng hoá là quá trình tổng hợp chất hữu cơ phức tạp từ chất đơn giản, kèm theo tích luỹ năng lượng trong các liên kết hoá học."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Nguồn năng lượng khởi đầu cho toàn bộ quá trình chuyển hoá năng lượng trong sinh giới là gì?",
+      "options": [
+        "Năng lượng hoá học tích luỹ trong phân tử ATP.",
+        "Nhiệt năng toả ra từ quá trình hô hấp tế bào.",
+        "Năng lượng ánh sáng mặt trời (quang năng).",
+        "Động năng sinh ra từ hoạt động vận động của động vật."
+      ],
+      "answer": 2,
+      "explanation": "Theo sơ đồ chuyển hoá năng lượng trong sinh giới, nguồn năng lượng khởi đầu là năng lượng ánh sáng mặt trời được sinh vật quang tự dưỡng thu nhận."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Trong sinh giới, quá trình chuyển hoá năng lượng diễn ra theo trình tự ba giai đoạn nào sau đây?",
+      "options": [
+        "Phân giải $\\rightarrow$ Tổng hợp $\\rightarrow$ Huy động năng lượng.",
+        "Tổng hợp $\\rightarrow$ Phân giải $\\rightarrow$ Huy động năng lượng.",
+        "Huy động năng lượng $\\rightarrow$ Tổng hợp $\\rightarrow$ Phân giải.",
+        "Tổng hợp $\\rightarrow$ Huy động năng lượng $\\rightarrow$ Phân giải."
+      ],
+      "answer": 1,
+      "explanation": "Quá trình chuyển hoá năng lượng trong sinh giới gồm 3 giai đoạn kế tiếp: tổng hợp (tích luỹ hoá năng), phân giải (chuyển sang ATP, NADH) và huy động năng lượng (cho hoạt động sống)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Ở giai đoạn phân giải trong chuyển hoá năng lượng ở sinh vật, sự biến đổi năng lượng diễn ra như thế nào?",
+      "options": [
+        "Quang năng chuyển hoá trực tiếp thành nhiệt năng toả ra môi trường.",
+        "Quang năng chuyển hoá thành hoá năng tích luỹ trong các đại phân tử hữu cơ.",
+        "Hoá năng dạng thế năng trong đại phân tử hữu cơ chuyển thành hoá năng dễ sử dụng trong ATP, NADH.",
+        "Nhiệt năng chuyển hoá ngược lại thành hoá năng tích luỹ trong các liên kết phosphate của ATP."
+      ],
+      "answer": 2,
+      "explanation": "Hô hấp phân giải các phân tử lớn (carbohydrate, lipid, protein) thành phân tử nhỏ hơn, chuyển hoá năng từ thế năng sang dạng dễ chuyển đổi và sử dụng như ATP, NADH."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Trong giai đoạn huy động năng lượng, phân tử ATP giải phóng năng lượng cho các hoạt động sống nhờ sự phá vỡ liên kết nào?",
+      "options": [
+        "Liên kết hydrogen giữa các phân tử nước.",
+        "Liên kết giữa các gốc phosphate trong phân tử ATP.",
+        "Liên kết peptide trong chuỗi polypeptide.",
+        "Liên kết glycosidic trong phân tử đường đơn."
+      ],
+      "answer": 1,
+      "explanation": "Khi huy động năng lượng, các liên kết giữa các gốc phosphate trong phân tử ATP bị phá vỡ để giải phóng năng lượng cung cấp cho các hoạt động sống."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Các dạng năng lượng khác nhau sau khi được sinh vật sử dụng cho các hoạt động sống cuối cùng đều chuyển thành dạng năng lượng nào?",
+      "options": [
+        "Quang năng.",
+        "Điện năng.",
+        "Nhiệt năng toả vào môi trường.",
+        "Hoá năng tích luỹ vĩnh viễn trong tế bào."
+      ],
+      "answer": 2,
+      "explanation": "Trong sơ đồ chuyển hoá năng lượng sinh giới, nhiệt năng thất thoát ở mọi giai đoạn và mọi dạng năng lượng sau hoạt động sống cuối cùng đều chuyển thành nhiệt năng toả vào môi trường."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Nhận định nào sau đây là SAI khi nói về mối quan hệ giữa trao đổi chất và chuyển hoá năng lượng ở cấp tế bào và cấp cơ thể?",
+      "options": [
+        "Trao đổi chất và chuyển hoá năng lượng ở cấp tế bào là cơ sở cho cấp cơ thể.",
+        "Chất dinh dưỡng cơ thể lấy vào được vận chuyển đến tế bào tham gia đồng hoá và dị hoá.",
+        "Chất thải sinh ra từ quá trình dị hoá ở tế bào được vận chuyển và thải ra ngoài cơ thể.",
+        "Thực vật chỉ lấy vào $CO_2$, nước, chất khoáng và không bao giờ lấy $O_2$ từ môi trường."
+      ],
+      "answer": 3,
+      "explanation": "Học sinh hay nhầm thực vật chỉ lấy $CO_2$. Thực tế thực vật lấy cả $H_2O$, chất khoáng, $CO_2$ và $O_2$ (cho hô hấp), đồng thời thải $H_2O$, $O_2$ và $CO_2$."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Cơ thể thực vật thải ra môi trường những chất nào sau đây trong quá trình trao đổi chất?",
+      "options": [
+        "Chỉ có $O_2$ và hơi nước.",
+        "Chỉ có $CO_2$ và chất khoáng dư thừa.",
+        "$H_2O$, $O_2$ và $CO_2$.",
+        "$O_2$, nước tiểu và $CO_2$."
+      ],
+      "answer": 2,
+      "explanation": "Theo sơ đồ mối quan hệ cấp tế bào và cơ thể, thực vật thải ra môi trường $H_2O$ (thoát hơi nước), $O_2$ (từ quang hợp) và $CO_2$ (từ hô hấp)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Phương thức trao đổi chất và chuyển hoá năng lượng ở sinh vật gồm hai nhóm chính là gì?",
+      "options": [
+        "Quang tự dưỡng và hoá tự dưỡng.",
+        "Tự dưỡng và dị dưỡng.",
+        "Đồng hoá và dị hoá.",
+        "Hô hấp hiếu khí và lên men."
+      ],
+      "answer": 1,
+      "explanation": "Dựa vào nguồn carbon và năng lượng, phương thức trao đổi chất và chuyển hoá năng lượng ở sinh vật được chia thành tự dưỡng và dị dưỡng."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Sinh vật hoá tự dưỡng sử dụng nguồn carbon và nguồn năng lượng nào để tổng hợp chất hữu cơ?",
+      "options": [
+        "Nguồn carbon là chất hữu cơ; nguồn năng lượng là ánh sáng mặt trời.",
+        "Nguồn carbon là $CO_2$; nguồn năng lượng là ánh sáng mặt trời.",
+        "Nguồn carbon chủ yếu là $CO_2$; nguồn năng lượng từ các chất vô cơ như $H_2S$, $NO_2^-$, $NH_4^+$.",
+        "Nguồn carbon là chất hữu cơ; nguồn năng lượng từ quá trình oxi hoá chất hữu cơ."
+      ],
+      "answer": 2,
+      "explanation": "Hoá tự dưỡng dùng nguồn carbon chủ yếu là $CO_2$ và năng lượng từ phản ứng oxi hoá các chất vô cơ như $H_2S$, $NO_2^-$, $NH_4^+$."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Khi so sánh quang tự dưỡng và hoá tự dưỡng, điểm giống nhau cơ bản giữa hai phương thức này là gì?",
+      "options": [
+        "Đều cần có sắc tố diệp lục để hấp thụ quang năng.",
+        "Đều sử dụng nguồn carbon vô cơ (chủ yếu là $CO_2$) để tổng hợp chất hữu cơ và tích luỹ năng lượng.",
+        "Đều chỉ gặp ở thực vật bậc cao sống trên cạn.",
+        "Đều giải phóng khí $O_2$ từ quá trình quang phân li nước."
+      ],
+      "answer": 1,
+      "explanation": "Cả quang tự dưỡng và hoá tự dưỡng đều là phương thức tự dưỡng, dùng $CO_2$ làm nguồn carbon tổng hợp chất hữu cơ; chỉ khác nhau ở nguồn năng lượng."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Vì sao động vật được xếp vào nhóm sinh vật dị dưỡng?",
+      "options": [
+        "Vì động vật không có quá trình đồng hoá ở tế bào.",
+        "Vì động vật chỉ thực hiện quá trình dị hoá mà không tổng hợp được protein.",
+        "Vì động vật lấy chất hữu cơ trực tiếp từ sinh vật tự dưỡng hoặc động vật khác để xây dựng cơ thể và lấy năng lượng.",
+        "Vì động vật sử dụng $CO_2$ và các chất vô cơ như $NH_4^+$ để tự tạo thức ăn."
+      ],
+      "answer": 2,
+      "explanation": "Sinh vật dị dưỡng không tự tổng hợp chất hữu cơ từ chất vô cơ mà phải lấy chất hữu cơ từ sinh vật tự dưỡng hoặc động vật khác, sau đó tiêu hoá, hấp thụ và đồng hoá."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Vai trò nào sau đây KHÔNG thuộc về sinh vật tự dưỡng trong sinh giới?",
+      "options": [
+        "Cung cấp $O_2$ đảm bảo cho hoạt động sống của hầu hết sinh vật.",
+        "Cung cấp thức ăn, nơi ở và nơi sinh sản cho động vật.",
+        "Điều hoà khí hậu, tạo nhiệt độ và độ ẩm thuận lợi cho sinh vật.",
+        "Phân giải xác động vật thành chất vô cơ trả lại cho đất."
+      ],
+      "answer": 3,
+      "explanation": "Phân giải xác sinh vật thành chất vô cơ là vai trò của sinh vật phân giải (vi khuẩn, nấm dị dưỡng), không phải vai trò của sinh vật tự dưỡng."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Ở hầu hết động vật, hệ cơ quan nào trực tiếp đảm nhiệm chức năng vận chuyển chất dinh dưỡng và $O_2$ đến các tế bào cơ thể?",
+      "options": [
+        "Hệ tiêu hoá.",
+        "Hệ hô hấp.",
+        "Hệ tuần hoàn.",
+        "Hệ bài tiết."
+      ],
+      "answer": 2,
+      "explanation": "Hệ tiêu hoá lấy chất dinh dưỡng, hệ hô hấp lấy $O_2$, còn hệ tuần hoàn vận chuyển chất dinh dưỡng và $O_2$ đến các tế bào cơ thể."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Một học sinh cho rằng: \"Ở tế bào động vật chỉ xảy ra quá trình dị hoá, còn ở tế bào thực vật chỉ xảy ra quá trình đồng hoá\". Nhận định này đúng hay sai?",
+      "options": [
+        "Đúng, vì thực vật là sinh vật tự dưỡng còn động vật là sinh vật dị dưỡng.",
+        "Đúng, vì động vật lấy sẵn chất hữu cơ nên không cần tổng hợp thêm chất nào.",
+        "Sai, vì ở cả tế bào thực vật và động vật đều đồng thời diễn ra cả hai quá trình đồng hoá và dị hoá.",
+        "Sai, vì chỉ có thực vật mới thực hiện dị hoá còn động vật chỉ thực hiện đồng hoá."
+      ],
+      "answer": 2,
+      "explanation": "Đây là lỗi hay gặp: nhầm đồng hoá với tự dưỡng, dị hoá với dị dưỡng. Mọi tế bào sống (cả thực vật và động vật) đều có đồng hoá (tổng hợp chất sống) và dị hoá (phân giải tạo năng lượng)."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Khái quát TĐC & CHNL",
+      "question": "Nếu quá trình thải chất thải ở một cơ thể sinh vật bị rối loạn nghiêm trọng trong thời gian dài thì hậu quả trực tiếp nhất là gì?",
+      "options": [
+        "Tốc độ đồng hoá tăng mạnh để tiêu thụ hết các chất thải.",
+        "Các chất độc hại, dư thừa ứ đọng lại gây rối loạn hoạt động sống, thậm chí gây tử vong.",
+        "Cơ thể chuyển từ phương thức dị dưỡng sang tự dưỡng để tự làm sạch nội môi.",
+        "Toàn bộ năng lượng ATP được chuyển ngược thành quang năng."
+      ],
+      "answer": 1,
+      "explanation": "Chất thải, chất độc hại hoặc dư thừa sinh ra từ chuyển hoá nếu ứ đọng trong cơ thể sẽ gây rối loạn các hoạt động sống, thậm chí dẫn đến tử vong."
+    }
+  ]
+}

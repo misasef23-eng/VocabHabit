@@ -1,0 +1,291 @@
+{
+  "testId": "SINH11-C5-B01",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 5: Mối quan hệ giữa các quá trình sinh lí và ngành nghề liên quan",
+  "title": "Bài 28: Mối quan hệ giữa các quá trình sinh lí trong cơ thể sinh vật",
+  "date": "2026-12-22",
+  "timeLimitMinutes": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Phát biểu nào sau đây đúng nhất khi nói về cơ thể sinh vật (thực vật và động vật)?",
+      "options": [
+        "Các quá trình sinh lí diễn ra hoàn toàn độc lập, không ảnh hưởng lẫn nhau.",
+        "Cơ thể sinh vật là một hệ thống mở, thống nhất; các quá trình sinh lí có mối quan hệ mật thiết, tương hỗ và phụ thuộc lẫn nhau.",
+        "Chỉ có quá trình sinh sản mới cần đến năng lượng từ trao đổi chất.",
+        "Cảm ứng chỉ diễn ra khi cơ thể đã ngừng sinh trưởng và phát triển."
+      ],
+      "answer": 1,
+      "explanation": "Mọi quá trình sinh lí (trao đổi chất và năng lượng, cảm ứng, sinh trưởng, phát triển, sinh sản) đều gắn kết tạo nên thể thống nhất toàn vẹn của cơ thể."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Ở thực vật, mối quan hệ trực tiếp giữa quá trình trao đổi nước - khoáng và quá trình quang hợp thể hiện ở điểm nào?",
+      "options": [
+        "Trao đổi nước và khoáng cung cấp $H_2O$ (nguyên liệu quang hợp), duy trì sức trương mở khí khổng lấy $CO_2$ và cung cấp ion khoáng ($Mg^{2+}$, $N$...) cấu tạo diệp lục, enzyme quang hợp.",
+        "Quang hợp cung cấp trực tiếp ion $Mg^{2+}$ và $K^+$ cho rễ cây.",
+        "Trao đổi nước làm giảm hoàn toàn cường độ quang hợp ở lá.",
+        "Hai quá trình này chỉ liên hệ với nhau vào ban đêm."
+      ],
+      "answer": 0,
+      "explanation": "Nước và các nguyên tố khoáng (như $Mg^{2+}$ ở trung tâm vòng diệp lục, $N$ trong enzyme) là điều kiện thiết yếu để quang hợp diễn ra."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Quá trình quang hợp và hô hấp ở thực vật hỗ trợ trực tiếp cho quá trình hút khoáng chủ động ở rễ thông qua việc",
+      "options": [
+        "làm giảm áp suất thẩm thấu của dịch tế bào lông hút.",
+        "quang hợp tổng hợp chất hữu cơ vận chuyển xuống rễ, hô hấp phân giải chất hữu cơ tạo ATP cung cấp năng lượng cho vận chuyển chủ động ion khoáng.",
+        "giải phóng khí $CO_2$ đẩy các ion khoáng tự bay vào trong rễ.",
+        "làm đóng kín tất cả khí khổng để giữ khoáng trong thân."
+      ],
+      "answer": 1,
+      "explanation": "Hấp thụ khoáng chủ động (ngược chiều gradient nồng độ) đòi hỏi năng lượng ATP từ hô hấp tế bào rễ sử dụng chất hữu cơ do quang hợp tạo ra."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Mối quan hệ hai chiều giữa quang hợp và hô hấp ở thực vật là",
+      "options": [
+        "quang hợp và hô hấp sử dụng cùng một bộ nguyên liệu và tạo cùng một sản phẩm.",
+        "sản phẩm của quang hợp ($C_6H_{12}O_6$, $O_2$) là nguyên liệu của hô hấp; ngược lại sản phẩm của hô hấp ($CO_2$, $H_2O$) và ATP phục vụ cho quang hợp và vận chuyển chất.",
+        "hô hấp tạo ra ánh sáng mặt trời cho quang hợp hoạt động.",
+        "quang hợp chỉ diễn ra khi hô hấp tế bào đã dừng hẳn."
+      ],
+      "answer": 1,
+      "explanation": "Quang hợp tích lũy năng lượng và tổng hợp chất hữu cơ, còn hô hấp giải phóng năng lượng và tái tạo nguyên liệu vô cơ cho quang hợp."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Nếu một cây trồng bị thiếu nước nghiêm trọng kéo dài, chuỗi rối loạn sinh lí nào sau đây sẽ xảy ra?",
+      "options": [
+        "Khí khổng mở rộng tối đa $\\to$ quang hợp tăng mạnh $\\to$ cây ra nhiều quả hơn.",
+        "Khí khổng đóng lại $\\to$ giảm hấp thụ $CO_2$ $\\to$ giảm quang hợp $\\to$ giảm chất hữu cơ cho hô hấp và sinh trưởng $\\to$ cây còi cọc, giảm khả năng ra hoa kết quả.",
+        "Rễ cây chuyển sang tự quang hợp thay cho lá.",
+        "Cây tăng tốc độ sinh trưởng sơ cấp và thứ cấp để thích nghi."
+      ],
+      "answer": 1,
+      "explanation": "Thiếu nước lập tức kéo theo hiệu ứng dây chuyền làm suy giảm quang hợp, hô hấp, sinh trưởng, phát triển và sinh sản."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Mối quan hệ giữa quá trình cảm ứng và quá trình trao đổi chất ở thực vật được thể hiện rõ qua ví dụ nào sau đây?",
+      "options": [
+        "Rụng lá vào mùa đông để tăng cường quang hợp.",
+        "Thân hướng sáng giúp lá đón tối đa ánh sáng cho quang hợp; rễ hướng nước và hướng hóa dương giúp hút đủ nước và khoáng.",
+        "Hạt nảy mầm không cần $O_2$ và nước.",
+        "Quả chín tạo ra khí ethylene giúp lá xanh lâu hơn."
+      ],
+      "answer": 1,
+      "explanation": "Các hình thức hướng động giúp cơ quan thực vật định hướng về phía nguồn tài nguyên (ánh sáng, nước, dinh dưỡng), tối ưu hóa trao đổi chất."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Sinh trưởng và phát triển tác động ngược trở lại quá trình trao đổi chất và chuyển hóa năng lượng ở thực vật như thế nào?",
+      "options": [
+        "Tạo ra thêm nhiều cơ quan mới (rễ ăn sâu rộng, tán lá phát triển) giúp tăng diện tích hấp thụ nước, khoáng và ánh sáng cho trao đổi chất.",
+        "Làm giảm hoàn toàn nhu cầu nước và khoáng của cây.",
+        "Ngăn cản quá trình hô hấp ở tế bào đỉnh sinh trưởng.",
+        "Chuyển hóa thực vật từ tự dưỡng sang dị dưỡng hoàn toàn."
+      ],
+      "answer": 0,
+      "explanation": "Sự lớn lên của bộ rễ và hệ thống lá làm tăng quy mô và hiệu suất trao đổi chất của toàn cơ thể thực vật."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Vận dụng hiểu biết về mối quan hệ giữa các quá trình sinh lí ở thực vật, vì sao khi bón phân cho cây trồng người nông dân cần kết hợp tưới nước đầy đủ?",
+      "options": [
+        "Vì phân bón chỉ có tác dụng khi không có ánh sáng.",
+        "Vì phân bón phải hòa tan trong nước thành dạng ion thì rễ mới hấp thụ được, đồng thời nước giúp duy trì áp suất thẩm thấu hợp lí tránh làm cháy rễ.",
+        "Vì nước sẽ biến phân vô cơ thành hormone ethylene.",
+        "Vì tưới nước làm đóng kín khí khổng giúp giữ phân trong lá."
+      ],
+      "answer": 1,
+      "explanation": "Thiếu nước phân không hòa tan được, thậm chí làm dung dịch đất ưu trương gây mất nước (héo sinh lí/cháy rễ)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Trong canh tác cây ăn quả (như cam, bưởi, xoài), việc tỉa cành tạo tán hợp lí có tác dụng đồng bộ các quá trình sinh lí nào?",
+      "options": [
+        "Loại bỏ hoàn toàn các cành có khả năng quang hợp.",
+        "Tăng độ thông thoáng và ánh sáng vào trong tán giúp tăng hiệu quả quang hợp, giảm sâu bệnh và tập trung dinh dưỡng nuôi hoa, quả.",
+        "Làm giảm lượng $CO_2$ tiếp xúc với bề mặt lá.",
+        "Ngăn cản cây hấp thụ nước từ đất."
+      ],
+      "answer": 1,
+      "explanation": "Tỉa cành sâu bệnh, cành khuất sáng (tiêu hao hô hấp nhưng quang hợp kém) giúp tối ưu hóa tích lũy chất hữu cơ cho giai đoạn sinh sản (ra hoa, đậu quả)."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Ở thực vật, vì sao cây trồng bị thiếu nguyên tố nitrogen ($N$) thường có lá màu vàng nhạt, sinh trưởng chậm và ít ra hoa kết quả?",
+      "options": [
+        "Vì $N$ là nguyên tố vi lượng chỉ dùng để tạo mùi thơm của hoa.",
+        "Vì $N$ là thành phần cấu tạo diệp lục, protein, enzyme và nucleic acid; thiếu $N$ làm giảm quang hợp, giảm tổng hợp chất hữu cơ dẫn đến suy giảm sinh trưởng và sinh sản.",
+        "Vì thiếu $N$ làm cây không thể hút được khí $O_2$ qua rễ.",
+        "Vì $N$ là nguyên liệu duy nhất của quá trình phân giải tinh bột."
+      ],
+      "answer": 1,
+      "explanation": "Sự thiếu hụt một nguyên tố dinh dưỡng thiết yếu kéo theo hàng loạt rối loạn từ quang hợp đến sinh trưởng và sinh sản."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Ở động vật có xương sống, hệ cơ quan nào đóng vai trò trung gian vận chuyển kết nối trực tiếp giữa hệ tiêu hóa, hệ hô hấp, hệ bài tiết và tất cả các tế bào trong cơ thể?",
+      "options": [
+        "Hệ vận động.",
+        "Hệ tuần hoàn.",
+        "Hệ sinh dục.",
+        "Hệ da."
+      ],
+      "answer": 1,
+      "explanation": "Máu trong hệ tuần hoàn vận chuyển chất dinh dưỡng từ tiêu hóa, $O_2$ từ hô hấp, hormone từ tuyến nội tiết đến tế bào và mang chất thải, $CO_2$ đến thận, phổi."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Ở động vật, hai hệ cơ quan giữ vai trò điều hòa, phối hợp hoạt động của tất cả các hệ cơ quan khác để cơ thể hoạt động như một thể thống nhất là",
+      "options": [
+        "hệ tiêu hóa và hệ bài tiết.",
+        "hệ tuần hoàn và hệ hô hấp.",
+        "hệ thần kinh và hệ nội tiết.",
+        "hệ cơ xương và hệ sinh dục."
+      ],
+      "answer": 2,
+      "explanation": "Hệ thần kinh (điều hòa nhanh qua xung thần kinh) và hệ nội tiết (điều hòa chậm, kéo dài qua hormone) phối hợp kiểm soát mọi hoạt động sống."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Khi một người chạy bộ cường độ cao, sự phối hợp đồng bộ giữa các hệ cơ quan diễn ra theo chiều hướng nào?",
+      "options": [
+        "Tế bào cơ tăng hô hấp tạo ATP $\\to$ tăng nhu cầu $O_2$ và thải nhiều $CO_2$ $\\to$ hệ thần kinh/nội tiết kích thích tăng nhịp thở, tăng nhịp tim và huyết áp, tăng tiết mồ hôi điều hòa thân nhiệt.",
+        "Nhịp tim và nhịp thở giảm mạnh để tiết kiệm năng lượng cho cơ bắp.",
+        "Hệ tiêu hóa tăng cường co bóp và tiết dịch gấp đôi để cung cấp thức ăn tức thời.",
+        "Hệ bài tiết ngừng hoàn toàn hoạt động tiết mồ hôi để giữ nước."
+      ],
+      "answer": 0,
+      "explanation": "Khi vận động mạnh, hệ hô hấp, tuần hoàn, bài tiết (mồ hôi) cùng tăng cường hoạt động dưới sự điều khiển của thần kinh - nội tiết để đáp ứng nhu cầu chuyển hóa của cơ."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Mối quan hệ giữa hệ bài tiết (thận) và các hệ cơ quan khác ở động vật thể hiện rõ nhất ở vai trò nào?",
+      "options": [
+        "Thận cung cấp trực tiếp khí $O_2$ cho tế bào cơ tim.",
+        "Thận lọc máu, thải các chất độc hại (urea, uric acid...) và duy trì cân bằng nội môi (pH, áp suất thẩm thấu, lượng nước), tạo môi trường ổn định cho mọi tế bào hoạt động.",
+        "Thận trực tiếp tiêu hóa lipid và protein từ thức ăn.",
+        "Thận sản sinh ra toàn bộ hồng cầu và bạch cầu cho hệ tuần hoàn."
+      ],
+      "answer": 1,
+      "explanation": "Nếu thận suy giảm chức năng, chất độc tích tụ và mất cân bằng nội môi sẽ gây rối loạn nghiêm trọng tuần hoàn, thần kinh và toàn cơ thể."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Vì sao những người bị bệnh suy hô hấp mạn tính (giảm khả năng trao đổi khí ở phổi) thường có biểu hiện mệt mỏi, nhịp tim nhanh và giảm khả năng lao động?",
+      "options": [
+        "Vì phổi không còn khả năng tiêu hóa thức ăn.",
+        "Vì lượng $O_2$ cung cấp cho máu giảm làm giảm hô hấp tế bào tạo ATP (gây mệt mỏi), đồng thời cơ thể phải tăng nhịp tim để bù đắp tốc độ vận chuyển $O_2$ đến mô.",
+        "Vì cơ thể thừa quá nhiều năng lượng ATP không sử dụng hết.",
+        "Vì thận ngừng bài tiết nước tiểu ngay lập tức."
+      ],
+      "answer": 1,
+      "explanation": "Rối loạn ở hệ hô hấp làm giảm $O_2$ máu, kéo theo giảm chuyển hóa năng lượng tế bào và gây áp lực tăng gánh cho hệ tuần hoàn."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Ví dụ nào sau đây thể hiện mối quan hệ giữa trao đổi chất và phát triển ở động vật?",
+      "options": [
+        "Chim di cư tránh rét vào mùa đông.",
+        "Thiếu iodine trong khẩu phần ăn làm giảm tổng hợp hormone thyroxine, dẫn đến trẻ em chậm lớn và trí tuệ kém phát triển.",
+        "Chó tiết nước bọt khi nghe tiếng chuông báo ăn.",
+        "Cá mập đẻ trứng thai trong đại dương."
+      ],
+      "answer": 1,
+      "explanation": "Iodine lấy từ thức ăn (trao đổi chất) là nguyên liệu tạo thyroxine điều hòa chuyển hóa và phát triển hệ thần kinh, thể chất."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Sự rối loạn ở hệ tiêu hóa (như kém hấp thu kéo dài) ở trẻ em sẽ ảnh hưởng trực tiếp đến quá trình nào sau đây?",
+      "options": [
+        "Thiếu hụt nguyên liệu và năng lượng cho sinh trưởng, phát triển thể chất, đồng thời làm suy giảm hệ miễn dịch dễ mắc bệnh nhiễm trùng.",
+        "Làm tăng tốc độ phát triển chiều cao vượt trội.",
+        "Chỉ ảnh hưởng đến dạ dày, không liên quan đến hệ miễn dịch hay hệ thần kinh.",
+        "Kích thích cơ thể dậy thì sớm hơn bình thường."
+      ],
+      "answer": 0,
+      "explanation": "Dinh dưỡng từ hệ tiêu hóa là nguồn vật chất thiết yếu để xây dựng tế bào mới, tổng hợp kháng thể và phát triển hệ thần kinh."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Ở người, khi bị mất nước nặng (do tiêu chảy cấp hoặc đổ mồ hôi quá nhiều mà không bù nước), phản ứng phối hợp nào xảy ra để duy trì cân bằng nội môi?",
+      "options": [
+        "Giảm tiết ADH, thận tăng cường thải nước tiểu loãng.",
+        "Áp suất thẩm thấu máu tăng $\\to$ kích thích vùng dưới đồi gây cảm giác khát (uống nước) và tăng tiết ADH giúp thận tăng tái hấp thu nước.",
+        "Huyết áp tăng vọt gấp đôi bình thường và nhịp tim giảm xuống 30 lần/phút.",
+        "Cơ thể ngừng hoàn toàn quá trình hô hấp tế bào."
+      ],
+      "answer": 1,
+      "explanation": "Hệ thần kinh - nội tiết (vùng dưới đồi, ADH), hệ bài tiết (thận) và tập tính (uống nước) phối hợp chặt chẽ để khôi phục cân bằng nước."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Tại sao trong chăn nuôi công nghiệp, việc đảm bảo chuồng trại thoáng khí (đủ $O_2$, ít khí độc $NH_3$, $CO_2$), sạch sẽ và thức ăn cân đối lại giúp vật nuôi lớn nhanh và sinh sản tốt?",
+      "options": [
+        "Vì vật nuôi không cần hô hấp khi chuồng trại sạch sẽ.",
+        "Vì đảm bảo điều kiện tối ưu cho hô hấp, tiêu hóa, miễn dịch và giảm stress thần kinh, từ đó đồng bộ hóa và tối ưu hiệu suất sinh trưởng, sinh sản.",
+        "Vì khí $O_2$ có thể chuyển hóa trực tiếp thành thịt nạc.",
+        "Vì chuồng thoáng giúp vật nuôi chuyển sang sinh sản vô tính."
+      ],
+      "answer": 1,
+      "explanation": "Chăm sóc toàn diện giúp các quá trình sinh lí hỗ trợ nhau tối đa thay vì phải tiêu tốn năng lượng chống chọi với stress và bệnh tật."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Mối quan hệ sinh lí",
+      "question": "Điểm giống nhau cơ bản về mối quan hệ giữa các quá trình sinh lí ở thực vật và động vật là",
+      "options": [
+        "cả hai đều có hệ tuần hoàn kín và hệ thần kinh trung ương điều hòa mọi hoạt động.",
+        "cả hai đều thực hiện quang hợp để tạo chất hữu cơ cho hô hấp.",
+        "trao đổi chất và chuyển hóa năng lượng đều là cơ sở vật chất, năng lượng cho cảm ứng, sinh trưởng, phát triển và sinh sản; các quá trình tác động qua lại lẫn nhau.",
+        "sinh sản ở cả hai giới đều không phụ thuộc vào điều kiện môi trường."
+      ],
+      "answer": 2,
+      "explanation": "Dù cấu tạo khác nhau (thực vật không có hệ thần kinh, hệ tuần hoàn như động vật), ở cả hai giới, trao đổi chất và chuyển hóa năng lượng đều là nền tảng cho mọi hoạt động sống khác."
+    }
+  ]
+}

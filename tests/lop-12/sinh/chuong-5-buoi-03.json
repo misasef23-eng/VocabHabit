@@ -1,0 +1,641 @@
+{
+  "testId": "SINH12-C5-B03",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 5: Bằng chứng và cơ chế tiến hoá",
+  "title": "Bài 3: Học thuyết tiến hoá tổng hợp hiện đại",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 56,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Học thuyết tiến hoá tổng hợp hiện đại ra đời vào khoảng thời gian nào?",
+      "options": [
+        "Những năm 1860.",
+        "Những năm 1900.",
+        "Những năm 1930.",
+        "Những năm 1980."
+      ],
+      "answer": 2,
+      "explanation": "Học thuyết tiến hoá tổng hợp ra đời vào những năm 1930 khi kết nối học thuyết CLTN của Darwin với thành tựu của di truyền học hiện đại và nhiều ngành khoa học khác."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Theo thuyết tiến hoá tổng hợp hiện đại, tiến hoá nhỏ là gì?",
+      "options": [
+        "Quá trình hình thành các đơn vị phân loại trên loài như chi, họ, bộ, lớp.",
+        "Quá trình thay đổi tần số allele và tần số các kiểu gene của quần thể từ thế hệ này sang thế hệ khác.",
+        "Quá trình biến đổi kiểu hình của một cá thể trong suốt đời sống của nó.",
+        "Quá trình tổng hợp các chất hữu cơ từ chất vô cơ trên Trái Đất nguyên thuỷ."
+      ],
+      "answer": 1,
+      "explanation": "Tiến hoá nhỏ là quá trình biến đổi tần số allele và tần số kiểu gene của quần thể qua các thế hệ."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Theo thuyết tiến hoá tổng hợp hiện đại, đơn vị của tiến hoá nhỏ là gì?",
+      "options": [
+        "Cá thể sinh vật.",
+        "Quần thể.",
+        "Giao tử.",
+        "Hệ sinh thái."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi quần thể có vốn gene đặc trưng và cấu trúc di truyền có thể biến đổi qua các thế hệ nên quần thể là đơn vị của tiến hoá nhỏ (cá thể chỉ có kiểu gene cố định trong đời)."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Theo thuyết tiến hoá tổng hợp hiện đại, năm nhân tố tiến hoá bao gồm những nhân tố nào?",
+      "options": [
+        "Đột biến, thường biến, chọn lọc nhân tạo, giao phối ngẫu nhiên, cách li địa lí.",
+        "Đột biến, phiêu bạt di truyền, dòng gene, chọn lọc tự nhiên và giao phối không ngẫu nhiên.",
+        "Đột biến, chọn lọc tự nhiên, di truyền ngoài nhân, sinh sản vô tính, đa bội hoá.",
+        "Phiêu bạt di truyền, dòng gene, giao phối ngẫu nhiên, thường biến, biến dị tổ hợp."
+      ],
+      "answer": 1,
+      "explanation": "Năm nhân tố tiến hoá làm thay đổi tần số allele và/hoặc tần số kiểu gene của quần thể là: đột biến, phiêu bạt di truyền, dòng gene, chọn lọc tự nhiên và giao phối không ngẫu nhiên."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Trong các nhân tố tiến hoá, nhân tố nào tạo ra các allele mới làm phong phú vốn gene của quần thể, cung cấp nguồn nguyên liệu sơ cấp cho tiến hoá?",
+      "options": [
+        "Đột biến.",
+        "Chọn lọc tự nhiên.",
+        "Phiêu bạt di truyền.",
+        "Giao phối không ngẫu nhiên."
+      ],
+      "answer": 0,
+      "explanation": "Đột biến gene làm xuất hiện các allele mới hoặc biến allele này thành allele khác, tạo nguồn nguyên liệu cho tiến hoá."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Tuy tần số đột biến tự phát ở mỗi gene rất thấp, vì sao đột biến vẫn có vai trò rất lớn trong việc làm phong phú vốn gene của quần thể?",
+      "options": [
+        "Vì mọi đột biến đều là đột biến trội có lợi.",
+        "Vì mỗi cá thể có rất nhiều gene và quần thể có số lượng cá thể lớn nên tổng số đột biến phát sinh trong quần thể ở mỗi thế hệ là đáng kể.",
+        "Vì đột biến luôn xảy ra theo một hướng xác định có lợi cho sinh vật.",
+        "Vì đột biến lập tức làm thay đổi mạnh tần số allele chỉ sau $1$ thế hệ."
+      ],
+      "answer": 1,
+      "explanation": "Tần số đột biến trên từng gene nhỏ, nhưng nhân với hàng chục nghìn gene trên mỗi cá thể và số lượng cá thể lớn trong quần thể tạo ra nguồn biến dị vô cùng phong phú."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Phiêu bạt di truyền là quá trình nào sau đây?",
+      "options": [
+        "Sự di chuyển các allele vào hoặc ra khỏi quần thể qua di cư và nhập cư.",
+        "Quá trình thay đổi tần số allele của quần thể gây nên bởi các yếu tố ngẫu nhiên (như bão tố, lũ lụt, hoả hoạn, phát tán một nhóm nhỏ cá thể...).",
+        "Quá trình các cá thể có họ hàng gần giao phối với nhau.",
+        "Quá trình giữ lại các cá thể mang đặc điểm thích nghi theo hướng xác định."
+      ],
+      "answer": 1,
+      "explanation": "Phiêu bạt di truyền là sự biến đổi tần số allele do các yếu tố ngẫu nhiên tác động không phân biệt kiểu gene có lợi, hại hay trung tính."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Đặc điểm nào sau đây là đúng khi nói về tác động của phiêu bạt di truyền?",
+      "options": [
+        "Làm thay đổi tần số allele theo một hướng xác định có lợi cho quần thể.",
+        "Chỉ loại bỏ các allele có hại, luôn giữ lại các allele có lợi.",
+        "Có thể làm biến mất hoàn toàn một loại allele nào đó bất kể có lợi, có hại hay trung tính; tác động càng mạnh khi kích thước quần thể càng nhỏ.",
+        "Luôn làm tăng độ đa dạng di truyền của quần thể."
+      ],
+      "answer": 2,
+      "explanation": "Phiêu bạt di truyền tác động ngẫu nhiên nên có thể loại bỏ cả allele có lợi, làm giảm đa dạng di truyền và tác động càng mạnh ở quần thể kích thước nhỏ."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Trong Hình 21.1, việc gió bão thổi một nhóm ít bọ rùa từ đất liền ra đảo xa lập quần thể mới, sau đó hoả hoạn tiêu diệt gần hết cá thể trên đảo chỉ còn vài cá thể sống sót minh hoạ cho nhân tố tiến hoá nào?",
+      "options": [
+        "Chọn lọc tự nhiên.",
+        "Phiêu bạt di truyền.",
+        "Giao phối không ngẫu nhiên.",
+        "Đột biến gene."
+      ],
+      "answer": 1,
+      "explanation": "Cả hiệu ứng phát tán nhóm nhỏ cá thể ra đảo và sự cố hoả hoạn diệt gần hết cá thể đều là những nguyên nhân ngẫu nhiên gây ra phiêu bạt di truyền."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Dòng gene (di – nhập gene) là gì?",
+      "options": [
+        "Sự thay đổi trình tự nucleotide bên trong một gene.",
+        "Sự di chuyển các allele vào hoặc ra khỏi quần thể thông qua sự di chuyển của các cá thể hữu thụ hoặc các giao tử của chúng.",
+        "Sự trao đổi chéo giữa hai NST tương đồng trong giảm phân.",
+        "Sự truyền gene từ tế bào chất của mẹ sang con."
+      ],
+      "answer": 1,
+      "explanation": "Dòng gene là sự trao đổi allele giữa các quần thể thông qua sự di cư, nhập cư của các cá thể hữu thụ hoặc sự phát tán giao tử (như hạt phấn)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Mức độ làm thay đổi tần số allele của quần thể nhận dưới tác động của dòng gene phụ thuộc vào hai yếu tố nào sau đây?",
+      "options": [
+        "Tần số đột biến và kích thước bộ NST.",
+        "Sự chênh lệch tần số allele giữa quần thể cho và quần thể nhận, và hệ số nhập cư ($m$).",
+        "Mức độ giao phối cận huyết và thời gian thế hệ của loài.",
+        "Áp lực chọn lọc tự nhiên và tỉ lệ giới tính."
+      ],
+      "answer": 1,
+      "explanation": "Độ chênh lệch tần số allele giữa quần thể cho và nhận càng lớn và hệ số nhập cư $m$ càng lớn thì tần số allele của quần thể nhận thay đổi càng mạnh."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Hệ số nhập cư ($m$) trong nghiên cứu dòng gene được tính bằng công thức nào?",
+      "options": [
+        "Tỉ số giữa số cá thể nhập cư trên số cá thể ban đầu của quần thể cho.",
+        "Tỉ số giữa số cá thể nhập vào quần thể nhận trên tổng số cá thể của quần thể nhận sau khi nhập cư.",
+        "Tỉ số giữa số cá thể xuất cư trên tổng số cá thể của quần thể nhận.",
+        "Hiệu số giữa tần số allele của quần thể cho và quần thể nhận."
+      ],
+      "answer": 1,
+      "explanation": "Theo SGK, hệ số nhập cư $m$ là tỉ số giữa số cá thể nhập vào quần thể nhận trên tổng số các cá thể của quần thể nhận sau khi nhập cư."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Một quần thể nhận đang có $800$ cá thể với tần số allele $A$ là $0,4$. Có $200$ cá thể hữu thụ từ một quần thể cho (có tần số allele $A$ là $0,9$) nhập cư vào quần thể nhận. Hệ số nhập cư $m$ và tần số allele $A$ của quần thể nhận ngay sau khi nhập cư lần lượt là bao nhiêu?",
+      "options": [
+        "$m = 0,25$; $p(A) = 0,525$.",
+        "$m = 0,20$; $p(A) = 0,50$.",
+        "$m = 0,20$; $p(A) = 0,65$.",
+        "$m = 0,25$; $p(A) = 0,50$."
+      ],
+      "answer": 1,
+      "explanation": "Tổng số cá thể sau nhập cư $= 800 + 200 = 1000 \\Rightarrow m ="
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Khi nào dòng gene có thể làm tăng sự đa dạng di truyền của quần thể?",
+      "options": [
+        "Khi các cá thể nhập cư có kiểu gene đồng hợp hoàn toàn giống quần thể nhận.",
+        "Khi dòng gene mang thêm các loại allele mới chưa từng có (hoặc rất hiếm) vào quần thể nhận.",
+        "Khi toàn bộ cá thể của quần thể xuất cư hết sang nơi khác.",
+        "Khi hệ số nhập cư $m = 0$."
+      ],
+      "answer": 1,
+      "explanation": "Dòng gene đưa thêm các allele mới từ quần thể khác vào vốn gene của quần thể nhận sẽ làm tăng sự đa dạng di truyền của quần thể đó."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Dưới góc độ của học thuyết tiến hoá tổng hợp hiện đại, chọn lọc tự nhiên tác động trực tiếp lên cấp độ nào và gián tiếp làm thay đổi yếu tố nào?",
+      "options": [
+        "Tác động trực tiếp lên kiểu gene, gián tiếp làm thay đổi kiểu hình.",
+        "Tác động trực tiếp lên kiểu hình, qua đó gián tiếp làm thay đổi tần số kiểu gene và tần số allele của quần thể.",
+        "Tác động trực tiếp lên trình tự nucleotide của DNA, gián tiếp gây đột biến.",
+        "Tác động trực tiếp lên giao tử, không tác động lên cơ thể trưởng thành."
+      ],
+      "answer": 1,
+      "explanation": "Các nhân tố môi trường (tác nhân chọn lọc) tác động trực tiếp lên kiểu hình của cá thể, từ đó gián tiếp làm thay đổi tần số kiểu gene và tần số allele của quần thể."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Nhân tố tiến hoá nào là nhân tố <strong>duy nhất</strong> làm thay đổi tần số allele theo một hướng xác định và hình thành nên quần thể có các đặc điểm thích nghi?",
+      "options": [
+        "Đột biến.",
+        "Phiêu bạt di truyền.",
+        "Dòng gene.",
+        "Chọn lọc tự nhiên."
+      ],
+      "answer": 3,
+      "explanation": "Chọn lọc tự nhiên là nhân tố tiến hoá duy nhất định hướng quá trình tiến hoá, làm tăng tần số allele quy định đặc điểm thích nghi và hình thành quần thể thích nghi."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "So sánh tốc độ thay đổi tần số allele của chọn lọc tự nhiên khi chống lại allele trội với khi chống lại allele lặn (ở cùng một áp lực chọn lọc), nhận định nào sau đây là đúng?",
+      "options": [
+        "Chọn lọc chống lại allele trội làm thay đổi tần số allele nhanh hơn so với chọn lọc chống lại allele lặn.",
+        "Chọn lọc chống lại allele lặn làm thay đổi tần số allele nhanh hơn so với chọn lọc chống lại allele trội.",
+        "Tốc độ thay đổi tần số allele là hoàn toàn như nhau ở cả hai trường hợp.",
+        "Chọn lọc tự nhiên không thể làm thay đổi tần số allele trội."
+      ],
+      "answer": 0,
+      "explanation": "Allele trội biểu hiện ra kiểu hình ở cả trạng thái đồng hợp ($AA$) và dị hợp ($Aa$) nên nhanh chóng bị CLTN tác động; còn allele lặn chỉ biểu hiện ở trạng thái đồng hợp ($aa$) và ẩn giấu trong dị hợp ($Aa$) nên bị đào thải chậm hơn rất nhiều."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Trong trường hợp nào sau đây, chọn lọc tự nhiên không làm nghèo vốn gene mà vẫn duy trì được sự đa dạng di truyền của quần thể?",
+      "options": [
+        "Khi chọn lọc chỉ giữ lại duy nhất một kiểu gene đồng hợp trội.",
+        "Khi áp lực chọn lọc cực lớn loại bỏ toàn bộ kiểu hình lặn.",
+        "Khi các cá thể có kiểu gene dị hợp tử có sức sống và khả năng thích nghi cao hơn so với các cá thể đồng hợp tử (ưu thế dị hợp).",
+        "Khi quần thể chỉ gồm một loại allele duy nhất."
+      ],
+      "answer": 2,
+      "explanation": "Khi cá thể dị hợp tử có giá trị thích nghi cao nhất, CLTN sẽ duy trì đồng thời cả hai loại allele trong quần thể, giữ vững độ đa dạng di truyền."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Nhân tố tiến hoá nào sau đây <strong>không</strong> làm thay đổi tần số allele nhưng làm thay đổi tần số các kiểu gene của quần thể theo hướng tăng đồng hợp, giảm dị hợp?",
+      "options": [
+        "Đột biến.",
+        "Chọn lọc tự nhiên.",
+        "Phiêu bạt di truyền.",
+        "Giao phối không ngẫu nhiên."
+      ],
+      "answer": 3,
+      "explanation": "Giao phối không ngẫu nhiên (giao phối cận huyết và giao phối có lựa chọn) không làm thay đổi tần số allele, chỉ làm tăng tần số kiểu gene đồng hợp, giảm tần số kiểu gene dị hợp và luôn làm giảm đa dạng di truyền."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Những nhân tố tiến hoá nào sau đây có thể làm phong phú thêm vốn gene (tăng đa dạng di truyền) của quần thể?",
+      "options": [
+        "Đột biến và dòng gene.",
+        "Chọn lọc tự nhiên và phiêu bạt di truyền.",
+        "Phiêu bạt di truyền và giao phối không ngẫu nhiên.",
+        "Giao phối không ngẫu nhiên và chọn lọc tự nhiên."
+      ],
+      "answer": 0,
+      "explanation": "Đột biến tạo allele mới và dòng gene có thể đưa thêm allele mới từ quần thể khác vào nên đều có khả năng làm tăng đa dạng di truyền của quần thể."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Những nhân tố tiến hoá nào sau đây làm thay đổi tần số allele của quần thể <strong>không</strong> theo một hướng xác định?",
+      "options": [
+        "Chọn lọc tự nhiên và giao phối không ngẫu nhiên.",
+        "Đột biến, phiêu bạt di truyền và dòng gene.",
+        "Chỉ có phiêu bạt di truyền.",
+        "Chỉ có chọn lọc tự nhiên và đột biến."
+      ],
+      "answer": 1,
+      "explanation": "Đột biến, phiêu bạt di truyền và dòng gene đều làm thay đổi tần số allele một cách vô hướng (không theo hướng xác định); chỉ có CLTN làm thay đổi tần số allele có hướng."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Trong học thuyết tiến hoá tổng hợp hiện đại, mức độ thích nghi của một cá thể sinh vật với môi trường được đo bằng đại lượng nào?",
+      "options": [
+        "Tuổi thọ tối đa của cá thể đó.",
+        "Kích thước cơ thể tối đa của cá thể đó.",
+        "Giá trị thích nghi, thể hiện qua tổng số cá thể con mà cá thể đó sinh ra trong suốt cuộc đời có thể sống sót được cho đến khi sinh sản.",
+        "Số lượng đột biến có trong hệ gene của cá thể đó."
+      ],
+      "answer": 2,
+      "explanation": "Giá trị thích nghi được đo bằng tổng số đời con hữu thụ mà cá thể đó đóng góp cho thế hệ tiếp theo (ví dụ cây vân sam sống nghìn năm và cây 1 năm nếu tạo ra số cây con trưởng thành như nhau thì khả năng thích nghi như nhau)."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Khi nói về cơ chế hình thành quần thể vi khuẩn kháng thuốc kháng sinh penicillin, phát biểu nào sau đây là đúng?",
+      "options": [
+        "Penicillin là tác nhân đột biến trực tiếp tạo ra gene kháng penicillin ở vi khuẩn.",
+        "Đột biến kháng penicillin xuất hiện ngẫu nhiên từ trước khi có thuốc; penicillin đóng vai trò tác nhân chọn lọc giữ lại và làm tăng nhanh số lượng vi khuẩn mang đột biến kháng thuốc.",
+        "Chỉ khi tiếp xúc với penicillin thì vi khuẩn mới bắt đầu tái bản DNA để tạo gene kháng thuốc.",
+        "Sau khi tất cả vi khuẩn đều kháng penicillin, đặc điểm này không còn di truyền được nữa."
+      ],
+      "answer": 1,
+      "explanation": "Đột biến kháng kháng sinh xuất hiện ngẫu nhiên sẵn có trong quần thể trước khi dùng thuốc; kháng sinh chỉ đóng vai trò chọn lọc."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Tại sao mọi đặc điểm thích nghi trên cơ thể sinh vật đều chỉ mang tính hợp lí tương đối?",
+      "options": [
+        "Vì chọn lọc tự nhiên chỉ chọn lọc các biến dị di truyền có sẵn trong quần thể.",
+        "Vì các đặc điểm thích nghi thường mang tính dung hoà giữa lợi ích và bất lợi.",
+        "Vì một đặc điểm chỉ có lợi trong môi trường này nhưng có thể vô dụng hoặc có hại trong môi trường khác.",
+        "Cả ba nguyên nhân nêu trên đều đúng."
+      ],
+      "answer": 3,
+      "explanation": "Tính tương đối của đặc điểm thích nghi bắt nguồn từ 3 nguyên nhân: CLTN chỉ chọn trên biến dị sẵn có, tính dung hoà lợi – hại (như đuôi chim công đực), và sự thay đổi của điều kiện môi trường."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Ví dụ về loài dơi có cấu trúc cánh là lớp màng da nối các ngón tay của chi trước (giống xương chi trước các loài thú khác) chứ không có cấu trúc cánh lông vũ như chim minh hoạ cho nguyên nhân nào của tính tương đối ở đặc điểm thích nghi?",
+      "options": [
+        "Chọn lọc tự nhiên chỉ lựa chọn những biến dị di truyền có sẵn trong quần thể (dựa trên vật liệu tiến hoá có sẵn từ tổ tiên).",
+        "Tính dung hoà giữa lợi ích sinh sản và nguy cơ bị săn mồi.",
+        "Đặc điểm thích nghi mất tác dụng khi môi trường thay đổi.",
+        "Do giao phối cận huyết làm mất gene quy định lông vũ."
+      ],
+      "answer": 0,
+      "explanation": "CLTN không thể \"thiết kế\" từ đầu mà chỉ cải biến từ cấu trúc xương chi trước vốn có sẵn ở tổ tiên lớp Thú."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Bộ lông sặc sỡ của chim công đực giúp thu hút nhiều chim cái để tăng khả năng sinh sản nhưng đồng thời cũng khiến nó dễ bị kẻ thù săn mồi phát hiện. Đây là ví dụ minh hoạ cho nguyên nhân nào của tính tương đối ở đặc điểm thích nghi?",
+      "options": [
+        "CLTN chỉ chọn các biến dị có sẵn.",
+        "Các đặc điểm thích nghi mang tính dung hoà giữa mặt có lợi và mặt bất lợi.",
+        "Đột biến gene luôn gây hại ở mọi môi trường.",
+        "Phiêu bạt di truyền làm mất màu lông nguỵ trang."
+      ],
+      "answer": 1,
+      "explanation": "Bộ lông sặc sỡ của chim công đực là ví dụ kinh điển về sự đánh đổi (dung hoà) giữa lợi thế sinh sản và bất lợi trong sống sót trước vật ăn thịt."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Khái niệm \"loài sinh học\" phổ biến nhất hiện nay do nhà tiến hoá học nào đề xuất?",
+      "options": [
+        "Charles Darwin.",
+        "Hugo de Vries.",
+        "Ernst Mayr.",
+        "Thomas Hunt Morgan."
+      ],
+      "answer": 2,
+      "explanation": "Khái niệm loài sinh học do nhà tiến hoá học lỗi lạc Ernst Mayr đưa ra được sử dụng rộng rãi nhất hiện nay."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Theo Ernst Mayr, loài sinh học được định nghĩa như thế nào?",
+      "options": [
+        "Là tập hợp các cá thể có hình thái bên ngoài hoàn toàn giống nhau.",
+        "Là một hoặc nhóm các quần thể gồm các cá thể có khả năng giao phối với nhau trong tự nhiên sinh ra đời con hữu thụ nhưng cách li sinh sản với nhóm quần thể khác tương tự.",
+        "Là tập hợp các cá thể sống trong cùng một hệ sinh thái và có cùng nguồn thức ăn.",
+        "Là một quần thể duy nhất có tần số kiểu gene đạt trạng thái cân bằng Hardy – Weinberg."
+      ],
+      "answer": 1,
+      "explanation": "Tiêu chuẩn cốt lõi của khái niệm loài sinh học (Ernst Mayr) là khả năng giao phối tự nhiên sinh đời con hữu thụ bên trong loài và cách li sinh sản với các loài khác."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Cách li sinh sản là gì?",
+      "options": [
+        "Sự ngăn cách giữa hai quần thể bởi sông lớn, núi cao hoặc đại dương.",
+        "Những đặc điểm sinh học ngăn cản các cá thể cho dù sống cùng nhau cũng không giao phối với nhau, hoặc có giao phối cũng không sinh ra đời con hữu thụ.",
+        "Hiện tượng các cá thể cùng loài di cư sang các châu lục khác nhau.",
+        "Hiện tượng các cá thể trong cùng một quần thể tự thụ phấn bắt buộc."
+      ],
+      "answer": 1,
+      "explanation": "Cách li sinh sản là các trở ngại sinh học (trước hợp tử hoặc sau hợp tử) ngăn cản sự giao phối hoặc ngăn cản việc tạo ra đời con hữu thụ."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Trong quá trình hình thành loài khác khu vực địa lí (Hình 21.2), vai trò chính của các trở ngại địa lí (núi cao, đại dương, sông lớn...) là gì?",
+      "options": [
+        "Trực tiếp gây ra các đột biến định hướng giống nhau ở các quần thể.",
+        "Ngăn cản dòng gene giữa các quần thể, tạo điều kiện để các nhân tố tiến hoá phân hoá vốn gene độc lập giữa các quần thể đó.",
+        "Trực tiếp làm xuất hiện ngay lập tức sự cách li sinh sản chỉ sau $1$ thế hệ.",
+        "Thúc đẩy sự trao đổi allele mạnh mẽ giữa quần thể trên đảo và đất liền."
+      ],
+      "answer": 1,
+      "explanation": "Trở ngại địa lí ngăn cản dòng gene (điều kiện cần nhưng chưa đủ); từ đó đột biến, CLTN, phiêu bạt di truyền phân hoá vốn gene dẫn đến xuất hiện cách li sinh sản."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Phát biểu nào sau đây đúng về vai trò của cách li địa lí trong hình thành loài mới?",
+      "options": [
+        "Hễ có cách li địa lí thì chắc chắn luôn dẫn đến hình thành loài mới.",
+        "Ngăn cản dòng gene do cách li địa lí là điều kiện cần nhưng chưa đủ; loài mới chỉ thực sự hình thành khi sự phân hoá vốn gene dẫn đến cách li sinh sản.",
+        "Cách li địa lí là nhân tố trực tiếp làm biến đổi tần số allele của quần thể.",
+        "Phần lớn các loài trong tự nhiên hình thành mà không cần cách li địa lí."
+      ],
+      "answer": 1,
+      "explanation": "Phần lớn các loài trong tự nhiên hình thành nhờ cách li địa lí, nhưng cách li địa lí chỉ là điều kiện cần (ngăn dòng gene), còn cách li sinh sản mới là dấu hiệu kết thúc quá trình hình thành loài mới."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Vì sao quá trình hình thành loài cùng khu vực địa lí khó xảy ra hơn so với hình thành loài khác khu vực địa lí?",
+      "options": [
+        "Vì trong cùng khu vực địa lí không xảy ra đột biến gene.",
+        "Vì các quần thể sống cùng khu vực địa lí thường xuyên xảy ra dòng gene giữa chúng, làm đồng nhất hoá vốn gene và cản trở sự phân hoá.",
+        "Vì chọn lọc tự nhiên không tác động lên các quần thể sống cùng khu vực địa lí.",
+        "Vì các loài thực vật không thể đa bội hoá trong cùng khu vực địa lí."
+      ],
+      "answer": 1,
+      "explanation": "Dòng gene liên tục giữa các quần thể cùng khu vực địa lí ngăn cản sự phân hoá vốn gene nên cách li sinh sản khó hình thành hơn."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Trong tự nhiên, con đường hình thành loài cùng khu vực địa lí (như đa bội hoá, lai xa kèm đa bội hoá) thường hay xảy ra ở nhóm sinh vật nào và có đặc điểm gì về tốc độ?",
+      "options": [
+        "Hay xảy ra ở động vật có vú; diễn ra vô cùng chậm chạp.",
+        "Hay xảy ra ở thực vật hơn so với động vật; khi đã xuất hiện cách li sinh sản (do đa bội hoá) thì loài mới hình thành rất nhanh chóng.",
+        "Chỉ xảy ra ở vi khuẩn; mất hàng trăm triệu năm.",
+        "Hay xảy ra ở chim và bò sát; không tạo ra cách li sinh sản."
+      ],
+      "answer": 1,
+      "explanation": "Hình thành loài cùng khu vực địa lí bằng đa bội hoá hay gặp ở thực vật (vì thực vật có thể tự thụ phấn, sinh sản sinh dưỡng và không có cơ chế xác định giới tính phức tạp như động vật), tạo cách li sinh sản và loài mới rất nhanh."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Trong quần thể cây lưỡng bội ($2n$), nếu đột biến đa bội tạo ra cây tứ bội ($4n$) có khả năng tự thụ phấn sinh ra quần thể tứ bội, vì sao quần thể tứ bội ($4n$) này được coi là một loài mới cách li sinh sản với quần thể lưỡng bội ($2n$) gốc?",
+      "options": [
+        "Vì cây tứ bội không thể nở hoa cùng mùa với cây lưỡng bội.",
+        "Vì khi cây tứ bội ($4n$) lai với cây lưỡng bội ($2n$) sẽ tạo ra cây tam bội ($3n$) bất thụ.",
+        "Vì cây tứ bội có bộ NST ít hơn cây lưỡng bội.",
+        "Vì hạt phấn của cây tứ bội không thể rơi vào nhuỵ của cây lưỡng bội."
+      ],
+      "answer": 1,
+      "explanation": "Lai giữa $4n$ và $2n$ tạo hợp tử $3n$ bất thụ (không giảm phân bình thường tạo giao tử hữu thụ), tạo ra hàng rào cách li sinh sản sau hợp tử ngay lập tức."
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Theo Hình 21.3 về quá trình hình thành loài lúa mì hiện đại (<i>Triticum aestivum</i>), loài lúa mì này có bộ NST là bao nhiêu và được hình thành từ bao nhiêu loài lưỡng bội tổ tiên?",
+      "options": [
+        "$2n = 28$, từ $2$ loài lưỡng bội.",
+        "$6n = 42$ ($2n_{AA} + 2n_{BB} + 2n_{DD} = 42$), từ $3$ loài lưỡng bội (mỗi loài đều có $2n = 14$).",
+        "$4n = 28$, từ $1$ loài lưỡng bội tự đa bội hoá.",
+        "$6n = 42$, từ $1$ loài lưỡng bội có $2n = 7$."
+      ],
+      "answer": 1,
+      "explanation": "Lúa mì hiện đại (<i>Triticum aestivum</i>) là thể dị đa bội (lục bội $6n = 42$) hình thành qua $2$ lần lai xa kèm đa bội hoá từ $3$ loài lưỡng bội (<i>Triticum urartu</i> $2n_{AA}=14$, <i>Aegilops speltoides</i> $2n_{BB}=14$, <i>Aegilops tauschii</i> $2n_{DD}=14$)."
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Trong sơ đồ hình thành lúa mì hiện đại (Hình 21.3), vì sao con lai khác loài mang bộ NST $n_A + n_B = 14$ bị bất thụ, nhưng sau khi đa bội hoá thành <i>Triticum turgidum</i> ($2n_{AA} + 2n_{BB} = 28$) lại trở nên hữu thụ?",
+      "options": [
+        "Vì đa bội hoá làm mất toàn bộ bộ NST của loài <i>Aegilops speltoides</i>.",
+        "Vì ở con lai $n_A + n_B = 14$, các NST không tồn tại thành cặp tương đồng nên rối loạn giảm phân; sau khi đa bội hoá, mỗi NST đều có chiếc tương đồng để tiếp hợp và phân li bình thường trong giảm phân.",
+        "Vì đa bội hoá làm biến đổi toàn bộ gene trong nhân thành gene ngoài nhân.",
+        "Vì chỉ những cây có số NST chia hết cho $4$ mới có thể quang hợp được."
+      ],
+      "answer": 1,
+      "explanation": "Đa bội hoá nhân đôi bộ NST đơn bội của cả hai loài bố mẹ tạo thành các cặp NST tương đồng hoàn chỉnh, giúp giảm phân tạo giao tử bình thường và phục hồi khả năng hữu thụ."
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Nếu tiến hành lai xa giữa loài $A$ ($2n = 16$) với loài $B$ ($2n = 18$) rồi gây đa bội hoá con lai $F_1$ để tạo thành loài mới song lưỡng bội hữu thụ, tế bào sinh dưỡng của loài mới này có bao nhiêu NST?",
+      "options": [
+        "$17$.",
+        "$32$.",
+        "$34$.",
+        "$36$."
+      ],
+      "answer": 2,
+      "explanation": "Giao tử loài $A$ có $n_A = 8$, giao tử loài $B$ có $n_B = 9$. Con lai $F_1$ có $8 + 9 = 17$ NST (bất thụ). Đa bội hoá tạo thể song lưỡng bội có $2n_A + 2n_B = 16 + 18 = 34$ NST."
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Một quần thể thực vật lưỡng bội đang có kích thước lớn với cấu trúc di truyền $0,36\\,AA : 0,48\\,Aa : 0,16\\,aa$. Một trận cháy rừng đột ngột quét qua tiêu diệt ngẫu nhiên $95\\%$ cá thể, chỉ còn lại $10$ cá thể sống sót đều có kiểu gene $aa$. Nhân tố tiến hoá nào đã tác động và kết quả đối với vốn gene của quần thể là gì?",
+      "options": [
+        "Chọn lọc tự nhiên; giữ lại allele lặn có lợi $a$.",
+        "Phiêu bạt di truyền; làm biến mất hoàn toàn allele $A$ khỏi quần thể và làm giảm mạnh đa dạng di truyền.",
+        "Giao phối không ngẫu nhiên; tần số allele $A$ vẫn giữ nguyên bằng $0,6$.",
+        "Dòng gene; đưa thêm allele $a$ từ quần thể bên cạnh sang."
+      ],
+      "answer": 1,
+      "explanation": "Hoả hoạn là yếu tố ngẫu nhiên gây phiêu bạt di truyền, có thể làm biến mất đột ngột hoàn toàn một allele ($A$) khỏi quần thể nhỏ sau thảm hoạ."
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Một quần thể có kích thước nhỏ sống trên đảo có tần số allele $A = 0,2$, còn một quần thể rất lớn trên đất liền có tần số allele $A = 0,8$. Nếu mỗi thế hệ có dòng gene một chiều từ đất liền ra đảo với hệ số nhập cư $m = 0,1$, thì sau $1$ thế hệ, tần số allele $A$ trên đảo sẽ thay đổi như thế nào?",
+      "options": [
+        "Giảm từ $0,20$ xuống $0,14$.",
+        "Tăng từ $0,20$ lên $0,26$.",
+        "Tăng từ $0,20$ lên $0,50$.",
+        "Không thay đổi, vẫn bằng $0,20$."
+      ],
+      "answer": 1,
+      "explanation": "Tần số allele $A$ mới trên đảo $= (1 - m)p_{\text{đảo}} + m p_{\text{đất liền}} = 0,9 \times 0,2 + 0,1 \times 0,8 = 0,18 + 0,08 = 0,26$."
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Xét một quần thể ngẫu phối lớn có $p(A) = 0,5;\\; q(a) = 0,5$. Giả sử môi trường thay đổi làm xuất hiện áp lực chọn lọc tự nhiên mạnh chống lại kiểu hình lặn $aa$ ($100\\%$ cá thể $aa$ chết trước tuổi sinh sản, còn $AA$ và $Aa$ sống sót và sinh sản bình thường). Sau $1$ thế hệ chọn lọc (từ $P$ sang $F_1$), tần số allele $a$ ở giai đoạn hợp tử $F_1$ giảm từ $0,5$ xuống bao nhiêu?",
+      "options": [
+        "$0,25$.",
+        "$",
+        "$0,167$.",
+        "$0,00$."
+      ],
+      "answer": 1,
+      "explanation": "Ở $P$ cân bằng: $0,25\\,AA : 0,50\\,Aa : 0,25\\,aa$. Sau khi loại bỏ $aa$, các cá thể sinh sản có tỉ lệ $"
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Với điều kiện xã hội hiện đại ngày nay (giao thông toàn cầu phát triển, con người di chuyển và kết hôn giữa các châu lục rất dễ dàng), liệu loài người (<i>Homo sapiens</i>) có khả năng tiến hoá phân tách thành nhiều loài mới ngay trên Trái Đất hay không?",
+      "options": [
+        "Có, vì khí hậu ở các châu lục rất khác nhau nên chắc chắn tạo loài mới trong vài thế kỉ tới.",
+        "Rất khó (gần như không), vì sự giao lưu, di cư toàn cầu tạo ra dòng gene liên tục giữa các quần thể người, ngăn cản sự cách li địa lí và phân hoá vốn gene.",
+        "Có, vì con người có kích thước dân số lớn nên phiêu bạt di truyền tác động cực mạnh.",
+        "Không, vì ở loài người không còn xảy ra đột biến gene nữa."
+      ],
+      "answer": 1,
+      "explanation": "Điều kiện tiên quyết của hình thành loài là ngăn cản dòng gene; sự di cư và kết hôn xuyên lục địa duy trì dòng gene mạnh mẽ nên không thể hình thành cách li sinh sản giữa các quần thể người."
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Con người ngày nay có khả năng chế tạo công cụ, thuốc men, nhà cửa để thích nghi rất tốt với môi trường. Vậy loài người có còn chịu sự tác động của chọn lọc tự nhiên nữa hay không?",
+      "options": [
+        "Không còn, vì y học hiện đại đã loại bỏ hoàn toàn sự khác biệt về khả năng sống sót và sinh sản giữa mọi người.",
+        "Vẫn còn, vì vẫn tồn tại sự khác biệt về khả năng sống sót (trước bệnh tật mới, đột biến gây chết phôi...) và khả năng sinh sản giữa các kiểu gene khác nhau trong quần thể người.",
+        "Chỉ còn chịu tác động của chọn lọc nhân tạo chứ không chịu chọn lọc tự nhiên.",
+        "Không còn, vì loài người là loài duy nhất không chịu quy luật sinh học."
+      ],
+      "answer": 1,
+      "explanation": "Miễn là còn biến dị di truyền ảnh hưởng đến khả năng sống sót (như miễn dịch với dịch bệnh, đột biến gây sảy thai) và mức sinh sản thì chọn lọc tự nhiên vẫn tiếp tục tác động lên loài người."
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Điểm khác biệt cơ bản nhất về sự biến động tần số allele gây nên bởi chọn lọc tự nhiên so với phiêu bạt di truyền là gì?",
+      "options": [
+        "Chọn lọc tự nhiên chỉ tác động ở quần thể nhỏ, phiêu bạt di truyền chỉ tác động ở quần thể lớn.",
+        "Chọn lọc tự nhiên làm thay đổi tần số allele theo một hướng xác định (tăng allele thích nghi), còn phiêu bạt di truyền làm thay đổi tần số allele một cách ngẫu nhiên, vô hướng.",
+        "Phiêu bạt di truyền luôn làm tăng đa dạng di truyền, còn chọn lọc tự nhiên luôn làm giảm.",
+        "Chọn lọc tự nhiên không làm thay đổi tần số allele, còn phiêu bạt di truyền làm thay đổi tần số allele."
+      ],
+      "answer": 1,
+      "explanation": "CLTN định hướng theo giá trị thích nghi của kiểu hình, trong khi phiêu bạt di truyền hoàn toàn ngẫu nhiên không phân biệt allele có lợi hay có hại."
+    },
+    {
+      "id": "q44",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Trong một quần thể giao phối, nếu không có đột biến, không có dòng gene và không có chọn lọc tự nhiên, nhưng tần số allele vẫn biến động thất thường qua các thế hệ và cuối cùng một allele bị cố định ($p = 1$). Nguyên nhân rất có thể là do đâu?",
+      "options": [
+        "Quần thể có kích thước vô cùng lớn và ngẫu phối.",
+        "Quần thể đang giao phối cận huyết nghiêm ngặt.",
+        "Quần thể có kích thước nhỏ nên chịu tác động mạnh của phiêu bạt di truyền.",
+        "Quần thể đang chịu tác động của thường biến."
+      ],
+      "answer": 2,
+      "explanation": "Ở quần thể kích thước nhỏ không có CLTN, đột biến hay dòng gene, phiêu bạt di truyền làm tần số allele dao động ngẫu nhiên và có thể đẩy một allele tới cố định ($p=1$) hoặc biến mất ($p=0$)."
+    },
+    {
+      "id": "q45",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá tổng hợp hiện đại",
+      "question": "Cho các phát biểu sau theo học thuyết tiến hoá tổng hợp hiện đại:\n(1) Giao phối không ngẫu nhiên không làm thay đổi tần số allele nhưng vẫn là một nhân tố tiến hoá.\n(2) Mọi loài mới đều bắt buộc phải hình thành qua con đường cách li địa lí.\n(3) Dòng gene luôn làm giảm sự khác biệt về vốn gene giữa quần thể cho và quần thể nhận.\n(4) Chọn lọc tự nhiên có thể loại bỏ hoàn toàn một allele lặn gây chết ra khỏi quần thể ngẫu phối chỉ sau $1$ thế hệ.\nSố phát biểu đúng là bao nhiêu?",
+      "options": [
+        "$1$.",
+        "$2$.",
+        "$3$.",
+        "$4$."
+      ],
+      "answer": 1,
+      "explanation": "(1) đúng (đổi tần số kiểu gene); (3) đúng (trao đổi allele làm hai quần thể giống nhau hơn). (2) sai vì có thể hình thành loài cùng khu vực địa lí (đa bội hoá); (4) sai vì allele lặn ẩn trong thể dị hợp $Aa$ nên không thể loại hết sau $1$ thế hệ."
+    }
+  ]
+}

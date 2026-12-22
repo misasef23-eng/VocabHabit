@@ -1,0 +1,39 @@
+{
+  "testId": "TOAN11-C1-B01",
+  "grade": "11",
+  "subject": "Toán",
+  "chapter": "Chương 1: Hàm số lượng giác và phương trình lượng giác",
+  "title": "Bài 1: Góc lượng giác và công thức cơ bản",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Đổi đơn vị góc",
+      "question": "Góc có số đo $120^\\circ$ đổi sang đơn vị radian là:",
+      "options": [
+        "$\\frac{2\\pi}{3}$",
+        "$\\frac{3\\pi}{4}$",
+        "$\\frac{\\pi}{3}$",
+        "$\\frac{5\\pi}{6}$"
+      ],
+      "answer": 0,
+      "explanation": "$120^\\circ = 120 \\cdot \\frac{\\pi}{180} = \\frac{2\\pi}{3}$ rad."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Giá trị lượng giác",
+      "question": "Với mọi góc $\\alpha$, hệ thức nào sau đây luôn đúng?",
+      "options": [
+        "$\\sin^2\\alpha + \\cos^2\\alpha = 1$",
+        "$\\sin^2\\alpha - \\cos^2\\alpha = 1$",
+        "$\\sin\\alpha + \\cos\\alpha = 1$",
+        "$\\tan\\alpha \\cdot \\sin\\alpha = 1$"
+      ],
+      "answer": 0,
+      "explanation": "Hệ thức lượng giác cơ bản: $\\sin^2\\alpha + \\cos^2\\alpha = 1$."
+    }
+  ]
+}

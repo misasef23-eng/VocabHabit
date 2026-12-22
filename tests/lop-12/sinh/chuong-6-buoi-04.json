@@ -1,0 +1,123 @@
+{
+  "testId": "SINH12-C6-B04",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 6: Phát sinh và phát triển sự sống trên Trái Đất",
+  "title": "Bài 4: Quá trình phát sinh loài người",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Quá trình phát sinh loài người",
+      "question": "Quá trình phát sinh loài người được chia thành ba giai đoạn theo đúng trình tự tiến hoá nào sau đây?",
+      "options": [
+        "Chi <i>Homo</i> -> <i>Australopithecus</i> -> <i>Ardipithecus</i>.",
+        "<i>Australopithecus</i> -> <i>Ardipithecus</i> -> Chi <i>Homo</i>.",
+        "<i>Ardipithecus</i> -> <i>Australopithecus</i> -> Chi <i>Homo</i>.",
+        "<i>Ardipithecus</i> -> Chi <i>Homo</i> -> <i>Australopithecus</i>."
+      ],
+      "answer": 2,
+      "explanation": "Ba giai đoạn phát sinh loài người nối tiếp nhau là: giai đoạn người vượn <i>Ardipithecus</i> -> giai đoạn người vượn <i>Australopithecus</i> -> giai đoạn chi <i>Homo</i>."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Quá trình phát sinh loài người",
+      "question": "Loài <i>Ardipithecus ramidus</i> được phát hiện năm 1994 ở Ethiopia có tuổi hoá thạch cách đây khoảng bao nhiêu năm và có đặc điểm nổi bật nào?",
+      "options": [
+        "Khoảng $4,4$ triệu năm; là loài tổ tiên cổ nhất trong nhánh tiến hoá người, ăn tạp, đi thẳng nhưng vẫn leo trèo giỏi và có ngón cái linh hoạt cầm nắm đồ vật.",
+        "Khoảng $2,5$ triệu năm; đã biết chế tạo công cụ đá tinh xảo và dùng lửa.",
+        "Khoảng $760\\,000$ năm; có hộp sọ lớn tương đương người hiện đại.",
+        "Khoảng $10$ triệu năm; chỉ sống hoàn toàn dưới nước."
+      ],
+      "answer": 0,
+      "explanation": "<i>Ardipithecus ramidus</i> ($4,4$ triệu năm, Ethiopia) là tổ tiên cổ nhất trong nhánh tiến hoá người, ăn tạp, vừa đi thẳng vừa leo trèo giỏi và có ngón cái linh hoạt."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Quá trình phát sinh loài người",
+      "question": "Mẫu hoá thạch nổi tiếng có tên gọi \"Lucy\" được phát hiện ở châu Phi thuộc loài nào và giai đoạn tiến hoá nào?",
+      "options": [
+        "<i>Ardipithecus ramidus</i> (giai đoạn <i>Ardipithecus</i>).",
+        "<i>Australopithecus afarensis</i> (giai đoạn <i>Australopithecus</i>).",
+        "<i>Homo habilis</i> (giai đoạn chi <i>Homo</i>).",
+        "<i>Homo erectus</i> (giai đoạn chi <i>Homo</i>)."
+      ],
+      "answer": 1,
+      "explanation": "Hoá thạch \"Lucy\" thuộc loài <i>Australopithecus afarensis</i> trong giai đoạn người vượn phương nam (<i>Australopithecus</i>, sống cách đây $4 - 2,5$ triệu năm)."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Quá trình phát sinh loài người",
+      "question": "Đặc điểm nổi bật đánh dấu sự xuất hiện của các loài thuộc chi <i>Homo</i> (sống cách đây từ $2,5$ triệu năm đến $500\\,000$ năm) so với chi <i>Australopithecus</i> là gì?",
+      "options": [
+        "Biết leo trèo trên cây tốt hơn và hộp sọ nhỏ hơn.",
+        "Kích thước cơ thể và não lớn hơn, đã biết sử dụng công cụ bằng đá.",
+        "Chỉ ăn thực vật và đi bằng bốn chi.",
+        "Mất hoàn toàn khả năng cầm nắm đồ vật."
+      ],
+      "answer": 1,
+      "explanation": "Chi <i>Homo</i> hình thành từ <i>Australopithecus</i>, có kích thước cơ thể và bộ não lớn hơn hẳn, đồng thời đã biết sử dụng công cụ bằng đá."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Quá trình phát sinh loài người",
+      "question": "Những loài <i>Homo</i> tiến hoá muộn hơn có xu hướng biến đổi hình thái hộp sọ và hàm như thế nào?",
+      "options": [
+        "Răng nhỏ, hộp sọ lớn, hàm nhẹ và ít nhô ra phía trước.",
+        "Răng nanh rất lớn, hộp sọ nhỏ, hàm nặng và nhô mạnh ra phía trước.",
+        "Không có sự thay đổi nào về hộp sọ so với <i>Ardipithecus</i>.",
+        "Hộp sọ thu nhỏ dần để giảm tiêu tốn năng lượng."
+      ],
+      "answer": 0,
+      "explanation": "Xu hướng tiến hoá của các loài <i>Homo</i> sau là tăng thể tích hộp sọ (não phát triển), răng nhỏ lại, hàm nhẹ và ít nhô ra phía trước."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Quá trình phát sinh loài người",
+      "question": "Theo tài liệu SGK, nhánh tiến hoá <i>Neanderthals / Denisova</i> và nhánh hình thành loài người hiện đại <i>Homo sapiens</i> tách nhau ra từ tổ tiên chung cách đây khoảng bao nhiêu năm?",
+      "options": [
+        "$4,4$ triệu năm.",
+        "$2,5$ triệu năm.",
+        "$550\\,000 - 760\\,000$ năm.",
+        "$50\\,000 - 100\\,000$ năm."
+      ],
+      "answer": 2,
+      "explanation": "Nhánh <i>Neanderthals / Denisova</i> và nhánh <i>Homo sapiens</i> tách khỏi tổ tiên chung cách đây khoảng $550\\,000 - 760\\,000$ năm."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Quá trình phát sinh loài người",
+      "question": "Theo phần <i>Kiến thức cốt lõi</i> Bài 22, loài người hiện đại (<i>Homo sapiens</i>) chỉ mới hình thành cách đây khoảng bao nhiêu năm?",
+      "options": [
+        "$4 - 2,5$ triệu năm.",
+        "$1,8 - 1,5$ triệu năm.",
+        "$760\\,000 - 550\\,000$ năm.",
+        "$300\\,000 - 200\\,000$ năm."
+      ],
+      "answer": 3,
+      "explanation": "Loài người hiện đại <i>Homo sapiens</i> chỉ mới hình thành cách đây khoảng $300\\,000 - 200\\,000$ năm và hiện là loài duy nhất còn tồn tại trong nhánh tiến hoá người."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Quá trình phát sinh loài người",
+      "question": "Quan sát Hình 22.4 (Sơ đồ cây phát sinh chủng loại loài người), loài nào sau đây có quan hệ họ hàng gần gũi nhất với người <i>Homo neanderthalensis</i>?",
+      "options": [
+        "<i>Homo habilis</i>.",
+        "<i>Homo erectus</i>.",
+        "<i>Homo denisova</i>.",
+        "<i>Australopithecus anamensis</i>."
+      ],
+      "answer": 2,
+      "explanation": "Trên Hình 22.4, <i>Homo neanderthalensis</i> và <i>Homo denisova</i> tách ra từ một điểm phân nhánh chung gần nhất trước khi cùng chung nhánh tổ tiên với <i>Homo sapiens</i>."
+    }
+  ]
+}

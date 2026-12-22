@@ -1,0 +1,319 @@
+{
+  "testId": "SINH12-C5-B02",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 5: Bằng chứng và cơ chế tiến hoá",
+  "title": "Bài 2: Học thuyết tiến hoá của Darwin",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Quy trình nghiên cứu khoa học mà Charles Darwin đã sử dụng để xây dựng học thuyết về chọn lọc tự nhiên và hình thành loài gồm các bước theo đúng trình tự nào?",
+      "options": [
+        "Quan sát thu thập dữ liệu -> Hình thành giả thuyết giải thích dữ liệu -> Kiểm chứng giả thuyết bằng thực nghiệm.",
+        "Đề xuất giả thuyết -> Công bố học thuyết -> Quan sát tự nhiên.",
+        "Lai phân tích đậu Hà Lan -> Tính toán xác suất -> Đề xuất định luật.",
+        "Gây đột biến nhân tạo -> Chọn lọc cá thể -> Hình thành loài mới."
+      ],
+      "answer": 0,
+      "explanation": "Quy trình nghiên cứu khoa học của Darwin gồm 3 bước: Quan sát thu thập dữ liệu -> Đề xuất giả thuyết giải thích -> Kiểm chứng giả thuyết bằng thực nghiệm và bằng chứng."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Chuyến thám hiểm vòng quanh thế giới kéo dài $5$ năm của Charles Darwin trên con tàu Beagle rời nước Anh vào năm nào?",
+      "options": [
+        "Năm 1809.",
+        "Năm 1831.",
+        "Năm 1859.",
+        "Năm 1882."
+      ],
+      "answer": 1,
+      "explanation": "Darwin tham gia đoàn thám hiểm kéo dài $5$ năm vòng quanh thế giới trên con tàu Beagle rời nước Anh vào năm 1831."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Theo quan niệm của Darwin, những sai khác về một số đặc điểm di truyền giữa các cá thể có cùng bố mẹ trong cùng một quần thể được gọi là gì?",
+      "options": [
+        "Đột biến điểm.",
+        "Thường biến.",
+        "Biến dị cá thể.",
+        "Biến dị tổ hợp."
+      ],
+      "answer": 2,
+      "explanation": "Khi chưa biết về gene và cơ chế di truyền, Darwin gọi các đặc điểm khác biệt di truyền được giữa các cá thể cùng bố mẹ là biến dị cá thể."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Khi khảo sát quần đảo Galapagos ở Nam Mỹ (cách đất liền khoảng $900\text{ km}$), Darwin nhận thấy các loài chim trên đảo có đặc điểm gì nổi bật?",
+      "options": [
+        "Hoàn toàn giống các loài chim sống ở các đảo khác có cùng vĩ độ trên khắp Trái Đất.",
+        "Có nhiều đặc điểm giống với các loài chim sống ở vùng đất liền Nam Mỹ gần nhất nhưng khác nhau về kích thước và hình dạng mỏ thích nghi với nguồn thức ăn trên từng đảo.",
+        "Không có bất kì đặc điểm nào giống với các loài chim trên đất liền Nam Mỹ.",
+        "Tất cả các đảo đều chỉ có duy nhất một loài chim sẻ ăn hạt."
+      ],
+      "answer": 1,
+      "explanation": "Chim ở Galapagos có nguồn gốc từ đất liền Nam Mỹ, sau đó tiến hoá thành các loài khác nhau với hình dạng mỏ thích nghi với từng loại thức ăn (hạt, sâu bọ, xương rồng)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Trong các loài chim sẻ trên quần đảo Galapagos được Darwin mô tả (Hình 20.1), loài chim sẻ sống ở các đảo có nhiều cây cho hạt to thường có hình dạng mỏ như thế nào?",
+      "options": [
+        "Mỏ ngắn, dày để tách được vỏ hạt.",
+        "Mỏ mảnh, dài để bắt sâu bọ.",
+        "Mỏ dài, cong để hút mật hoa.",
+        "Mỏ dẹt, rộng để lọc bùn dưới nước."
+      ],
+      "answer": 0,
+      "explanation": "Chim sẻ ăn hạt trên đảo có mỏ ngắn, dày và khoẻ thích hợp để tách vỏ hạt cứng; chim sẻ ăn côn trùng có mỏ mảnh, dài để bắt sâu bọ."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Theo Darwin, những biến dị cá thể giúp sinh vật có khả năng sống sót và sinh sản tốt hơn trong môi trường sống được gọi là gì?",
+      "options": [
+        "Cấu trúc thoái hoá.",
+        "Đặc điểm thích nghi.",
+        "Biến dị không di truyền.",
+        "Chọn lọc nhân tạo."
+      ],
+      "answer": 1,
+      "explanation": "Darwin gọi những biến dị giúp sinh vật sống sót và sinh sản tốt hơn (như hình dạng mỏ chim sẻ phù hợp thức ăn) là các đặc điểm thích nghi."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Theo Hình 20.2 về chọn lọc nhân tạo từ loài cải hoang dại (<i>Brassica oleracea</i>), các giống rau bắp cải, su hào và súp lơ trắng lần lượt được con người chọn lọc theo bộ phận nào?",
+      "options": [
+        "Lá – rễ – thân.",
+        "Chồi ngọn – thân – cụm hoa.",
+        "Chồi bên – lá – thân và hoa.",
+        "Cụm hoa – chồi ngọn – chồi bên."
+      ],
+      "answer": 1,
+      "explanation": "Từ cải hoang dại: bắp cải (chọn lọc theo chồi ngọn), cải Brussel (chồi bên), su hào (thân), súp lơ trắng (cụm hoa), bông cải xanh (thân và hoa), cải xoăn (lá)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Trong Hình 20.2, giống cải Brussel và giống cải xoăn được tạo ra từ loài cải hoang dại (<i>Brassica oleracea</i>) nhờ con người chọn lọc lần lượt theo những bộ phận nào?",
+      "options": [
+        "Thân và cụm hoa.",
+        "Chồi ngọn và thân.",
+        "Chồi bên và lá.",
+        "Thân và hoa, chồi ngọn."
+      ],
+      "answer": 2,
+      "explanation": "Cải Brussel được chọn lọc theo chồi bên, còn cải xoăn được chọn lọc theo lá của loài cải hoang dại."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Cơ chế hình thành các giống vật nuôi, cây trồng từ một dạng tổ tiên ban đầu theo nhu cầu và sở thích của con người (giữ lại biến dị ưa thích để nhân giống, loại bỏ biến dị không mong muốn) được Darwin gọi là gì?",
+      "options": [
+        "Chọn lọc tự nhiên.",
+        "Chọn lọc nhân tạo.",
+        "Tiến hoá hoá học.",
+        "Phiêu bạt di truyền."
+      ],
+      "answer": 1,
+      "explanation": "Chọn lọc nhân tạo là quá trình con người chọn giữ và nhân giống các biến dị cá thể ưa thích, loại bỏ biến dị không mong muốn để tạo nên các giống vật nuôi, cây trồng mới."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Theo Darwin, chọn lọc tự nhiên được định nghĩa là gì?",
+      "options": [
+        "Quá trình môi trường trực tiếp tạo ra các biến dị có lợi cho mọi cá thể.",
+        "Quá trình tự nhiên làm tăng dần tần số các cá thể mang đặc điểm thích nghi qua các thế hệ.",
+        "Quá trình con người lai tạo giữa các loài hoang dại với nhau.",
+        "Quá trình các cá thể trong quần thể không còn sự cạnh tranh với nhau."
+      ],
+      "answer": 1,
+      "explanation": "Darwin định nghĩa chọn lọc tự nhiên là quá trình tự nhiên làm tăng dần tần số các cá thể mang đặc điểm thích nghi (tăng khả năng sống sót và sinh sản) qua các thế hệ."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Trong công trình <i>Nguồn gốc các loài</i>, khái niệm \"hậu duệ có biến đổi\" của Darwin mang ý nghĩa gì?",
+      "options": [
+        "Đời con luôn giống hệt bố mẹ ở mọi đặc điểm mà không có sai khác.",
+        "Đời con bên cạnh việc thừa hưởng các đặc điểm của bố mẹ luôn xuất hiện những biến dị di truyền, giúp các nhánh tiến hoá thích nghi với các môi trường khác nhau và hình thành loài mới từ tổ tiên chung.",
+        "Mọi loài sinh vật đều biến đổi thành một loài duy nhất qua thời gian.",
+        "Các loài sinh vật không có chung tổ tiên mà phát sinh độc lập."
+      ],
+      "answer": 1,
+      "explanation": "\"Hậu duệ có biến đổi\" giải thích tiến hoá phân nhánh từ tổ tiên chung: đời con vừa thừa hưởng đặc điểm bố mẹ vừa mang các biến dị di truyền, dưới tác động của CLTN dần hình thành các loài mới."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Sơ đồ hình thành loài kiểu tiến hoá phân nhánh do Darwin công bố trong <i>Nguồn gốc các loài</i> (Hình 20.3) thể hiện điều gì?",
+      "options": [
+        "Mọi loài sinh vật từ khi xuất hiện đều tồn tại mãi mãi không tuyệt chủng.",
+        "Các loài tiến hoá phân nhánh từ tổ tiên chung thích nghi với các điều kiện môi trường khác nhau, đồng thời nhiều loài không thích nghi đã bị tuyệt chủng.",
+        "Quá trình tiến hoá chỉ diễn ra theo một đường thẳng duy nhất không phân nhánh.",
+        "Các loài hiện đại không có mối liên hệ nào với các loài đã tuyệt chủng."
+      ],
+      "answer": 1,
+      "explanation": "Sơ đồ phân nhánh của Darwin cho thấy từ tổ tiên chung toả ra nhiều nhánh loài thích nghi với các môi trường khác nhau, trong đó nhiều nhánh kết thúc sớm (tuyệt chủng)."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Để kiểm chứng giả thuyết rằng các loài cây trên quần đảo Galapagos có nguồn gốc phát tán từ đất liền qua đại dương, Darwin đã làm thí nghiệm nào sau đây?",
+      "options": [
+        "Đem cây trên đảo trồng trong nhà kính ở nước Anh.",
+        "Ngâm nhiều loại hạt giống khác nhau trong nước biển trong thời gian dài rồi kiểm tra độ nảy mầm của chúng.",
+        "Lai các loài cây trên đảo với cây đậu Hà Lan.",
+        "Phân tích trình tự DNA của các loài cây trên đảo."
+      ],
+      "answer": 1,
+      "explanation": "Darwin ngâm nhiều loại hạt giống trong nước biển lâu ngày và chứng minh nhiều hạt vẫn nảy mầm được, ủng hộ giả thuyết hạt cây trên đảo phát tán từ đất liền."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Để kiểm chứng giả thuyết cây nắp ấm thích nghi với môi trường đất nghèo nitrogen nhờ cấu trúc lá bắt côn trùng, Darwin đã nhỏ những dung dịch nào lên lá cây nắp ấm và thu được kết quả gì?",
+      "options": [
+        "Nhỏ nước muối và nước đường; cây hấp thụ cả hai.",
+        "Nhỏ nước đường, lipid và protein; kết quả cây nắp ấm chỉ tiêu thụ protein.",
+        "Nhỏ tinh bột và cellulose; cây tiêu thụ tinh bột.",
+        "Nhỏ phân đạm và thuốc trừ sâu; cây chỉ hấp thụ phân đạm."
+      ],
+      "answer": 1,
+      "explanation": "Darwin nhỏ nước đường, lipid và protein lên lá cây nắp ấm và nhận thấy cây chỉ tiêu thụ protein (nguồn cung cấp nitrogen), đúng như giả thuyết ông dự đoán."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Nhà khoa học cùng thời với Darwin đã độc lập đưa ra học thuyết chọn lọc tự nhiên giải thích sự hình thành loài và gửi cho Darwin góp ý là ai?",
+      "options": [
+        "Jean-Baptiste Lamarck.",
+        "Gregor Mendel.",
+        "Alfred Russel Wallace.",
+        "Thomas Hunt Morgan."
+      ],
+      "answer": 2,
+      "explanation": "Wallace đã độc lập phát hiện cơ chế chọn lọc tự nhiên và gửi cho Darwin góp ý; tuy nhiên học thuyết mang tên Darwin vì ông đã tích luỹ và công bố một hệ thống rất lớn bằng chứng khoa học."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Hai quan sát cốt lõi nào sau đây là cơ sở để Darwin suy luận ra cơ chế chọn lọc tự nhiên?",
+      "options": [
+        "Môi trường sống luôn vô hạn tài nguyên và mọi cá thể đều giống hệt nhau.",
+        "Các cá thể cùng quần thể có các biến dị cá thể di truyền được, và các loài thường sinh ra số lượng con nhiều hơn rất nhiều so với khả năng nuôi dưỡng của môi trường.",
+        "Các cá thể luôn hợp tác tuyệt đối và không bao giờ xảy ra đấu tranh sinh tồn.",
+        "Chỉ những loài có kích thước lớn mới có khả năng sinh sản."
+      ],
+      "answer": 1,
+      "explanation": "Sự dư thừa số lượng cá thể con so với tài nguyên môi trường kết hợp với sự tồn tại của các biến dị cá thể di truyền dẫn đến sự sống sót và sinh sản ưu thế của các cá thể mang đặc điểm thích nghi."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Theo quan niệm của Darwin, nguyên liệu trực tiếp cho cả chọn lọc nhân tạo và chọn lọc tự nhiên là gì?",
+      "options": [
+        "Biến dị cá thể.",
+        "Đột biến cấu trúc NST.",
+        "Quá trình phiên mã ngược.",
+        "Dòng gene giữa các quần thể."
+      ],
+      "answer": 0,
+      "explanation": "Darwin chưa biết về DNA, gene hay đột biến; ông xác định nguyên liệu của chọn lọc là các biến dị cá thể phát sinh ngẫu nhiên và di truyền được."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Điểm hạn chế lịch sử lớn nhất trong học thuyết tiến hoá của Darwin vào thế kỉ XIX là gì?",
+      "options": [
+        "Ông không nhận ra vai trò của chọn lọc tự nhiên trong hình thành loài.",
+        "Ông không thu thập được bằng chứng thực nghiệm kiểm chứng giả thuyết.",
+        "Ông chưa giải thích được nguyên nhân phát sinh biến dị và cơ chế di truyền các biến dị đó (do di truyền học lúc bấy giờ chưa phát triển).",
+        "Ông cho rằng các loài sinh vật không có chung nguồn gốc."
+      ],
+      "answer": 2,
+      "explanation": "Ở thời điểm công bố học thuyết, Darwin chưa biết đến các quy luật Mendel và bản chất vật chất di truyền nên chưa giải thích được nguyên nhân phát sinh và cơ chế di truyền của biến dị."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Điểm giống nhau cơ bản giữa chọn lọc nhân tạo và chọn lọc tự nhiên theo quan niệm của Darwin là gì?",
+      "options": [
+        "Đều có động lực là nhu cầu và thị hiếu của con người.",
+        "Đều diễn ra trong thời gian rất ngắn chỉ vài thế hệ.",
+        "Đều dựa trên các biến dị cá thể di truyền được, chọn giữ những cá thể có đặc điểm phù hợp (với con người hoặc với môi trường) và đào thải những cá thể không phù hợp.",
+        "Đều chỉ tạo ra các giống vật nuôi và cây trồng mới."
+      ],
+      "answer": 2,
+      "explanation": "Cả hai quá trình đều khai thác biến dị cá thể di truyền, tích luỹ các biến dị phù hợp và loại bỏ biến dị không phù hợp qua các thế hệ."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Một bạn học sinh đề xuất: <i>\"Để biết một đặc điểm nào đó có phải là đặc điểm thích nghi hay không, chỉ cần làm thí nghiệm xác định xem tỉ lệ sống sót của các cá thể mang đặc điểm đó có cao hơn cá thể không mang đặc điểm đó hay không\"</i>. Đề xuất này đúng hay sai?",
+      "options": [
+        "Đúng hoàn toàn, vì sống sót lâu hơn đồng nghĩa với thích nghi hơn.",
+        "Chưa đầy đủ (sai), vì đặc điểm thích nghi phải làm tăng cả khả năng sống sót và khả năng sinh sản (tạo ra nhiều đời con hữu thụ hơn), nếu sống lâu nhưng không sinh sản được thì không thể truyền đặc điểm đó cho thế hệ sau.",
+        "Sai hoàn toàn, vì khả năng sống sót không liên quan gì đến chọn lọc tự nhiên.",
+        "Đúng đối với động vật nhưng sai đối với thực vật."
+      ],
+      "answer": 1,
+      "explanation": "Chọn lọc tự nhiên tác động dựa trên sự đóng góp đời con cho thế hệ sau; một cá thể sống rất lâu nhưng bất thụ hoặc sinh ít con hơn sẽ không có giá trị thích nghi cao hơn."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Vận dụng quan niệm của Darwin về chọn lọc tự nhiên, hãy giải thích vì sao việc lạm dụng thuốc kháng sinh lâu dài dễ dẫn đến sự hình thành các chủng vi khuẩn kháng thuốc?",
+      "options": [
+        "Thuốc kháng sinh đã trực tiếp biến đổi tất cả các vi khuẩn bình thường thành vi khuẩn kháng thuốc.",
+        "Trong quần thể vi khuẩn vốn đã có sẵn một số biến dị cá thể kháng thuốc; thuốc kháng sinh tiêu diệt vi khuẩn nhạy cảm và giữ lại các vi khuẩn kháng thuốc sinh sản nhanh chóng tạo nên quần thể kháng thuốc.",
+        "Vi khuẩn chủ động học cách chống lại kháng sinh rồi truyền tập tính đó cho thế hệ sau.",
+        "Thuốc kháng sinh làm tăng tốc độ sinh sản của mọi vi khuẩn nhạy cảm."
+      ],
+      "answer": 1,
+      "explanation": "Biến dị kháng thuốc xuất hiện ngẫu nhiên sẵn có; kháng sinh đóng vai trò tác nhân chọn lọc làm tăng dần tần số vi khuẩn mang đặc điểm kháng thuốc qua các thế hệ."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Học thuyết tiến hoá của Darwin",
+      "question": "Giả sử trên một hòn đảo bị hạn hán kéo dài, các loài cây cho hạt nhỏ vỏ mềm chết gần hết, chỉ còn lại các loài cây cho hạt to vỏ rất cứng. Theo học thuyết Darwin, quần thể chim sẻ ăn hạt trên đảo sẽ biến đổi như thế nào sau nhiều thế hệ?",
+      "options": [
+        "Tất cả các con chim mỏ nhỏ đều tự kéo dài và làm dày mỏ lên trong suốt đời mình rồi truyền cho con.",
+        "Các cá thể chim có biến dị mỏ ngắn, dày và khoẻ hơn sẽ kiếm được thức ăn, sống sót và sinh sản nhiều hơn, làm tăng dần kích thước mỏ trung bình của quần thể.",
+        "Quần thể chim sẻ sẽ ngừng sinh sản cho đến khi hết hạn hán.",
+        "Tần số chim mỏ nhỏ sẽ tăng lên vì mỏ nhỏ tiêu tốn ít năng lượng hơn."
+      ],
+      "answer": 1,
+      "explanation": "Chọn lọc tự nhiên ưu tiên giữ lại các cá thể mang biến dị mỏ dày khoẻ vốn có sẵn trong quần thể, làm thay đổi đặc điểm trung bình của quần thể qua các thế hệ."
+    }
+  ]
+}

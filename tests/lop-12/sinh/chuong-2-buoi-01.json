@@ -1,0 +1,151 @@
+{
+  "testId": "SINH12-C2-B01",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Di truyền nhiễm sắc thể",
+  "title": "Bài 1: Cấu trúc và chức năng NST",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Dưới kính hiển vi quang học, hình thái nhiễm sắc thể (NST) được quan sát rõ nhất vào kì nào của quá trình phân bào?",
+      "options": [
+        "Kì trung gian.",
+        "Kì đầu.",
+        "Kì giữa.",
+        "Kì cuối."
+      ],
+      "answer": 2,
+      "explanation": "Ở kì giữa, NST co xoắn cực đại nên có hình thái đặc trưng và dễ quan sát nhất dưới kính hiển vi quang học."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Ở kì trung gian, mỗi NST gồm các đoạn phân tử DNA liên kết với protein histone tạo nên cấu trúc hình cầu gọi là gì?",
+      "options": [
+        "Nucleosome.",
+        "Condensin.",
+        "Chromatid.",
+        "Tâm động."
+      ],
+      "answer": 0,
+      "explanation": "Ở kì trung gian, phân tử DNA liên kết với các protein histone tạo thành các cấu trúc hình cầu gọi là nucleosome, nối với nhau thành chuỗi đường kính khoảng $10\\text{ nm}$."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Trong cấu trúc siêu hiển vi của NST ở kì trung gian, sự khác nhau giữa vùng dị nhiễm sắc và vùng nguyên nhiễm sắc là gì?",
+      "options": [
+        "Vùng dị nhiễm sắc có các nucleosome nằm xa nhau và chứa các gene đang hoạt động.",
+        "Vùng dị nhiễm sắc có các nucleosome nằm sát nhau, không chứa gene hoặc chứa gene bất hoạt; vùng nguyên nhiễm sắc có các nucleosome nằm xa nhau, thường chứa gene đang hoạt động.",
+        "Vùng nguyên nhiễm sắc chỉ tập trung ở tâm động và đầu mút của NST.",
+        "Vùng dị nhiễm sắc chỉ xuất hiện ở kì giữa, còn vùng nguyên nhiễm sắc chỉ xuất hiện ở kì đầu."
+      ],
+      "answer": 1,
+      "explanation": "Ở kì trung gian, vùng có các nucleosome nằm sát nhau gọi là dị nhiễm sắc (thường không chứa gene như tâm động, đầu mút hoặc chứa gene bất hoạt), vùng nằm cách xa nhau là nguyên nhiễm sắc (thường chứa gene đang hoạt động)."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Ở kì đầu của quá trình phân bào, sợi nhiễm sắc đường kính $10\\text{ nm}$ co xoắn lại nhờ tác động của nhóm protein dạng vòng nào sau đây?",
+      "options": [
+        "Histone và DNA polymerase.",
+        "RNA polymerase và ligase.",
+        "Condensin II và condensin I.",
+        "Restrictase và telomerase."
+      ],
+      "answer": 2,
+      "explanation": "Sợi nhiễm sắc $10\\text{ nm}$ co xoắn lại ở kì đầu nhờ các protein nhỏ dạng vòng là condensin II và condensin I liên kết tạo nên bộ khung NST."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Khi NST co xoắn ở mức cực đại vào kì giữa của quá trình phân bào, mỗi chromatid có đường kính khoảng bao nhiêu?",
+      "options": [
+        "$2\\text{ nm}$.",
+        "$10\\text{ nm}$.",
+        "$300\\text{ nm}$.",
+        "$700\\text{ nm}$."
+      ],
+      "answer": 3,
+      "explanation": "Vào kì giữa, toàn bộ khung nhiễm sắc nén lại ở mức cực đại tạo nên mỗi chromatid có đường kính khoảng $700\\text{ nm}$."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Vị trí xác định của một gene trên nhiễm sắc thể được gọi là gì?",
+      "options": [
+        "Locus.",
+        "Allele.",
+        "Chromatid.",
+        "Nucleosome."
+      ],
+      "answer": 0,
+      "explanation": "Các gene nằm kế tiếp nhau dọc theo chiều dài NST và mỗi vị trí xác định của gene trên NST gọi là locus."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Ngoài các gene mang thông tin di truyền, trình tự nucleotide ở đầu mút và tâm động của NST lần lượt có chức năng gì?",
+      "options": [
+        "Đầu mút gắn với thoi phân bào; tâm động bảo vệ NST.",
+        "Đầu mút bảo vệ NST; tâm động gắn với thoi phân bào giúp NST di chuyển khi phân chia tế bào.",
+        "Cả đầu mút và tâm động đều trực tiếp mã hoá các protein enzyme.",
+        "Đầu mút giúp NST nhân đôi; tâm động giúp NST dãn xoắn ở kì cuối."
+      ],
+      "answer": 1,
+      "explanation": "Trình tự nucleotide ở đầu mút có vai trò bảo vệ NST, còn trình tự tâm động là nơi gắn với thoi phân bào giúp NST di chuyển khi phân bào."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Tại sao ở kì trung gian, NST lại cần được dãn xoắn tối đa tạo ra các vùng nguyên nhiễm sắc có các nucleosome tách rời nhau?",
+      "options": [
+        "Để dễ dàng di chuyển về hai cực của tế bào khi phân bào.",
+        "Để giảm kích thước nhân tế bào xuống mức nhỏ nhất.",
+        "Để các enzyme dễ dàng tiếp cận phân tử DNA thực hiện quá trình tái bản DNA và phiên mã.",
+        "Để ngăn cản tất cả các gene trên NST không thể phiên mã được."
+      ],
+      "answer": 2,
+      "explanation": "Dãn xoắn ở vùng nguyên nhiễm sắc giúp tháo lỏng cấu trúc DNA–histone, tạo điều kiện cho các enzyme tái bản và phiên mã tiếp cận mạch DNA."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Ý nghĩa sinh học của việc NST co xoắn cực đại ở kì giữa của nguyên phân và giảm phân là gì?",
+      "options": [
+        "Tăng tốc độ phiên mã và dịch mã của các gene trên NST.",
+        "Giúp NST gọn gàng, thuận lợi cho sự phân li đồng đều về các tế bào con mà không bị rối hay đứt gãy.",
+        "Giúp các phân tử DNA trên NST dễ dàng trao đổi nucleotide tự do với môi trường.",
+        "Làm tăng chiều dài của mỗi phân tử DNA lên gấp nhiều lần."
+      ],
+      "answer": 1,
+      "explanation": "Co xoắn cực đại làm giảm mạnh chiều dài NST, giúp chúng di chuyển dễ dàng trên thoi phân bào và phân chia đồng đều về các tế bào con, hạn chế đứt gãy."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Cấu trúc và chức năng NST",
+      "question": "Ở các loài sinh vật đa bào sinh sản hữu tính, nguyên phân đảm bảo các tế bào cơ thể đều có bộ NST lưỡng bội ($2n$), mỗi gene có hai bản sao mang lại lợi ích gì?",
+      "options": [
+        "Làm tăng gấp đôi tốc độ phát sinh đột biến có hại.",
+        "Nếu một bản sao của gene bị đột biến lặn thì bản sao bình thường còn lại vẫn hoạt động, ít gây hại cho cơ thể.",
+        "Ngăn cản hoàn toàn sự xuất hiện của các biến dị tổ hợp ở đời con.",
+        "Giúp mọi tế bào trong cơ thể đều thực hiện chức năng giống hệt nhau."
+      ],
+      "answer": 1,
+      "explanation": "Trong tế bào lưỡng bội, mỗi gene có hai bản sao (cặp allele), nên nếu một bản bị đột biến lặn thì cơ thể thường ít bị ảnh hưởng có hại."
+    }
+  ]
+}

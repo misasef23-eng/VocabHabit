@@ -1,0 +1,207 @@
+{
+  "testId": "SINH12-C2-B05",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Di truyền nhiễm sắc thể",
+  "title": "Bài 5: Liên kết gene và hoán vị gene",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Liên kết gene là hiện tượng nào sau đây?",
+      "options": [
+        "Các gene nằm trên các cặp NST tương đồng khác nhau phân li độc lập trong giảm phân.",
+        "Các gene nằm trên cùng một NST di truyền cùng nhau trong quá trình phân bào.",
+        "Các allele của cùng một gene tương tác với nhau tạo kiểu hình trung gian.",
+        "Các gene trong ti thể và lục lạp chỉ di truyền theo dòng mẹ."
+      ],
+      "answer": 1,
+      "explanation": "Liên kết gene là hiện tượng các gene phân bố dọc theo chiều dài trên cùng một NST nên phân li cùng nhau trong giảm phân và di truyền cùng nhau."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Trong thí nghiệm phát hiện liên kết gene của Morgan trên ruồi giấm (P thuần chủng: thân xám, cánh dài $\\frac{BV}{BV} \\times$ thân đen, cánh cụt $\\frac{bv}{bv}$), khi cho ruồi <strong>đực</strong> $F_1$ ($\\frac{BV}{bv}$) lai phân tích với ruồi cái thân đen, cánh cụt ($\\frac{bv}{bv}$), tỉ lệ kiểu hình thu được ở đời con $F_a$ là bao nhiêu?",
+      "options": [
+        "$1$ xám, dài : $1$ xám, cụt : $1$ đen, dài : $1$ đen, cụt.",
+        "$50\\%$ thân xám, cánh dài : $50\\%$ thân đen, cánh cụt.",
+        "$41,5\\%$ xám, dài : $41,5\\%$ đen, cụt : $8,5\\%$ xám, cụt : $8,5\\%$ đen, dài.",
+        "$100\\%$ thân xám, cánh dài."
+      ],
+      "answer": 1,
+      "explanation": "Ở ruồi giấm đực xảy ra liên kết gene hoàn toàn, ruồi đực $\\frac{BV}{bv}$ chỉ tạo 2 loại giao tử $50\\% \\underline{BV}$ và $50\\% \\underline{bv}$, nên lai phân tích cho tỉ lệ $1:1$ ($50\\%$ xám dài : $50\\%$ đen cụt)."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Vai trò của hiện tượng liên kết gene trong tự nhiên là gì?",
+      "options": [
+        "Tập hợp các gene có lợi trên cùng một NST để luôn di truyền cùng nhau, đảm bảo duy trì sự ổn định của loài.",
+        "Tạo ra vô số tổ hợp gene mới làm phá vỡ hoàn toàn các tính trạng ổn định của loài.",
+        "Làm giảm tổng số lượng gene có trong hệ gene của sinh vật.",
+        "Giúp sinh vật không cần trải qua quá trình giảm phân khi sinh sản hữu tính."
+      ],
+      "answer": 0,
+      "explanation": "Liên kết gene đảm bảo sự di truyền bền vững của nhóm các gene có lợi giúp sinh vật thích nghi và duy trì sự ổn định của loài."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Trong chọn, tạo giống hiện đại, \"chỉ thị phân tử\" thường được sử dụng để sàng lọc sớm kiểu hình mong muốn dựa trên nguyên lí liên kết gene là gì?",
+      "options": [
+        "Các loại thuốc nhuộm màu nhân tế bào.",
+        "Các đoạn trình tự nucleotide liên kết chặt với gene quy định tính trạng mong muốn.",
+        "Các hormone sinh trưởng kích thích cây ra hoa sớm.",
+        "Các phân tử tRNA đặc hiệu trong tế bào chất."
+      ],
+      "answer": 1,
+      "explanation": "Chỉ thị phân tử là các đoạn trình tự nucleotide liên kết chặt với gene quy định tính trạng quan tâm, giúp sàng lọc nhanh các cá thể mang gene mong muốn."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Trong thí nghiệm về hoán vị gene của Morgan trên ruồi giấm, khi cho ruồi <strong>cái</strong> $F_1$ thân xám, cánh dài ($\\frac{BV}{bv}$) lai phân tích với ruồi đực thân đen, cánh cụt ($\\frac{bv}{bv}$), kết quả đời con xuất hiện thêm hai kiểu hình tái tổ hợp chiếm tỉ lệ bao nhiêu?",
+      "options": [
+        "$41,5\\%$ thân xám, cánh cụt và $41,5\\%$ thân đen, cánh dài.",
+        "$25\\%$ thân xám, cánh cụt và $25\\%$ thân đen, cánh dài.",
+        "$8,5\\%$ thân xám, cánh cụt và $8,5\\%$ thân đen, cánh dài.",
+        "$50\\%$ thân xám, cánh cụt và $50\\%$ thân đen, cánh dài."
+      ],
+      "answer": 2,
+      "explanation": "Ở ruồi cái $F_1$ có hoán vị gene với tần số $17\\%$, nên tạo ra hai kiểu hình tái tổ hợp là $8,5\\%$ thân xám, cánh cụt và $8,5\\%$ thân đen, cánh dài."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Cơ sở tế bào học của hiện tượng hoán vị gene là gì?",
+      "options": [
+        "Sự phân li độc lập của các cặp NST tương đồng ở kì sau giảm phân I.",
+        "Sự trao đổi chéo giữa các chromatid khác nguồn gốc của cặp NST kép tương đồng ở kì đầu giảm phân I.",
+        "Sự trao đổi đoạn giữa hai NST không tương đồng ở kì giữa nguyên phân.",
+        "Sự nhân đôi không đều của phân tử DNA ở kì trung gian."
+      ],
+      "answer": 1,
+      "explanation": "Hoán vị gene xảy ra do sự trao đổi chéo giữa hai chromatid không chị em (khác nguồn gốc) trong cặp NST kép tương đồng ở kì đầu giảm phân I."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Giá trị của tần số hoán vị gene ($f$) giữa hai gene bất kì nằm trên cùng một NST luôn thoả mãn điều kiện nào sau đây?",
+      "options": [
+        "Luôn lớn hơn $50\\%$.",
+        "Luôn nhỏ hơn hoặc bằng $50\\%$.",
+        "Luôn đúng bằng $25\\%$.",
+        "Có thể đạt tới $100\\%$."
+      ],
+      "answer": 1,
+      "explanation": "Tần số hoán vị gene tính bằng tổng tỉ lệ phần trăm các giao tử tái tổ hợp và luôn $\\le 50\\%$ (vì tối đa chỉ 2 trong 4 chromatid của cặp NST kép tham gia trao đổi chéo tại một điểm)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Vai trò quan trọng của hiện tượng hoán vị gene trong tiến hoá và chọn giống là gì?",
+      "options": [
+        "Tạo ra các giao tử tái tổ hợp mang các tổ hợp gene mới, làm tăng nguồn biến dị di truyền và là cơ sở để lập bản đồ di truyền.",
+        "Làm giảm hoàn toàn biến dị tổ hợp trong quần thể sinh vật.",
+        "Làm thay đổi số lượng nhiễm sắc thể trong tế bào sinh dưỡng.",
+        "Biến đổi gene lặn có hại thành gene trội có lợi."
+      ],
+      "answer": 0,
+      "explanation": "Hoán vị gene tạo giao tử tái tổ hợp làm tăng nguồn biến dị di truyền cho tiến hoá, chọn giống và giúp xác định khoảng cách tương đối giữa các gene (bản đồ di truyền)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Điểm khác nhau cơ bản giữa bản đồ liên kết và bản đồ vật lí trong nghiên cứu bản đồ di truyền là gì?",
+      "options": [
+        "Bản đồ liên kết và bản đồ vật lí cho thông tin trái ngược nhau về trật tự sắp xếp các gene.",
+        "Cả hai có cùng thông tin về trật tự sắp xếp gene, nhưng bản đồ liên kết đo khoảng cách bằng tần số hoán vị gene, còn bản đồ vật lí đo bằng số lượng cặp nucleotide.",
+        "Bản đồ liên kết chỉ áp dụng cho vi khuẩn, còn bản đồ vật lí chỉ áp dụng cho động vật.",
+        "Bản đồ vật lí chỉ vẽ được khi các gene phân li độc lập."
+      ],
+      "answer": 1,
+      "explanation": "Cả hai bản đồ đều thể hiện cùng trật tự sắp xếp gene trên NST, nhưng khoảng cách trên bản đồ liên kết dựa vào tần số hoán vị gene, còn trên bản đồ vật lí dựa vào số cặp nucleotide."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Đóng góp mang tính bước ngoặt của Morgan bổ sung cho học thuyết di truyền Mendel trong thập kỉ đầu thế kỉ XX là gì?",
+      "options": [
+        "Chứng minh vật chất di truyền nằm hoàn toàn trong tế bào chất.",
+        "Bác bỏ hoàn toàn sự tồn tại của các cặp nhân tố di truyền của Mendel.",
+        "Cung cấp bằng chứng ủng hộ thuyết di truyền NST (chứng tỏ gene nằm trên NST), phát hiện liên kết gene và hoán vị gene.",
+        "Phát minh ra kĩ thuật chỉnh sửa gene bằng hệ thống CRISPR–Cas9."
+      ],
+      "answer": 2,
+      "explanation": "Morgan đã chứng minh các nhân tố di truyền (gene) của Mendel nằm trên NST và phát hiện thêm quy luật liên kết gene và hoán vị gene."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Trong quá trình giảm phân của một cơ thể có kiểu gene $\\frac{BV}{bv}$, nếu có $34\\%$ số tế bào sinh giao tử xảy ra trao đổi chéo giữa hai gene $B$ và $V$ thì tần số hoán vị gene và tỉ lệ mỗi loại giao tử hoán vị ($\\underline{Bv}$ và $\\underline{bV}$) lần lượt là bao nhiêu?",
+      "options": [
+        "$f = 34\\%$ và mỗi loại giao tử hoán vị chiếm $17\\%$.",
+        "$f = 17\\%$ và mỗi loại giao tử hoán vị chiếm $8,5\\%$.",
+        "$f = 68\\%$ và mỗi loại giao tử hoán vị chiếm $34\\%$.",
+        "$f = 8,5\\%$ và mỗi loại giao tử hoán vị chiếm $4,25\\%$."
+      ],
+      "answer": 1,
+      "explanation": "Tần số hoán vị bằng một nửa tỉ lệ tế bào có trao đổi chéo: $f = \\frac{34\\%}{2} = 17\\%$; mỗi loại giao tử tái tổ hợp ($\\underline{Bv}, \\underline{bV}$) chiếm $\\frac{17\\%}{2} = 8,5\\%$ (như Hình 11.3)."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Lai ruồi giấm cái dị hợp tử thân xám, mắt đỏ với ruồi đực đồng hợp tử lặn thân đen, mắt tím thu được đời con gồm: $721$ thân xám, mắt đỏ; $751$ thân đen, mắt tím; $49$ thân xám, mắt tím; $45$ thân đen, mắt đỏ. Hai gene quy định hai tính trạng này di truyền theo quy luật nào và tần số hoán vị gene xấp xỉ bao nhiêu?",
+      "options": [
+        "Phân li độc lập, không có hoán vị.",
+        "Liên kết gene hoàn toàn, $f = 0\\%$.",
+        "Hoán vị gene với tần số $f \\approx 6\\%$.",
+        "Hoán vị gene với tần số $f \\approx 47\\%$."
+      ],
+      "answer": 2,
+      "explanation": "Đời con lai phân tích có 2 lớp kiểu hình chiếm tỉ lệ lớn ($721, 751$) và 2 lớp nhỏ ($49, 45$) nên tuân theo quy luật hoán vị gene với $f = \\frac{49 + 45}{721 + 751 + 49 + 45} \\times 100\\% = \\frac{94}{1566} \\times 100\\% \\approx 6\\%$."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Xét hai cặp gene $A, a$ và $B, b$ cùng nằm trên một cặp NST thường. Cá thể dị hợp tử về cả hai cặp gene này có thể có những kiểu gene nào?",
+      "options": [
+        "Chỉ có một kiểu gene duy nhất là $AaBb$.",
+        "Hai kiểu gene là $\\frac{AB}{ab}$ (dị hợp đều) hoặc $\\frac{Ab}{aB}$ (dị hợp chéo).",
+        "Ba kiểu gene là $\\frac{AB}{AB}$, $\\frac{ab}{ab}$ và $\\frac{AB}{ab}$.",
+        "Bốn kiểu gene khác nhau."
+      ],
+      "answer": 1,
+      "explanation": "Khi hai gene nằm trên cùng một cặp NST, cá thể dị hợp hai cặp gene có thể sắp xếp theo kiểu đồng ($\\frac{AB}{ab}$) hoặc kiểu đối ($\\frac{Ab}{aB}$)."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Liên kết gene và hoán vị gene",
+      "question": "Một cơ thể có kiểu gene $\\frac{Ab}{aB}$ giảm phân xảy ra hoán vị gene với tần số $f = 20\\%$. Tỉ lệ các loại giao tử do cơ thể này tạo ra là bao nhiêu?",
+      "options": [
+        "$40\\% \\underline{AB} : 40\\% \\underline{ab} : 10\\% \\underline{Ab} : 10\\% \\underline{aB}$.",
+        "$40\\% \\underline{Ab} : 40\\% \\underline{aB} : 10\\% \\underline{AB} : 10\\% \\underline{ab}$.",
+        "$30\\% \\underline{Ab} : 30\\% \\underline{aB} : 20\\% \\underline{AB} : 20\\% \\underline{ab}$.",
+        "$25\\% \\underline{Ab} : 25\\% \\underline{aB} : 25\\% \\underline{AB} : 25\\% \\underline{ab}$."
+      ],
+      "answer": 1,
+      "explanation": "Ở kiểu gene $\\frac{Ab}{aB}$, giao tử hoán vị là $\\underline{AB} = \\underline{ab} = \\frac{f}{2} = 10\\%$; giao tử liên kết là $\\underline{Ab} = \\underline{aB} = 50\\% - 10\\% = 40\\%$."
+    }
+  ]
+}

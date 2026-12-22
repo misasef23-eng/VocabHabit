@@ -1,0 +1,39 @@
+{
+  "testId": "HOA12-C1-B01",
+  "grade": "12",
+  "subject": "Hóa",
+  "chapter": "Chương 1: Ester – Lipid",
+  "title": "Bài 1: Cấu tạo, danh pháp và tính chất Ester",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Danh pháp Ester",
+      "question": "Tên gọi của ester có công thức cấu tạo $\\text{CH}_3\\text{COOC}_2\\text{H}_5$ là:",
+      "options": [
+        "Ethyl acetate",
+        "Methyl acetate",
+        "Ethyl formate",
+        "Methyl propionate"
+      ],
+      "answer": 0,
+      "explanation": "Gốc alcohol là $\\text{-C}_2\\text{H}_5$ (ethyl), gốc carboxylic acid là $\\text{CH}_3\\text{COO-}$ (acetate)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Phản ứng xà phòng hóa",
+      "question": "Thủy phân hoàn toàn $\\text{HCOOCH}_3$ trong dung dịch $\\text{NaOH}$ đun nóng thu được sản phẩm gồm:",
+      "options": [
+        "$\\text{HCOONa}$ và $\\text{CH}_3\\text{OH}$",
+        "$\\text{CH}_3\\text{COONa}$ và $\\text{CH}_3\\text{OH}$",
+        "$\\text{HCOONa}$ và $\\text{C}_2\\text{H}_5\\text{OH}$",
+        "$\\text{HCOOH}$ và $\\text{CH}_3\\text{OH}$"
+      ],
+      "answer": 0,
+      "explanation": "$\\text{HCOOCH}_3 + \\text{NaOH} \\xrightarrow{t^\\circ} \\text{HCOONa} + \\text{CH}_3\\text{OH}$."
+    }
+  ]
+}

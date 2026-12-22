@@ -1,0 +1,151 @@
+{
+  "testId": "SINH12-C3-B03",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 3: Mở rộng học thuyết di truyền nhiễm sắc thể",
+  "title": "Bài 3: Thực hành thường biến ở cây trồng",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 12,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Trong bài thực hành \"Thí nghiệm về thường biến ở cây trồng\", vì sao mẫu vật thí nghiệm phải chọn các loài cây có thể giâm, chiết cành như khoai lang, rau ngót, rau muống, dâu tằm?",
+      "options": [
+        "Vì các loài cây này có tốc độ đột biến gene rất cao.",
+        "Vì giâm, chiết cành giúp tạo ra các cây thí nghiệm có cùng kiểu gene.",
+        "Vì các loài cây này không chịu tác động của điều kiện môi trường.",
+        "Vì các loài cây này chỉ cần tưới nước mà không cần đất và ánh sáng."
+      ],
+      "answer": 1,
+      "explanation": "Để chứng minh thường biến (biến đổi kiểu hình do môi trường trên cùng một kiểu gene), bắt buộc phải sử dụng các cây có cùng kiểu gene tạo ra bằng nhân giống vô tính."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Trong thí nghiệm chứng minh thường biến trên cây rau muống, để đảm bảo các cây rau con ở hai lô có cùng kiểu gene, người làm thí nghiệm cần lấy mẫu vật như thế nào?",
+      "options": [
+        "Mua ngẫu nhiên nhiều bó rau muống ở các chợ khác nhau.",
+        "Gieo nhiều hạt rau muống khác nhau vào hai luống riêng biệt.",
+        "Ngắt các cuống rau già (dài khoảng $15\\text{ cm}$) từ cùng một cụm rau phát triển từ một hạt rau duy nhất.",
+        "Lấy thân của cây rau muống ghép với gốc của cây khoai lang."
+      ],
+      "answer": 2,
+      "explanation": "Các nhánh rau mọc từ cùng một cụm phát triển từ một hạt duy nhất có kiểu gene giống hệt nhau."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Trong nguyên lí bố trí thí nghiệm chứng minh thường biến ở cây trồng, lô đối chứng và lô thực nghiệm cần thỏa mãn yêu cầu nào sau đây?",
+      "options": [
+        "Khác nhau về giống cây, giống nhau về mọi yếu tố môi trường.",
+        "Khác nhau đồng thời về đất trồng, phân bón, ánh sáng và lượng nước tưới.",
+        "Giống nhau về kiểu gene, độ tuổi, số lượng cây và mọi điều kiện chăm sóc, chỉ khác nhau duy nhất yếu tố môi trường đang nghiên cứu.",
+        "Trồng ở hai mùa khác nhau trong năm để tăng sự khác biệt."
+      ],
+      "answer": 2,
+      "explanation": "Nguyên tắc thí nghiệm đối chứng đòi hỏi giữ cố định mọi biến số (kiểu gene, độ tuổi, số lượng, đất, phân bón...) và chỉ thay đổi duy nhất yếu tố môi trường cần kiểm chứng."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Trong ba yếu tố môi trường thường dùng để theo dõi thường biến ở cây trồng (nước, phân bón, ánh sáng), yếu tố nào được SGK giới thiệu là đơn giản và dễ thực hiện nhất trong bài thực hành trồng rau muống?",
+      "options": [
+        "Chế độ tưới nước.",
+        "Cường độ ánh sáng nhân tạo.",
+        "Tỉ lệ các nguyên tố vi lượng trong đất.",
+        "Độ pH của đất trồng."
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng chế độ tưới nước khác nhau giữa lô đối chứng và lô thực nghiệm là cách đơn giản, dễ thực hiện nhất để chứng minh thường biến ở cây trồng."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Trong quy trình trồng rau muống thực hành, tại sao ngay sau khi trồng các cuống rau xuống đất, cả hai luống đối chứng và thực nghiệm đều phải được tưới nước đủ ẩm như nhau trong giai đoạn đầu?",
+      "options": [
+        "Để làm tăng tốc độ đột biến ở cả hai luống.",
+        "Để các cuống rau đều ra rễ và sinh trưởng thành cây con bình thường trước khi áp dụng chế độ tưới nước khác nhau.",
+        "Để rửa trôi hết phân bón lót trước khi thí nghiệm bắt đầu.",
+        "Để cả hai luống có năng suất giống hệt nhau khi thu hoạch."
+      ],
+      "answer": 1,
+      "explanation": "Cần đảm bảo các cuống rau ra rễ, sống sót và phát triển thành cây con đồng đều ở cả hai luống rồi mới bắt đầu phân tách chế độ tưới nước khác nhau."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Trong bài thực hành trồng rau muống chứng minh thường biến, chế độ tưới nước khác nhau giữa luống đối chứng và luống thực nghiệm được thiết kế như thế nào?",
+      "options": [
+        "Luống đối chứng tưới mỗi ngày $2$ lần; luống thực nghiệm hoàn toàn không tưới nước.",
+        "Luống đối chứng tưới mỗi ngày $1$ lần; luống thực nghiệm tưới $1$ tuần $1$ lần (với cùng lượng nước và thời điểm tưới).",
+        "Luống đối chứng tưới $1$ tuần $1$ lần; luống thực nghiệm tưới mỗi ngày $1$ lần.",
+        "Cả hai luống đều tưới mỗi ngày $1$ lần nhưng dùng hai loại phân bón khác nhau."
+      ],
+      "answer": 1,
+      "explanation": "Luống đối chứng tưới mỗi ngày $1$ lần, luống thực nghiệm tưới $1$ tuần $1$ lần với cùng lượng nước mỗi lần tưới và cùng thời điểm tưới."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Trong thí nghiệm về thường biến trên cây rau muống, hai chỉ tiêu sinh trưởng chính nào thường được đo đạc sau khoảng ba tuần hoặc một tháng để so sánh giữa lô đối chứng và lô thực nghiệm?",
+      "options": [
+        "Số lượng NST trong tế bào rễ và hàm lượng DNA.",
+        "Số lượng cánh hoa và kích thước hạt phấn.",
+        "Chiều cao trung bình của cây rau (tính từ gốc tới ngọn) và khối lượng rau ở thời điểm thu hoạch (tính theo $\\text{kg}$).",
+        "Tỉ lệ nảy mầm của hạt và số lượng rễ phụ."
+      ],
+      "answer": 2,
+      "explanation": "Hai chỉ tiêu dễ đo và phản ánh rõ thường biến ở rau muống là chiều cao trung bình của cây (từ gốc tới ngọn) và khối lượng rau thu hoạch ($\\text{kg}$)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Trong nghiên cứu khoa học, để đánh giá chính xác sự sai khác có ý nghĩa thống kê giữa các chỉ tiêu đo được ở lô đối chứng và lô thực nghiệm, các nhà khoa học thường sử dụng công cụ thống kê xác suất nào?",
+      "options": [
+        "Kiểm định T-test.",
+        "Phương trình Hardy – Weinberg.",
+        "Phả hệ di truyền.",
+        "Bản đồ liên kết gene."
+      ],
+      "answer": 0,
+      "explanation": "Các nhà khoa học dùng công cụ thống kê xác suất T-test để đánh giá sự sai khác giữa hai lô; học sinh có thể tính tỉ lệ $\\%$ các chỉ tiêu ở lô thực nghiệm so với lô đối chứng."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Trong quá trình thực hành trồng rau muống (trồng ngoài trời), nếu gặp thời tiết mưa liên tục trong suốt $3$ tuần làm kết quả sinh trưởng giữa luống đối chứng và luống thực nghiệm gần như không khác nhau đáng kể, nguyên nhân là do đâu và cần điều chỉnh như thế nào?",
+      "options": [
+        "Do cây rau muống không có thường biến; cần đổi sang loài cây khác.",
+        "Do nước mưa cung cấp nước cho cả hai luống làm mất sự khác biệt về yếu tố độ ẩm; cần làm mái che mưa cho luống thực nghiệm (hoặc làm lại thí nghiệm khi trời tạnh ráo).",
+        "Do hai luống đặt cách nhau $1\\text{ m}$ là quá xa; cần gộp chung vào một luống.",
+        "Do bón lót phân hữu cơ trước $7 - 10$ ngày là sai quy trình; cần bỏ bước bón phân."
+      ],
+      "answer": 1,
+      "explanation": "Nước mưa làm cả hai luống đều đủ ẩm nên không còn sự chênh lệch về yếu tố nước tưới; cần che chắn mưa để kiểm soát chính xác lượng nước ở từng lô."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Thực hành thường biến ở cây trồng",
+      "question": "Nếu thí nghiệm được kiểm soát chặt chẽ mọi điều kiện, yếu tố nước tưới khác biệt rõ rệt giữa hai luống (lô đối chứng tưới hằng ngày, lô thực nghiệm tưới $1$ lần/tuần) nhưng kết quả năng suất rau giữa hai luống vẫn cơ bản như nhau, ta có thể rút ra kết luận thực tiễn nào?",
+      "options": [
+        "Cây rau muống bị đột biến không cần nước để sống.",
+        "Giống rau muống này có khả năng chịu hạn tốt (hoặc mức phản ứng hẹp đối với lượng nước trong khoảng thử nghiệm), có thể tiết kiệm nước tưới khi canh tác.",
+        "Đất trồng hoàn toàn không chứa chất dinh dưỡng.",
+        "Thí nghiệm đã thất bại hoàn toàn và không có bất kì giá trị thực tiễn nào."
+      ],
+      "answer": 1,
+      "explanation": "Nếu giảm tần suất tưới nước xuống còn $1$ lần/tuần mà năng suất vẫn tương đương tưới hằng ngày thì giống rau đó chịu hạn tốt, giúp tiết kiệm công và nước tưới trong sản xuất."
+    }
+  ]
+}

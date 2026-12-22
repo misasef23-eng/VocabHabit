@@ -1,0 +1,109 @@
+{
+  "testId": "SINH12-C8-B03",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 8: Sinh thái học quần xã và hệ sinh thái",
+  "title": "Bài 3: Diễn thế sinh thái",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Diễn thế sinh thái",
+      "question": "Diễn thế nguyên sinh khác với diễn thế thứ sinh ở đặc điểm cơ bản nào sau đây?",
+      "options": [
+        "Diễn thế nguyên sinh luôn dẫn tới quần xã bị suy thoái, còn diễn thế thứ sinh luôn tạo quần xã đỉnh cực.",
+        "Diễn thế nguyên sinh khởi đầu từ môi trường trống trơn chưa có sinh vật, còn diễn thế thứ sinh khởi đầu ở môi trường đã từng có quần xã sinh vật sinh sống.",
+        "Diễn thế nguyên sinh diễn ra trong thời gian rất ngắn, còn diễn thế thứ sinh kéo dài hàng nghìn năm.",
+        "Diễn thế nguyên sinh chỉ xảy ra do hoạt động của con người, còn diễn thế thứ sinh chỉ do thiên tai."
+      ],
+      "answer": 1,
+      "explanation": "Diễn thế nguyên sinh bắt đầu từ nơi chưa có sinh vật (đảo núi lửa mới, bãi cát mới, hồ mới hình thành) và kéo dài lâu; diễn thế thứ sinh bắt đầu sau khi quần xã cũ bị phá hủy nhưng vẫn còn mầm mống sinh vật và đất."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Diễn thế sinh thái",
+      "question": "Trình tự các giai đoạn đúng của quá trình diễn thế nguyên sinh trên cạn (từ đá trần hoặc vùng đất trống mới hình thành) là gì?",
+      "options": [
+        "Môi trường chưa có sinh vật $",
+        "Rừng nguyên sinh $",
+        "Quần xã đỉnh cực $",
+        "Rêu, địa y $"
+      ],
+      "answer": 0,
+      "explanation": "Diễn thế nguyên sinh đi từ sinh vật tiên phong chịu khắc nghiệt (địa y, rêu) tạo lớp đất mỏng, tiếp đến là cỏ, cây bụi, cây gỗ nhỏ và kết thúc bằng quần xã đỉnh cực tương đối ổn định."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Diễn thế sinh thái",
+      "question": "Một khu rừng lim nguyên sinh bị con người chặt phá làm nương rẫy, sau đó bỏ hoang nhiều năm. Ban đầu cỏ dại mọc lên, tiếp theo là cây bụi và cuối cùng hình thành rừng thứ sinh. Quá trình này thuộc loại diễn thế nào?",
+      "options": [
+        "Diễn thế nguyên sinh dẫn tới quần xã đỉnh cực.",
+        "Diễn thế thứ sinh có xu hướng phục hồi.",
+        "Diễn thế thứ sinh dẫn tới suy thoái thành hoang mạc.",
+        "Biến động số lượng cá thể theo chu kì mùa."
+      ],
+      "answer": 1,
+      "explanation": "Vì khu vực đã từng có quần xã rừng lim và còn tầng đất cùng hạt giống tiềm ẩn nên đây là diễn thế thứ sinh phục hồi."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Diễn thế sinh thái",
+      "question": "Nguyên nhân bên trong thúc đẩy quá trình diễn thế sinh thái diễn ra liên tục là gì?",
+      "options": [
+        "Sự thay đổi khí hậu toàn cầu và hoạt động phun trào núi lửa.",
+        "Hoạt động khai thác gỗ và đốt rừng làm nương rẫy của con người.",
+        "Sự cạnh tranh gay gắt giữa các loài; nhóm loài ưu thế hoạt động mạnh làm biến đổi môi trường, vô tình tạo điều kiện thuận lợi cho nhóm loài khác đến thay thế.",
+        "Sự thay đổi đột ngột của chế độ thủy triều và bão lũ."
+      ],
+      "answer": 2,
+      "explanation": "Cạnh tranh khác loài và sự tự làm biến đổi môi trường sống của nhóm loài ưu thế là động lực bên trong quyết định sự thay thế tuần tự các quần xã."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Diễn thế sinh thái",
+      "question": "Trong quá trình diễn thế sinh thái theo chiều hướng phát triển (từ quần xã tiên phong đến quần xã đỉnh cực), các đặc trưng của quần xã thường biến đổi theo xu hướng nào?",
+      "options": [
+        "Độ đa dạng loài tăng, lưới thức ăn phức tạp dần, sinh khối tích lũy tăng và tính ổn định của quần xã tăng.",
+        "Độ đa dạng loài giảm mạnh, chuỗi thức ăn ngắn lại và sinh khối giảm dần.",
+        "Kích thước cơ thể sinh vật giảm dần, chỉ còn lại các loài vi sinh vật tiên phong.",
+        "Môi trường sống ngày càng khắc nghiệt và nghèo dinh dưỡng hơn."
+      ],
+      "answer": 0,
+      "explanation": "Càng tiến tới quần xã đỉnh cực, môi trường càng được cải tạo ổn định, số lượng loài, độ phức tạp lưới thức ăn và tổng sinh khối đều tăng."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Diễn thế sinh thái",
+      "question": "Một hồ nước ngọt bị bồi lắng dần qua hàng trăm năm theo trình tự: Hồ nước sâu $\nightarrow$ Hồ nước nông nhiều thực vật thủy sinh $\nightarrow$ Đầm lầy $\nightarrow$ Bãi cỏ ẩm $\nightarrow$ Rừng cây gỗ. Hiện tượng này là ví dụ về quá trình nào?",
+      "options": [
+        "Khống chế sinh học.",
+        "Diễn thế sinh thái.",
+        "Phân tầng theo phương thẳng đứng.",
+        "Biến động số lượng không theo chu kì."
+      ],
+      "answer": 1,
+      "explanation": "Sự thay thế tuần tự từ quần xã thủy sinh sang quần xã đầm lầy rồi quần xã trên cạn kèm theo biến đổi sinh cảnh là diễn thế sinh thái."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Diễn thế sinh thái",
+      "question": "Ý nghĩa thực tiễn quan trọng nhất của việc nghiên cứu quy luật diễn thế sinh thái là gì?",
+      "options": [
+        "Xóa bỏ hoàn toàn các loài sinh vật tiên phong trong tự nhiên.",
+        "Chủ động dự đoán sự biến đổi của quần xã, điều khiển diễn thế theo hướng có lợi trong sản xuất nông – lâm – ngư nghiệp và phục hồi hệ sinh thái bị suy thoái.",
+        "Ngăn chặn mọi sự thay đổi của hệ sinh thái để giữ nguyên trạng mãi mãi.",
+        "Tăng tốc độ hình thành hoang mạc để mở rộng diện tích đất cát."
+      ],
+      "answer": 1,
+      "explanation": "Hiểu quy luật diễn thế giúp con người dự báo xu hướng biến đổi, khai thác hợp lí tài nguyên và xây dựng kế hoạch phục hồi rừng, đất ngập nước hiệu quả."
+    }
+  ]
+}

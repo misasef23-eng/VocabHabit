@@ -1,0 +1,655 @@
+{
+  "testId": "SINH11-C3-B04",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 3: Sinh trưởng và phát triển ở sinh vật",
+  "title": "Bài 22: Sinh trưởng và phát triển ở động vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 58,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Nhận định nào sau đây là SAI khi nói về đặc điểm sinh trưởng và phát triển ở động vật?",
+      "options": [
+        "Tốc độ sinh trưởng và phát triển của cơ thể không đều theo thời gian.",
+        "Tốc độ sinh trưởng và phát triển ở các phần khác nhau của cơ thể không giống nhau.",
+        "Các cơ quan, hệ cơ quan của phôi thai phát triển theo thời gian khác nhau.",
+        "Mọi loài động vật đều sinh trưởng không giới hạn suốt đời giống như cây thân gỗ lâu năm."
+      ],
+      "answer": 3,
+      "explanation": "Khác với thực vật, động vật có thời gian sinh trưởng đạt kích thước tối đa nhất định tuỳ loài (ví dụ người khoảng 25 năm, lạc đà khoảng 8 năm)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Ví dụ nào sau đây minh hoạ cho đặc điểm \"tốc độ sinh trưởng và phát triển của các phần khác nhau trên cơ thể động vật diễn ra không giống nhau\"?",
+      "options": [
+        "Tim phôi người bắt đầu đập vào ngày thứ 21 của thai kì.",
+        "Ở người, đầu thai nhi 2 – 3 tháng tuổi dài gần bằng $1/2$ chiều dài cơ thể, lúc mới sinh bằng $1/4$ và đến 16 tuổi chỉ còn bằng $1/7$ chiều dài cơ thể.",
+        "Lạc đà đạt kích thước tối đa sau khoảng 8 năm.",
+        "Sâu bướm ăn lá cây còn bướm trưởng thành hút mật hoa."
+      ],
+      "answer": 1,
+      "explanation": "Tỉ lệ chiều dài đầu so với toàn thân giảm từ $1/2 \\rightarrow 1/4 \\rightarrow 1/7$ cho thấy thân và chân sinh trưởng nhanh hơn phần đầu theo thời gian."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Trong quá trình phát triển phôi thai ở người, tim bắt đầu đập và các chi (cánh tay, cẳng chân), hệ tiêu hoá bắt đầu hình thành vào những thời điểm nào?",
+      "options": [
+        "Tim bắt đầu đập vào ngày thứ 21 của thai kì; cẳng chân, cánh tay, hệ tiêu hoá bắt đầu hình thành vào tuần thứ tư.",
+        "Tim bắt đầu đập ở tháng thứ 5; chân tay hình thành ở tháng thứ 8.",
+        "Tất cả các cơ quan đều hình thành đồng loạt ở ngày thứ 3.",
+        "Tim chỉ bắt đầu đập sau khi em bé chào đời."
+      ],
+      "answer": 0,
+      "explanation": "Các cơ quan phôi thai phát triển theo lịch trình khác nhau: tim đập sớm từ ngày 21; tay chân và hệ tiêu hoá bắt đầu hình thành ở tuần thứ 4."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Ở người, giai đoạn phôi thai diễn ra trong tử cung mẹ được chia thành hai giai đoạn nhỏ với mốc thời gian nào?",
+      "options": [
+        "2 tuần đầu là giai đoạn phôi; từ tuần thứ 3 đến lúc sinh là giai đoạn thai.",
+        "Hai tháng đầu (8 tuần) là giai đoạn phôi; từ tháng thứ ba (tuần thứ 9) đến khi sinh ra là giai đoạn thai.",
+        "6 tháng đầu là giai đoạn phôi; 3 tháng cuối là giai đoạn thai.",
+        "Toàn bộ 9 tháng đều chỉ gọi là giai đoạn hợp tử."
+      ],
+      "answer": 1,
+      "explanation": "Trong 8 tuần đầu (giai đoạn phôi), tế bào phân chia và phân hoá tạo các cơ quan cơ bản; từ tuần thứ 9 đến khi sinh (giai đoạn thai) chủ yếu là hoàn thiện và tăng kích thước."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Giai đoạn phôi ở động vật diễn ra theo đúng trình tự các giai đoạn kế tiếp nào sau đây?",
+      "options": [
+        "Phân cắt $\\rightarrow$ Phôi nang $\\rightarrow$ Phôi vị $\\rightarrow$ Tạo cơ quan.",
+        "Phôi vị $\\rightarrow$ Phôi nang $\\rightarrow$ Phân cắt $\\rightarrow$ Tạo cơ quan.",
+        "Tạo cơ quan $\\rightarrow$ Phân cắt $\\rightarrow$ Phôi nang $\\rightarrow$ Phôi vị.",
+        "Phân cắt $\\rightarrow$ Tạo cơ quan $\\rightarrow$ Phôi vị $\\rightarrow$ Phôi nang."
+      ],
+      "answer": 0,
+      "explanation": "Hợp tử trải qua phân cắt (2, 4, 8 tế bào, phôi dâu) $\\rightarrow$ phôi nang $\\rightarrow$ phôi vị $\\rightarrow$ phân hoá tạo cơ quan."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Khái niệm \"biến thái\" trong phát triển ở động vật là gì?",
+      "options": [
+        "Sự phân chia của hợp tử bên trong quả trứng.",
+        "Sự thay đổi đột ngột về hình thái và cấu tạo của động vật sau khi sinh ra hoặc nở từ trứng ra.",
+        "Sự tăng kích thước cơ thể ở người từ 1 tuổi đến 20 tuổi.",
+        "Sự thay đổi màu lông của thỏ theo mùa đông và mùa hè."
+      ],
+      "answer": 1,
+      "explanation": "Biến thái là sự thay đổi về hình thái, cấu tạo (và sinh lí) của con non sau khi sinh hoặc nở từ trứng để biến đổi thành con trưởng thành."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Phát triển KHÔNG qua biến thái có đặc điểm nào và gặp ở những nhóm động vật nào?",
+      "options": [
+        "Con non mới nở hoặc mới sinh đã có hình thái, cấu tạo tương tự con trưởng thành; gặp ở đa số động vật có xương sống (Cá, Bò sát, Chim, Thú, người) và một số động vật không xương sống.",
+        "Ấu trùng rất khác con trưởng thành và phải qua giai đoạn nhộng; gặp ở bướm và ếch.",
+        "Ấu trùng chưa có cánh, qua nhiều lần lột xác thành con trưởng thành; gặp ở châu chấu, gián.",
+        "Chỉ gặp ở các loài côn trùng sống trên cạn."
+      ],
+      "answer": 0,
+      "explanation": "Phát triển không qua biến thái là hình thức con non giống con trưởng thành về đặc điểm cấu tạo cơ bản (chỉ khác kích thước và độ hoàn thiện sinh dục)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Nhóm động vật nào sau đây phát triển qua biến thái HOÀN TOÀN?",
+      "options": [
+        "Châu chấu, cào cào, gián, ve sầu, tôm, cua.",
+        "Bướm, ruồi, muỗi, bọ rùa, cánh cam và lưỡng cư (ếch, nhái).",
+        "Cá chép, thằn lằn, gà, thỏ.",
+        "Châu chấu, bướm, ếch, gà."
+      ],
+      "answer": 1,
+      "explanation": "Biến thái hoàn toàn gặp ở lưỡng cư (ếch) và nhiều côn trùng (bướm, ruồi, muỗi, cánh cam, bọ rùa); châu chấu, cào cào, gián, tôm, cua là biến thái không hoàn toàn."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Trong chu trình phát triển qua biến thái hoàn toàn ở bướm (Hình 22.3a), giai đoạn nhộng có vai trò sinh học quan trọng nào?",
+      "options": [
+        "Là giai đoạn ăn lá cây mạnh nhất để tích luỹ dinh dưỡng.",
+        "Là giai đoạn biến đổi gần như toàn bộ cơ thể (tiêu biến mô, cơ quan cũ của sâu và hình thành mô, cơ quan mới của bướm), đồng thời giúp ấu trùng vượt qua điều kiện sống khắc nghiệt (lạnh giá, thiếu thức ăn).",
+        "Là giai đoạn giao phối và đẻ trứng.",
+        "Là giai đoạn hoàn toàn không có bất kì sự biến đổi cấu trúc nào."
+      ],
+      "answer": 1,
+      "explanation": "Giai đoạn nhộng trong kén vừa tái cấu trúc toàn bộ cơ thể từ sâu sang bướm, vừa là cơ chế thích nghi giúp vượt qua mùa đông lạnh hoặc khan hiếm thức ăn."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Sâu bướm ăn lá cây nên trong ống tiêu hoá có đủ các enzyme thuỷ phân protein, lipid và carbohydrate; trong khi bướm trưởng thành hút mật hoa nên trong ống tiêu hoá chỉ có enzyme nào?",
+      "options": [
+        "Pepsin.",
+        "Lipase.",
+        "Sucrase (tiêu hoá đường sucrose trong mật hoa).",
+        "Cellulase."
+      ],
+      "answer": 2,
+      "explanation": "Theo trang 147 SGK, bướm trưởng thành sống bằng mật hoa nên ống tiêu hoá chỉ có enzyme sucrase tiêu hoá sucrose, khác hẳn sâu bướm ăn lá cây."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Điểm khác biệt cơ bản giữa phát triển qua biến thái HOÀN TOÀN (ở bướm) và biến thái KHÔNG HOÀN TOÀN (ở châu chấu) là gì?",
+      "options": [
+        "Châu chấu không có quá trình lột xác còn bướm có lột xác.",
+        "Ở bướm, ấu trùng rất khác con trưởng thành và phải qua giai đoạn trung gian là nhộng; ở châu chấu, ấu trùng có hình thái gần giống con trưởng thành (chỉ chưa hoàn thiện như chưa có cánh), qua 4 – 5 lần lột xác biến dần thành trưởng thành và không qua giai đoạn nhộng.",
+        "Ở châu chấu, ấu trùng và con trưởng thành ăn hai loại thức ăn hoàn toàn khác nhau.",
+        "Ở bướm không có sự biến đổi về cấu tạo cơ thể."
+      ],
+      "answer": 1,
+      "explanation": "Biến thái không hoàn toàn không qua giai đoạn nhộng, hình thái qua các lần lột xác kế tiếp khác nhau rất nhỏ; biến thái hoàn toàn có ấu trùng rất khác trưởng thành và có giai đoạn nhộng (ở côn trùng)."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Vì sao sâu bướm và châu chấu, cào cào đều phá hoại cây xanh rất mạnh gây tổn thất lớn cho nông nghiệp?",
+      "options": [
+        "Vì cả sâu bướm và bướm trưởng thành đều ăn rễ cây.",
+        "Vì sâu bướm (giai đoạn ấu trùng) cần ăn lượng lớn lá cây để tích luỹ dinh dưỡng cho giai đoạn nhộng và trưởng thành; còn châu chấu, cào cào thì cả ấu trùng lẫn con trưởng thành đều ăn lá cây và có đủ enzyme tiêu hoá lá.",
+        "Vì chúng chỉ sống được khi ăn hạt ngũ cốc khô.",
+        "Vì chúng tiết chất độc 2,4-D làm chết cây."
+      ],
+      "answer": 1,
+      "explanation": "Sâu bướm ăn rất khoẻ để tích luỹ năng lượng cho giai đoạn nhộng không ăn; châu chấu, cào cào sinh sản nhiều và cả ấu trùng lẫn trưởng thành đều ăn lá cây."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Hai đặc điểm sinh trưởng và phát triển dễ nhận thấy nhất ở động vật do yếu tố DI TRUYỀN quyết định (ví dụ giữa lợn nhập nội và lợn nội địa Việt Nam) là gì?",
+      "options": [
+        "Tốc độ lớn và giới hạn lớn (khối lượng, kích thước tối đa khi trưởng thành).",
+        "Thời điểm giao mùa và nhiệt độ chuồng nuôi.",
+        "Nồng độ $O_2$ hoà tan trong nước uống.",
+        "Loại thức ăn có sẵn ngoài tự nhiên."
+      ],
+      "answer": 0,
+      "explanation": "Hệ thống gene (di truyền) quy định tốc độ sinh trưởng nhanh hay chậm và giới hạn kích thước, khối lượng tối đa của mỗi giống, loài."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Bốn loại hormone ảnh hưởng mạnh nhất đến sinh trưởng và phát triển ở động vật có xương sống (và người) là gì?",
+      "options": [
+        "Insulin, glucagon, ADH và adrenalin.",
+        "Hormone sinh trưởng (GH), thyroxine, testosterone và estrogen.",
+        "Auxin, gibberellin, cytokinin và ethylene.",
+        "Ecdysone, juvenile, insulin và oxytocin."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 22.4, 4 hormone chính điều hoà ST & PT ở người và ĐVCXS là GH (tuyến yên), thyroxine (tuyến giáp), estrogen (buồng trứng) và testosterone (tinh hoàn)."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Vai trò sinh lí chính của hormone sinh trưởng (GH – do tuyến yên tiết ra) đối với cơ thể người là gì?",
+      "options": [
+        "Kích thích phân chia tế bào, tăng kích thước tế bào qua tăng tổng hợp protein và kích thích phát triển xương (xương dài và to ra).",
+        "Chỉ kích thích phát triển hệ thần kinh ở giai đoạn phôi.",
+        "Ức chế sự chuyển calcium vào xương.",
+        "Gây lột xác ở các loài côn trùng."
+      ],
+      "answer": 0,
+      "explanation": "GH thúc đẩy phân bào, tổng hợp protein làm tăng kích thước tế bào và phát triển mạnh hệ xương (thiếu GH ở trẻ gây bệnh lùn, thừa GH gây bệnh khổng lồ)."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Hormone nào có vai trò kích thích và duy trì chuyển hoá ở tế bào, đồng thời kích thích phát triển hệ thần kinh và hoạt động của hệ thần kinh ở người?",
+      "options": [
+        "Hormone sinh trưởng (GH).",
+        "Thyroxine (do tuyến giáp tiết ra).",
+        "Estrogen.",
+        "Testosterone."
+      ],
+      "answer": 1,
+      "explanation": "Thyroxine (chứa iodine) điều hoà chuyển hoá tế bào và đặc biệt cần thiết cho sự phát triển bình thường của hệ thần kinh và trí tuệ (thiếu ở trẻ gây chậm lớn, đần độn)."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Điểm giống nhau về tác dụng sinh lí giữa hai hormone sinh dục estrogen (ở nữ) và testosterone (ở nam) theo Hình 22.4 là gì?",
+      "options": [
+        "Đều kích thích phát triển cơ bắp cuồn cuộn như nhau ở cả hai giới.",
+        "Đều kích thích phát triển hệ sinh dục ở thời kì phôi thai, kích thích sinh trưởng và phát triển mạnh ở thời kì dậy thì và kích thích chuyển calcium vào xương.",
+        "Đều do tuyến yên tiết ra.",
+        "Đều chỉ hoạt động sau tuổi 25."
+      ],
+      "answer": 1,
+      "explanation": "Cả estrogen và testosterone đều phát triển hệ sinh dục phôi thai, thúc đẩy dậy thì (đặc điểm sinh dục thứ phát) và chuyển calcium vào xương (tăng trưởng chiều cao mạnh lúc dậy thì)."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Ở bướm (động vật không xương sống), hai loại hormone nào phối hợp điều khiển quá trình lột xác ở sâu và biến đổi sâu $\\rightarrow$ nhộng $\\rightarrow$ bướm?",
+      "options": [
+        "GH và Thyroxine.",
+        "Estrogen và Testosterone.",
+        "Ecdysone và Juvenile.",
+        "Auxin và Ethylene."
+      ],
+      "answer": 2,
+      "explanation": "Ở côn trùng như bướm, ecdysone kích thích lột xác còn juvenile ức chế biến thái (khi juvenile cao sâu lột xác thành sâu lớn hơn; khi juvenile giảm sâu biến thành nhộng rồi bướm)."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Trong chăn nuôi, người ta thường cắt bỏ hai tinh hoàn (thiến) của gà trống con khi nó mới bắt đầu biết gáy. Kết quả thu được gà lớn nhanh và béo nhưng mào nhỏ, cựa không phát triển, không biết gáy và mất bản năng sinh dục. Nguyên nhân chính xác là gì?",
+      "options": [
+        "Do thiếu hormone GH của tuyến yên.",
+        "Do cắt bỏ tinh hoàn làm mất nguồn sản xuất testosterone nên các đặc điểm sinh dục thứ phát (mào, cựa, tiếng gáy, bản năng sinh dục) không phát triển; gà ít tiêu hao năng lượng cho hoạt động sinh dục nên tích mỡ béo nhanh.",
+        "Do thiếu hormone thyroxine của tuyến giáp.",
+        "Do gà bị thiếu vitamin D."
+      ],
+      "answer": 1,
+      "explanation": "Tinh hoàn tiết testosterone quy định đặc điểm sinh dục phụ (mào, cựa, gáy) và bản năng sinh dục; mất testosterone làm mất các đặc điểm này và tăng tích luỹ mỡ."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Trong các yếu tố bên ngoài (thức ăn, nhiệt độ, ánh sáng, độ ẩm, vệ sinh...), yếu tố nào ảnh hưởng MẠNH NHẤT lên quá trình sinh trưởng và phát triển của động vật và người?",
+      "options": [
+        "Thức ăn.",
+        "Ánh sáng mặt trời.",
+        "Âm thanh môi trường.",
+        "Trọng lực Trái Đất."
+      ],
+      "answer": 0,
+      "explanation": "Thức ăn cung cấp toàn bộ nguyên liệu xây dựng tế bào, mô và năng lượng sống nên là yếu tố ngoại cảnh ảnh hưởng mạnh nhất đến ST & PT ở động vật và người."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Trẻ em bị thiếu loại vitamin nào trong chế độ ăn (hoặc ít tiếp xúc ánh nắng nhẹ buổi sáng) sẽ dễ mắc bệnh còi xương và chậm lớn?",
+      "options": [
+        "Vitamin C.",
+        "Vitamin D.",
+        "Vitamin K.",
+        "Vitamin B1."
+      ],
+      "answer": 1,
+      "explanation": "Vitamin D có vai trò thiết yếu trong chuyển hoá và hấp thụ calcium để hình thành xương; thiếu vitamin D gây còi xương, chậm lớn ở trẻ."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Tia tử ngoại trong ánh sáng mặt trời tác động lên da người và động vật giúp hỗ trợ phát triển hệ xương thông qua cơ chế nào?",
+      "options": [
+        "Làm xương tự giãn dài trực tiếp dưới tác dụng nhiệt.",
+        "Biến tiền vitamin D dưới da thành vitamin D, giúp tăng cường chuyển hoá calcium để hình thành xương.",
+        "Kích thích tuyến yên tăng tiết thyroxine.",
+        "Chuyển hoá tinh bột thành calcium ngay trên da."
+      ],
+      "answer": 1,
+      "explanation": "Ánh sáng mặt trời (tia tử ngoại liều nhẹ buổi sáng) chuyển hoá tiền vitamin D thành vitamin D giúp hấp thụ và lắng đọng $Ca^{2+}$ vào xương."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Vào những ngày trời rét, vì sao động vật hằng nhiệt thường có tập tính phơi nắng?",
+      "options": [
+        "Để thu thêm nhiệt và giảm mất nhiệt vào môi trường, nhờ đó giảm sự phân giải chất hữu cơ để bù nhiệt, tránh bị gầy đi và chậm lớn.",
+        "Để hạ thân nhiệt xuống bằng nhiệt độ không khí.",
+        "Để thực hiện quá trình quang hợp qua da.",
+        "Để chuyển từ động vật hằng nhiệt sang động vật biến nhiệt."
+      ],
+      "answer": 0,
+      "explanation": "Khi trời lạnh, động vật hằng nhiệt phải phân giải nhiều chất hữu cơ để giữ ấm; phơi nắng giúp thu nhiệt tự nhiên, tiết kiệm chất hữu cơ cho sinh trưởng."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Đối với động vật biến nhiệt như cá sấu, thằn lằn, tập tính phơi nắng có ý nghĩa sinh lí gì đối với sinh trưởng và phát triển?",
+      "options": [
+        "Làm giảm tốc độ trao đổi chất xuống mức tối thiểu.",
+        "Làm tăng thân nhiệt, tăng chuyển hoá tạo năng lượng, từ đó tăng khả năng vận động và tìm kiếm thức ăn, thúc đẩy mạnh sinh trưởng và phát triển.",
+        "Ngăn cản quá trình lột xác.",
+        "Giảm hấp thụ calcium vào xương."
+      ],
+      "answer": 1,
+      "explanation": "Động vật biến nhiệt có thân nhiệt phụ thuộc môi trường; phơi nắng giúp nâng thân nhiệt lên mức tối ưu cho enzyme hoạt động, tăng chuyển hoá và săn mồi."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Cá rô phi sinh trưởng và phát triển tốt nhất ở nhiệt độ nước 30 – $35^\\circ C$; khi nhiệt độ nước hạ xuống mức nào thì cá rô phi ngừng lớn và ngừng đẻ?",
+      "options": [
+        "25 – $28^\\circ C$.",
+        "16 – $18^\\circ C$.",
+        "28 – $30^\\circ C$.",
+        "35 – $38^\\circ C$."
+      ],
+      "answer": 1,
+      "explanation": "Cá rô phi là loài cá nhiệt đới (biến nhiệt), sinh trưởng tốt ở 30 – $35^\\circ C$ và ngừng lớn, ngừng đẻ khi nhiệt độ hạ xuống 16 – $18^\\circ C$."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "So sánh độ tuổi bắt đầu dậy thì trung bình giữa trẻ em nữ và trẻ em nam theo các nghiên cứu tại Việt Nam và thế giới (mục IV Bài 22), nhận định nào sau đây ĐÚNG?",
+      "options": [
+        "Nữ dậy thì sớm hơn nam: nữ trung bình 11 tuổi (khoảng 8 – 13 tuổi), nam trung bình 12 tuổi (khoảng 9 – 14 tuổi), giai đoạn dậy thì kéo dài khoảng 5 năm.",
+        "Nam dậy thì sớm hơn nữ trung bình 3 năm.",
+        "Cả nam và nữ đều bắt đầu dậy thì đúng 15 tuổi và kéo dài đúng 1 năm.",
+        "Tuổi dậy thì chỉ do chế độ ăn mà không liên quan đến hormone sinh dục."
+      ],
+      "answer": 0,
+      "explanation": "Theo mục IV Bài 22, nữ thường dậy thì sớm hơn nam khoảng 1 năm (nữ TB 11 tuổi, nam TB 12 tuổi) và giai đoạn dậy thì kéo dài khoảng 5 năm."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Nguyên nhân nội tiết trực tiếp gây ra những biến đổi mạnh mẽ về thể chất, sinh lí và tâm lí ở tuổi dậy thì của nam và nữ là gì?",
+      "options": [
+        "Giảm đột ngột hormone GH và tăng insulin.",
+        "Tăng mạnh tiết hormone testosterone ở nam và hormone estrogen ở nữ.",
+        "Tăng tiết hormone ecdysone và juvenile.",
+        "Tuyến giáp ngừng tiết thyroxine."
+      ],
+      "answer": 1,
+      "explanation": "Sự gia tăng nồng độ testosterone (tinh hoàn ở nam) và estrogen (buồng trứng ở nữ) là động lực trực tiếp thúc đẩy tuổi dậy thì."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Ở tuổi dậy thì, bên cạnh những lợi ích về phát triển thể chất, trí tuệ và tính độc lập, trẻ vị thành niên cần chủ động phòng tránh những thách thức, nguy cơ lớn nào?",
+      "options": [
+        "Nguy cơ ngừng mọc răng sữa.",
+        "Nguy cơ mắc các bệnh lây truyền qua đường tình dục, mang thai ngoài ý muốn ở tuổi học sinh và nguy cơ mắc các tệ nạn xã hội (nghiện ma tuý, rượu bia...).",
+        "Nguy cơ cơ thể chuyển sang biến thái hoàn toàn.",
+        "Nguy cơ mất hoàn toàn phản xạ không điều kiện."
+      ],
+      "answer": 1,
+      "explanation": "Tuổi dậy thì có nhiều thay đổi tâm sinh lí mạnh nên cần giáo dục giới tính, kĩ năng sống để tránh mang thai ngoài ý muốn, bệnh tình dục và tệ nạn xã hội."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Vì sao trong chăn nuôi hiện đại, người ta chú trọng làm chuồng trại ấm vào mùa đông và thoáng mát vào mùa hè cho gia súc, gia cầm?",
+      "options": [
+        "Chỉ để chuồng trại trông đẹp hơn.",
+        "Để vật nuôi không phải tiêu tốn nhiều năng lượng cho hoạt động điều hoà thân nhiệt, từ đó tập trung dinh dưỡng cho sinh trưởng nhanh và giảm nguy cơ mắc bệnh.",
+        "Để vật nuôi ngừng uống nước vào mùa hè.",
+        "Để thay đổi hoàn toàn kiểu gene của vật nuôi."
+      ],
+      "answer": 1,
+      "explanation": "Cải tạo vi khí hậu chuồng nuôi giúp tối ưu nhiệt độ sống, giảm tiêu hao năng lượng giữ ấm/chống nóng, nâng cao hiệu quả chuyển hoá thức ăn thành thịt, trứng, sữa."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Hormone tăng trưởng có thể làm tăng nhanh tốc độ lớn của vật nuôi, nhưng vì sao pháp luật và khoa học nghiêm cấm việc LẠM DỤNG hormone kích thích sinh trưởng trong chăn nuôi?",
+      "options": [
+        "Vì hormone làm vật nuôi không thể ăn thức ăn.",
+        "Vì lạm dụng hormone gây rối loạn sinh lí, giảm chất lượng thịt ở vật nuôi và đặc biệt gây tồn dư hormone trong thực phẩm, dẫn đến rối loạn nội tiết, dậy thì sớm và ảnh hưởng xấu đến sức khoẻ người tiêu dùng.",
+        "Vì hormone không có bất kì tác dụng nào lên động vật.",
+        "Vì hormone làm vật nuôi giảm kích thước."
+      ],
+      "answer": 1,
+      "explanation": "Tồn dư hormone tăng trưởng trong thịt, sữa gây hại nghiêm trọng đến hệ nội tiết và sức khoẻ cộng đồng nên tuyệt đối không được lạm dụng trong chăn nuôi."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Vì sao lò ấp trứng nhân tạo thường cho tỉ lệ trứng nở thành con non cao hơn so với chim ấp trứng trong điều kiện tự nhiên (mục Em có biết Bài 22)?",
+      "options": [
+        "Vì lò ấp cung cấp thêm thức ăn vào bên trong vỏ trứng.",
+        "Vì lò ấp nhân tạo điều khiển và duy trì được nhiệt độ (và độ ẩm) tối ưu, ổn định suốt thời gian ấp, tránh rủi ro mất nhiệt hay kẻ thù như ngoài tự nhiên.",
+        "Vì lò ấp làm rút ngắn số lượng giai đoạn phôi từ 4 xuống 1.",
+        "Vì lò ấp không cần trứng đã thụ tinh vẫn nở được."
+      ],
+      "answer": 1,
+      "explanation": "Nhiệt độ ổn định tối ưu là điều kiện quyết định cho hợp tử phát triển thuận lợi trong trứng; lò ấp nhân tạo kiểm soát nhiệt độ tối ưu tốt hơn tự nhiên."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Nếu trẻ em thường xuyên ăn quá nhiều thức ăn giàu năng lượng (đồ ngọt, thức ăn nhanh nhiều dầu mỡ) nhưng ít vận động thì dễ dẫn đến hậu quả nào?",
+      "options": [
+        "Chiều cao tăng vọt lên trên 2,5 m.",
+        "Dư thừa năng lượng tích luỹ mỡ gây thừa cân, béo phì, tăng nguy cơ dậy thì sớm, bệnh tim mạch và tiểu đường.",
+        "Cơ thể không thể hấp thụ được protein.",
+        "Tuyến giáp tăng tiết thyroxine gấp 10 lần."
+      ],
+      "answer": 1,
+      "explanation": "Chế độ dinh dưỡng mất cân đối (thừa năng lượng) kết hợp ít vận động gây béo phì và nhiều rối loạn chuyển hoá, nội tiết ở trẻ."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Đối với động vật sống dưới nước (cá, tôm), ngoài thức ăn, nhiệt độ và ánh sáng, quá trình sinh trưởng và phát triển còn chịu ảnh hưởng trực tiếp bởi những yếu tố môi trường nước nào?",
+      "options": [
+        "Nồng độ $O_2$ hoà tan, độ pH và mức độ ô nhiễm của nước.",
+        "Chỉ phụ thuộc vào tốc độ gió trên mặt đất.",
+        "Chỉ phụ thuộc vào lượng phân đạm bón trên bờ.",
+        "Không chịu ảnh hưởng bởi nhiệt độ nước."
+      ],
+      "answer": 0,
+      "explanation": "Môi trường nước có các yếu tố đặc thù chi phối mạnh sinh trưởng thuỷ sản là nồng độ $O_2$ hoà tan, pH và mức độ ô nhiễm."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Một học sinh cho rằng: \"Ở người, giai đoạn từ khi sinh ra đến trước tuổi dậy thì có tốc độ sinh trưởng và phát triển nhanh nhất trong suốt cuộc đời\". Nhận định này đúng hay sai?",
+      "options": [
+        "Đúng, từ 3 tuổi đến 10 tuổi tốc độ sinh trưởng nhanh hơn cả tuổi dậy thì.",
+        "Sai, giai đoạn từ khi sinh đến trước tuổi dậy thì chủ yếu là sinh trưởng với tốc độ chậm dần; đến tuổi dậy thì tốc độ sinh trưởng và phát triển mới tăng vọt rõ rệt kèm hình thành đặc điểm sinh dục thứ phát.",
+        "Đúng, vì đến tuổi dậy thì con người ngừng cao thêm.",
+        "Sai, giai đoạn trên 50 tuổi mới sinh trưởng nhanh nhất."
+      ],
+      "answer": 1,
+      "explanation": "Tốc độ ST & PT ở người không đều: tăng rất mạnh ở giai đoạn phôi thai và sơ sinh, chậm lại trước dậy thì, sau đó bứt phá mạnh mẽ vào tuổi dậy thì rồi chậm dần và dừng chiều cao quanh tuổi 25."
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Biện pháp sinh học nào sau đây là ứng dụng xác định giai đoạn dễ bị tổn thương nhất trong vòng đời động vật gây hại để tiêu diệt sâu đục thân hại lúa?",
+      "options": [
+        "Phun thuốc trừ sâu hoá học nồng độ cao hằng ngày.",
+        "Thả ong mắt đỏ (<i>Trichogramma japonicum</i>) đẻ trứng lên trứng/sâu đục thân để ấu trùng ong nở ra ăn sâu hại.",
+        "Thắp đèn công suất lớn suốt mùa đông.",
+        "Bón thật nhiều phân lân cho lúa."
+      ],
+      "answer": 1,
+      "explanation": "Thả thiên địch ong mắt đỏ nhắm đúng giai đoạn trứng/ấu trùng sâu đục thân giúp diệt trừ sâu hại hiệu quả và an toàn môi trường."
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Loài động vật nào sau đây có hình thức phát triển GIỐNG với gián và ve sầu?",
+      "options": [
+        "Bướm tằm.",
+        "Ếch đồng.",
+        "Châu chấu, cào cào, tôm, cua.",
+        "Chim bồ câu."
+      ],
+      "answer": 2,
+      "explanation": "Gián, ve sầu, châu chấu, cào cào, tôm, cua đều thuộc nhóm Chân khớp có kiểu phát triển qua biến thái không hoàn toàn."
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Ở động vật đẻ con như Thú và người, hai giai đoạn \"giai đoạn phôi thai\" và \"giai đoạn sau sinh\" tương ứng với hai giai đoạn nào ở động vật đẻ trứng?",
+      "options": [
+        "Giai đoạn phôi và giai đoạn hậu phôi.",
+        "Giai đoạn nhộng và giai đoạn trưởng thành.",
+        "Giai đoạn ấu trùng và giai đoạn biến thái.",
+        "Giai đoạn sinh sản và giai đoạn già."
+      ],
+      "answer": 0,
+      "explanation": "Ở động vật đẻ con, giai đoạn phôi thai (trong tử cung) tương ứng với giai đoạn phôi, còn giai đoạn sau sinh tương ứng với giai đoạn hậu phôi."
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Nếu một trẻ nhỏ bị thiếu iodine trầm trọng trong khẩu phần ăn kéo dài thì tuyến nội tiết nào bị ảnh hưởng trực tiếp và gây hậu quả gì?",
+      "options": [
+        "Tuyến tuỵ giảm tiết insulin gây đái tháo đường.",
+        "Tuyến giáp giảm tiết thyroxine làm trẻ chậm lớn, chuyển hoá giảm và kém phát triển hệ thần kinh (đần độn).",
+        "Tinh hoàn giảm tiết testosterone gây bệnh khổng lồ.",
+        "Tuyến yên tăng tiết GH gây bệnh còi xương."
+      ],
+      "answer": 1,
+      "explanation": "Iodine là thành phần cấu tạo của thyroxine; thiếu iodine dẫn đến thiếu thyroxine làm suy giảm chuyển hoá, chậm sinh trưởng và kém phát triển trí tuệ."
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Trong bảng theo dõi sự thay đổi ở tuổi dậy thì (mục IV Bài 22), biến đổi nào sau đây là đặc điểm sinh dục thứ phát đặc trưng ở NAM giới do tác động của testosterone?",
+      "options": [
+        "Tuyến vú phát triển mạnh, khung chậu nở rộng, bắt đầu hành kinh.",
+        "Vai nở rộng, cơ bắp phát triển mạnh, thanh quản phát triển làm vỡ giọng (giọng trầm), mọc râu và lông cơ thể.",
+        "Chiều cao ngừng phát triển ngay khi bước vào tuổi 12.",
+        "Xương trở nên mềm hơn do giảm calcium."
+      ],
+      "answer": 1,
+      "explanation": "Testosterone kích thích phát triển cơ bắp, khung vai rộng, vỡ giọng, mọc râu, tăng trưởng xương và hoàn thiện cơ quan sinh dục nam."
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Tại sao phụ nữ mang thai cần có chế độ ăn uống đặc biệt đầy đủ chất dinh dưỡng (protein, calcium, sắt, vitamin...)?",
+      "options": [
+        "Để rút ngắn thời gian mang thai xuống còn 3 tháng.",
+        "Vì giai đoạn phôi thai là giai đoạn phân chia, phân hoá hình thành toàn bộ cơ quan và tăng trưởng rất nhanh của thai nhi; thai nhi nhận hoàn toàn dinh dưỡng từ máu mẹ qua nhau thai.",
+        "Để thai nhi phát triển qua biến thái hoàn toàn.",
+        "Vì người mẹ không còn cần năng lượng cho bản thân."
+      ],
+      "answer": 1,
+      "explanation": "Thai nhi phát triển rất nhanh trong tử cung nhờ dinh dưỡng từ mẹ qua nhau thai; thiếu dinh dưỡng ở mẹ gây suy dinh dưỡng bào thai, dị tật hoặc ảnh hưởng sức khoẻ cả mẹ và con."
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Trong chăn nuôi, phương pháp chọn giống có tốc độ sinh trưởng nhanh, lai giống và áp dụng công nghệ phôi nhằm tác động vào nhân tố nào?",
+      "options": [
+        "Nhân tố bên trong (di truyền) để tạo ra các giống vật nuôi có tiềm năng năng suất cao.",
+        "Nhân tố nhiệt độ môi trường.",
+        "Nhân tố ánh sáng chuồng nuôi.",
+        "Quá trình biến thái không hoàn toàn."
+      ],
+      "answer": 0,
+      "explanation": "Chọn lọc, lai giống và công nghệ phôi cải tạo vốn gene (nhân tố di truyền) giúp nâng cao tốc độ lớn và giới hạn khối lượng của vật nuôi."
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Sự thay đổi hình thái của ấu trùng châu chấu sau mỗi lần lột xác (khoảng 4 – 5 lần lột xác) có đặc điểm nào?",
+      "options": [
+        "Thay đổi hoàn toàn đột ngột giống như từ sâu thành bướm.",
+        "Sự khác biệt về hình thái và cấu tạo giữa các lần lột xác kế tiếp nhau rất nhỏ; sau mỗi lần lột xác ấu trùng lớn nhanh và càng giống con trưởng thành hơn (mọc dần cánh và cơ quan sinh sản).",
+        "Ấu trùng nhỏ dần đi sau mỗi lần lột xác.",
+        "Sau lần lột xác thứ nhất, ấu trùng biến thành nhộng nằm yên trong kén."
+      ],
+      "answer": 1,
+      "explanation": "Ở biến thái không hoàn toàn (châu chấu), mỗi lần lột xác con non chỉ thay đổi nhỏ và lớn lên dần cho tới khi hoàn thiện cánh và hệ sinh dục ở dạng trưởng thành."
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Ý nghĩa sinh thái quan trọng nhất của việc sâu bướm ăn lá cây còn bướm trưởng thành hút mật hoa (phát triển qua biến thái hoàn toàn) là gì?",
+      "options": [
+        "Giúp con non và con trưởng thành không cạnh tranh nhau về nguồn thức ăn và nơi ở, tăng khả năng sống sót và thích nghi của loài.",
+        "Giúp bướm trưởng thành tiêu diệt hết sâu non.",
+        "Giúp rút ngắn tuổi thọ của bướm trưởng thành.",
+        "Giúp sâu bướm không cần phải lột xác."
+      ],
+      "answer": 0,
+      "explanation": "Khác biệt nguồn thức ăn và sinh cảnh giữa các giai đoạn phát triển giúp giảm tối đa sự cạnh tranh nội loài, nâng cao hiệu quả sử dụng nguồn sống."
+    },
+    {
+      "id": "q44",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Quá trình chuyển hoá năng lượng và tổng hợp protein giúp tế bào động vật tăng kích thước chịu sự kích thích trực tiếp từ hormone nào?",
+      "options": [
+        "Ethylene.",
+        "Hormone sinh trưởng (GH).",
+        "Abscisic acid.",
+        "Juvenile."
+      ],
+      "answer": 1,
+      "explanation": "GH kích thích phân chia tế bào và tăng kích thước tế bào thông qua tăng cường tổng hợp protein."
+    },
+    {
+      "id": "q45",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Nếu trẻ em ở tuổi đang lớn bị suy dinh dưỡng (thiếu protein và vi chất kéo dài) thì hệ quả lâu dài nào có thể xảy ra?",
+      "options": [
+        "Không ảnh hưởng gì vì cơ thể sẽ tự bù đắp vào năm 40 tuổi.",
+        "Chậm lớn, thấp còi, suy giảm miễn dịch và có thể ảnh hưởng tiêu cực đến sự phát triển trí tuệ, khó đạt được chiều cao tối đa theo tiềm năng di truyền.",
+        "Chuyển sang giai đoạn dậy thì sớm hơn 5 năm.",
+        "Tăng tốc độ phân chia tế bào xương."
+      ],
+      "answer": 1,
+      "explanation": "Thiếu dinh dưỡng ở giai đoạn sinh trưởng mạnh làm cơ thể không đủ nguyên liệu xây dựng tế bào, xương và hệ thần kinh, để lại di chứng thấp còi lâu dài."
+    },
+    {
+      "id": "q46",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở ĐV",
+      "question": "Ở động vật có xương sống, tốc độ lớn ở giai đoạn phôi thai và con non nhanh hơn nhiều so với giai đoạn trưởng thành vì lí do nào?",
+      "options": [
+        "Ở giai đoạn phôi thai và con non, cường độ phân bào, tổng hợp chất và hoạt tính các hormone kích thích sinh trưởng diễn ra mạnh mẽ để hoàn thiện kích thước và cơ quan.",
+        "Vì động vật trưởng thành ngừng hoàn toàn quá trình trao đổi chất.",
+        "Vì con non có hệ tiêu hoá dài hơn con trưởng thành.",
+        "Vì con non không bị ảnh hưởng bởi nhiệt độ môi trường."
+      ],
+      "answer": 0,
+      "explanation": "Tốc độ ST & PT không đều theo thời gian; giai đoạn đầu đời là thời kì xây dựng cơ thể mạnh mẽ nhất trước khi đạt kích thước giới hạn."
+    }
+  ]
+}

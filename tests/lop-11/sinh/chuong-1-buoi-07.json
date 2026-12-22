@@ -1,0 +1,81 @@
+{
+  "testId": "SINH11-C1-B07",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 7: Thực hành hô hấp ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành hô hấp ở TV",
+      "question": "Nguyên lí của thí nghiệm chứng minh hô hấp ở hạt nảy mầm sử dụng nước vôi trong là gì?",
+      "options": [
+        "Hạt nảy mầm thải ra $O_2$ làm nước vôi trong chuyển màu xanh.",
+        "Hạt nảy mầm hô hấp thải ra khí $CO_2$, khí này tác dụng với nước vôi trong tạo kết tủa (váng đục trên bề mặt).",
+        "Hạt nảy mầm hấp thụ $CO_2$ làm nước vôi trong trở nên trong suốt hơn.",
+        "Hạt nảy mầm toả nhiệt làm nước vôi trong sôi lên."
+      ],
+      "answer": 1,
+      "explanation": "Khí $CO_2$ sinh ra từ hô hấp của hạt nảy mầm phản ứng với $Ca(OH)_2$ trong nước vôi trong tạo kết tủa $CaCO_3$ màu trắng đục trên bề mặt cốc."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành hô hấp ở TV",
+      "question": "Trong quy trình chuẩn bị hạt nảy mầm làm thí nghiệm hô hấp, cần ngâm hạt trong cốc nước ấm khoảng bao nhiêu độ và trong thời gian bao lâu?",
+      "options": [
+        "Nước sôi $100^\\circ C$ trong 30 phút.",
+        "Nước đá $4^\\circ C$ trong 24 giờ.",
+        "Nước ấm khoảng $40^\\circ C$ trong khoảng 2 giờ.",
+        "Nước $70^\\circ C$ trong 12 giờ."
+      ],
+      "answer": 2,
+      "explanation": "Ngâm hạt trong nước ấm khoảng $40^\\circ C$ trong 2 giờ giúp vỏ hạt mềm, nước thấm nhanh và kích thích enzyme hô hấp hoạt động mà không làm chết phôi."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành hô hấp ở TV",
+      "question": "Trong thí nghiệm chứng minh hô hấp thải $CO_2$ (Hình 7.1), vì sao người ta dùng hạt đang nảy mầm mà KHÔNG dùng cây xanh đặt ở điều kiện có ánh sáng?",
+      "options": [
+        "Vì cây xanh không có quá trình hô hấp tế bào.",
+        "Vì hạt nảy mầm hô hấp rất mạnh và không có diệp lục nên không quang hợp hấp thụ lại khí $CO_2$ thải ra.",
+        "Vì hạt nảy mầm chỉ hô hấp kị khí nên tạo nhiều $CO_2$ hơn cây xanh.",
+        "Vì cây xanh chỉ thải ra $O_2$ ngay cả trong bóng tối."
+      ],
+      "answer": 1,
+      "explanation": "Nếu dùng cây xanh ở điều kiện có sáng, cây sẽ quang hợp sử dụng luôn $CO_2$ sinh ra từ hô hấp nên khó quan sát hiện tượng váng đục ở nước vôi trong; hạt nảy mầm hô hấp rất mạnh và không quang hợp."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành hô hấp ở TV",
+      "question": "Trong thí nghiệm đặt chuông A (chứa đĩa hạt nảy mầm + cốc nước vôi trong) và chuông B (chỉ chứa cốc nước vôi trong), sau 1 giờ kết quả quan sát được là gì?",
+      "options": [
+        "Cốc nước vôi trong ở chuông A xuất hiện lớp váng đục rõ rệt trên bề mặt, cốc ở chuông B hầu như không có (hoặc rất ít).",
+        "Cốc nước vôi trong ở chuông B đục hơn nhiều so với chuông A.",
+        "Cả hai cốc đều chuyển sang màu xanh tím.",
+        "Không có hiện tượng gì xảy ra ở cả hai chuông."
+      ],
+      "answer": 0,
+      "explanation": "Chuông B là đối chứng (chỉ có lượng $CO_2$ rất nhỏ của không khí); chuông A có hạt nảy mầm thải nhiều $CO_2$ làm mặt cốc nước vôi trong xuất hiện lớp váng trắng đục rõ rệt."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành hô hấp ở TV",
+      "question": "Nếu trong thí nghiệm hô hấp ở hạt nảy mầm, một nhóm học sinh vô tình đem luộc chín hạt trước khi đặt vào chuông A thì kết quả thu được sẽ như thế nào?",
+      "options": [
+        "Váng đục ở chuông A dày hơn bình thường.",
+        "Cốc nước vôi trong ở chuông A không xuất hiện váng đục do tế bào phôi hạt đã chết, không còn hô hấp.",
+        "Chuông A tạo ra nhiều khí $O_2$ làm bùng cháy que đóm.",
+        "Hạt vẫn hô hấp bình thường trong 24 giờ tiếp theo."
+      ],
+      "answer": 1,
+      "explanation": "Nhiệt độ cao khi luộc làm chết tế bào và biến tính enzyme, hạt không còn hô hấp thải $CO_2$ nên nước vôi trong không bị đục."
+    }
+  ]
+}

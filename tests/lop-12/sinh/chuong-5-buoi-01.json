@@ -1,0 +1,431 @@
+{
+  "testId": "SINH12-C5-B01",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 5: Bằng chứng và cơ chế tiến hoá",
+  "title": "Bài 1: Các bằng chứng tiến hoá",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 38,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Bằng chứng nào sau đây được xem là bằng chứng trực tiếp cho thấy các loài sinh vật đã từng tồn tại và tiến hoá như thế nào theo thời gian trên Trái Đất?",
+      "options": [
+        "Bằng chứng hoá thạch.",
+        "Bằng chứng giải phẫu so sánh.",
+        "Bằng chứng tế bào học.",
+        "Bằng chứng sinh học phân tử."
+      ],
+      "answer": 0,
+      "explanation": "Hoá thạch là bằng chứng trực tiếp cho thấy các loài sinh vật đã từng tồn tại, tiến hoá theo thời gian cũng như vị trí phân bố của chúng trên Trái Đất."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Sinh vật hoá đá được hình thành theo cơ chế nào sau đây?",
+      "options": [
+        "Xác sinh vật bị đóng băng nguyên vẹn trong lớp băng vĩnh cửu.",
+        "Xác sinh vật bị các lớp trầm tích bao bọc, chất hữu cơ phân huỷ và được thay thế bởi calcium cùng các khoáng chất khác nhưng vẫn giữ nguyên hình dạng, cấu trúc hình thái.",
+        "Xác sinh vật bị bao bọc trong nhựa cây cổ đại rồi cứng lại thành hổ phách.",
+        "Xác sinh vật bị đốt cháy bởi dung nham núi lửa tạo thành tro bụi."
+      ],
+      "answer": 1,
+      "explanation": "Khi xác sinh vật bị lớp trầm tích bao bọc, chất hữu cơ bị phân huỷ và thay thế dần bởi calcium và các khoáng chất khác tạo nên hoá thạch đá giữ nguyên hình dạng, cấu trúc hình thái."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Trong những khu vực có địa tầng ổn định, không bị xáo trộn, mối quan hệ giữa độ sâu của lớp đá và tuổi của hoá thạch là gì?",
+      "options": [
+        "Hoá thạch nằm càng gần mặt đất có tuổi càng cao.",
+        "Hoá thạch nằm càng sâu dưới lòng đất có tuổi càng cao.",
+        "Mọi hoá thạch ở các tầng đá khác nhau đều có cùng độ tuổi.",
+        "Độ sâu của lớp đá không có mối liên hệ nào với tuổi hoá thạch."
+      ],
+      "answer": 1,
+      "explanation": "Ở các khu vực địa tầng ổn định, các lớp trầm tích hình thành trước nằm ở dưới sâu nên hoá thạch càng nằm sâu có tuổi càng cao."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Để xác định chính xác tuổi của một mẫu hoá thạch, các nhà khoa học thường dựa vào cơ sở nào sau đây?",
+      "options": [
+        "Đo kích thước và khối lượng của mẫu hoá thạch.",
+        "Đếm số lượng tế bào còn sót lại trong mẫu hoá thạch.",
+        "Xác định hàm lượng đồng vị phóng xạ có trong hoá thạch hoặc trong lớp đá bao quanh hoá thạch.",
+        "So sánh màu sắc của hoá thạch với các loài sinh vật hiện đại."
+      ],
+      "answer": 2,
+      "explanation": "Tuổi tuyệt đối của hoá thạch được xác định thông qua hàm lượng các đồng vị phóng xạ có trong chính hoá thạch hoặc trong đá bao quanh nó."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Hoá thạch chim đầu tiên (<i>Archaeopteryx</i>) sống cách đây khoảng $165$ triệu năm có đặc điểm nào chứng tỏ nó là dạng sống trung gian chuyển tiếp giữa bò sát và chim?",
+      "options": [
+        "Có cánh giống dơi nhưng thân phủ vảy cá.",
+        "Có lông vũ và cánh như chim nhưng vẫn còn răng của khủng long ăn thịt và đuôi có các đốt sống.",
+        "Có mỏ sừng không răng nhưng có bốn chân đi trên cạn.",
+        "Có tuyến sữa nuôi con nhưng đẻ trứng có vỏ đá vôi."
+      ],
+      "answer": 1,
+      "explanation": "<i>Archaeopteryx</i> vừa mang đặc điểm của chim (lông vũ, cánh) vừa giữ đặc điểm của bò sát tổ tiên (răng giống khủng long ăn thịt, đuôi có đốt sống)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Bằng chứng hoá thạch cho thấy cá voi và cá heo hiện nay đã tiến hoá từ nhóm tổ tiên nào?",
+      "options": [
+        "Các loài cá sụn cổ đại sống ở đại dương sâu.",
+        "Các loài bò sát biển khổng lồ ở kỉ Phấn trắng.",
+        "Một loài động vật móng guốc sống trên cạn.",
+        "Các loài lưỡng cư có đuôi sống ở đầm lầy."
+      ],
+      "answer": 2,
+      "explanation": "Bằng chứng hoá thạch chứng minh cá voi và cá heo tiến hoá từ loài tổ tiên là động vật móng guốc sống trên cạn."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Hoá thạch của tế bào nhân thực cổ nhất có thành tế bào giống với tảo hiện nay đã được phát hiện có tuổi cách đây khoảng bao nhiêu năm?",
+      "options": [
+        "$4,6$ tỉ năm.",
+        "$3,5$ tỉ năm.",
+        "$1,8$ tỉ năm.",
+        "$541$ triệu năm."
+      ],
+      "answer": 2,
+      "explanation": "Hoá thạch tế bào nhân thực có thành tế bào giống tảo hiện nay được phát hiện có tuổi cách đây khoảng $1,8$ tỉ năm."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Trong giải phẫu so sánh, những đặc điểm giống nhau giữa các loài sinh vật do cùng thừa hưởng các gene từ tổ tiên chung được gọi là gì?",
+      "options": [
+        "Cấu trúc tương đồng (cơ quan tương đồng).",
+        "Cấu trúc tương tự (cơ quan tương tự).",
+        "Biến dị cá thể.",
+        "Thường biến thích nghi."
+      ],
+      "answer": 0,
+      "explanation": "Cấu trúc tương đồng là những đặc điểm giống nhau giữa các loài do cùng thừa hưởng các gene từ tổ tiên chung, dù có thể đã biến đổi để thực hiện chức năng khác nhau."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Chi trước của người, mèo, cá voi, ngựa, dơi và cánh chim đều có trình tự sắp xếp các xương (xương cánh, xương trụ, xương quay, xương cổ bàn, xương bàn, xương ngón) giống nhau dù thực hiện các chức năng khác nhau. Đây là ví dụ về loại bằng chứng nào?",
+      "options": [
+        "Cấu trúc tương tự.",
+        "Cấu trúc tương đồng.",
+        "Bằng chứng tế bào học.",
+        "Bằng chứng hoá thạch."
+      ],
+      "answer": 1,
+      "explanation": "Chi trước của các loài động vật có xương sống này có cùng nguồn gốc tiến hoá từ tổ tiên chung nên có cùng sơ đồ cấu tạo xương dù chức năng khác nhau (cầm nắm, đi, bơi, bay)."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Hươu cao cổ có chiếc cổ dài hơn rất nhiều so với cổ của con người và nhiều loài thú khác, nhưng tất cả chúng đều chỉ có đúng $7$ đốt sống cổ. Đặc điểm này chứng minh điều gì?",
+      "options": [
+        "Hươu cao cổ và con người sống trong cùng một môi trường nên tiến hoá hội tụ.",
+        "Các loài thú đều được tiến hoá từ một tổ tiên chung chỉ có $7$ đốt sống cổ.",
+        "Số lượng đốt sống cổ của thú hoàn toàn do điều kiện thức ăn quy định.",
+        "Đốt sống cổ ở hươu cao cổ là cơ quan thoái hoá."
+      ],
+      "answer": 1,
+      "explanation": "Việc giữ nguyên số lượng $7$ đốt sống cổ ở hầu hết các loài thú là bằng chứng giải phẫu so sánh chứng tỏ chúng thừa hưởng đặc điểm này từ tổ tiên chung."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Cấu trúc thoái hoá là gì và thuộc loại cấu trúc nào trong giải phẫu so sánh?",
+      "options": [
+        "Là cấu trúc mới xuất hiện do môi trường sống, thuộc cấu trúc tương tự.",
+        "Là cấu trúc không có chức năng rõ ràng nhưng rất giống cấu trúc vốn có chức năng ở loài tổ tiên, là một loại cấu trúc tương đồng.",
+        "Là cấu trúc bị biến đổi do đột biến soma không di truyền được.",
+        "Là cấu trúc chỉ có ở động vật không xương sống, thuộc bằng chứng tế bào học."
+      ],
+      "answer": 1,
+      "explanation": "Cấu trúc thoái hoá (như ruột thừa ở người, xương chi sau ở cá voi) là dấu vết còn sót lại của cơ quan có chức năng ở tổ tiên chung nên là một dạng của cấu trúc tương đồng."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Ví dụ nào sau đây là cấu trúc thoái hoá?",
+      "options": [
+        "Cánh chim và cánh chuồn chuồn.",
+        "Xương cánh tay của người và xương vây ngực của cá voi.",
+        "Ruột thừa, lông trên bề mặt cơ thể người và mẩu xương chi sau ở cá voi.",
+        "Gai cây xương rồng và gai cây hoa hồng."
+      ],
+      "answer": 2,
+      "explanation": "Ruột thừa, lông trên bề mặt cơ thể người và cấu trúc xương chi sau tiêu giảm ở cá voi là những ví dụ điển hình về cấu trúc thoái hoá."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Một số loài rắn tuy không có chân nhưng trong cơ thể vẫn còn các mẩu xương nhỏ không còn chức năng ở vùng chậu. Từ đặc điểm này có thể rút ra kết luận gì?",
+      "options": [
+        "Loài rắn đã tiến hoá từ loài tổ tiên bò sát có chân.",
+        "Loài rắn đang tiến hoá để mọc lại chân trong tương lai.",
+        "Các mẩu xương này là cấu trúc tương tự do môi trường sống trên cạn tạo ra.",
+        "Loài rắn có quan hệ họ hàng gần nhất với cá không hàm."
+      ],
+      "answer": 0,
+      "explanation": "Mẩu xương chi sau tiêu giảm ở rắn là cấu trúc thoái hoá, chứng tỏ rắn có nguồn gốc từ tổ tiên có chân."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Cánh của chim và cánh của chuồn chuồn đều có chức năng giúp bay lượn nhưng có nguồn gốc phát sinh hoàn toàn khác nhau. Hai cấu trúc này thuộc loại nào?",
+      "options": [
+        "Cấu trúc tương đồng.",
+        "Cấu trúc thoái hoá.",
+        "Cấu trúc tương tự.",
+        "Bằng chứng phân tử."
+      ],
+      "answer": 2,
+      "explanation": "Đặc điểm giống nhau giữa các loài không phải do thừa hưởng gene từ tổ tiên chung mà do thích nghi với cùng điều kiện môi trường sống gọi là cấu trúc tương tự."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Trong nghiên cứu tiến hoá, việc so sánh cấu trúc tương đồng và cấu trúc tương tự có ý nghĩa khác nhau như thế nào?",
+      "options": [
+        "Cả hai đều chứng minh trực tiếp hai loài có tổ tiên chung gần gũi.",
+        "Cấu trúc tương đồng phản ánh nguồn gốc chung (tiến hoá phân li), còn cấu trúc tương tự phản ánh sự thích nghi với môi trường giống nhau (không phản ánh nguồn gốc chung).",
+        "Cấu trúc tương tự dùng để xây dựng cây phát sinh chủng loại chính xác hơn cấu trúc tương đồng.",
+        "Cấu trúc tương đồng chỉ gặp ở thực vật, còn cấu trúc tương tự chỉ gặp ở động vật."
+      ],
+      "answer": 1,
+      "explanation": "Cấu trúc tương đồng do thừa hưởng gene từ tổ tiên chung nên phản ánh quan hệ họ hàng; cấu trúc tương tự hình thành độc lập do áp lực môi trường giống nhau."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Nội dung nào sau đây thuộc bằng chứng tế bào học chứng minh mọi sinh vật trên Trái Đất đều có chung tổ tiên?",
+      "options": [
+        "Các loài thú đều có $7$ đốt sống cổ.",
+        "Cytochrome C của người và tinh tinh giống nhau hoàn toàn.",
+        "Mọi sinh vật đều cấu tạo từ một hoặc nhiều tế bào với các thành phần cơ bản giống nhau (màng tế bào, vùng nhân/nhân, tế bào chất) và các hoạt động chuyển hoá vật chất, năng lượng cơ bản giống nhau.",
+        "Hoá thạch sinh vật cổ nằm ở các lớp đá trầm tích sâu hơn sinh vật trẻ."
+      ],
+      "answer": 2,
+      "explanation": "Sự thống nhất về cấu tạo tế bào và hoạt động chuyển hoá vật chất, năng lượng ở cấp độ tế bào là bằng chứng tế bào học về nguồn gốc chung của sinh giới."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Đặc điểm nào sau đây là bằng chứng sinh học phân tử chứng minh mọi sinh vật trên Trái Đất đều có chung nguồn gốc?",
+      "options": [
+        "Tất cả sinh vật đều có cấu tạo đa bào và sinh sản hữu tính.",
+        "Vật chất di truyền của các tế bào đều là DNA, mã di truyền về cơ bản dùng chung cho các loài, protein ở hầu hết các loài đều cấu tạo từ $20$ loại amino acid.",
+        "Các loài sống trong cùng một môi trường đều có hình dạng cơ thể giống nhau.",
+        "Mọi loài sinh vật đều có số lượng NST trong tế bào giống nhau."
+      ],
+      "answer": 1,
+      "explanation": "Sự thống nhất ở cấp độ phân tử (DNA, mã di truyền phổ biến, $20$ loại amino acid cấu tạo protein) chứng tỏ mọi sinh vật đều xuất phát từ một tổ tiên chung."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Theo Bảng 19.1 về sự khác biệt số lượng amino acid trong phân tử cytochrome C so với ở người (Tinh tinh: $0$; Khỉ Rhesus: $1$; Thỏ: $9$; Bò: $10$; Bồ câu: $12$; Ếch ương: $18$; Ruồi giấm: $25$; Nấm men: $40$), loài nào sau đây có quan hệ họ hàng gần gũi nhất với người?",
+      "options": [
+        "Tinh tinh.",
+        "Khỉ Rhesus.",
+        "Thỏ.",
+        "Bò."
+      ],
+      "answer": 0,
+      "explanation": "Sự khác biệt về số amino acid trong cytochrome C giữa người và tinh tinh bằng $0$, nhỏ nhất trong bảng, chứng tỏ tinh tinh có quan hệ họ hàng gần gũi nhất với loài người."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Dựa vào số liệu Bảng 19.1 (số amino acid khác biệt trong cytochrome C so với người: Thỏ $9$, Bò $10$, Bồ câu $12$, Ếch ương $18$, Ruồi giấm $25$, Nấm men $40$), nhận xét nào sau đây là đúng?",
+      "options": [
+        "Người có quan hệ họ hàng gần với bồ câu hơn là với bò.",
+        "Người có quan hệ họ hàng gần với nấm men hơn là với ruồi giấm.",
+        "Thời điểm phân tách khỏi tổ tiên chung giữa người và thỏ diễn ra muộn hơn so với giữa người và ếch ương.",
+        "Số amino acid khác biệt càng lớn thì thời gian phân tách từ tổ tiên chung càng ngắn."
+      ],
+      "answer": 2,
+      "explanation": "Người và thỏ khác nhau $9$ amino acid, ít hơn nhiều so với người và ếch ương ($18$ amino acid), chứng tỏ người và thỏ tách nhau từ tổ tiên chung muộn hơn (ít thời gian tích luỹ đột biến hơn)."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Một số loài cá băng sống ở Nam Cực (họ Channichthyidae, bộ Perciformes) có thân trong suốt như pha lê do không có hemoglobin trong máu, nhưng trong hệ gene của chúng vẫn tồn tại gene quy định hemoglobin đã bị đột biến mất chức năng. Bằng chứng phân tử này chứng tỏ điều gì?",
+      "options": [
+        "Cá băng chưa từng có tổ tiên sống dưới nước.",
+        "Các loài cá băng đã tiến hoá từ loài tổ tiên là cá có hemoglobin.",
+        "Môi trường lạnh ở Nam Cực đã làm biến mất toàn bộ DNA nhân của cá băng.",
+        "Cá băng có quan hệ họ hàng gần với động vật không xương sống hơn là với các loài cá xương."
+      ],
+      "answer": 1,
+      "explanation": "Sự tồn tại của gene hemoglobin bị đột biến mất chức năng (gene giả) trong hệ gene cá băng là bằng chứng phân tử chứng tỏ chúng tiến hoá từ loài cá tổ tiên có hemoglobin."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Vì sao trong hai loài mới được tách nhau ra từ một tổ tiên chung, trình tự nucleotide của các gene và trình tự amino acid của protein lại rất giống nhau?",
+      "options": [
+        "Vì cả hai loài không bao giờ xảy ra đột biến gene.",
+        "Vì thời gian tiến hoá chưa đủ dài để tích luỹ nhiều đột biến tạo nên sự khác biệt lớn.",
+        "Vì chọn lọc tự nhiên luôn giữ nguyên mọi trình tự nucleotide ở cả hai loài.",
+        "Vì hai loài này vẫn liên tục trao đổi DNA ti thể với nhau."
+      ],
+      "answer": 1,
+      "explanation": "Hai loài càng mới phân tách thì thời gian tích luỹ các đột biến độc lập càng ngắn, nên hệ gene và protein càng giống nhau."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Bằng chứng sinh học phân tử có ưu thế vượt trội nào so với bằng chứng giải phẫu so sánh trong việc nghiên cứu nguồn gốc và quan hệ họ hàng của sinh giới?",
+      "options": [
+        "Cho biết trực tiếp tuổi tuyệt đối của các loài đã tuyệt chủng hàng trăm triệu năm.",
+        "Có thể so sánh được quan hệ họ hàng của cả những loài rất xa nhau về hình thái (như vi khuẩn, nấm men và người) và truy tìm nguồn gốc các chủng trong cùng một loài.",
+        "Không cần sử dụng bất kì thiết bị phòng thí nghiệm nào.",
+        "Chỉ áp dụng được cho các loài động vật có xương sống trên cạn."
+      ],
+      "answer": 1,
+      "explanation": "Bằng chứng phân tử (DNA, RNA, protein) cho phép so sánh trên quy mô toàn bộ sinh giới (nhân sơ, nhân thực) cũng như phân biệt nguồn gốc xuất xứ các chủng thuộc cùng một loài."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Khi so sánh trình tự nucleotide trên DNA ti thể ở các chủng tộc người khác nhau trên thế giới, các nhà khoa học đã rút ra kết luận gì về nguồn gốc loài người?",
+      "options": [
+        "Loài người xuất hiện đầu tiên ở châu Phi rồi di cư ra các châu lục khác.",
+        "Mỗi châu lục có một nguồn gốc tiến hoá loài người hoàn toàn độc lập.",
+        "Loài người xuất hiện đầu tiên ở châu Âu rồi di cư sang châu Phi.",
+        "Các chủng tộc người hiện đại không có chung tổ tiên."
+      ],
+      "answer": 0,
+      "explanation": "Phân tích trình tự nucleotide DNA ti thể ở các chủng tộc người chứng minh loài người được sinh ra từ châu Phi rồi phát tán đến các châu lục khác."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Một nhóm nhà sinh học so sánh trình tự một đoạn gene bảo thủ dài $1000$ cặp nucleotide ở $4$ loài $X, Y, Z, W$ và thu được tỉ lệ phần trăm cặp nucleotide giống nhau giữa các cặp loài như sau: $X - Y: 98\\%$; $X - Z: 91\\%$; $X - W: 84\\%$; $Y - Z: 92\\%$. Loài nào có quan hệ họ hàng gần nhất với loài $X$?",
+      "options": [
+        "Loài $Y$.",
+        "Loài $Z$.",
+        "Loài $W$.",
+        "Cả $Y$ và $Z$ gần với $X$ như nhau."
+      ],
+      "answer": 0,
+      "explanation": "Tỉ lệ cặp nucleotide giống nhau giữa $X$ và $Y$ cao nhất ($98\\%$) nên $X$ và $Y$ có quan hệ họ hàng gần gũi nhất."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Một mẫu hoá thạch được tìm thấy trong lớp đá trầm tích sâu $500\text{ m}$ chứa một loài cá có hàm nguyên thuỷ; một mẫu hoá thạch khác ở cùng khu vực địa tầng ổn định nằm ở độ sâu $120\text{ m}$ chứa xương một loài thú cổ đại. Nhận định nào sau đây là hợp lí nhất?",
+      "options": [
+        "Loài thú cổ đại xuất hiện sớm hơn loài cá có hàm nguyên thuỷ.",
+        "Loài cá có hàm nguyên thuỷ xuất hiện sớm hơn và có tuổi hoá thạch cao hơn loài thú cổ đại.",
+        "Hai loài này chắc chắn sống cùng một thời điểm địa chất.",
+        "Không thể so sánh tuổi tương đối của hai mẫu hoá thạch này dù địa tầng ổn định."
+      ],
+      "answer": 1,
+      "explanation": "Trong địa tầng ổn định, lớp đá sâu hơn ($500\text{ m}$) hình thành trước lớp đá nông hơn ($120\text{ m}$), nên loài cá có hàm xuất hiện sớm hơn loài thú cổ đại."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Trong các cặp cơ quan sau đây, cặp nào <strong>không phải</strong> là cấu trúc tương đồng?",
+      "options": [
+        "Tay người và cánh dơi.",
+        "Vây ngực cá voi và chân trước ngựa.",
+        "Xương chi sau tiêu giảm ở cá voi và chân sau ở mèo.",
+        "Cánh chim bồ câu và cánh chuồn chuồn."
+      ],
+      "answer": 3,
+      "explanation": "Cánh chim và cánh chuồn chuồn có nguồn gốc phôi sinh khác nhau nhưng cùng thực hiện chức năng bay nên là cấu trúc tương tự, không phải cấu trúc tương đồng."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Xét phân tử cytochrome C ở các loài trong Bảng 19.1: Tinh tinh và người không khác nhau amino acid nào ($0$), trong khi khỉ Rhesus khác người $1$ amino acid. Tuy nhiên, nếu so sánh trình tự nucleotide trên gene mã hoá cytochrome C giữa người và tinh tinh, có thể vẫn phát hiện một số cặp nucleotide khác nhau. Nguyên nhân là do đâu?",
+      "options": [
+        "Do mã di truyền không được dùng chung giữa người và tinh tinh.",
+        "Do tính thoái hoá của mã di truyền (nhiều bộ ba khác nhau có thể cùng mã hoá một loại amino acid) hoặc đột biến nằm ở vùng intron.",
+        "Do người không có gene mã hoá cytochrome C trong nhân.",
+        "Do tinh tinh không có quá trình dịch mã ở ribosome."
+      ],
+      "answer": 1,
+      "explanation": "Đột biến đồng nghĩa (nhờ tính thoái hoá của mã di truyền) hoặc đột biến trong intron làm thay đổi trình tự nucleotide trên gene nhưng không làm thay đổi trình tự amino acid của protein."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Cho các bằng chứng sau:\n(1) Hoá thạch chim <i>Archaeopteryx</i> có răng và đuôi đốt sống.\n(2) Ruột thừa ở người.\n(3) Mã di truyền phổ biến ở hầu hết các loài sinh vật.\n(4) Mọi tế bào đều có màng sinh chất và tế bào chất.\nNhững bằng chứng nào thuộc nhóm bằng chứng gián tiếp?",
+      "options": [
+        "(1), (2), (3).",
+        "(1), (3), (4).",
+        "(2), (3), (4).",
+        "(1), (2), (4)."
+      ],
+      "answer": 2,
+      "explanation": "Hoá thạch (1) là bằng chứng trực tiếp; giải phẫu so sánh (2), phân tử (3) và tế bào học (4) là các bằng chứng gián tiếp."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Tại sao việc phát hiện cá băng Nam Cực không có hemoglobin nhưng vẫn còn gene hemoglobin mất chức năng lại bác bỏ giả thuyết cho rằng cá băng được tạo ra độc lập từ đầu mà không có tổ tiên?",
+      "options": [
+        "Vì cá băng không thể sống ở nước lạnh nếu thiếu gene hemoglobin.",
+        "Vì sự tồn tại của một đoạn gene không còn chức năng nhưng có trình tự tương đồng với gene hemoglobin ở các loài cá khác chỉ có thể giải thích là dấu vết di truyền từ tổ tiên có hemoglobin.",
+        "Vì gene hemoglobin đột biến giúp cá băng quang hợp dưới lớp băng.",
+        "Vì mọi loài cá ở Nam Cực đều có cấu trúc tương tự với động vật có vú."
+      ],
+      "answer": 1,
+      "explanation": "Gene mất chức năng (dấu vết phân tử) là bằng chứng mạnh mẽ về nguồn gốc chung từ tổ tiên vốn sử dụng gene đó, tương tự như cơ quan thoái hoá ở cấp độ giải phẫu."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Các bằng chứng tiến hoá",
+      "question": "Trong việc sắp xếp mối quan hệ họ hàng giữa các loài sinh vật, khi hai loài có hình thái bên ngoài rất giống nhau (như cá voi và cá mập) nhưng cấu trúc xương và trình tự DNA khác xa nhau, nhà tiến hoá học sẽ kết luận như thế nào?",
+      "options": [
+        "Hai loài có quan hệ họ hàng rất gần vì hình thái giống nhau.",
+        "Hình thái giống nhau chỉ là cấu trúc tương tự do thích nghi với môi trường nước; hai loài có quan hệ họ hàng xa nhau.",
+        "Bằng chứng phân tử không đáng tin cậy bằng hình thái bên ngoài.",
+        "Cá voi là dạng trung gian chuyển tiếp từ cá mập lên thú."
+      ],
+      "answer": 1,
+      "explanation": "Hình dạng thuôn dài và vây của cá voi và cá mập là cấu trúc tương tự do sống dưới nước; cấu trúc xương tương đồng và DNA chứng minh cá voi thuộc lớp Thú, xa họ hàng với cá mập."
+    }
+  ]
+}

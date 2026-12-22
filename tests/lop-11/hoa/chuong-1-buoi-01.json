@@ -1,0 +1,39 @@
+{
+  "testId": "HOA11-C1-B01",
+  "grade": "11",
+  "subject": "Hóa",
+  "chapter": "Chương 1: Cân bằng hóa học",
+  "title": "Bài 1: Phản ứng thuận nghịch và hằng số cân bằng",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Trạng thái cân bằng",
+      "question": "Tại trạng thái cân bằng hóa học của một phản ứng thuận nghịch thì:",
+      "options": [
+        "Tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch",
+        "Phản ứng thuận và phản ứng nghịch đều dừng lại",
+        "Nồng độ các chất tham gia luôn bằng nồng độ các chất sản phẩm",
+        "Chỉ có phản ứng thuận tiếp tục xảy ra"
+      ],
+      "answer": 0,
+      "explanation": "Cân bằng hóa học là cân bằng động, khi đó $v_{\\text{thuận}} = v_{\\text{nghịch}} \\neq 0$."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Hằng số cân bằng Kc",
+      "question": "Hằng số cân bằng $K_C$ của một phản ứng thuận nghịch chỉ phụ thuộc vào yếu tố nào?",
+      "options": [
+        "Nhiệt độ và bản chất phản ứng",
+        "Nồng độ chất ban đầu",
+        "Áp suất hệ phản ứng",
+        "Chất xúc tác"
+      ],
+      "answer": 0,
+      "explanation": "$K_C$ chỉ phụ thuộc vào bản chất của phản ứng và nhiệt độ."
+    }
+  ]
+}

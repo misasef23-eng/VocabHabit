@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#a23c3e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="SAMEE Quiz" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <title>SAMEE Quiz — Kết quả học tập</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css?v=4.9.8" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <!-- Thanh điều khiển (ẩn khi in PDF) -->
+      <div class="card no-print">
+        <div class="page-title-bar">
+          <div>
+            <h1 id="dashboard-title">Kết quả học tập</h1>
+            <div class="muted" id="dashboard-subtitle" style="font-size: 13.5px;">Xem chuyên đề cần ôn, câu hay sai và lịch sử bài làm</div>
+          </div>
+          <div class="row">
+            <button id="share-btn" type="button">Chia sẻ kết quả</button>
+
+            <input type="file" id="import-input" accept=".json,application/json,text/plain" multiple hidden />
+            <button id="paste-btn" type="button" class="teacher-only">Dán kết quả từ tin nhắn</button>
+            <button id="import-btn" type="button" class="outline-primary teacher-only">Nhập file (.json)</button>
+            <button id="backup-btn" type="button" class="secondary teacher-only">Sao lưu (.json)</button>
+            <button id="clear-btn" type="button" class="danger teacher-only">Xóa hết</button>
+            <button id="print-btn" type="button" class="teacher-only">Xuất PDF</button>
+          </div>
+        </div>
+
+        <div class="grid-5" id="filters-grid">
+          <div>
+            <label for="filter-grade">Khối lớp</label>
+            <select id="filter-grade">
+              <option value="">Tất cả khối</option>
+              <option value="12">Lớp 12</option>
+              <option value="11">Lớp 11</option>
+            </select>
+          </div>
+          <div>
+            <label for="filter-subject">Môn học</label>
+            <select id="filter-subject">
+              <option value="">Tất cả môn</option>
+              <option value="Toán">Toán</option>
+              <option value="Hóa">Hóa</option>
+              <option value="Sinh">Sinh</option>
+            </select>
+          </div>
+          <div class="teacher-only">
+            <label for="filter-student">Học sinh</label>
+            <select id="filter-student"><option value="">Tất cả học sinh</option></select>
+          </div>
+          <div>
+            <label for="filter-test">Bài kiểm tra</label>
+            <select id="filter-test"><option value="">Tất cả bài kiểm tra</option></select>
+          </div>
+          <div>
+            <label for="filter-period">Khoảng thời gian</label>
+            <select id="filter-period">
+              <option value="all">Tất cả thời gian</option>
+              <option value="thisweek">Tuần này (T2 – CN)</option>
+              <option value="lastweek">Tuần trước</option>
+              <option value="thismonth">Tháng này</option>
+              <option value="lastmonth">Tháng trước</option>
+              <option value="last7">7 ngày gần nhất</option>
+              <option value="last30">30 ngày gần nhất</option>
+              <option value="custom">Chọn khoảng ngày…</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="custom-range" class="custom-range hidden">
+          <div>
+            <label for="filter-from">Từ ngày</label>
+            <input type="date" id="filter-from" />
+          </div>
+          <div>
+            <label for="filter-to">Đến ngày</label>
+            <input type="date" id="filter-to" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Khu vực Báo cáo (hiển thị & in PDF) -->
+      <div class="card" id="report-area">
+        <div class="report-header">
+          <div>
+            <img src="./assets/samee-quiz-logo.png" alt="SAMEE Quiz" class="report-logo" />
+            <div style="font-weight: 700; font-size: 16px; color: var(--text);">Báo cáo tiến độ học tập</div>
+          </div>
+          <div class="report-meta" id="report-meta"></div>
+        </div>
+
+        <!-- Trạng thái rỗng khi chưa có dữ liệu -->
+        <div id="empty-report-state" class="empty-report-state hidden">
+          <div class="empty-report-text">Chưa có bài làm nào</div>
+          <a href="./index.html" class="btn-link">Làm bài đầu tiên</a>
+        </div>
+
+        <!-- Nội dung báo cáo (chỉ hiện khi có dữ liệu) -->
+        <div id="report-content">
+          <div class="summary-strip" id="summary-strip"></div>
+
+          <!-- 1. Cần ôn lại -->
+          <section class="report-section">
+            <div class="section-head">
+              <strong>1. Cần ôn lại</strong>
+              <span class="muted" style="font-size: 12.5px;">3 chuyên đề sai nhiều nhất</span>
+            </div>
+            <div id="weak-topics-list" class="topic-bars-list"></div>
+          </section>
+
+          <!-- 2. Câu hay sai -->
+          <section class="report-section">
+            <div class="section-head">
+              <strong>2. Câu hay sai</strong>
+              <button id="retry-wrong-btn" type="button" class="outline-primary btn-sm student-only hidden">Luyện lại câu sai</button>
+            </div>
+            <div id="wrong-questions-list" class="wrong-q-list"></div>
+          </section>
+
+          <!-- Tổng hợp theo học sinh (chỉ hiện khi Giáo viên xem Tất cả học sinh) -->
+          <div id="student-summary" class="student-summary hidden">
+            <div class="section-head">
+              <strong>Tổng hợp theo học sinh</strong>
+              <span class="muted no-print" style="font-size: 12.5px;">Bấm vào một em để lọc riêng</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Học sinh</th>
+                    <th>Số bài</th>
+                    <th>Điểm TB</th>
+                    <th>So kỳ trước</th>
+                    <th>Chuyên đề yếu nhất</th>
+                    <th>Làm gần nhất</th>
+                  </tr>
+                </thead>
+                <tbody id="summary-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 3. Lịch sử bài làm -->
+          <section class="report-section">
+            <div class="section-head">
+              <strong>3. Lịch sử bài làm</strong>
+              <span class="muted no-print" style="font-size: 12.5px;">Bấm vào từng dòng để xem chi tiết</span>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr id="history-thead-row"></tr>
+                </thead>
+                <tbody id="table-body"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- Nhận xét của giáo viên -->
+          <div class="note-box empty-note teacher-only" id="note-box">
+            <strong>Nhận xét của giáo viên</strong>
+            <textarea
+              id="teacher-note-input"
+              class="no-print"
+              style="margin-top: 8px;"
+              placeholder="Nhập nhận xét ngắn về điểm mạnh, phần cần ôn lại hoặc bài tập về nhà (sẽ tự động in vào báo cáo PDF)..."
+            ></textarea>
+            <div class="note-print-text" id="teacher-note-print"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <!-- Modal xem chi tiết bài làm -->
+  <div id="detail-modal" class="modal-backdrop hidden no-print">
+    <div class="modal">
+      <div class="row" style="justify-content: space-between; margin-bottom: 12px;">
+        <div>
+          <h3 id="modal-title" style="margin: 0;">Chi tiết bài làm</h3>
+          <div class="muted" id="modal-subtitle"></div>
+        </div>
+        <button id="modal-close" type="button" class="secondary btn-sm">Đóng</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Modal xem câu hay sai + đáp án + lời giải -->
+  <div id="wrong-modal" class="modal-backdrop hidden no-print">
+    <div class="modal" style="max-width: 640px;">
+      <div class="row" style="justify-content: space-between; margin-bottom: 12px;">
+        <div>
+          <h3 id="wrong-modal-title" style="margin: 0;">Chi tiết câu hay sai</h3>
+          <div class="muted" id="wrong-modal-sub"></div>
+        </div>
+        <button id="wrong-modal-close" type="button" class="secondary btn-sm">Đóng</button>
+      </div>
+      <div id="wrong-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Dán tin nhắn học sinh gửi để nhập kết quả -->
+  <div id="paste-modal" class="modal-backdrop hidden no-print">
+    <div class="modal" style="max-width: 560px;">
+      <div class="row" style="justify-content: space-between; margin-bottom: 8px;">
+        <h3 style="margin: 0;">Dán kết quả học sinh gửi</h3>
+        <button id="paste-close" type="button" class="secondary btn-sm">Đóng</button>
+      </div>
+      <div class="muted" style="font-size: 13.5px; margin-bottom: 10px;">
+        Sao chép các tin nhắn học sinh gửi trong Zalo/Messenger (có thể dán nhiều tin một lúc) rồi dán vào ô dưới. Máy sẽ tự tìm các "Mã kết quả" và bỏ qua bài trùng.
+      </div>
+      <textarea id="paste-text" rows="9" placeholder="Dán tin nhắn vào đây..." style="width:100%;"></textarea>
+      <div class="row" style="margin-top: 10px;">
+        <button id="paste-go" type="button">Nhập kết quả</button>
+        <button id="paste-clipboard" type="button" class="outline-primary">Lấy từ bộ nhớ tạm</button>
+      </div>
+      <div id="paste-result" class="send-status hidden" role="status"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/dashboard.js?v=4.9.8"></script>
+</body>
+</html>

@@ -1,0 +1,347 @@
+{
+  "testId": "SINH12-C1-B03",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Di truyền phân tử",
+  "title": "Bài 3: Phiên mã, mã di truyền và dịch mã",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Phiên mã là quá trình tổng hợp phân tử nào sau đây dựa trên mạch khuôn của gene?",
+      "options": [
+        "DNA.",
+        "RNA.",
+        "Chuỗi polypeptide.",
+        "Amino acid."
+      ],
+      "answer": 1,
+      "explanation": "Phiên mã là quá trình tổng hợp các phân tử RNA (mRNA, tRNA, rRNA...) dựa trên mạch khuôn của gene."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Trong quá trình phiên mã, enzyme RNA polymerase tổng hợp mạch mRNA theo chiều nào và dựa trên nguyên tắc bổ sung nào?",
+      "options": [
+        "Chiều $5' \\rightarrow 3'$; NTBS: $\\text{A}-\\text{U}$, $\\text{T}-\\text{A}$, $\\text{G}-\\text{C}$, $\\text{C}-\\text{G}$.",
+        "Chiều $3' \\rightarrow 5'$; NTBS: $\\text{A}-\\text{T}$, $\\text{T}-\\text{A}$, $\\text{G}-\\text{C}$, $\\text{C}-\\text{G}$.",
+        "Chiều $5' \\rightarrow 3'$; NTBS: $\\text{A}-\\text{T}$, $\\text{T}-\\text{A}$, $\\text{G}-\\text{C}$, $\\text{C}-\\text{G}$.",
+        "Chiều $3' \\rightarrow 5'$; NTBS: $\\text{A}-\\text{U}$, $\\text{T}-\\text{A}$, $\\text{G}-\\text{C}$, $\\text{C}-\\text{G}$."
+      ],
+      "answer": 0,
+      "explanation": "Enzyme RNA polymerase trượt trên mạch khuôn $3' \\rightarrow 5'$ để tổng hợp mRNA theo chiều $5' \\rightarrow 3'$ theo NTBS: A (khuôn) – U (mRNA), T – A, G – C, C – G."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Ở tế bào nhân thực, quá trình hoàn thiện tiền mRNA thành mRNA trưởng thành bao gồm những sự kiện nào?",
+      "options": [
+        "Gắn đuôi poly A ở đầu $5'$, gắn mũ 7-Methylguanine ở đầu $3'$, cắt bỏ exon và nối intron.",
+        "Gắn mũ 7-Methylguanine ở đầu $5'$, gắn đuôi poly A ở đầu $3'$, cắt bỏ intron và nối các exon lại với nhau.",
+        "Cắt bỏ toàn bộ vùng điều hoà và nhân đôi phân tử tiền mRNA thành mạch kép.",
+        "Chuyển thẳng tiền mRNA ra tế bào chất mà không cần chỉnh sửa cấu trúc."
+      ],
+      "answer": 1,
+      "explanation": "Ở tế bào nhân thực, tiền mRNA được gắn mũ 7-Methylguanine ở đầu $5'$, thêm đuôi poly A ở đầu $3'$, sau đó cắt bỏ các intron và nối các exon tạo mRNA trưởng thành."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "So với tế bào nhân thực, quá trình phiên mã ở tế bào nhân sơ có điểm đặc trưng nào sau đây?",
+      "options": [
+        "Luôn tạo ra tiền mRNA rồi phải cắt bỏ các đoạn intron trước khi dịch mã.",
+        "Phiên mã xảy ra trong nhân tế bào còn dịch mã xảy ra ở tế bào chất.",
+        "Thường phiên mã nhiều gene liền kề tạo một mRNA và phiên mã đến đâu dịch mã đến đó.",
+        "Mỗi phân tử mRNA trưởng thành chỉ mang thông tin mã hoá của duy nhất một gene."
+      ],
+      "answer": 2,
+      "explanation": "Tế bào nhân sơ không có màng nhân và gene không phân mảnh nên thường phiên mã một vài gene cùng lúc tạo một mRNA và phiên mã đến đâu được dịch mã đến đó."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Đặc điểm cấu trúc nào sau đây là của phân tử tRNA?",
+      "options": [
+        "Cấu trúc mạch kép dạng vòng khép kín, không có liên kết hydrogen.",
+        "Cấu trúc mạch đơn dạng thẳng, không có vùng tự bắt đôi bổ sung.",
+        "Cấu trúc mạch đơn có những vùng tự bắt đôi tạo ba thuỳ chức năng, một thuỳ mang bộ ba đối mã (anticodon), đầu $3'$ gắn amino acid.",
+        "Cấu trúc gồm hai tiểu phần lớn và nhỏ kết hợp với protein tạo nên ribosome."
+      ],
+      "answer": 2,
+      "explanation": "tRNA có cấu trúc mạch đơn tự bắt đôi tạo 3 thuỳ chức năng (1 thuỳ chứa anticodon, 2 thuỳ liên kết protein ribosome) và đầu $3'$ gắn amino acid tương ứng."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Vì có 20 loại amino acid cấu tạo protein nên số lượng loại tRNA tối thiểu cần có trong tế bào là bao nhiêu?",
+      "options": [
+        "$64$ loại.",
+        "$61$ loại.",
+        "$20$ loại (thực tế thường có từ $30$ đến $40$ loại).",
+        "$4$ loại."
+      ],
+      "answer": 2,
+      "explanation": "Mỗi loại amino acid đều có tRNA vận chuyển riêng nên tế bào phải có tối thiểu $20$ loại tRNA, và hầu hết các tế bào sinh vật có từ $30$ đến $40$ loại tRNA."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Chức năng đặc biệt của rRNA 16S ở sinh vật nhân sơ là gì?",
+      "options": [
+        "Cắt bỏ các đoạn intron ra khỏi phân tử tiền mRNA.",
+        "Vận chuyển trực tiếp amino acid formylmethionine tới ribosome.",
+        "Xúc tác quá trình tổng hợp đoạn mồi RNA khi tái bản DNA.",
+        "Liên kết với trình tự ribonucleotide nằm trước bộ ba khởi đầu của mRNA giúp ribosome nhận ra mã mở đầu."
+      ],
+      "answer": 3,
+      "explanation": "rRNA cấu tạo nên ribosome; ví dụ rRNA 16S ở sinh vật nhân sơ liên kết với trình tự trước bộ ba khởi đầu của mRNA để ribosome nhận diện mã mở đầu và dịch mã."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Phiên mã ngược là quá trình gì?",
+      "options": [
+        "Tổng hợp chuỗi polypeptide dựa trên mạch khuôn DNA.",
+        "Tổng hợp DNA dựa trên mạch khuôn là RNA nhờ enzyme phiên mã ngược.",
+        "Tổng hợp RNA dựa trên mạch khuôn là chuỗi polypeptide.",
+        "Phân giải phân tử mRNA thành các ribonucleotide tự do."
+      ],
+      "answer": 1,
+      "explanation": "Phiên mã ngược là quá trình tổng hợp mạch DNA có trình tự bổ sung đặc hiệu dựa trên mạch khuôn là RNA nhờ enzyme phiên mã ngược."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Ở tế bào giao tử của sinh vật nhân thực, enzyme telomerase thực hiện quá trình phiên mã ngược nhằm mục đích gì?",
+      "options": [
+        "Dùng khuôn RNA có sẵn trong enzyme để tổng hợp kéo dài đoạn DNA ở đầu mút NST bị ngắn đi sau nhân đôi.",
+        "Chuyển toàn bộ mRNA trưởng thành thành DNA để tích hợp vào màng tế bào.",
+        "Tiêu diệt các phân tử RNA của virus xâm nhập vào tế bào giao tử.",
+        "Cắt ngắn đầu mút NST để ngăn chặn tế bào giao tử phân chia quá mức."
+      ],
+      "answer": 0,
+      "explanation": "Enzyme telomerase dùng mạch RNA có sẵn trong nó làm khuôn để tổng hợp DNA gắn vào đầu mút NST, phục hồi đoạn bị ngắn đi trong quá trình nhân đôi DNA ở giao tử."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Trong công nghệ gene, các nhà khoa học sử dụng enzyme phiên mã ngược có nguồn gốc virus để tạo ra loại DNA nào nhằm chuyển gene nhân thực vào vi khuẩn?",
+      "options": [
+        "Tiền mRNA.",
+        "cDNA (DNA bổ sung không còn intron).",
+        "DNA tái bản gián đoạn.",
+        "DNA ti thể."
+      ],
+      "answer": 1,
+      "explanation": "Enzyme phiên mã ngược tổng hợp DNA từ mRNA trưởng thành (cDNA), loại DNA này không còn intron nên có thể biểu hiện được trong tế bào vi khuẩn."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Trong tổng số $64$ bộ ba mã di truyền trên mRNA, có bao nhiêu bộ ba mã hoá cho các amino acid và bao nhiêu bộ ba kết thúc?",
+      "options": [
+        "$64$ bộ ba mã hoá amino acid và không có bộ ba kết thúc.",
+        "$60$ bộ ba mã hoá amino acid và $4$ bộ ba kết thúc.",
+        "$61$ bộ ba mã hoá amino acid và $3$ bộ ba kết thúc.",
+        "$20$ bộ ba mã hoá amino acid và $3$ bộ ba kết thúc."
+      ],
+      "answer": 2,
+      "explanation": "Có toàn bộ $61$ bộ ba mã hoá cho các amino acid và $3$ bộ ba kết thúc dịch mã là UAA, UAG, UGA."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Ba bộ ba kết thúc dịch mã trên phân tử mRNA (theo chiều $5' \\rightarrow 3'$) là những bộ ba nào?",
+      "options": [
+        "AUG, UAA, UAG.",
+        "UAG, UGA, UGG.",
+        "UAA, UAG, UGA.",
+        "UAA, UAC, UGA."
+      ],
+      "answer": 2,
+      "explanation": "Theo Bảng 2.1, ba bộ ba báo hiệu kết thúc dịch mã không quy định amino acid là UAA, UAG và UGA."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Bộ ba mở đầu AUG trên mRNA quy định loại amino acid nào ở sinh vật nhân thực và sinh vật nhân sơ?",
+      "options": [
+        "Methionine ở sinh vật nhân thực, formylmethionine ở sinh vật nhân sơ.",
+        "Formylmethionine ở sinh vật nhân thực, methionine ở sinh vật nhân sơ.",
+        "Tryptophan ở sinh vật nhân thực, glycine ở sinh vật nhân sơ.",
+        "Không quy định amino acid nào mà chỉ làm tín hiệu khởi đầu."
+      ],
+      "answer": 0,
+      "explanation": "Bộ ba mở đầu AUG vừa khởi đầu dịch mã vừa mã hoá methionine (Met) ở sinh vật nhân thực và formylmethionine (fMet) ở sinh vật nhân sơ."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Đặc điểm \"nhiều bộ ba khác nhau có thể cùng quy định một loại amino acid\" thể hiện tính chất nào của mã di truyền?",
+      "options": [
+        "Tính đặc hiệu.",
+        "Tính vạn năng.",
+        "Tính thoái hoá.",
+        "Tính liên tục."
+      ],
+      "answer": 2,
+      "explanation": "Mã di truyền có tính thoái hoá, nghĩa là nhiều bộ ba khác nhau có thể cùng mã hoá cho một amino acid (ví dụ Alanine do 4 bộ ba GCU, GCC, GCA, GCG quy định)."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Một ngoại lệ của tính vạn năng của mã di truyền được tìm thấy trong DNA ti thể ở người là gì?",
+      "options": [
+        "AUG là bộ ba kết thúc dịch mã.",
+        "UGA mã hoá cho Trp, AUA mã hoá cho Met, còn AGA và AGG là các bộ ba kết thúc.",
+        "UAA và UAG đều mã hoá cho amino acid serine.",
+        "Mỗi bộ ba chỉ gồm 2 nucleotide thay vì 3 nucleotide."
+      ],
+      "answer": 1,
+      "explanation": "Trong DNA ti thể của người, UGA mã hoá cho Trp, AUA mã hoá cho Met, còn AGA và AGG đóng vai trò là các bộ ba kết thúc."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Trong giai đoạn kéo dài chuỗi polypeptide của quá trình dịch mã, mỗi phân tử tRNA di chuyển qua các vị trí trong ribosome theo thứ tự nào?",
+      "options": [
+        "Từ vị trí E $\\rightarrow$ P $\\rightarrow$ A.",
+        "Từ vị trí P $\\rightarrow$ A $\\rightarrow$ E.",
+        "Từ vị trí A $\\rightarrow$ P $\\rightarrow$ E rồi rời khỏi ribosome.",
+        "Từ vị trí A $\\rightarrow$ E $\\rightarrow$ P rồi gắn cố định vào mRNA."
+      ],
+      "answer": 2,
+      "explanation": "tRNA mang amino acid đi vào vị trí A, chuyển sang vị trí P khi ribosome dịch chuyển sang codon kế tiếp, rồi chuyển sang vị trí E (không còn amino acid) và rời khỏi ribosome."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Khi ribosome dịch chuyển đến bộ ba kết thúc trên mRNA, điều gì xảy ra để kết thúc quá trình dịch mã?",
+      "options": [
+        "Một phân tử tRNA mang amino acid đặc biệt gắn vào bộ ba kết thúc để cắt đứt mRNA.",
+        "Protein gọi là yếu tố giải phóng liên kết với bộ ba kết thúc, tách chuỗi polypeptide và tách ribosome thành hai tiểu đơn vị.",
+        "Enzyme RNA polymerase đến tháo rời ribosome khỏi phân tử mRNA.",
+        "Tiểu phần lớn của ribosome tự phân huỷ để giải phóng chuỗi polypeptide."
+      ],
+      "answer": 1,
+      "explanation": "Không có tRNA nào liên kết với bộ ba kết thúc; yếu tố giải phóng liên kết vào đó để tách chuỗi polypeptide khỏi ribosome và tách hai tiểu phần của ribosome."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Hiện tượng nhiều ribosome (polyribosome) cùng tham gia dịch mã trên một phân tử mRNA có ý nghĩa gì?",
+      "options": [
+        "Tạo ra nhiều loại chuỗi polypeptide có trình tự amino acid khác nhau từ một mRNA.",
+        "Giúp tiết kiệm số lượng tRNA cần thiết cho quá trình dịch mã.",
+        "Tăng hiệu suất tổng hợp protein, tạo ra nhanh chóng nhiều chuỗi polypeptide cùng loại.",
+        "Ngăn cản quá trình đột biến xảy ra trên phân tử mRNA."
+      ],
+      "answer": 2,
+      "explanation": "Polyribosome cho phép tổng hợp đồng thời nhiều chuỗi polypeptide giống hệt nhau từ cùng một bản sao mRNA, giúp tăng hiệu suất dịch mã."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Trong tế bào người, hai loại RNA nhỏ là miRNA và siRNA điều hoà hoạt động gene theo cơ chế nào?",
+      "options": [
+        "Trực tiếp cắt bỏ đoạn DNA của gene đích ở trong nhân tế bào.",
+        "Liên kết bổ sung với một đoạn mRNA của gene đích tạo RNA mạch kép dẫn đến bị enzyme phân huỷ hoặc không thể dịch mã.",
+        "Gắn vào promoter của gene đích để tăng tốc độ phiên mã gấp nhiều lần.",
+        "Thay thế vai trò của tRNA trong quá trình kéo dài chuỗi polypeptide."
+      ],
+      "answer": 1,
+      "explanation": "miRNA và siRNA liên kết bổ sung với mRNA đích tạo RNA mạch kép, khiến mRNA bị phân huỷ hoặc bị chặn không thể dịch mã."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Một đoạn mạch khuôn của gene có trình tự là $3'\\text{-TAC CAG CAT-5'}$. Trình tự nucleotide của đoạn mRNA tương ứng được phiên mã từ mạch khuôn này là gì?",
+      "options": [
+        "$5'\\text{-ATG GTC GTA-3'}$.",
+        "$5'\\text{-AUG GUC GUA-3'}$.",
+        "$3'\\text{-AUG GUC GUA-5'}$.",
+        "$5'\\text{-UAC CAG CAU-3'}$."
+      ],
+      "answer": 1,
+      "explanation": "Theo NTBS phiên mã ($\\text{A}-\\text{U}$, $\\text{T}-\\text{A}$, $\\text{G}-\\text{C}$, $\\text{C}-\\text{G}$) và chiều $5' \\rightarrow 3'$, mạch khuôn $3'\\text{-TAC CAG CAT-5'}$ tạo mRNA là $5'\\text{-AUG GUC GUA-3'}$."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Một phân tử mRNA có đoạn trình tự vùng mã hoá là $5'\\text{-AUG GUU GCC UAA-3'}$. Dựa vào bảng mã di truyền (AUG: Met, GUU: Val, GCC: Ala, UAA: KT), trình tự các amino acid trong chuỗi polypeptide vừa được tổng hợp (trước khi cắt bỏ amino acid mở đầu) là gì?",
+      "options": [
+        "Met – Val – Ala.",
+        "Met – Val – Ala – KT.",
+        "Val – Ala.",
+        "Met – Ala – Val."
+      ],
+      "answer": 0,
+      "explanation": "Mã di truyền đọc từ đầu $5' \\rightarrow 3'$ theo từng bộ ba không gối lên nhau: AUG (Met) – GUU (Val) – GCC (Ala), dừng lại ở bộ ba kết thúc UAA (không mã hoá amino acid)."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Một phân tử mRNA trưởng thành có vùng mã hoá (tính từ bộ ba mở đầu đến bộ ba kết thúc) dài $900$ ribonucleotide. Số lượng amino acid có trong phân tử protein hoàn chỉnh (sau khi đã cắt bỏ amino acid mở đầu) được tổng hợp từ mRNA này là bao nhiêu?",
+      "options": [
+        "$300$.",
+        "$299$.",
+        "$298$.",
+        "$900$."
+      ],
+      "answer": 2,
+      "explanation": "Tổng số bộ ba là $\\frac{900}{3} = 300$. Trừ 1 bộ ba kết thúc không mã hoá amino acid và 1 amino acid mở đầu bị cắt bỏ sau dịch mã, số amino acid trong protein hoàn chỉnh là $300 - 2 = 298$."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Nếu chỉ biết tổng số nucleotide trong vùng mã hoá của một gene quy định protein ở sinh vật nhân thực, ta có thể tính chính xác số lượng amino acid trong chuỗi polypeptide do gene này tạo ra hay không?",
+      "options": [
+        "Có, chỉ cần lấy tổng số nucleotide chia cho $6$ rồi trừ đi $1$.",
+        "Không, vì vùng mã hoá của gene nhân thực có chứa các đoạn intron không được dịch mã và không biết tỉ lệ của chúng.",
+        "Có, vì mọi gene ở sinh vật nhân thực đều có đúng $10$ exon bằng nhau.",
+        "Không, vì sinh vật nhân thực không sử dụng mã bộ ba để dịch mã."
+      ],
+      "answer": 1,
+      "explanation": "Gene phân mảnh ở sinh vật nhân thực chứa các đoạn intron sẽ bị cắt bỏ khi tạo mRNA trưởng thành; nếu chỉ biết tổng số nucleotide vùng mã hoá mà không biết độ dài intron thì không tính được số amino acid."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Phiên mã, mã di truyền và dịch mã",
+      "question": "Giả sử một loài sinh vật nhân sơ đột nhiên có hầu hết các gene thuộc loại phân mảnh (chứa intron) thì quá trình truyền đạt thông tin từ gene tới protein sẽ thay đổi như thế nào?",
+      "options": [
+        "Ngắn hơn, vì không cần enzyme RNA polymerase tham gia phiên mã.",
+        "Không thay đổi, vì ribosome có thể tự bỏ qua các đoạn intron khi dịch mã.",
+        "Dài hơn, vì sau khi phiên mã tạo tiền mRNA cần thêm giai đoạn cắt bỏ intron và nối exon rồi mới dịch mã được.",
+        "Dừng hẳn hoàn toàn, vì vi khuẩn không có phân tử tRNA."
+      ],
+      "answer": 2,
+      "explanation": "Khi gene phân mảnh, tế bào không thể phiên mã đến đâu dịch mã ngay đến đó mà phải tốn thêm thời gian xử lí tiền mRNA (cắt intron, nối exon), làm quá trình truyền đạt thông tin dài hơn."
+    }
+  ]
+}

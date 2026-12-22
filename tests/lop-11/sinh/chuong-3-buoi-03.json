@@ -1,0 +1,179 @@
+{
+  "testId": "SINH11-C3-B03",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 3: Sinh trưởng và phát triển ở sinh vật",
+  "title": "Bài 21: Thực hành sinh trưởng và phát triển ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Nguyên lí sinh học của kĩ thuật bấm ngọn (cắt bỏ chồi đỉnh) trong Bài 21 là gì?",
+      "options": [
+        "Làm tăng hàm lượng auxin trong thân để ức chế chồi bên.",
+        "Loại bỏ nơi sản sinh chính của auxin (đỉnh sinh trưởng), làm giảm hàm lượng auxin, phá bỏ ưu thế ngọn và kích thích các chồi bên phát triển.",
+        "Loại bỏ toàn bộ mô phân sinh lóng để cây ngừng cao.",
+        "Kích thích tầng sinh bần tạo nhiều vòng gỗ hơn."
+      ],
+      "answer": 1,
+      "explanation": "Chồi đỉnh sinh auxin gây ưu thế ngọn ức chế chồi bên; cắt chồi đỉnh làm giảm auxin giúp chồi bên phát triển mạnh tạo tán rộng, nhiều nhánh."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Theo quy trình thực hành bấm ngọn ở Hình 21.1 (trên cây rau ăn lá có 3 – 4 đốt thân chưa phân nhánh), vị trí bấm ngọn thích hợp được đánh dấu ở đâu?",
+      "options": [
+        "Sát mặt đất, bên dưới đốt thân đầu tiên.",
+        "Điểm phía trên đốt thân thứ nhất hoặc thứ hai của cây (vẫn giữ lại các đốt thân có mắt ngủ bên dưới để bật chồi bên).",
+        "Cắt bỏ toàn bộ phần rễ chính của cây.",
+        "Chỉ cắt bỏ phiến lá, giữ nguyên chồi đỉnh."
+      ],
+      "answer": 1,
+      "explanation": "Phải cắt bỏ chồi đỉnh ở phía trên đốt thân thứ 1 hoặc thứ 2 để vừa loại bỏ đỉnh sinh trưởng, vừa giữ lại các mắt ngủ ở nách lá phía dưới mọc thành chồi bên."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Khi thực hành tỉa cành trên cây ăn quả hoặc cây cảnh (Hình 21.2), vị trí cắt cành chuẩn xác nhất là ở đâu?",
+      "options": [
+        "Cắt sát sâu vào bên trong lõi thân chính.",
+        "Cắt cành tại vị trí cách phần tiếp giáp với thân chính (nơi có đốt thân phát sinh cành) khoảng 1,5 – 2 cm, sau đó vệ sinh vết cắt.",
+        "Cắt ở cách thân chính đúng 50 cm.",
+        "Bẻ gãy cành bằng tay không cần vệ sinh vết cắt."
+      ],
+      "answer": 1,
+      "explanation": "Cắt cách thân chính 1,5 – 2 cm và vệ sinh vết cắt giúp cây không bị tổn thương thân chính, hạn chế nấm bệnh xâm nhập và kích thích chồi mới khoẻ."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Trong thí nghiệm đánh giá ảnh hưởng của hormone ngoại sinh đến sinh trưởng và phát triển của cây vừng (Bài 21), người ta sử dụng hoá chất nào và pha ở những nồng độ nào?",
+      "options": [
+        "$\\alpha$-NAA ($\\alpha$-naphthalene acetic acid) ở các nồng độ 25 ppm, 75 ppm, 150 ppm và đối chứng dùng nước máy (0 ppm).",
+        "Abscisic acid ở nồng độ 1000 ppm.",
+        "Dung dịch iodine 5% và cồn $90^\\circ$.",
+        "Nước vôi trong bão hoà."
+      ],
+      "answer": 0,
+      "explanation": "Bài 21 dùng auxin tổng hợp $\\alpha$-NAA ở 3 mức nồng độ (25, 75, 150 ppm) và đối chứng 0 ppm phun vào ngày 25 và 35 sau trồng trên cây vừng."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Trong thí nghiệm phun $\\alpha$-NAA lên cây vừng ở 4 nồng độ (0, 25, 75, 150 ppm), vì sao ở nồng độ quá cao (150 ppm) chiều cao cây hoặc năng suất hạt có thể lại thấp hơn so với nồng độ tối ưu?",
+      "options": [
+        "Vì $\\alpha$-NAA ở nồng độ 150 ppm chuyển hoá thành nước cất.",
+        "Vì hormone auxin có tính tác động theo ngưỡng nồng độ: nồng độ thích hợp kích thích sinh trưởng và đậu quả, nhưng nồng độ quá cao sẽ gây ức chế sinh trưởng hoặc ngộ độc cho cây.",
+        "Vì cây vừng không hấp thụ được nước khi có $\\alpha$-NAA.",
+        "Vì $\\alpha$-NAA làm chết toàn bộ vi khuẩn cố định đạm trong không khí."
+      ],
+      "answer": 1,
+      "explanation": "Mọi chất điều hoà sinh trưởng (nhất là auxin) đều kích thích ở nồng độ thấp/tối ưu nhưng gây ức chế mạnh ở nồng độ quá cao."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Trong thí nghiệm phun $\\alpha$-NAA cho cây vừng, những chỉ tiêu nào được thu thập vào thời điểm thu hoạch (khoảng 60 ngày sau trồng) để đánh giá sinh trưởng và năng suất?",
+      "options": [
+        "Chỉ tiêu sinh trưởng (chiều cao cây, số lá/cây) và chỉ tiêu năng suất (số hoa/cây, số quả/cây, số hạt/quả).",
+        "Chỉ đo khối lượng rễ khô.",
+        "Chỉ đếm số vòng gỗ trong thân cây vừng.",
+        "Chỉ đo tốc độ thoát hơi nước qua lá."
+      ],
+      "answer": 0,
+      "explanation": "Theo quy trình Bài 21 bước 3, đánh giá đồng thời chỉ tiêu sinh trưởng (chiều cao, số lá) và năng suất (số hoa, số quả, số hạt/quả) giữa 4 công thức."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Cơ sở giải phẫu của việc hình thành mỗi \"vòng gỗ của năm\" (gồm một lớp tế bào sáng màu và một lớp tế bào đậm màu) ở thân cây gỗ là gì?",
+      "options": [
+        "Do tầng sinh bần tạo ra hai lớp vỏ mỗi năm.",
+        "Do hoạt động theo mùa của tầng sinh mạch: mùa mưa sinh trưởng thuận lợi tạo tế bào mạch gỗ kích thước lớn, màu sáng; mùa khô sinh trưởng chậm tạo tế bào nhỏ, thành dày, màu đậm.",
+        "Do cây thay toàn bộ mạch rây sau mỗi mùa mưa.",
+        "Do sâu đục thân khoét thành các vòng tròn đồng tâm."
+      ],
+      "answer": 1,
+      "explanation": "Một vòng gỗ hằng năm gồm 1 vòng gỗ sớm (mùa mưa, tế bào to, sáng màu) và 1 vòng gỗ muộn (mùa khô, tế bào nhỏ, đậm màu)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Để xác định chính xác tuổi của một thân cây gỗ qua mặt cắt ngang thân cây, ta thực hiện phép đếm như thế nào?",
+      "options": [
+        "Đếm tổng cả số vòng sáng cộng với số vòng tối.",
+        "Xác định lõi thân ở trung tâm, đếm số vòng tròn tối màu từ vòng đầu tiên quanh lõi đến vòng tối cuối cùng sát phần vỏ cây.",
+        "Đo đường kính thân cây bằng cm rồi nhân với 10.",
+        "Chỉ đếm số lớp bần ở vỏ cây."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi năm tạo 1 cặp (1 vòng sáng + 1 vòng tối), nên tổng số vòng tối màu (hoặc tổng số vòng sáng màu) từ lõi ra sát vỏ chính là số năm tuổi của cây."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Trong các phương pháp ước tính tuổi cây gỗ (đo chu vi thân, đếm số vòng cành cây, đếm số vòng trên lõi khoan thân cây, đếm số vòng trên mặt cắt thân cây), phương pháp nào cho kết quả CHÍNH XÁC NHẤT?",
+      "options": [
+        "Đo chu vi thân cây.",
+        "Đếm số vòng cành cây.",
+        "Đếm số vòng gỗ trên mặt cắt ngang thân chính của cây.",
+        "Đếm số lượng lá trên tán cây."
+      ],
+      "answer": 2,
+      "explanation": "Đếm số vòng gỗ trên mặt cắt ngang thân chính là phương pháp chính xác nhất (nếu muốn giữ cây sống có thể dùng phương pháp đếm vòng trên lõi khoan thân)."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Trên cùng một cây gỗ lâu năm, vì sao đếm số vòng gỗ trên thân chính gần gốc lại cho kết quả tuổi cây chính xác hơn so với đếm số vòng gỗ trên một cành cây?",
+      "options": [
+        "Vì cành cây không có tầng sinh mạch.",
+        "Vì thân chính hình thành ngay từ năm đầu tiên của đời cây, còn các cành cây chỉ mọc ra sau đó nhiều năm nên số vòng gỗ trên cành luôn ít hơn tuổi thật của cây.",
+        "Vì mỗi năm cành cây tạo ra tới 5 vòng gỗ.",
+        "Vì cành cây chỉ có sinh trưởng sơ cấp."
+      ],
+      "answer": 1,
+      "explanation": "Cành sinh ra muộn hơn thân chính nên số vòng gỗ ở cành chỉ phản ánh tuổi của cành đó chứ không phản ánh đủ tuổi của cả cây."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Khi thực hành tính tuổi cây trên một lát cắt ngang miếng gỗ khô, thao tác chà mịn mặt cắt bằng giấy nhám và xịt thêm một chút nước có mục đích gì?",
+      "options": [
+        "Để làm tăng số lượng vòng gỗ trên miếng gỗ.",
+        "Làm bề mặt gỗ phẳng mịn, tăng độ tương phản màu sắc giữa các vòng sáng và vòng tối giúp quan sát và đếm vòng gỗ rõ ràng, chính xác hơn.",
+        "Để kích thích tế bào gỗ sống lại và tiếp tục phân chia.",
+        "Để rửa trôi hết các vòng tối màu."
+      ],
+      "answer": 1,
+      "explanation": "Chà nhám và làm ẩm nhẹ mặt cắt gỗ làm nổi rõ ranh giới giữa lớp gỗ sáng và lớp gỗ tối, tránh đếm sót vòng."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở TV",
+      "question": "Mục đích sinh học của việc tỉa bỏ bớt các cành cũ, cành vượt quá dày khi cây phân nhánh quá mức là gì?",
+      "options": [
+        "Để ngăn không cho cây quang hợp.",
+        "Hạn chế sự phát triển của sâu bệnh, giúp tán cây thông thoáng đủ ánh sáng, tập trung dinh dưỡng nuôi quả và thúc đẩy chồi mới khoẻ mạnh hình thành.",
+        "Làm tăng hàm lượng ethylene để cây rụng hết lá.",
+        "Làm giảm diện tích bộ rễ của cây."
+      ],
+      "answer": 1,
+      "explanation": "Tỉa cành loại bỏ cành già yếu, sâu bệnh và che khuất ánh sáng, giúp tối ưu phân bố dinh dưỡng và kích thích phát triển chồi mới hiệu quả."
+    }
+  ]
+}

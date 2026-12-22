@@ -1,0 +1,1341 @@
+{
+  "testId": "SINH11-C4-B04",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 4: Sinh sản ở sinh vật",
+  "title": "Bài 27: Sinh sản ở động vật",
+  "date": "2026-12-22",
+  "timeLimitMinutes": 119,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Các hình thức sinh sản vô tính ở động vật bao gồm",
+      "options": [
+        "sinh sản sinh dưỡng, phân đôi, nảy chồi, bào tử.",
+        "phân đôi, nảy chồi, phân mảnh và trinh sinh.",
+        "phân đôi, đẻ trứng, nảy chồi và trinh sinh.",
+        "giâm cành, phân mảnh, nảy chồi và phân đôi."
+      ],
+      "answer": 1,
+      "explanation": "Động vật có 4 hình thức sinh sản vô tính: phân đôi, nảy chồi, phân mảnh và trinh sinh."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Hình thức sinh sản vô tính bằng phân đôi gặp ở những loài động vật nào sau đây?",
+      "options": [
+        "Thủy tức và san hô.",
+        "Ong mật và kiến.",
+        "Động vật đơn bào (trùng roi, trùng giày) và hải quỳ.",
+        "Sao biển và thằn lằn."
+      ],
+      "answer": 2,
+      "explanation": "Phân đôi xảy ra ở động vật đơn bào và một số động vật đa bào bậc thấp như hải quỳ, giun dẹp."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "San hô thường sống thành từng tập đoàn lớn tạo nên các rạn san hô là kết quả chủ yếu của hình thức sinh sản nào?",
+      "options": [
+        "Phân đôi hoàn toàn tách rời hai cá thể.",
+        "Nảy chồi mà các chồi con không tách rời khỏi cơ thể mẹ.",
+        "Trinh sinh tạo các cá thể đơn bội.",
+        "Đẻ trứng thai."
+      ],
+      "answer": 1,
+      "explanation": "Ở san hô, các chồi mọc ra từ cơ thể mẹ vẫn tiếp tục dính liền nhau tạo thành tập đoàn san hô."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Ở loài thủy tức, sinh sản vô tính chủ yếu diễn ra bằng hình thức",
+      "options": [
+        "phân mảnh.",
+        "trinh sinh.",
+        "nảy chồi.",
+        "đẻ trứng."
+      ],
+      "answer": 2,
+      "explanation": "Thủy tức sinh sản vô tính bằng cách nảy chồi từ thành cơ thể mẹ, sau đó chồi phát triển hoàn chỉnh rồi tách ra sống độc lập."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Nếu cắt một con giun dẹp (như sán lông) hoặc một con sao biển thành vài mảnh (có chứa phần trung tâm), mỗi mảnh có thể phát triển thành một cơ thể hoàn chỉnh. Đây là biểu hiện của hình thức sinh sản nào?",
+      "options": [
+        "Phân mảnh.",
+        "Phân đôi.",
+        "Nảy chồi.",
+        "Trinh sinh."
+      ],
+      "answer": 0,
+      "explanation": "Phân mảnh là hình thức cơ thể mẹ tách thành nhiều mảnh, mỗi mảnh nguyên phân tái sinh thành cơ thể hoàn chỉnh (bọt biển, giun dẹp, sao biển)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Điểm khác biệt cơ bản giữa sinh sản bằng phân mảnh và hiện tượng tái sinh đuôi ở thằn lằn là",
+      "options": [
+        "phân mảnh không dựa trên quá trình nguyên phân.",
+        "phân mảnh tạo ra nhiều cá thể mới hoàn chỉnh từ các mảnh cơ thể, còn tái sinh đuôi ở thằn lằn chỉ phục hồi bộ phận bị mất chứ không tạo cá thể mới.",
+        "tái sinh đuôi ở thằn lằn là hình thức sinh sản hữu tính.",
+        "phân mảnh chỉ xảy ra ở động vật có xương sống bậc cao."
+      ],
+      "answer": 1,
+      "explanation": "Đây là câu hỏi học sinh hay nhầm: chiếc đuôi đứt của thằn lằn không thể mọc thành con thằn lằn mới, nên đó chỉ là tái sinh bộ phận, không phải sinh sản phân mảnh."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trinh sinh (trinh sản) là hình thức sinh sản vô tính trong đó",
+      "options": [
+        "một mảnh cơ thể mẹ phát triển thành cơ thể mới.",
+        "cơ thể mẹ phân chia thành hai phần bằng nhau.",
+        "tế bào trứng không được thụ tinh vẫn phát triển thành cơ thể mới.",
+        "tinh trùng tự phát triển thành phôi mà không cần trứng."
+      ],
+      "answer": 2,
+      "explanation": "Trinh sinh là sự phát triển của tế bào trứng không qua thụ tinh thành cơ thể mới (thường có bộ NST đơn bội $n$)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Hình thức trinh sinh thường gặp ở nhóm động vật nào sau đây?",
+      "options": [
+        "Chim và thú.",
+        "Các loài chân khớp như ong, kiến, rệp (và một số loài cá, lưỡng cư, bò sát).",
+        "San hô và hải quỳ.",
+        "Giun đất và ốc sên."
+      ],
+      "answer": 1,
+      "explanation": "Trinh sinh phổ biến ở ong, kiến, rệp và xuất hiện ở một số ít loài cá, lưỡng cư, bò sát (như thằn lằn roi)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong đàn ong mật, bộ nhiễm sắc thể và nguồn gốc hình thành của ong đực là",
+      "options": [
+        "đơn bội ($n$), phát triển từ trứng không được thụ tinh (trinh sinh).",
+        "lưỡng bội ($2n$), phát triển từ trứng đã thụ tinh.",
+        "đơn bội ($n$), phát triển từ tinh trùng không thụ tinh.",
+        "tam bội ($3n$), phát triển từ thụ tinh kép."
+      ],
+      "answer": 0,
+      "explanation": "Ở ong mật, trứng không thụ tinh ($n$) phát triển theo lối trinh sinh thành ong đực đơn bội ($n$)."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong đàn ong mật, ong chúa và ong thợ đều có đặc điểm chung nào sau đây?",
+      "options": [
+        "Đều có bộ nhiễm sắc thể đơn bội ($n$) do trinh sinh tạo ra.",
+        "Đều là ong cái có bộ nhiễm sắc thể lưỡng bội ($2n$), phát triển từ trứng đã được thụ tinh.",
+        "Đều có khả năng sinh sản đẻ trứng như nhau.",
+        "Đều được nuôi bằng phấn hoa và mật hoa thông thường suốt giai đoạn ấu trùng."
+      ],
+      "answer": 1,
+      "explanation": "Ong chúa và ong thợ đều phát triển từ trứng thụ tinh ($2n$); sự khác biệt giữa chúng do chế độ dinh dưỡng (ấu trùng ong chúa được ăn sữa ong chúa suốt giai đoạn phát triển)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Ở loài ong mật có bộ nhiễm sắc thể lưỡng bội $2n = 32$. Số lượng nhiễm sắc thể trong một tế bào sinh dưỡng của ong đực và ong thợ lần lượt là",
+      "options": [
+        "32 và 32.",
+        "32 và 16.",
+        "16 và 32.",
+        "16 và 16."
+      ],
+      "answer": 2,
+      "explanation": "Ong đực đơn bội nên có $n = 16$ NST; ong thợ lưỡng bội nên có $2n = 32$ NST."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Một câu hỏi vận dụng HSG về ong mật: Ong đực có bộ NST đơn bội ($n$) nên nó tạo ra tinh trùng bằng cơ chế phân bào nào?",
+      "options": [
+        "Giảm phân bình thường tạo tinh trùng $n/2$.",
+        "Nguyên phân tạo tinh trùng mang bộ NST $n$.",
+        "Trực phân tạo tinh trùng $2n$.",
+        "Ong đực không thể tạo ra tinh trùng."
+      ],
+      "answer": 1,
+      "explanation": "Vì cơ thể ong đực đã mang bộ NST đơn bội ($n$), nên tế bào sinh tinh của ong đực thực hiện nguyên phân để tạo ra các tinh trùng đều mang bộ NST $n$."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Ở các loài trinh sinh như ong mật, rệp, trinh sinh thường xen kẽ với sinh sản hữu tính có ý nghĩa gì?",
+      "options": [
+        "Giúp giảm tối đa số lượng cá thể trong quần thể.",
+        "Vừa giúp nhân nhanh số lượng cá thể trong mùa thuận lợi, vừa tạo biến dị tổ hợp khi cần thích nghi với điều kiện bất lợi.",
+        "Giúp chuyển toàn bộ quần thể thành cá thể đơn bội.",
+        "Giúp loại bỏ hoàn toàn các cá thể cái khỏi quần thể."
+      ],
+      "answer": 1,
+      "explanation": "Xen kẽ hai hình thức giúp tận dụng ưu điểm nhân nhanh của sinh sản vô tính và ưu điểm đa dạng di truyền của sinh sản hữu tính."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Học sinh hay nhầm lẫn giữa \"phân đôi\" và \"nảy chồi\". Điểm khác nhau dễ nhận biết nhất giữa hai hình thức này là",
+      "options": [
+        "phân đôi tạo 2 cơ thể con có kích thước tương đương nhau, còn nảy chồi tạo chồi con kích thước nhỏ hơn cơ thể mẹ rồi lớn dần.",
+        "phân đôi chỉ có ở thực vật, còn nảy chồi chỉ có ở động vật.",
+        "phân đôi dựa vào giảm phân, còn nảy chồi dựa vào nguyên phân.",
+        "phân đôi tạo ra nhiều biến dị tổ hợp hơn nảy chồi."
+      ],
+      "answer": 0,
+      "explanation": "Trong phân đôi, cơ thể mẹ chia đều thành hai cá thể mới ngang nhau; trong nảy chồi, chồi mọc nhỏ từ một vị trí trên cơ thể mẹ."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Sinh sản vô tính ở động vật KHÔNG có ở nhóm động vật nào sau đây trong tự nhiên?",
+      "options": [
+        "Ruột khoang và bọt biển.",
+        "Giun dẹp và da gai (sao biển).",
+        "Chân khớp (ong, kiến, rệp).",
+        "Các loài Chim và Thú."
+      ],
+      "answer": 3,
+      "explanation": "Động vật có xương sống bậc cao như Chim và Thú có cấu tạo cơ thể phức tạp, mức độ biệt hóa tế bào cao nên không có sinh sản vô tính trong tự nhiên."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Điểm chung về bản chất di truyền giữa phân đôi, nảy chồi và phân mảnh là",
+      "options": [
+        "đều cần sự thụ tinh giữa hai giao tử.",
+        "đều dựa trên cơ chế nguyên phân, tạo con có bộ NST giống hệt cơ thể mẹ.",
+        "đều tạo ra các cá thể đơn bội ($n$).",
+        "đều làm thay đổi cấu trúc nhiễm sắc thể của loài."
+      ],
+      "answer": 1,
+      "explanation": "Cả ba hình thức đều tạo cơ thể mới từ tế bào sinh dưỡng nguyên phân nên giữ nguyên bộ gene của cơ thể mẹ."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Loài động vật nào sau đây KHÔNG sinh sản vô tính bằng phân mảnh?",
+      "options": [
+        "Bọt biển.",
+        "Sán lông (giun dẹp).",
+        "Sao biển.",
+        "Thú mỏ vịt."
+      ],
+      "answer": 3,
+      "explanation": "Thú mỏ vịt là động vật có xương sống lớp Thú (bậc thấp), sinh sản hữu tính bằng hình thức đẻ trứng."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Nhược điểm chung của tất cả các hình thức sinh sản vô tính ở động vật là",
+      "options": [
+        "không thể diễn ra trong môi trường nước.",
+        "tạo ra thế hệ con ít đa dạng di truyền, dễ bị tiêu diệt hàng loạt khi môi trường thay đổi bất lợi.",
+        "đòi hỏi phải có quá trình giao phối phức tạp.",
+        "hiệu suất tạo cá thể mới thấp hơn nhiều so với đẻ con."
+      ],
+      "answer": 1,
+      "explanation": "Tính đồng nhất di truyền làm giảm khả năng thích nghi của quần thể trước các biến động môi trường."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Xét theo nơi diễn ra sự kết hợp giữa tinh trùng và trứng, sinh sản hữu tính ở động vật gồm hai hình thức thụ tinh là",
+      "options": [
+        "thụ tinh ngoài và thụ tinh trong.",
+        "thụ tinh đơn và thụ tinh kép.",
+        "thụ tinh tự nhiên và thụ tinh vô tính.",
+        "thụ tinh trực tiếp và thụ tinh gián tiếp."
+      ],
+      "answer": 0,
+      "explanation": "Ở động vật có hai kiểu thụ tinh: thụ tinh ngoài (bên ngoài cơ thể cái, thường ở nước) và thụ tinh trong (bên trong cơ quan sinh dục cái)."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Vì sao các loài thụ tinh ngoài (như cá chép, ếch đồng) thường đẻ số lượng trứng rất lớn trong mỗi lần sinh sản?",
+      "options": [
+        "Vì trứng của chúng không có noãn hoàng nên dễ chết đói.",
+        "Vì trứng và tinh trùng giải phóng ra môi trường nước dễ bị cuốn trôi, kẻ thù ăn thịt nên hiệu suất thụ tinh và tỉ lệ sống sót thấp.",
+        "Vì mỗi quả trứng chỉ chứa một nửa số gene cần thiết.",
+        "Vì con non nở ra sẽ ăn thịt lẫn nhau hoàn toàn."
+      ],
+      "answer": 1,
+      "explanation": "Đẻ nhiều trứng là đặc điểm thích nghi bù đắp cho hiệu suất thụ tinh thấp và tỉ lệ hao hụt cao của thụ tinh ngoài."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Ưu điểm nổi bật của thụ tinh trong so với thụ tinh ngoài là",
+      "options": [
+        "không cần cơ quan giao phối.",
+        "tinh trùng được đưa trực tiếp vào cơ quan sinh dục cái nên hiệu suất thụ tinh cao, không phụ thuộc vào môi trường nước.",
+        "số lượng trứng đẻ ra mỗi lứa luôn nhiều hơn hàng nghìn lần.",
+        "con non luôn được nuôi bằng sữa mẹ."
+      ],
+      "answer": 1,
+      "explanation": "Thụ tinh trong bảo vệ giao tử khỏi tác động bất lợi của môi trường, tăng mạnh tỉ lệ thụ tinh thành công và giúp động vật chinh phục môi trường cạn."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Các loài động vật nào sau đây thụ tinh trong và đẻ trứng?",
+      "options": [
+        "Cá chép và ếch đồng.",
+        "Chim bồ câu, thằn lằn bóng (đa số bò sát), côn trùng và thú mỏ vịt.",
+        "Cá voi và dơi.",
+        "Cá heo và khỉ."
+      ],
+      "answer": 1,
+      "explanation": "Chim, đa số bò sát, côn trùng và thú bậc thấp (thú mỏ vịt) đều thụ tinh trong và đẻ trứng."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Đẻ trứng thai (noãn thai sinh) là hình thức sinh sản hữu tính trong đó",
+      "options": [
+        "trứng được đẻ ra ngoài môi trường rồi mẹ ấp cho nở.",
+        "trứng thụ tinh được giữ lại trong ống dẫn trứng của mẹ cho đến khi nở thành con mới đẻ ra ngoài; phôi phát triển nhờ chất dinh dưỡng từ noãn hoàng của trứng.",
+        "phôi phát triển trong tử cung mẹ và nhận dinh dưỡng từ máu mẹ qua nhau thai.",
+        "trứng không thụ tinh phát triển thành con non trong cơ thể mẹ."
+      ],
+      "answer": 1,
+      "explanation": "Ở noãn thai sinh, không có sự trao đổi chất dinh dưỡng trực tiếp qua nhau thai với máu mẹ; phôi tự dùng noãn hoàng của trứng nhưng được bảo vệ trong cơ thể mẹ."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Hình thức đẻ trứng thai (noãn thai sinh) gặp ở một số loài nào sau đây?",
+      "options": [
+        "Ếch đồng và cóc nhà.",
+        "Chim cánh cụt và đà điểu.",
+        "Cá mập, cá bảy màu (cá khổng tước) và một số loài rắn (rắn lục).",
+        "Cá voi xanh và thú mỏ vịt."
+      ],
+      "answer": 2,
+      "explanation": "Một số loài cá (cá mập, cá bảy màu) và bò sát (rắn lục, một số thằn lằn) sinh sản bằng hình thức đẻ trứng thai."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Điểm khác biệt cơ bản nhất giữa đẻ trứng thai (noãn thai sinh) và đẻ con (thai sinh) là",
+      "options": [
+        "đẻ trứng thai là thụ tinh ngoài, còn đẻ con là thụ tinh trong.",
+        "nguồn dinh dưỡng nuôi phôi: đẻ trứng thai lấy từ noãn hoàng của trứng, còn đẻ con lấy trực tiếp từ cơ thể mẹ qua nhau thai.",
+        "đẻ trứng thai không sinh ra con non sống, còn đẻ con sinh ra con non sống.",
+        "đẻ trứng thai chỉ gặp ở lớp Thú."
+      ],
+      "answer": 1,
+      "explanation": "Đây là điểm phân biệt cốt lõi học sinh hay nhầm: cả hai đều sinh ra con non đã nở, nhưng chỉ thai sinh (đẻ con) mới có nhau thai truyền dinh dưỡng từ máu mẹ."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong lớp Thú, loài ngoại lệ nào sau đây KHÔNG đẻ con mà lại đẻ trứng?",
+      "options": [
+        "Cá voi và cá heo.",
+        "Dơi và chuột túi.",
+        "Thú mỏ vịt và thú lông nhím.",
+        "Hải cẩu và sư tử biển."
+      ],
+      "answer": 2,
+      "explanation": "Thú mỏ vịt và thú lông nhím thuộc bộ Thú huyệt, đẻ trứng nhưng vẫn nuôi con bằng sữa."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Vì sao hình thức đẻ con (thai sinh) được xem là hình thức sinh sản tiến hóa nhất ở động vật?",
+      "options": [
+        "Phôi được bảo vệ an toàn trong cơ thể mẹ, nhận đầy đủ chất dinh dưỡng và $O_2$ qua nhau thai, ít chịu tác động của môi trường nên tỉ lệ sống sót của con non cao nhất.",
+        "Một lần sinh có thể tạo ra hàng triệu cá thể con cùng lúc.",
+        "Không tiêu tốn năng lượng của cơ thể mẹ trong suốt thời gian mang thai.",
+        "Không cần quá trình thụ tinh giữa tinh trùng và trứng."
+      ],
+      "answer": 0,
+      "explanation": "Thai sinh tối ưu hóa sự bảo vệ và nuôi dưỡng phôi thai, kết hợp với tập tính chăm sóc con sau sinh giúp tỉ lệ sống sót rất cao."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Chiều hướng tiến hóa trong sinh sản hữu tính ở động vật thể hiện qua xu hướng nào sau đây?",
+      "options": [
+        "Từ thụ tinh trong sang thụ tinh ngoài; từ đẻ con sang đẻ trứng.",
+        "Từ thụ tinh ngoài sang thụ tinh trong; từ đẻ trứng sang đẻ trứng thai và đẻ con; từ không chăm sóc sang chăm sóc con chu đáo.",
+        "Từ giảm số lượng trứng sang tăng số lượng trứng lên hàng triệu quả.",
+        "Từ cơ thể phân tính sang chỉ còn cơ thể đơn bào."
+      ],
+      "answer": 1,
+      "explanation": "Tiến hóa sinh sản ở động vật hướng tới tăng hiệu suất thụ tinh và tăng tỉ lệ sống sót của con non."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Một loài cá có tập tính ngậm trứng đã thụ tinh trong miệng cho đến khi nở thành cá con. Đây là hình thức sinh sản nào?",
+      "options": [
+        "Đẻ trứng (có tập tính bảo vệ trứng).",
+        "Đẻ con (thai sinh).",
+        "Đẻ trứng thai (noãn thai sinh).",
+        "Trinh sinh."
+      ],
+      "answer": 0,
+      "explanation": "Trứng vẫn được đẻ ra ngoài môi trường rồi cá bố/mẹ mới ngậm vào miệng để bảo vệ, không phải giữ trong ống dẫn trứng hay tử cung."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Ở động vật có xương sống, cặp nhóm loài nào sau đây có sự trùng khớp hoàn toàn về hình thức thụ tinh?",
+      "options": [
+        "Cá chép và cá voi.",
+        "Ếch đồng và rắn hổ mang.",
+        "Chim bồ câu và mèo nhà (đều thụ tinh trong).",
+        "Cóc nhà và gà rừng."
+      ],
+      "answer": 2,
+      "explanation": "Chim và Thú đều thụ tinh trong; còn cá chép, ếch đồng, cóc nhà thụ tinh ngoài."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Điều kiện môi trường nào sau đây là bắt buộc đối với các loài động vật thụ tinh ngoài?",
+      "options": [
+        "Môi trường đất khô ráo, nhiều nắng.",
+        "Môi trường nước (để tinh trùng bơi tới gặp trứng và trứng không bị khô).",
+        "Môi trường không khí có gió mạnh.",
+        "Nhiệt độ môi trường luôn cao trên $40^\\circ C$."
+      ],
+      "answer": 1,
+      "explanation": "Giao tử của động vật thụ tinh ngoài không có vỏ bảo vệ chống mất nước và tinh trùng cần môi trường nước để di chuyển."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Loài động vật nào sau đây là động vật lưỡng tính (trên cùng một cơ thể có cả cơ quan sinh dục đực và cái) nhưng vẫn thường thụ tinh chéo giữa hai cá thể?",
+      "options": [
+        "Giun đất và ốc sên.",
+        "Cá chép và ếch đồng.",
+        "Chim sẻ và thỏ.",
+        "Ong mật và châu chấu."
+      ],
+      "answer": 0,
+      "explanation": "Giun đất, ốc sên là động vật lưỡng tính nhưng cấu tạo và thời điểm chín giao tử thường dẫn đến thụ tinh chéo giữa hai cá thể để tăng đa dạng di truyền."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Ở người, quá trình sinh tinh diễn ra tại cơ quan nào và bắt đầu từ giai đoạn nào?",
+      "options": [
+        "Mào tinh hoàn, bắt đầu từ giai đoạn phôi thai.",
+        "Ống sinh tinh trong tinh hoàn, bắt đầu từ tuổi dậy thì và kéo dài đến suốt đời.",
+        "Tuyến tiền liệt, bắt đầu từ lúc mới sinh.",
+        "Túi tinh, chỉ diễn ra trong độ tuổi từ 18 đến 45."
+      ],
+      "answer": 1,
+      "explanation": "Tinh trùng được sản xuất liên tục trong các ống sinh tinh của tinh hoàn từ tuổi dậy thì trở đi."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Theo SGK Sinh học 11, thời gian hoàn thành một chu kì sinh tinh ở người khoảng bao nhiêu ngày và mỗi ngày tinh hoàn sản xuất khoảng bao nhiêu tinh trùng?",
+      "options": [
+        "28 ngày; khoảng 1 triệu tinh trùng/ngày.",
+        "64 ngày; khoảng 120 triệu tinh trùng/ngày.",
+        "14 ngày; khoảng 400.000 tinh trùng/ngày.",
+        "90 ngày; khoảng 10 tỉ tinh trùng/ngày."
+      ],
+      "answer": 1,
+      "explanation": "Ở nam giới trưởng thành, chu kì sinh tinh kéo dài khoảng 64 ngày, mỗi ngày tạo khoảng 120 triệu tinh trùng."
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Từ 1 tinh bào bậc 1 ($2n$) qua giảm phân và biệt hóa sẽ tạo ra bao nhiêu tinh trùng ($n$)?",
+      "options": [
+        "1 tinh trùng.",
+        "2 tinh trùng.",
+        "4 tinh trùng.",
+        "8 tinh trùng."
+      ],
+      "answer": 2,
+      "explanation": "1 tinh bào bậc 1 ($2n$) $\\to$ GP I tạo 2 tinh bào bậc 2 ($n$) $\\to$ GP II tạo 4 tinh tử ($n$) $\\to$ biệt hóa thành 4 tinh trùng ($n$)."
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Điểm khác biệt lớn giữa quá trình sinh trứng và quá trình sinh tinh ở người về số lượng giao tử tạo thành từ 1 tế bào sinh dục chín (tinh bào bậc 1 / noãn bào bậc 1) là",
+      "options": [
+        "1 tinh bào bậc 1 tạo 2 tinh trùng; 1 noãn bào bậc 1 tạo 2 trứng.",
+        "1 tinh bào bậc 1 tạo 4 tinh trùng; 1 noãn bào bậc 1 chỉ tạo 1 trứng và tối đa 3 thể cực tiêu biến.",
+        "1 tinh bào bậc 1 tạo 1 tinh trùng; 1 noãn bào bậc 1 tạo 4 trứng.",
+        "Cả hai đều tạo 4 giao tử có khả năng thụ tinh như nhau."
+      ],
+      "answer": 1,
+      "explanation": "Trong sinh trứng, sự phân chia tế bào chất không đều giúp tập trung toàn bộ chất dinh dưỡng (noãn hoàng) cho 1 tế bào trứng duy nhất."
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Lúc mới sinh, buồng trứng của bé gái có khoảng bao nhiêu noãn bào bậc 1 và trong suốt đời sống sinh sản (từ dậy thì đến mãn kinh) chỉ có khoảng bao nhiêu trứng chín và rụng?",
+      "options": [
+        "120 triệu noãn bào bậc 1; khoảng 10.000 trứng chín và rụng.",
+        "Khoảng 400.000 noãn bào bậc 1; khoảng 300–400 trứng chín và rụng.",
+        "Khoảng 4.000 noãn bào bậc 1; khoảng 1.000 trứng chín và rụng.",
+        "Chưa có noãn bào bậc 1 nào; đến tuổi dậy thì mới bắt đầu tạo ra."
+      ],
+      "answer": 1,
+      "explanation": "Từ khoảng 400.000 noãn bào bậc 1 lúc sơ sinh, mỗi chu kì kinh nguyệt (~28 ngày) thường chỉ có 1 trứng chín rụng, tổng cộng khoảng 300–400 trứng suốt đời."
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Câu bẫy kinh điển: Ở người, tế bào được phóng ra khỏi buồng trứng vào thời điểm rụng trứng (ngày thứ 14 của chu kì 28 ngày) đang dừng lại ở giai đoạn nào của quá trình giảm phân?",
+      "options": [
+        "Kì đầu của giảm phân I (noãn bào bậc 1).",
+        "Đã hoàn thành xong giảm phân II (tế bào trứng chín hoàn chỉnh).",
+        "Kì giữa của giảm phân II (noãn bào bậc 2).",
+        "Kì sau của nguyên phân."
+      ],
+      "answer": 2,
+      "explanation": "Noãn bào bậc 1 hoàn thành GP I ngay trước khi rụng trứng để tạo noãn bào bậc 2; noãn bào bậc 2 bước vào GP II rồi dừng lại ở kì giữa GP II."
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Ở người, noãn bào bậc 2 chỉ tiếp tục hoàn thành giảm phân II để tạo thành tế bào trứng chín ($n$) và thể cực thứ hai ($n$) khi nào?",
+      "options": [
+        "Khi có tinh trùng xâm nhập vào tế bào (xảy ra sự thụ tinh).",
+        "Ngay sau khi rụng khỏi nang trứng rơi vào loa vòi trứng.",
+        "Khi nang trứng bắt đầu phát triển dưới tác dụng của FSH.",
+        "Khi phôi nang đã làm tổ trong niêm mạc tử cung."
+      ],
+      "answer": 0,
+      "explanation": "Sự xâm nhập của tinh trùng là tín hiệu kích hoạt noãn bào bậc 2 hoàn tất GP II; nếu không có tinh trùng, noãn bào bậc 2 sẽ thoái hóa mà không hoàn thành GP II."
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Quá trình thụ tinh tự nhiên ở người thường diễn ra tại vị trí nào sau đây?",
+      "options": [
+        "Bên trong buồng trứng.",
+        "Ở đoạn $\\frac{1}{3}$ phía trên của ống dẫn trứng (tính từ loa vòi trứng).",
+        "Tại cổ tử cung.",
+        "Ở đáy buồng tử cung."
+      ],
+      "answer": 1,
+      "explanation": "Sau khi rụng, trứng đi vào loa vòi trứng và gặp tinh trùng thụ tinh tại $\\frac{1}{3}$ ngoài của ống dẫn trứng."
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Cấu trúc nào ở phần đầu tinh trùng chứa các enzyme giúp phá hủy lớp tế bào hạt và màng trong suốt của trứng để tinh trùng xâm nhập?",
+      "options": [
+        "Ti thể.",
+        "Thể đỉnh (acrosome).",
+        "Đuôi tinh trùng.",
+        "Trung thể."
+      ],
+      "answer": 1,
+      "explanation": "Thể đỉnh ở đầu tinh trùng giải phóng enzyme thủy phân giúp mở đường qua các lớp màng bao quanh trứng."
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Cơ chế sinh học nào sau đây giúp ngăn chặn không cho nhiều tinh trùng cùng xâm nhập vào một tế bào trứng (ngăn đa tinh trùng) ở người?",
+      "options": [
+        "Đuôi của tinh trùng đầu tiên bịt kín toàn bộ bề mặt trứng.",
+        "Phản ứng vỏ: khi tinh trùng đầu tiên gắn vào màng sinh chất trứng, các hạt vỏ giải phóng chất làm biến đổi màng trong suốt thành màng thụ tinh cứng.",
+        "Trứng lập tức tiết ra hormone testosterone đẩy các tinh trùng khác ra xa.",
+        "Các tinh trùng còn lại tự động chết ngay khi đi qua âm đạo."
+      ],
+      "answer": 1,
+      "explanation": "Phản ứng vỏ (kết hợp khử cực màng nhanh) tạo hàng rào cứng ngăn các tinh trùng khác xâm nhập, đảm bảo hợp tử luôn có bộ NST $2n$ bình thường."
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Nếu hiện tượng đa tinh trùng (2 tinh trùng cùng thụ tinh với 1 trứng) xảy ra ở người thì kết quả sẽ dẫn đến",
+      "options": [
+        "sinh đôi cùng trứng khỏe mạnh.",
+        "sinh đôi khác trứng khỏe mạnh.",
+        "hợp tử đa bội ($3n$) bất thường, không thể phát triển thành cơ thể bình thường (thường chết sớm/sảy thai).",
+        "thai nhi phát triển nhanh gấp đôi bình thường."
+      ],
+      "answer": 2,
+      "explanation": "Hợp tử $3n$ ở người bị rối loạn nghiêm trọng trong phân chia và phát triển phôi nên không thể sống sót."
+    },
+    {
+      "id": "q44",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Sau khi thụ tinh ở ống dẫn trứng, hợp tử vừa di chuyển về buồng tử cung vừa nguyên phân liên tiếp tạo thành phôi dâu rồi phôi nang. Phôi nang thường bắt đầu làm tổ vào lớp niêm mạc tử cung vào khoảng",
+      "options": [
+        "ngay sau khi thụ tinh 2 giờ.",
+        "khoảng 6–7 ngày sau khi thụ tinh.",
+        "khoảng 30 ngày sau khi thụ tinh.",
+        "tuần thứ 12 của thai kì."
+      ],
+      "answer": 1,
+      "explanation": "Hợp tử mất gần 1 tuần di chuyển dọc ống dẫn trứng và phân cắt thành phôi nang trước khi vùi vào niêm mạc tử cung để làm tổ."
+    },
+    {
+      "id": "q45",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong quá trình phát triển phôi ở động vật có xương sống, từ phôi nang phát triển thành phôi vị hình thành 3 lá phôi là",
+      "options": [
+        "biểu bì, mô mềm và mô dẫn.",
+        "ngoại bì, trung bì và nội bì.",
+        "lá mầm, thân mầm và rễ mầm.",
+        "màng ối, nhau thai và dây rốn."
+      ],
+      "answer": 1,
+      "explanation": "Ba lá phôi (ngoại bì, trung bì, nội bì) là nguồn gốc biệt hóa tạo nên toàn bộ các mô và cơ quan của cơ thể động vật."
+    },
+    {
+      "id": "q46",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Thời gian mang thai trung bình ở người kéo dài khoảng",
+      "options": [
+        "6 tháng (24 tuần).",
+        "7 tháng 10 ngày (30 tuần).",
+        "9 tháng 10 ngày (khoảng 40 tuần).",
+        "12 tháng (52 tuần)."
+      ],
+      "answer": 2,
+      "explanation": "Chu kì mang thai bình thường ở người tính từ ngày đầu kì kinh cuối là khoảng 40 tuần (9 tháng 10 ngày)."
+    },
+    {
+      "id": "q47",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Chức năng chính của nhau thai trong thời kì mang thai ở người là",
+      "options": [
+        "trực tiếp bơm máu của mẹ chảy hòa lẫn vào mạch máu của thai nhi.",
+        "nơi trao đổi chất dinh dưỡng, khí $O_2$, kháng thể từ mẹ sang thai và đưa $CO_2$, chất thải từ thai sang mẹ; đồng thời tiết hormone duy trì thai kì.",
+        "chỉ làm nhiệm vụ nâng đỡ cơ học cho thai nhi khỏi va đập.",
+        "nơi diễn ra quá trình thụ tinh giữa trứng và tinh trùng."
+      ],
+      "answer": 1,
+      "explanation": "Hệ tuần hoàn mẹ và thai tách biệt nhau (không trộn lẫn máu), mọi sự trao đổi diễn ra qua hàng rào nhau thai."
+    },
+    {
+      "id": "q48",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Hai chất hóa học (hormone) chủ yếu kích thích cơ trơn tử cung co bóp mạnh để đẩy thai nhi ra ngoài trong quá trình sinh nở (đẻ con) ở người là",
+      "options": [
+        "FSH và LH.",
+        "Testosterone và insulin.",
+        "Oxytocin và prostaglandin.",
+        "Thyroxine và glucagon."
+      ],
+      "answer": 2,
+      "explanation": "Khi thai đủ tháng, oxytocin (do thùy sau tuyến yên tiết) và prostaglandin kích thích tử cung co bóp theo cơ chế liên hệ ngược dương tính dẫn đến đẻ con."
+    },
+    {
+      "id": "q49",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Quá trình co bóp tử cung khi chuyển dạ sinh con ở người được điều hòa theo cơ chế nào?",
+      "options": [
+        "Liên hệ ngược dương tính (tử cung co bóp càng mạnh kích thích tiết càng nhiều oxytocin làm co bóp mạnh hơn nữa cho đến khi thai ra ngoài).",
+        "Liên hệ ngược âm tính (tử cung co bóp mạnh làm ngừng tiết oxytocin ngay lập tức).",
+        "Điều hòa thụ động không có sự tham gia của hệ thần kinh.",
+        "Chỉ do sự tăng vọt của hormone progesterone."
+      ],
+      "answer": 0,
+      "explanation": "Chuyển dạ là một trong số ít ví dụ kinh điển về cơ chế liên hệ ngược dương tính trong sinh lí người."
+    },
+    {
+      "id": "q50",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Theo mục \"Khoa học và đời sống\" trong SGK Sinh học 11, hiện tượng mang thai ngoài tử cung phổ biến nhất (chiếm 95–98% các trường hợp) xảy ra khi phôi làm tổ tại vị trí nào?",
+      "options": [
+        "Trong khoang bụng.",
+        "Tại cổ tử cung.",
+        "Tại ống dẫn trứng (vòi tử cung).",
+        "Tại bề mặt buồng trứng."
+      ],
+      "answer": 2,
+      "explanation": "95–98% ca mang thai ngoài tử cung xảy ra ở ống dẫn trứng (do viêm tắc, hẹp ống dẫn trứng cản trở phôi di chuyển về buồng tử cung)."
+    },
+    {
+      "id": "q51",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Vì sao mang thai ngoài tử cung ở ống dẫn trứng lại cực kì nguy hiểm đến tính mạng người mẹ?",
+      "options": [
+        "Vì thai nhi sẽ thiếu nước ối nên không thể thở bằng phổi.",
+        "Vì ống dẫn trứng nhỏ và không có khả năng giãn nở như tử cung; khi thai lớn sẽ làm vỡ ống dẫn trứng gây xuất huyết ổ bụng ồ ạt.",
+        "Vì phôi sẽ ngăn không cho thận lọc máu.",
+        "Vì ống dẫn trứng tiết ra độc tố phá hủy tim mẹ."
+      ],
+      "answer": 1,
+      "explanation": "Vỡ khối thai ngoài tử cung gây chảy máu trong ổ bụng rất nhanh, có thể gây sốc mất máu và tử vong nếu không cấp cứu phẫu thuật kịp thời."
+    },
+    {
+      "id": "q52",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong trường hợp sinh đôi cùng trứng ở người, hai em bé có đặc điểm di truyền như thế nào?",
+      "options": [
+        "Có giới tính luôn khác nhau (1 trai, 1 gái).",
+        "Có kiểu gene giống hệt nhau và luôn cùng giới tính, vì đều phát triển từ một hợp tử duy nhất tách đôi ở giai đoạn phôi sớm.",
+        "Phát triển từ hai trứng khác nhau được thụ tinh bởi hai tinh trùng khác nhau.",
+        "Giống nhau về kiểu gene khoảng 50% như anh chị em ruột sinh khác lần."
+      ],
+      "answer": 1,
+      "explanation": "Sinh đôi cùng trứng do 1 hợp tử tách thành 2 khối phôi riêng biệt nên 2 bé có cùng bộ gene và cùng giới tính."
+    },
+    {
+      "id": "q53",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Sinh đôi khác trứng hình thành khi",
+      "options": [
+        "1 trứng được thụ tinh đồng thời bởi 2 tinh trùng.",
+        "1 hợp tử nguyên phân tách thành 2 phôi riêng biệt.",
+        "2 trứng rụng cùng lúc được thụ tinh bởi 2 tinh trùng khác nhau tạo 2 hợp tử độc lập.",
+        "1 noãn bào bậc 1 không giảm phân mà trực tiếp tạo 2 phôi."
+      ],
+      "answer": 2,
+      "explanation": "Sinh đôi khác trứng có nguồn gốc từ 2 hợp tử riêng biệt nên kiểu gene khác nhau và có thể cùng hoặc khác giới tính."
+    },
+    {
+      "id": "q54",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong cấu tạo của tinh trùng người, phần cổ (đoạn giữa) chứa rất nhiều ti thể có vai trò gì?",
+      "options": [
+        "Chứa bộ nhiễm sắc thể đơn bội ($n$).",
+        "Chứa enzyme phá hủy màng trứng.",
+        "Cung cấp năng lượng ATP cho đuôi tinh trùng chuyển động bơi tới gặp trứng.",
+        "Tổng hợp hormone testosterone."
+      ],
+      "answer": 2,
+      "explanation": "Ti thể hô hấp tế bào tạo lượng lớn ATP giúp roi (đuôi) tinh trùng quẫy mạnh di chuyển dọc đường sinh dục nữ."
+    },
+    {
+      "id": "q55",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong thực tế, tinh hoàn ở nam giới nằm trong bìu bên ngoài khoang bụng có ý nghĩa sinh lí nào sau đây?",
+      "options": [
+        "Giữ nhiệt độ tinh hoàn thấp hơn nhiệt độ cơ thể khoảng $1-2^\\circ C$, là điều kiện thích hợp cho quá trình sinh tinh.",
+        "Giúp tinh hoàn tiếp nhận trực tiếp ánh sáng mặt trời để tổng hợp vitamin D.",
+        "Giúp rút ngắn đường đi của tinh trùng từ tinh hoàn đến ống dẫn trứng.",
+        "Ngăn không cho hormone FSH và LH tác động đến tinh hoàn."
+      ],
+      "answer": 0,
+      "explanation": "Quá trình sinh tinh cần nhiệt độ thấp hơn thân nhiệt $37^\\circ C$; nếu tinh hoàn ẩn trong ổ bụng ở nhiệt độ cao thì nam giới dễ bị vô sinh."
+    },
+    {
+      "id": "q56",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong quá trình sinh tinh, tế bào nào sau đây có bộ nhiễm sắc thể lưỡng bội ($2n$)?",
+      "options": [
+        "Tinh bào bậc 2.",
+        "Tinh tử.",
+        "Tinh nguyên bào và tinh bào bậc 1.",
+        "Tinh trùng trưởng thành."
+      ],
+      "answer": 2,
+      "explanation": "Tinh nguyên bào và tinh bào bậc 1 chưa trải qua giảm phân I nên vẫn mang bộ NST lưỡng bội $2n$."
+    },
+    {
+      "id": "q57",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong quá trình sinh trứng ở người, nếu 10 noãn bào bậc 1 tiến hành giảm phân và tất cả đều được thụ tinh bình thường thì số hợp tử tạo thành và số thể cực tiêu biến tối đa là",
+      "options": [
+        "40 hợp tử và 0 thể cực.",
+        "10 hợp tử và 30 thể cực.",
+        "10 hợp tử và 10 thể cực.",
+        "20 hợp tử và 20 thể cực."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi noãn bào bậc 1 tạo 1 trứng (thụ tinh tạo 1 hợp tử) và tối đa 3 thể cực. Vậy 10 noãn bào bậc 1 tạo 10 hợp tử và 30 thể cực."
+    },
+    {
+      "id": "q58",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong cơ chế điều hòa sinh sản ở động vật, vùng dưới đồi tiết ra hormone nào để kích thích thùy trước tuyến yên?",
+      "options": [
+        "FSH.",
+        "LH.",
+        "GnRH.",
+        "Oxytocin."
+      ],
+      "answer": 2,
+      "explanation": "Vùng dưới đồi tiết GnRH (hormone giải phóng kích dục tố) tác động lên tuyến yên tiết FSH và LH."
+    },
+    {
+      "id": "q59",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong điều hòa sinh tinh ở nam giới, vai trò của hormone FSH và LH (do tuyến yên tiết ra) lần lượt là",
+      "options": [
+        "FSH kích thích ống sinh tinh sản sinh tinh trùng; LH kích thích tế bào kẽ tiết testosterone.",
+        "FSH kích thích tế bào kẽ tiết testosterone; LH kích thích ống sinh tinh sinh tinh trùng.",
+        "Cả FSH và LH đều kích thích nang trứng phát triển.",
+        "FSH ức chế sinh tinh; LH ức chế tiết testosterone."
+      ],
+      "answer": 0,
+      "explanation": "Ở nam, FSH tác động lên ống sinh tinh thúc đẩy sinh tinh; LH kích thích tế bào kẽ (Leydig) tiết testosterone."
+    },
+    {
+      "id": "q60",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Khi nồng độ testosterone trong máu nam giới tăng cao vượt ngưỡng sinh lí sẽ gây ra tác động nào sau đây?",
+      "options": [
+        "Kích thích vùng dưới đồi tăng tiết GnRH mạnh hơn nữa.",
+        "Ức chế ngược âm tính lên vùng dưới đồi và tuyến yên làm giảm tiết GnRH, FSH và LH.",
+        "Kích thích tuyến yên tăng tiết LH gấp đôi.",
+        "Không ảnh hưởng gì đến hoạt động của vùng dưới đồi và tuyến yên."
+      ],
+      "answer": 1,
+      "explanation": "Cơ chế liên hệ ngược âm tính giúp duy trì nồng độ testosterone và tốc độ sinh tinh luôn ổn định."
+    },
+    {
+      "id": "q61",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Một vận động viên nam lạm dụng tiêm testosterone ngoại sinh liều cao trong thời gian dài để tăng cơ bắp. Hậu quả sinh lí nào có thể xảy ra đối với hệ sinh sản của người này?",
+      "options": [
+        "Tinh hoàn tăng kích thước mạnh và sản xuất tinh trùng nhiều gấp ba lần.",
+        "Ức chế vùng dưới đồi và tuyến yên giảm tiết GnRH, FSH, LH dẫn đến giảm sinh tinh và có nguy cơ teo tinh hoàn, vô sinh.",
+        "Nồng độ FSH và LH trong máu tăng vọt mất kiểm soát.",
+        "Không gây bất kì tác động nào tới quá trình sinh tinh."
+      ],
+      "answer": 1,
+      "explanation": "Testosterone ngoại sinh nồng độ cao gây ức chế ngược âm tính kéo dài làm cạn kiệt FSH và LH nội sinh, khiến ống sinh tinh ngừng hoạt động."
+    },
+    {
+      "id": "q62",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong điều hòa sinh trứng ở nữ giới, hormone nào kích thích nang trứng phát triển và tiết estrogen?",
+      "options": [
+        "FSH.",
+        "Progesterone.",
+        "Oxytocin.",
+        "Testosterone."
+      ],
+      "answer": 0,
+      "explanation": "FSH (hormone kích thích nang trứng) do tuyến yên tiết ra thúc đẩy nang trứng lớn lên và tiết estrogen."
+    },
+    {
+      "id": "q63",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong chu kì kinh nguyệt của nữ giới, hormone nào có nồng độ tăng vọt đột ngột vào khoảng ngày thứ 14 gây ra hiện tượng rụng trứng và hình thành thể vàng?",
+      "options": [
+        "Progesterone.",
+        "LH.",
+        "Oxytocin.",
+        "Testosterone."
+      ],
+      "answer": 1,
+      "explanation": "Đỉnh LH (do liên hệ ngược dương tính từ estrogen cao trước rụng trứng) làm vỡ nang trứng chín (rụng trứng) và biến phần còn lại của nang thành thể vàng."
+    },
+    {
+      "id": "q64",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Thể vàng (hình thành sau khi trứng rụng) tiết ra những loại hormone nào?",
+      "options": [
+        "GnRH và FSH.",
+        "LH và oxytocin.",
+        "Progesterone và estrogen.",
+        "Testosterone và adrenaline."
+      ],
+      "answer": 2,
+      "explanation": "Thể vàng tiết lượng lớn progesterone và một ít estrogen giúp làm dày, duy trì niêm mạc tử cung chuẩn bị cho hợp tử làm tổ."
+    },
+    {
+      "id": "q65",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Vì sao trong suốt thời gian mang thai ở phụ nữ, các nang trứng mới không tiếp tục chín và không xảy ra hiện tượng rụng trứng?",
+      "options": [
+        "Vì buồng trứng đã hết sạch noãn bào bậc 1.",
+        "Vì nồng độ cao của progesterone và estrogen (từ thể vàng và nhau thai) ức chế ngược âm tính vùng dưới đồi và tuyến yên giảm tiết GnRH, FSH, LH.",
+        "Vì tử cung chèn ép làm tắc hoàn toàn buồng trứng.",
+        "Vì oxytocin ngăn không cho tuyến yên hoạt động."
+      ],
+      "answer": 1,
+      "explanation": "Progesterone và estrogen cao duy trì cơ chế ức chế ngược âm tính ngăn sự phát triển và rụng của nang trứng mới khi đang mang thai."
+    },
+    {
+      "id": "q66",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Nếu trứng rụng KHÔNG được thụ tinh, chuỗi biến đổi nội tiết nào sẽ dẫn đến hiện tượng hành kinh (kinh nguyệt)?",
+      "options": [
+        "Thể vàng phát triển mạnh $\\to$ tăng progesterone $\\to$ niêm mạc tử cung bong ra.",
+        "Thể vàng thoái hóa $\\to$ nồng độ progesterone và estrogen giảm mạnh $\\to$ niêm mạc tử cung bong ra cùng máu chảy ra ngoài.",
+        "Tuyến yên tăng tiết LH đột ngột $\\to$ làm bong niêm mạc tử cung.",
+        "Nồng độ oxytocin giảm về 0 $\\to$ gây chảy máu tử cung."
+      ],
+      "answer": 1,
+      "explanation": "Khi không thụ tinh, thể vàng thoái hóa sau khoảng 14 ngày làm tụt giảm đột ngột progesterone và estrogen, khiến lớp niêm mạc tử cung không được duy trì nữa nên bong ra."
+    },
+    {
+      "id": "q67",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong chu kì kinh nguyệt bình thường kéo dài 28 ngày, nếu trứng ĐƯỢC thụ tinh và làm tổ thì thể vàng sẽ",
+      "options": [
+        "lập tức thoái hóa ngay trong ngày thứ 15.",
+        "tiếp tục được duy trì trong những tháng đầu thai kì để tiết progesterone và estrogen giữ dày niêm mạc tử cung, sau đó nhau thai đảm nhận vai trò này.",
+        "biến đổi trực tiếp thành hợp tử thứ hai.",
+        "chuyển sang tiết testosterone nuôi thai nhi."
+      ],
+      "answer": 1,
+      "explanation": "Phôi làm tổ tiết hormone (hCG) duy trì thể vàng tiếp tục tiết progesterone giữ thai an toàn cho đến khi nhau thai phát triển đầy đủ."
+    },
+    {
+      "id": "q68",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Nếu vì một nguyên nhân bệnh lí nào đó mà tuyến yên của một động vật cái bị mất khả năng tiết FSH và LH thì điều gì sẽ xảy ra?",
+      "options": [
+        "Nang trứng vẫn chín và rụng đều đặn mỗi tháng.",
+        "Nang trứng không phát triển, không rụng trứng và động vật bị vô sinh.",
+        "Nồng độ estrogen và progesterone tăng cao bất thường.",
+        "Động vật chuyển sang sinh sản bằng hình thức trinh sinh."
+      ],
+      "answer": 1,
+      "explanation": "Không có FSH và LH thì nang trứng không phát triển, không rụng trứng và không có sự tiết hormone sinh dục nữ bình thường."
+    },
+    {
+      "id": "q69",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Yếu tố môi trường bên ngoài nào sau đây có thể ảnh hưởng mạnh đến chu kì sinh sản ở nhiều loài động vật?",
+      "options": [
+        "Chỉ có lượng khí $N_2$ trong không khí.",
+        "Ánh sáng (quang chu kì), nhiệt độ, nguồn thức ăn và trạng thái căng thẳng thần kinh (stress).",
+        "Chỉ có hướng gió thổi hàng ngày.",
+        "Màu sắc của đất nơi động vật sinh sống."
+      ],
+      "answer": 1,
+      "explanation": "Các yếu tố môi trường và thần kinh tác động lên vùng dưới đồi làm thay đổi sự tiết GnRH, từ đó điều chỉnh hoạt động sinh sản."
+    },
+    {
+      "id": "q70",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Ví dụ nào sau đây minh họa ảnh hưởng của yếu tố thần kinh (stress) đến sinh sản ở người?",
+      "options": [
+        "Uống đủ nước giúp giảm mệt mỏi.",
+        "Phụ nữ bị căng thẳng kéo dài, lo âu quá mức dễ bị rối loạn chu kì kinh nguyệt hoặc chậm kinh.",
+        "Tập thể dục nhẹ nhàng làm tăng nhịp thở.",
+        "Ăn nhiều rau xanh giúp tiêu hóa tốt hơn."
+      ],
+      "answer": 1,
+      "explanation": "Căng thẳng thần kinh kéo dài ức chế vùng dưới đồi tiết GnRH, làm rối loạn trục dưới đồi - tuyến yên - buồng trứng."
+    },
+    {
+      "id": "q71",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong điều hòa sinh sản ở nam và nữ, điểm giống nhau giữa hai giới là",
+      "options": [
+        "đều chịu sự điều khiển của trục vùng dưới đồi (GnRH) $\\to$ tuyến yên (FSH, LH) $\\to$ tuyến sinh dục và có cơ chế liên hệ ngược âm tính.",
+        "đều có sự hình thành thể vàng sau mỗi chu kì 28 ngày.",
+        "đều dừng hoàn toàn quá trình tạo giao tử ở độ tuổi 45–50.",
+        "hormone FSH đều kích thích trực tiếp tế bào kẽ tiết hormone sinh dục."
+      ],
+      "answer": 0,
+      "explanation": "Cả hai giới đều dùng chung các hormone điều khiển cấp trên là GnRH, FSH, LH và cơ chế điều hòa ngược âm tính."
+    },
+    {
+      "id": "q72",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Một bệnh nhân nữ bị u tuyến yên làm tăng tiết hormone LH liên tục ở mức rất cao nhưng buồng trứng đã bị cắt bỏ trước đó. Nồng độ GnRH từ vùng dưới đồi của bệnh nhân này có xu hướng như thế nào?",
+      "options": [
+        "Giảm về 0 do estrogen tăng quá cao.",
+        "Tăng cao (không bị ức chế) vì không còn buồng trứng để tiết estrogen và progesterone ức chế ngược lên vùng dưới đồi.",
+        "Chuyển sang kích thích sản sinh tinh trùng.",
+        "Không thay đổi trong mọi tình huống."
+      ],
+      "answer": 1,
+      "explanation": "Khi không có buồng trứng, nồng độ estrogen và progesterone rất thấp nên mất lực ức chế ngược âm tính, vùng dưới đồi tăng tiết GnRH."
+    },
+    {
+      "id": "q73",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Vai trò của hormone estrogen đối với cơ thể nữ giới KHÔNG bao gồm chức năng nào sau đây?",
+      "options": [
+        "Kích thích phát triển các đặc điểm sinh dục thứ cấp (tuyến vú, giọng nói, khung chậu).",
+        "Làm dày niêm mạc tử cung.",
+        "Tham gia điều hòa ngược lên vùng dưới đồi và tuyến yên.",
+        "Kích thích ống sinh tinh sản xuất tinh trùng."
+      ],
+      "answer": 3,
+      "explanation": "Estrogen là hormone sinh dục nữ, không có vai trò kích thích ống sinh tinh (vai trò này thuộc về FSH và testosterone ở nam)."
+    },
+    {
+      "id": "q74",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong cơ chế điều hòa chu kì kinh nguyệt, hiện tượng liên hệ ngược dương tính xuất hiện ở thời điểm nào?",
+      "options": [
+        "Ngay ngày đầu tiên hành kinh.",
+        "Ngay trước thời điểm rụng trứng, khi nồng độ estrogen tăng rất cao kích thích vùng dưới đồi và tuyến yên tăng vọt tiết LH.",
+        "Suốt 9 tháng mang thai.",
+        "Khi thể vàng đang thoái hóa vào cuối chu kì."
+      ],
+      "answer": 1,
+      "explanation": "Đây là câu phân loại HSG/THPT: bình thường estrogen ức chế ngược âm tính, nhưng khi đạt ngưỡng cao kéo dài ngay trước rụng trứng sẽ chuyển sang liên hệ ngược dương tính tạo đỉnh LH gây rụng trứng."
+    },
+    {
+      "id": "q75",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Vì sao việc bổ sung đầy đủ chất dinh dưỡng (đặc biệt là protein, vitamin, khoáng chất) lại quan trọng đối với sinh sản ở vật nuôi?",
+      "options": [
+        "Giúp vật nuôi không cần thụ tinh vẫn đẻ con.",
+        "Cung cấp nguyên liệu tổng hợp hormone sinh sản, tạo giao tử khỏe mạnh và nuôi dưỡng phôi thai phát triển tốt.",
+        "Làm thay đổi giới tính toàn bộ đàn gia súc trưởng thành.",
+        "Ngăn cản tuyến yên tiết FSH và LH."
+      ],
+      "answer": 1,
+      "explanation": "Thiếu dinh dưỡng gây suy giảm chức năng trục nội tiết sinh sản, giảm tỉ lệ thụ thai và chất lượng con giống."
+    },
+    {
+      "id": "q76",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Biện pháp nào sau đây được dùng trong chăn nuôi để điều khiển tăng số lượng trứng đẻ của gà mái (có thể lên tới 2 trứng/ngày)?",
+      "options": [
+        "Giảm hoàn toàn lượng thức ăn vào buổi sáng.",
+        "Điều chỉnh chế độ chiếu sáng nhân tạo hợp lí trong chuồng nuôi.",
+        "Tiêm hormone testosterone liều cao cho gà mái.",
+        "Tách gà mái sống hoàn toàn trong bóng tối 24/24 giờ."
+      ],
+      "answer": 1,
+      "explanation": "Ánh sáng tác động qua mắt lên vùng dưới đồi kích thích tiết GnRH, FSH, LH giúp tăng cường quá trình chín và rụng trứng ở gia cầm."
+    },
+    {
+      "id": "q77",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong chăn nuôi vịt đẻ, biện pháp nào trong SGK được nêu để tăng sản lượng và chất lượng trứng?",
+      "options": [
+        "Bổ sung thức ăn giàu khoáng chất (đặc biệt là canxi) và dinh dưỡng hợp lí.",
+        "Chiếu tia tử ngoại trực tiếp lên vịt mẹ hàng ngày.",
+        "Cho vịt ăn thức ăn trộn 17-methyltestosterone.",
+        "Tách phôi vịt thành nhiều mảnh rồi cấy lại vào vịt mẹ."
+      ],
+      "answer": 0,
+      "explanation": "Vỏ trứng gia cầm cần lượng lớn canxi và khoáng chất; bổ sung khoáng đầy đủ giúp vịt đẻ sai và vỏ trứng cứng."
+    },
+    {
+      "id": "q78",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Để kích thích các loài cá nuôi (như cá mè, cá trắm) không tự đẻ được trong ao tù có thể đẻ trứng đồng loạt theo ý muốn, người nuôi thủy sản thường sử dụng biện pháp nào?",
+      "options": [
+        "Chiếu sáng 24/24 giờ liên tục suốt 3 tháng.",
+        "Tiêm hormone kích dục tố (hoặc dịch chiết tuyến yên cá) cho cá bố mẹ thành thục.",
+        "Cho cá ăn nhiều cỏ khô trước khi đẻ.",
+        "Hạ nhiệt độ nước ao xuống $0^\\circ C$."
+      ],
+      "answer": 1,
+      "explanation": "Dịch chiết tuyến yên chứa FSH, LH (kích dục tố) kích thích tế bào trứng chín rụng đồng loạt và cá đực phóng tinh."
+    },
+    {
+      "id": "q79",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Kĩ thuật thụ tinh nhân tạo ở gia súc (bò, lợn) mang lại lợi ích kinh tế lớn nhất là gì?",
+      "options": [
+        "Biến loài đẻ trứng thành loài đẻ con.",
+        "Tăng hiệu suất thụ tinh, khai thác tối đa tinh trùng của con đực giống tốt cho hàng nghìn con cái và dễ vận chuyển tinh trùng đi xa.",
+        "Loại bỏ hoàn toàn nhu cầu chăm sóc bò mẹ khi mang thai.",
+        "Tạo ra đàn con 100% có kiểu gene giống hệt nhau."
+      ],
+      "answer": 1,
+      "explanation": "Tinh trùng của một con đực giống quý có thể pha loãng, bảo quản lạnh và thụ tinh cho rất nhiều con cái, đẩy nhanh cải tạo giống."
+    },
+    {
+      "id": "q80",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Kĩ thuật nào sau đây cho phép nhân nhanh số lượng con giống quý hiếm có kiểu gene giống hệt nhau từ một hợp tử/phôi ban đầu?",
+      "options": [
+        "Thụ tinh nhân tạo thông thường.",
+        "Tách phôi và cấy truyền phôi vào tử cung các con cái nhận phôi.",
+        "Chiếu tia tử ngoại lên tinh trùng.",
+        "Bổ sung khoáng chất vào thức ăn."
+      ],
+      "answer": 1,
+      "explanation": "Tách một phôi sớm thành nhiều phần rồi cấy truyền vào nhiều con mẹ mang thai hộ tạo ra nhiều cá thể con có kiểu gene đồng nhất."
+    },
+    {
+      "id": "q81",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong nuôi trồng thủy sản, người ta thường muốn tạo đàn cá rô phi đơn tính đực (tỉ lệ trên 90% cá đực) vì cá rô phi đực lớn nhanh, không tốn năng lượng đẻ sớm. Biện pháp được áp dụng là",
+      "options": [
+        "tách riêng tinh trùng X và tinh trùng Y bằng máy li tâm.",
+        "cho cá rô phi bột (giai đoạn mới nở) ăn thức ăn có trộn hormone 17-methyltestosterone (kết hợp vitamin C).",
+        "chiếu tia tử ngoại vào trứng cá rô phi.",
+        "chỉ nuôi cá rô phi trong nước mặn $35‰$."
+      ],
+      "answer": 1,
+      "explanation": "Xử lí hormone sinh dục đực 17-methyltestosterone ở giai đoạn cá bột giúp chuyển hóa giới tính kiểu hình tạo trên 90% cá rô phi đực."
+    },
+    {
+      "id": "q82",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong nghề trồng dâu nuôi tằm, vì sao người ta thường muốn điều khiển giới tính để tạo ra nhiều tằm đực hơn tằm cái?",
+      "options": [
+        "Vì tằm đực cho năng suất tơ cao hơn tằm cái (nhiều hơn khoảng 20–30%).",
+        "Vì tằm cái không thể nhả tơ tạo kén.",
+        "Vì tằm đực không cần ăn lá dâu vẫn lớn được.",
+        "Vì tằm đực có thể tự sinh sản vô tính bằng phân đôi."
+      ],
+      "answer": 0,
+      "explanation": "Tằm đực không phải dành năng lượng tạo trứng nên tỉ lệ tơ trên kén cao hơn tằm cái."
+    },
+    {
+      "id": "q83",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Để tạo ra tỉ lệ tằm đực cao trong sản xuất giống tằm, người ta có thể sử dụng kĩ thuật nào (theo SGK Sinh học 11)?",
+      "options": [
+        "Cho tằm ăn thức ăn trộn estrogen.",
+        "Xử lí trứng tằm bằng tia tử ngoại (hoặc tác nhân nhiệt độ/di truyền thích hợp).",
+        "Tiêm dịch chiết tuyến yên cho ngài tằm.",
+        "Ngâm kén tằm trong dung dịch auxin."
+      ],
+      "answer": 1,
+      "explanation": "Xử lí trứng tằm bằng tia tử ngoại là một biện pháp điều khiển giới tính tạo nhiều tằm đực được đề cập trong SGK."
+    },
+    {
+      "id": "q84",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Trong chăn nuôi bò sữa, để tăng tỉ lệ sinh bê cái (cho sữa) hoặc ở bò thịt tăng tỉ lệ bê đực (tăng trọng nhanh), người ta áp dụng kĩ thuật nào?",
+      "options": [
+        "Cho bò mẹ ăn hormone 17-methyltestosterone khi đang mang thai.",
+        "Tách riêng tinh trùng mang NST X và tinh trùng mang NST Y (bằng lọc, li tâm, điện di) rồi thụ tinh nhân tạo.",
+        "Cắt bỏ một bên buồng trứng của bò cái.",
+        "Chiếu sáng 24/24 giờ cho bò đực."
+      ],
+      "answer": 1,
+      "explanation": "Ở thú (XX cái, XY đực), tinh trùng X mang nhiều DNA hơn tinh trùng Y một chút nên có thể phân tách bằng kĩ thuật chuyên biệt để chọn giới tính trước khi thụ tinh."
+    },
+    {
+      "id": "q85",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Kĩ thuật thụ tinh trong ống nghiệm (IVF) ở người được thực hiện bằng cách nào?",
+      "options": [
+        "Tiêm trực tiếp tinh trùng vào buồng tử cung rồi chờ trứng tự rụng.",
+        "Cho trứng và tinh trùng thụ tinh với nhau bên ngoài cơ thể (trong ống nghiệm/đĩa nuôi cấy), nuôi phát triển thành phôi rồi chuyển phôi vào buồng tử cung người mẹ.",
+        "Nuôi cấy phôi thai phát triển hoàn toàn trong ống nghiệm đủ 9 tháng 10 ngày.",
+        "Lấy tế bào da của bố mẹ nuôi cấy tạo thành em bé."
+      ],
+      "answer": 1,
+      "explanation": "IVF giúp các cặp vợ chồng hiếm muộn (như tắc vòi trứng, tinh trùng yếu) có con bằng cách thụ tinh ngoài cơ thể rồi đặt phôi vào tử cung mẹ mang thai bình thường."
+    },
+    {
+      "id": "q86",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Theo thông tin trong SGK Sinh học 11, kĩ thuật thụ tinh trong ống nghiệm (IVF) bắt đầu được thực hiện thành công ở Việt Nam vào thời điểm nào và đã giúp ra đời khoảng bao nhiêu trẻ em?",
+      "options": [
+        "Từ năm 1975, giúp ra đời khoảng 500 trẻ.",
+        "Từ năm 1997–1998, đến nay đã có hơn 20.000 (hàng chục nghìn) trẻ ra đời.",
+        "Từ năm 2015, giúp ra đời khoảng 1.000 trẻ.",
+        "Chưa từng được thực hiện tại Việt Nam."
+      ],
+      "answer": 1,
+      "explanation": "Những em bé IVF đầu tiên của Việt Nam chào đời năm 1998 (thực hiện từ 1997), mở ra bước tiến lớn giúp hàng chục nghìn gia đình hiếm muộn có con."
+    },
+    {
+      "id": "q87",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Sinh đẻ có kế hoạch ở người là việc",
+      "options": [
+        "cấm hoàn toàn việc sinh con ở mọi gia đình.",
+        "điều chỉnh số con, thời điểm sinh con và khoảng cách giữa các lần sinh sao cho phù hợp với việc nâng cao chất lượng cuộc sống của cá nhân, gia đình và xã hội.",
+        "chỉ sinh con trai để nối dõi tông đường.",
+        "sinh càng nhiều con càng tốt trong thời gian ngắn nhất."
+      ],
+      "answer": 1,
+      "explanation": "Sinh đẻ có kế hoạch đảm bảo sức khỏe bà mẹ, trẻ em và sự phát triển bền vững của gia đình, xã hội."
+    },
+    {
+      "id": "q88",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Theo khuyến cáo y học về sinh đẻ có kế hoạch trong SGK Sinh học 11, độ tuổi sinh con và khoảng cách giữa hai lần sinh hợp lí ở phụ nữ là",
+      "options": [
+        "sinh trước 18 tuổi, khoảng cách giữa hai lần sinh là 1 năm.",
+        "không sinh con quá sớm (trước 18 tuổi), không sinh quá muộn (sau 35 tuổi), khoảng cách giữa hai lần sinh nên $\\ge 3$ năm.",
+        "chỉ nên sinh con sau 40 tuổi, khoảng cách giữa hai lần sinh dưới 18 tháng.",
+        "độ tuổi nào cũng như nhau, không ảnh hưởng đến sức khỏe mẹ và thai nhi."
+      ],
+      "answer": 1,
+      "explanation": "Sinh quá sớm cơ thể mẹ chưa hoàn thiện; sinh sau 35 tuổi tăng nguy cơ bất thường NST (như hội chứng Down) và tai biến sản khoa; khoảng cách $\\ge 3$ năm giúp mẹ hồi phục sức khỏe và chăm con tốt."
+    },
+    {
+      "id": "q89",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Cơ chế tránh thai chính của thuốc tránh thai hằng ngày (chứa estrogen và progesterone tổng hợp) là",
+      "options": [
+        "tiêu diệt trực tiếp toàn bộ tinh trùng ngay khi vừa vào âm đạo.",
+        "duy trì nồng độ hormone sinh dục nữ ổn định để ức chế ngược âm tính lên vùng dưới đồi và tuyến yên, làm giảm FSH và LH nên trứng không chín và không rụng.",
+        "làm vỡ nang trứng chín sớm hơn 10 ngày.",
+        "bít kín hoàn toàn hai ống dẫn trứng vĩnh viễn."
+      ],
+      "answer": 1,
+      "explanation": "Thuốc tránh thai mô phỏng trạng thái nội tiết khi mang thai (ức chế ngược âm tính), ngăn đỉnh LH nên không xảy ra rụng trứng."
+    },
+    {
+      "id": "q90",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Biện pháp tránh thai nào sau đây vừa có tác dụng ngăn cản tinh trùng gặp trứng, vừa giúp phòng tránh hiệu quả các bệnh lây truyền qua đường tình dục (STIs, HIV/AIDS)?",
+      "options": [
+        "Sử dụng bao cao su.",
+        "Uống thuốc tránh thai hằng ngày.",
+        "Đặt vòng tránh thai (dụng cụ tử cung).",
+        "Tính ngày an toàn theo chu kì kinh nguyệt."
+      ],
+      "answer": 0,
+      "explanation": "Bao cao su là biện pháp rào cản cơ học duy nhất trong các lựa chọn trên giúp ngăn tiếp xúc dịch cơ thể, phòng lây nhiễm STIs và HIV."
+    },
+    {
+      "id": "q91",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Cơ chế tránh thai chủ yếu của dụng cụ tử cung (vòng tránh thai) là",
+      "options": [
+        "ngăn tuyến yên tiết hormone FSH và LH.",
+        "ngăn không cho phôi (hợp tử) làm tổ ở niêm mạc tử cung (đồng thời cản trở sự di chuyển của tinh trùng).",
+        "làm teo buồng trứng vĩnh viễn.",
+        "tiêu diệt trứng ngay bên trong buồng trứng."
+      ],
+      "answer": 1,
+      "explanation": "Vòng tránh thai đặt trong buồng tử cung tạo phản ứng tại chỗ ngăn phôi bám làm tổ và giảm khả năng thụ tinh của tinh trùng."
+    },
+    {
+      "id": "q92",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Câu học sinh hay sai: Khi một người đàn ông thực hiện biện pháp đình sản bằng cách thắt ống dẫn tinh, điều nào sau đây sẽ xảy ra?",
+      "options": [
+        "Người đó mất hoàn toàn khả năng tiết testosterone và mất đặc điểm sinh dục phụ nam.",
+        "Tinh hoàn ngừng sản xuất tinh trùng ngay lập tức và teo nhỏ lại.",
+        "Tinh hoàn vẫn sản xuất tinh trùng và tiết testosterone bình thường vào máu, nhưng tinh trùng không đi ra ngoài được khi xuất tinh nên không thể thụ tinh.",
+        "Người đó không thể bài tiết nước tiểu qua niệu đạo."
+      ],
+      "answer": 2,
+      "explanation": "Testosterone đi theo đường máu (tuyến nội tiết) chứ không đi qua ống dẫn tinh, nên thắt ống dẫn tinh không ảnh hưởng đến hormone hay bản lĩnh sinh lí nam, chỉ chặn đường ra của tinh trùng."
+    },
+    {
+      "id": "q93",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Tương tự ở nữ giới, biện pháp đình sản (thắt ống dẫn trứng) có cơ chế là",
+      "options": [
+        "cắt bỏ hoàn toàn hai buồng trứng.",
+        "ngăn không cho trứng và tinh trùng gặp nhau trong ống dẫn trứng (quá trình tiết hormone và chu kì kinh nguyệt vẫn diễn ra bình thường).",
+        "làm mất hoàn toàn kinh nguyệt ngay lập tức.",
+        "ngăn vùng dưới đồi tiết GnRH."
+      ],
+      "answer": 1,
+      "explanation": "Thắt ống dẫn trứng chỉ chặn đường di chuyển gặp nhau của tinh trùng và trứng, buồng trứng vẫn hoạt động nội tiết bình thường."
+    },
+    {
+      "id": "q94",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Vì sao biện pháp tránh thai bằng cách tính ngày an toàn theo chu kì kinh nguyệt thường có hiệu quả thấp hơn so với bao cao su hoặc thuốc tránh thai?",
+      "options": [
+        "Vì trứng luôn rụng vào tất cả các ngày trong tháng.",
+        "Vì ngày rụng trứng có thể thay đổi thất thường (do stress, sức khỏe, chu kì không đều) và tinh trùng có thể sống nhiều ngày trong đường sinh dục nữ.",
+        "Vì biện pháp này làm rối loạn mạnh hệ thống nội tiết.",
+        "Vì tinh trùng có thể xuyên qua mọi lớp rào cản cơ học."
+      ],
+      "answer": 1,
+      "explanation": "Chu kì kinh nguyệt dễ biến động và tinh trùng sống được 2–5 ngày trong cơ thể nữ nên rất dễ tính sai khoảng thời gian dễ thụ thai."
+    },
+    {
+      "id": "q95",
+      "type": "mcq",
+      "tag": "Sinh sản ở ĐV",
+      "question": "Hậu quả nghiêm trọng nhất của việc nạo phá thai không an toàn ở tuổi vị thành niên là",
+      "options": [
+        "làm tăng nhanh khả năng thụ thai trong tương lai.",
+        "gây nhiễm trùng, thủng tử cung, băng huyết, tắc vòi trứng dẫn đến mang thai ngoài tử cung, vô sinh hoặc đe dọa tính mạng.",
+        "không gây bất kì ảnh hưởng nào đến sức khỏe sinh sản về sau.",
+        "giúp điều hòa chu kì kinh nguyệt đều hơn."
+      ],
+      "answer": 1,
+      "explanation": "Nạo phá thai (nhất là ở tuổi vị thành niên và cơ sở không an toàn) để lại nhiều di chứng nặng nề cả về thể chất lẫn tâm lí."
+    }
+  ]
+}

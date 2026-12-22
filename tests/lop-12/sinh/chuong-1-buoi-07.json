@@ -1,0 +1,95 @@
+{
+  "testId": "SINH12-C1-B07",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Di truyền phân tử",
+  "title": "Bài 7: Thực hành tách chiết DNA",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành tách chiết DNA",
+      "question": "Trong bài thực hành tách chiết DNA, vì sao gan gà hoặc gan lợn thường được ưu tiên chọn làm mẫu vật hơn so với mô thực vật?",
+      "options": [
+        "Vì mô động vật như gan dễ nghiền, giàu DNA và không chứa nhiều sắc tố diệp lục như mô thực vật.",
+        "Vì tế bào thực vật không có phân tử DNA trong nhân.",
+        "Vì gan gà chứa sẵn cồn ethanol giúp DNA tự kết tủa không cần hoá chất.",
+        "Vì DNA ở động vật có màu xanh lam sẵn nên rất dễ quan sát bằng mắt thường."
+      ],
+      "answer": 0,
+      "explanation": "Mô thực vật chứa nhiều nước, ít DNA hơn và có diệp lục/sắc tố gây khó quan sát kết tủa, trong khi gan gà hoặc gan lợn vừa dễ nghiền vừa giàu DNA (chỉ cần dùng khoảng $5\\text{ g}$, ít hơn nhiều so với $50\\text{ g}$ ở thực vật)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành tách chiết DNA",
+      "question": "Trong quy trình tách chiết DNA từ tế bào gan gà, mục đích của việc sử dụng dung dịch nước rửa bát (hoặc chất tẩy rửa) là gì?",
+      "options": [
+        "Phân cắt các phân tử protein histone liên kết với DNA thành amino acid.",
+        "Làm kết tủa các phân tử DNA thành dạng sợi màu trắng đục.",
+        "Hoà tan lớp lipid để phá huỷ màng tế bào và màng nhân, giải phóng dịch nhân chứa DNA ra dung dịch.",
+        "Khử màu sắc tố có trong tế bào gan gà."
+      ],
+      "answer": 2,
+      "explanation": "Dung dịch tẩy rửa (nước rửa bát) có tác dụng hoà tan lipid cấu tạo nên màng tế bào và màng nhân, giúp giải phóng DNA vào dung dịch chiết xuất."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành tách chiết DNA",
+      "question": "Nước ép dứa tươi được bổ sung vào hỗn hợp dịch chiết tế bào gan gà trong bước 4 của quy trình tách chiết DNA nhằm cung cấp chất nào và có tác dụng gì?",
+      "options": [
+        "Cung cấp acid mạnh để hoà tan màng nhân tế bào.",
+        "Cung cấp enzyme protease để phân giải các protein (như histone) liên kết với DNA.",
+        "Cung cấp đường giúp tăng độ nhớt để cuốn sợi DNA dễ hơn.",
+        "Cung cấp cồn để đẩy các phân tử DNA kết tủa nổi lên trên."
+      ],
+      "answer": 1,
+      "explanation": "Trong tế bào, DNA liên kết chặt với các protein (như histone); nước ép dứa tươi chứa enzyme protease giúp phân cắt chuỗi polypeptide, loại bỏ protein khỏi dịch chiết."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành tách chiết DNA",
+      "question": "Cơ sở khoa học của việc rót cồn ethanol lạnh ($70 - 95\\%$) từ từ theo thành ống nghiệm ở bước cuối của thí nghiệm tách chiết DNA là gì?",
+      "options": [
+        "Ethanol phản ứng hoá học với DNA tạo ra muối không tan chìm xuống đáy ống nghiệm.",
+        "Ethanol nặng hơn nước nên chìm xuống đáy đẩy dịch tế bào nổi lên trên.",
+        "Ethanol có ái lực với nước mạnh hơn DNA và nhẹ hơn nước nên tách thành lớp trên, làm DNA kết tủa màu trắng đục nổi lên ở lớp cồn.",
+        "Ethanol giúp hoà tan hoàn toàn DNA thành dung dịch trong suốt để dễ lọc bỏ cặn."
+      ],
+      "answer": 2,
+      "explanation": "Ethanol nhẹ hơn nước nên tạo lớp phía trên, đồng thời có ái lực với nước mạnh hơn DNA khiến DNA bị đẩy sát lại gần nhau và kết tủa thành dạng sợi màu trắng đục nổi lên lớp cồn."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành tách chiết DNA",
+      "question": "Khi dùng tăm tre hoặc đũa thuỷ tinh quấn lấy sợi DNA kết tủa ra khỏi ống nghiệm, vì sao cần thao tác xoay thật nhẹ tay?",
+      "options": [
+        "Để tránh làm nóng cồn ethanol gây bay hơi nhanh.",
+        "Vì DNA sau khi kết tủa (biến tính) trở nên rất dễ gãy vụn, làm mạnh tay sẽ không lấy ra được.",
+        "Vì làm mạnh tay sẽ làm DNA biến ngược trở lại thành protein.",
+        "Vì làm mạnh tay sẽ khiến enzyme protease hoạt động trở lại phân huỷ DNA."
+      ],
+      "answer": 1,
+      "explanation": "Do bị kết tủa (biến tính), các sợi DNA trở nên rất dễ gãy nên phải xoay nhẹ đũa thuỷ tinh/tăm tre để DNA bám vào mà không bị gãy vụn."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành tách chiết DNA",
+      "question": "Để kiểm chứng chất kết tủa màu trắng thu được trong bài thực hành đúng là DNA, người ta có thể dùng thuốc thử nào và quan sát hiện tượng gì?",
+      "options": [
+        "Dùng dung dịch iodine ở nhiệt độ thường tạo phức màu xanh tím.",
+        "Dùng dung dịch nước rửa bát đun sôi tạo kết tủa màu đỏ gạch.",
+        "Dùng dung dịch diphenylamine ở nhiệt độ cao tạo phức màu xanh lam.",
+        "Dùng dung dịch nước ép dứa tươi tạo sủi bọt khí không màu."
+      ],
+      "answer": 2,
+      "explanation": "Chất kết tủa màu trắng thu được chủ yếu là DNA và có thể nhận biết bằng dung dịch diphenylamine ở nhiệt độ cao tạo phức màu xanh lam."
+    }
+  ]
+}

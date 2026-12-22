@@ -1,0 +1,123 @@
+{
+  "testId": "SINH11-C1-B03",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 3: Thực hành trao đổi nước và khoáng ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành nước và khoáng ở TV",
+      "question": "Trong thí nghiệm chứng minh quá trình hấp thụ nước ở rễ (cắm cây vào ống nghiệm chứa nước), mục đích của việc nhỏ 1 giọt dầu lên bề mặt nước trong ống nghiệm là gì?",
+      "options": [
+        "Cung cấp thêm chất dinh dưỡng lipid cho rễ cây hấp thụ.",
+        "Ngăn cản sự bay hơi trực tiếp của nước từ bề mặt thoáng ống nghiệm ra không khí.",
+        "Kích thích rễ cây tăng tốc độ hô hấp hiếu khí.",
+        "Nhuộm màu nước để dễ quan sát mực nước thay đổi."
+      ],
+      "answer": 1,
+      "explanation": "Lớp dầu nổi trên mặt nước ngăn không cho nước tự bay hơi, đảm bảo sự hạ thấp mực nước trong ống nghiệm hoàn toàn là do rễ cây hút nước."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành nước và khoáng ở TV",
+      "question": "Trong thí nghiệm chứng minh sự hút nước ở rễ, sau 1 giờ, mực nước trong ống nghiệm cắm cây còn nguyên lá so với ống nghiệm cắm cây đã bị ngắt hết lá sẽ như thế nào?",
+      "options": [
+        "Mực nước ở ống cắm cây còn nguyên lá hạ xuống nhiều hơn rõ rệt.",
+        "Mực nước ở ống cắm cây ngắt hết lá hạ xuống nhiều hơn.",
+        "Mực nước ở cả hai ống hạ xuống bằng nhau và bằng ống đối chứng.",
+        "Mực nước ở ống cắm cây còn nguyên lá tăng lên do quang hợp tạo nước."
+      ],
+      "answer": 0,
+      "explanation": "Cây còn nguyên lá có quá trình thoát hơi nước ở lá mạnh tạo lực kéo nước từ rễ lên nên mực nước giảm mạnh hơn nhiều so với cây bị ngắt lá."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành nước và khoáng ở TV",
+      "question": "Khi làm thí nghiệm chứng minh quá trình vận chuyển nước ở thân bằng cách cắm cành hoa trắng vào dung dịch màu thực phẩm, sau 45 phút cắt ngang cành hoa quan sát thấy phần nào bị nhuộm màu rõ nhất?",
+      "options": [
+        "Toàn bộ lớp biểu bì bên ngoài vỏ thân.",
+        "Các bó mạch gỗ nằm trong thân (cuống hoa).",
+        "Chỉ phần tuỷ rỗng ở chính giữa thân.",
+        "Toàn bộ lớp tế bào chết ở vỏ thân."
+      ],
+      "answer": 1,
+      "explanation": "Nước và chất màu hoà tan được vận chuyển từ dưới lên trên theo dòng mạch gỗ nên các bó mạch gỗ bị nhuộm màu rõ rệt và sau qua đêm cánh hoa trắng cũng đổi màu."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành nước và khoáng ở TV",
+      "question": "Trong thí nghiệm chứng minh quá trình thoát hơi nước ở lá bằng giấy tẩm cobalt chloride, dấu hiệu nhận biết có nước thoát ra là sự chuyển màu nào?",
+      "options": [
+        "Từ màu hồng sang màu xanh.",
+        "Từ màu xanh (khi khô) sang màu hồng (khi ẩm).",
+        "Từ không màu sang màu xanh tím.",
+        "Từ màu vàng sang màu đỏ gạch."
+      ],
+      "answer": 1,
+      "explanation": "Giấy tẩm cobalt chloride đã sấy khô có màu xanh; khi hút ẩm (hơi nước thoát ra từ lá), giấy chuyển sang màu hồng."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành nước và khoáng ở TV",
+      "question": "Trong thí nghiệm dùng giấy cobalt chloride đặt đối xứng ở mặt trên và mặt dưới lá, vì sao cần đặt thêm lam kính bao bên ngoài giấy và kẹp chặt?",
+      "options": [
+        "Để tăng nhiệt độ lá làm lá thoát hơi nước nhanh hơn.",
+        "Để ngăn hơi nước từ không khí bên ngoài tiếp xúc làm đổi màu giấy cobalt chloride.",
+        "Để ngăn cản khí $CO_2$ đi vào lá trong quá trình thí nghiệm.",
+        "Để ép dịch tế bào trong lá chảy ra thấm vào giấy."
+      ],
+      "answer": 1,
+      "explanation": "Lam kính giúp cách li giấy cobalt chloride với độ ẩm của không khí xung quanh, đảm bảo giấy chuyển màu hồng chỉ do hơi nước thoát ra từ bề mặt lá."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành nước và khoáng ở TV",
+      "question": "Ở thí nghiệm thực hành quan sát cấu tạo khí khổng, mẫu vật thường dùng là lớp biểu bì mỏng bóc ở mặt sau lá thài lài tía vì lí do nào sau đây?",
+      "options": [
+        "Mặt sau lá thài lài tía không có tế bào biểu bì mà chỉ có mạch gỗ.",
+        "Biểu bì mặt dưới dễ bóc mỏng, có nhiều khí khổng và tế bào biểu bì có sắc tố tím giúp khí khổng màu lục nổi bật dễ quan sát.",
+        "Chỉ ở lá thài lài tía khí khổng mới có hoạt động đóng mở.",
+        "Lá thài lài tía không có lớp cutin nên không cần dùng kính hiển vi."
+      ],
+      "answer": 1,
+      "explanation": "Mặt sau (mặt dưới) lá thài lài tía có mật độ khí khổng cao, dễ bóc một lớp tế bào biểu bì mỏng và màu tím của biểu bì làm nổi rõ tế bào khí khổng chứa lục lạp màu xanh."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Thực hành nước và khoáng ở TV",
+      "question": "Điểm khác biệt cơ bản giữa phương pháp trồng cây khí canh so với phương pháp thuỷ canh là gì?",
+      "options": [
+        "Khí canh vẫn sử dụng đất trồng còn thuỷ canh không dùng đất.",
+        "Khí canh không cung cấp chất khoáng mà chỉ cung cấp nước cất.",
+        "Trong thuỷ canh rễ cây đặt trực tiếp trong dung dịch dinh dưỡng, còn trong khí canh dung dịch dinh dưỡng được phun cho rễ dưới dạng sương nhờ máy bơm.",
+        "Thuỷ canh không cần giá thể còn khí canh bắt buộc phải dùng đất sét nung."
+      ],
+      "answer": 2,
+      "explanation": "Cả thuỷ canh và khí canh đều trồng không cần đất; thuỷ canh đặt rễ trong dung dịch dinh dưỡng (với giá thể trơ như xơ dừa, đất sét nung), còn khí canh phun dung dịch dinh dưỡng dạng sương cho rễ."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Thực hành nước và khoáng ở TV",
+      "question": "Trong thí nghiệm tưới nước chăm sóc cây với 3 chậu cùng loài: chậu 1 không tưới, chậu 2 tưới 100 mL/buổi sáng, chậu 3 tưới 200 mL cả sáng và chiều tối. Sau 4 – 5 ngày, kết quả quan sát được ở chậu 1 và chậu 3 là gì?",
+      "options": [
+        "Chậu 1 xanh tốt nhất, chậu 2 và chậu 3 đều chết.",
+        "Cả 3 chậu đều phát triển bình thường như nhau.",
+        "Chậu 1 cây héo do thiếu nước, chậu 3 cây cũng héo/thối rễ do thừa nước gây ngập úng, chỉ chậu 2 phát triển tốt.",
+        "Chậu 3 phát triển tốt nhất vì cây luôn cần lượng nước càng nhiều càng tốt."
+      ],
+      "answer": 2,
+      "explanation": "Tưới quá ít (chậu 1) gây thiếu nước, tưới quá nhiều (chậu 3) gây úng rễ mất cân bằng nước đều làm cây héo, thối; tưới hợp lí (chậu 2) giúp cây sinh trưởng tốt."
+    }
+  ]
+}

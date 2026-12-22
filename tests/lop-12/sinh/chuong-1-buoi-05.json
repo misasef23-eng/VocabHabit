@@ -1,0 +1,207 @@
+{
+  "testId": "SINH12-C1-B05",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Di truyền phân tử",
+  "title": "Bài 5: Đột biến gene",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Đột biến điểm là dạng đột biến gene liên quan đến sự thay đổi của bao nhiêu cặp nucleotide?",
+      "options": [
+        "Nhiều cặp nucleotide trải dài trên nhiều gene.",
+        "Một cặp nucleotide trong gene.",
+        "Một đoạn lớn của nhiễm sắc thể.",
+        "Toàn bộ các đoạn intron của gene."
+      ],
+      "answer": 1,
+      "explanation": "Đột biến gene làm thay đổi một cặp nucleotide trong gene được gọi là đột biến điểm."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Cá thể sinh vật mang gene đột biến nhưng <strong>chưa</strong> biểu hiện thành kiểu hình khác thường có được gọi là thể đột biến hay không?",
+      "options": [
+        "Có, vì mọi cá thể mang gene đột biến đều là thể đột biến.",
+        "Không, chỉ khi sinh vật mang gene đột biến biểu hiện ra kiểu hình khác thường mới gọi là thể đột biến.",
+        "Có, nếu đó là đột biến gene lặn ở trạng thái dị hợp.",
+        "Không, vì thể đột biến chỉ dùng cho sinh vật nhân sơ."
+      ],
+      "answer": 1,
+      "explanation": "Khi sinh vật mang gene đột biến biểu hiện kiểu hình khác thường thì mới được gọi là thể đột biến."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Dựa trên cơ chế phát sinh, đột biến điểm được chia thành các dạng nào sau đây?",
+      "options": [
+        "Mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn.",
+        "Đột biến trội, đột biến lặn, đột biến trung tính.",
+        "Thay thế một cặp nucleotide, thêm một cặp nucleotide và mất một cặp nucleotide.",
+        "Đột biến lệch bội và đột biến đa bội."
+      ],
+      "answer": 2,
+      "explanation": "Dựa trên cơ chế phát sinh, đột biến điểm gồm ba dạng: thay thế một cặp nucleotide, thêm một cặp nucleotide và mất một cặp nucleotide."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Đột biến gene tự phát xảy ra trong tế bào phần nhiều có nguyên nhân từ đâu?",
+      "options": [
+        "Sai sót ngẫu nhiên trong quá trình tái bản DNA.",
+        "Tác động trực tiếp của thuốc trừ sâu hoá học.",
+        "Sự tiếp xúc liên tục với tia X và tia gamma.",
+        "Sự xâm nhập của các loài vi khuẩn kí sinh."
+      ],
+      "answer": 0,
+      "explanation": "Đột biến tự phát xảy ra trong tế bào phần nhiều là do những sai sót ngẫu nhiên trong quá trình nhân đôi DNA."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Tác nhân vật lí nào sau đây có thể làm hai base thymine (T) trên cùng một mạch DNA liên kết với nhau, từ đó khi tế bào sửa chữa thường dẫn đến đột biến thêm hoặc mất cặp nucleotide?",
+      "options": [
+        "Tia X.",
+        "Tia gamma.",
+        "Tia tử ngoại (UV).",
+        "Sóng siêu âm."
+      ],
+      "answer": 2,
+      "explanation": "Tia UV làm hai T trên cùng một mạch DNA liên kết với nhau; quá trình sửa chữa sai sót này thường gây đột biến thêm hoặc mất một cặp nucleotide."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Chất độc màu cam (acridine orange) và dioxin gây ra dạng đột biến gene nào bằng cách chèn vào phân tử DNA?",
+      "options": [
+        "Chỉ gây đột biến thay thế cặp $\\text{A}-\\text{T}$ bằng $\\text{G}-\\text{C}$.",
+        "Đột biến thêm hoặc mất cặp nucleotide.",
+        "Chỉ gây đột biến thay thế cặp $\\text{G}-\\text{C}$ bằng $\\text{A}-\\text{T}$.",
+        "Gây đột biến đa bội hoá bộ nhiễm sắc thể."
+      ],
+      "answer": 1,
+      "explanation": "Acridine orange và dioxin có thể chèn vào phân tử DNA gây nên đột biến thêm hoặc mất cặp nucleotide."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Các tác nhân năng lượng cao như tia X, tia gamma hoặc một số tác nhân sinh học thường gây hậu quả trực tiếp nào lên phân tử DNA?",
+      "options": [
+        "Chỉ làm thay đổi một cặp nucleotide duy nhất.",
+        "Làm tăng tốc độ tổng hợp đoạn mồi RNA.",
+        "Làm đứt gãy cả hai mạch của phân tử DNA, thường dẫn đến đột biến cấu trúc NST.",
+        "Gắn thêm nhóm methyl vào các cytosine của gene."
+      ],
+      "answer": 2,
+      "explanation": "Tia X, tia gamma hay các tác nhân sinh học thường làm đứt gãy hai mạch của DNA dẫn đến các đột biến cấu trúc NST."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Tác nhân hoá học 5-bromouracil (5-BrU) gây ra dạng đột biến thay thế cặp nucleotide nào trong quá trình tái bản DNA?",
+      "options": [
+        "Thay thế cặp $\\text{A}-\\text{T}$ bằng cặp $\\text{G}-\\text{C}$.",
+        "Thay thế cặp $\\text{G}-\\text{C}$ bằng cặp $\\text{A}-\\text{T}$.",
+        "Thêm một cặp $\\text{A}-\\text{T}$.",
+        "Mất một cặp $\\text{G}-\\text{C}$."
+      ],
+      "answer": 0,
+      "explanation": "5-BrU có cấu trúc giống base bình thường, có thể bắt cặp với A rồi bắt cặp với G trong các lần tái bản tiếp theo, gây đột biến thay thế cặp $\\text{A}-\\text{T}$ bằng $\\text{G}-\\text{C}$."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Trong thí nghiệm nghiên cứu di truyền ở người, cả bố và mẹ đều bị bệnh điếc bẩm sinh do đột biến gene lặn nhưng sinh ra tất cả các con đều có thính lực bình thường ($AAbb \\times aaBB$). Kết quả này chứng tỏ điều gì?",
+      "options": [
+        "Bệnh điếc bẩm sinh không phải là bệnh di truyền.",
+        "Đột biến lặn ở bố và ở mẹ thuộc hai gene khác nhau.",
+        "Đột biến ở bố là trội còn đột biến ở mẹ là lặn.",
+        "Cả hai gene gây bệnh đều nằm trên nhiễm sắc thể giới tính Y."
+      ],
+      "answer": 1,
+      "explanation": "Phép lai giữa các dòng đột biến giúp xác định chúng thuộc cùng một gene hay hai gene khác nhau; con sinh ra $AaBb$ bình thường chứng tỏ đột biến lặn ở bố và mẹ thuộc hai gene khác nhau."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Các giống súp lơ trắng và súp lơ xanh được con người chọn lọc từ cây cải tổ tiên có nguồn gốc từ dạng đột biến nào?",
+      "options": [
+        "Đột biến làm mất hoàn toàn hệ thống rễ của cây cải.",
+        "Đột biến tăng số lượng nhiễm sắc thể lên gấp bốn lần.",
+        "Đột biến làm xuất hiện bộ ba kết thúc sớm khiến chồi cây cải phân nhánh mạnh.",
+        "Đột biến thay thế toàn bộ sắc tố diệp lục thành sắc tố đỏ."
+      ],
+      "answer": 2,
+      "explanation": "Đột biến xuất hiện bộ ba kết thúc sớm làm chồi cây cải phân nhánh mạnh đã được con người chọn lọc tạo nên súp lơ trắng và súp lơ xanh."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Trong tiến hoá của loài người, các đột biến làm thay đổi chỉ $2$ trong số $715$ amino acid của gene nào so với tinh tinh đã góp phần làm xuất hiện tiếng nói đặc trưng cho loài người?",
+      "options": [
+        "Gene <i>ERα</i>.",
+        "Gene <i>FOX2</i>.",
+        "Gene <i>lacZ</i>.",
+        "Gene <i>CSP</i>."
+      ],
+      "answer": 1,
+      "explanation": "Các đột biến làm thay đổi 2/715 amino acid của gene <i>FOX2</i> so với loài tinh tinh đã góp phần tạo ra khả năng nói đặc trưng của loài người."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Ví dụ về đột biến ở một gene làm thay đổi chiều xoắn của vỏ ốc trong chi <i>Bradybaena</i> minh hoạ cho vai trò nào của đột biến gene trong tiến hoá?",
+      "options": [
+        "Làm giảm sự đa dạng di truyền của quần thể ốc.",
+        "Tạo ra giống ốc có năng suất thịt cao hơn trong chăn nuôi.",
+        "Gây cách li sinh sản giữa ốc đột biến với ốc bình thường, có thể dẫn đến hình thành loài mới.",
+        "Chứng minh mọi đột biến gene đều gây chết cho sinh vật."
+      ],
+      "answer": 2,
+      "explanation": "Ốc đột biến chiều xoắn vỏ không thể giao phối với ốc bình thường, tạo nên cách li sinh sản và có thể dẫn đến hình thành loài mới."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Dựa vào sơ đồ cơ chế gây đột biến của 5-BrU (Hình 4.1), nếu một phân tử DNA ban đầu có cặp $\\text{A}-\\text{T}$ và 5-BrU bắt cặp với A ngay ở lần tái bản thứ nhất, thì phải qua ít nhất mấy lần tái bản mới xuất hiện phân tử DNA mang cặp nucleotide đột biến $\\text{G}-\\text{C}$?",
+      "options": [
+        "$1$ lần tái bản.",
+        "$2$ lần tái bản.",
+        "$3$ lần tái bản.",
+        "$4$ lần tái bản."
+      ],
+      "answer": 2,
+      "explanation": "Lần 1: $\\text{A}-\\text{T} \\rightarrow \\text{A}-\\text{5BrU}$. Lần 2: $\\text{A}-\\text{5BrU} \\rightarrow \\text{G}-\\text{5BrU}$ (tiền đột biến). Lần 3: $\\text{G}-\\text{5BrU} \\rightarrow \\text{G}-\\text{C}$ (đột biến hoàn chỉnh)."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Đột biến gene",
+      "question": "Vì sao đột biến thêm hoặc mất một cặp nucleotide ở đầu vùng mã hoá thường gây hậu quả nghiêm trọng hơn đối với cấu trúc chuỗi polypeptide so với đột biến thay thế một cặp nucleotide?",
+      "options": [
+        "Vì thêm hoặc mất một cặp nucleotide làm dịch khung đọc mã di truyền từ vị trí đột biến trở về sau, thay đổi hàng loạt amino acid.",
+        "Vì đột biến thay thế một cặp nucleotide không bao giờ làm thay đổi trình tự amino acid.",
+        "Vì thêm hoặc mất một cặp nucleotide luôn làm phân tử DNA bị đứt gãy làm đôi.",
+        "Vì đột biến thay thế chỉ xảy ra ở vùng intron không mã hoá."
+      ],
+      "answer": 0,
+      "explanation": "Mã di truyền đọc theo từng bộ ba liên tục; thêm hoặc mất 1 cặp nucleotide làm lệch toàn bộ khung đọc từ điểm đột biến về cuối gene, làm biến đổi hàng loạt bộ ba và amino acid."
+    }
+  ]
+}

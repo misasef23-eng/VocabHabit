@@ -1,0 +1,291 @@
+{
+  "testId": "SINH12-C7-B02",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 7: Sinh thái học cá thể và quần thể",
+  "title": "Bài 2: Quần thể sinh vật và đặc trưng cơ bản",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Tập hợp sinh vật nào sau đây là một quần thể sinh vật theo đúng khái niệm sinh thái học?",
+      "options": [
+        "Tập hợp các loài cá đang sống trong một hồ nước ngọt.",
+        "Tập hợp các cây thông nhựa ở rừng Đà Lạt và rừng Quảng Ninh.",
+        "Tập hợp các cá thể voọc mông trắng sống tại Khu bảo tồn thiên nhiên đất ngập nước Vân Long (Ninh Bình).",
+        "Tập hợp các con gà trống và gà mái nhốt trong một lồng bán ở chợ."
+      ],
+      "answer": 2,
+      "explanation": "Quần thể gồm các cá thể cùng loài, sống trong cùng một khoảng không gian xác định, vào một thời điểm nhất định và có khả năng sinh sản tạo thế hệ mới hữu thụ."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Hiện tượng các cây thông nhựa mọc gần nhau có rễ nối liền nhau giúp trao đổi nước và muối khoáng, đồng thời tăng khả năng chống chịu gió bão là biểu hiện của mối quan hệ nào?",
+      "options": [
+        "Hỗ trợ cùng loài.",
+        "Cạnh tranh cùng loài.",
+        "Cộng sinh khác loài.",
+        "Kí sinh cùng loài."
+      ],
+      "answer": 0,
+      "explanation": "Các cá thể thông cùng loài liên kết rễ giúp nhau sinh trưởng tốt hơn và chống chịu điều kiện bất lợi là biểu hiện của quan hệ hỗ trợ trong quần thể."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Hiện tượng tự tỉa thưa ở thực vật (các cây mọc quá dày, cây yếu bị thiếu ánh sáng và chết dần) có ý nghĩa sinh thái nào sau đây?",
+      "options": [
+        "Làm tiêu diệt hoàn toàn quần thể thực vật trong thời gian ngắn.",
+        "Duy trì số lượng và mật độ cá thể ở mức phù hợp với sức chứa của môi trường, thúc đẩy chọn lọc tự nhiên.",
+        "Giúp tất cả các cá thể trong quần thể đều phát triển đồng đều như nhau.",
+        "Xóa bỏ hoàn toàn sự khác biệt di truyền giữa các cá thể cùng loài."
+      ],
+      "answer": 1,
+      "explanation": "Cạnh tranh cùng loài dẫn đến tự tỉa thưa giúp giảm mật độ quá mức, giữ lại những cá thể thích nghi tốt hơn và duy trì sự ổn định của quần thể."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Ở nhiều loài rùa và cá sấu, tỉ lệ giới tính của con non nở ra chịu ảnh hưởng trực tiếp bởi nhân tố nào sau đây?",
+      "options": [
+        "Hàm lượng muối khoáng trong thức ăn của con mẹ.",
+        "Nhiệt độ ấp trứng trong môi trường.",
+        "Độ dài chu kì chiếu sáng hằng ngày.",
+        "Mật độ cá thể trong khu vực làm tổ."
+      ],
+      "answer": 1,
+      "explanation": "Ở một số loài bò sát như rùa, cá sấu, giới tính của phôi được xác định phụ thuộc vào nhiệt độ ấp trứng."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Khi nghiên cứu một quần thể cá khai thác ở biển, người ta thu được tháp tuổi có đáy rất hẹp, phần giữa phình to và đỉnh tương đối rộng (nhóm tuổi trước sinh sản ít hơn hẳn nhóm đang sinh sản). Kết luận nào sau đây hợp lí nhất?",
+      "options": [
+        "Quần thể đang trong giai đoạn phát triển mạnh, có thể tăng cường độ đánh bắt.",
+        "Quần thể đang ở trạng thái ổn định lâu dài.",
+        "Quần thể đang có xu hướng suy thoái, cần hạn chế hoặc tạm ngừng đánh bắt để phục hồi.",
+        "Quần thể sắp chuyển sang kiểu tăng trưởng theo tiềm năng sinh học hình chữ J."
+      ],
+      "answer": 2,
+      "explanation": "Nhóm tuổi trước sinh sản quá ít cho thấy mức sinh sản hoặc tỉ lệ sống sót của cá con rất thấp, quần thể có nguy cơ suy giảm mạnh."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Kiểu phân bố cá thể nào phổ biến nhất trong tự nhiên và giúp các cá thể hỗ trợ nhau tốt hơn trong kiếm ăn, chống lại điều kiện bất lợi?",
+      "options": [
+        "Phân bố theo nhóm.",
+        "Phân bố đồng đều.",
+        "Phân bố ngẫu nhiên.",
+        "Phân bố theo tầng thẳng đứng."
+      ],
+      "answer": 0,
+      "explanation": "Phân bố theo nhóm thường gặp nhất khi điều kiện môi trường không đồng nhất và các cá thể có tập tính tụ họp để tăng hiệu quả nhóm."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Kiểu phân bố đồng đều của các cá thể trong quần thể (ví dụ: chim hải âu làm tổ trên đảo, cây thông trong rừng trồng) thường xuất hiện khi nào?",
+      "options": [
+        "Môi trường không đồng nhất và các cá thể có xu hướng hỗ trợ nhau chặt chẽ.",
+        "Môi trường sống tương đối đồng nhất và có sự cạnh tranh gay gắt giữa các cá thể.",
+        "Môi trường sống đồng nhất và không có sự cạnh tranh gay gắt giữa các cá thể.",
+        "Nguồn sống tập trung cục bộ ở một vài điểm nhỏ trong khu vực phân bố."
+      ],
+      "answer": 1,
+      "explanation": "Phân bố đồng đều xảy ra khi môi trường đồng nhất và cạnh tranh gay gắt (tranh giành lãnh thổ, ánh sáng, chất dinh dưỡng), giúp giảm mức độ cạnh tranh."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Trong các đặc trưng cơ bản của quần thể sinh vật, đặc trưng nào được xem là quan trọng nhất vì nó ảnh hưởng trực tiếp đến mức độ sử dụng nguồn sống, khả năng gặp gỡ sinh sản và tỉ lệ tử vong?",
+      "options": [
+        "Tỉ lệ giới tính.",
+        "Cấu trúc tuổi.",
+        "Mật độ cá thể.",
+        "Kiểu phân bố cá thể."
+      ],
+      "answer": 2,
+      "explanation": "Mật độ cá thể (số cá thể trên một đơn vị diện tích hay thể tích) chi phối trực tiếp đến cạnh tranh nguồn sống, tỉ lệ sinh, tử vong và các mối quan hệ trong quần thể."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Nếu kích thước quần thể giảm xuống dưới mức tối thiểu thì hậu quả nào sau đây dễ xảy ra nhất?",
+      "options": [
+        "Quần thể suy thoái và dễ dẫn tới diệt vong do giảm khả năng hỗ trợ, khó gặp gỡ sinh sản và tăng giao phối cận huyết.",
+        "Quần thể tăng trưởng đột biến theo hình chữ J do nguồn thức ăn trở nên dư thừa.",
+        "Tốc độ xuất cư tăng mạnh làm mở rộng vùng phân bố sang khu vực mới.",
+        "Cạnh tranh cùng loài trở nên khốc liệt hơn dẫn đến tự tỉa thưa."
+      ],
+      "answer": 0,
+      "explanation": "Dưới kích thước tối thiểu, hiệu quả nhóm mất đi, cơ hội giao phối giảm, giao phối gần và phiêu bạt di truyền làm suy thoái quần thể dẫn tới diệt vong."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Kích thước quần thể ($N_t$) tại thời điểm $t$ phụ thuộc vào kích thước ban đầu ($N_0$) và bốn nhân tố: số cá thể sinh ra ($B$), số cá thể tử vong ($D$), số cá thể nhập cư ($I$) và số cá thể xuất cư ($E$). Công thức biểu diễn đúng là:",
+      "options": [
+        "$N_t = N_0 + B + D - I - E$.",
+        "$N_t = N_0 + B - D + I - E$.",
+        "$N_t = N_0 - B + D + I - E$.",
+        "$N_t = N_0 + B - D - I + E$."
+      ],
+      "answer": 1,
+      "explanation": "Sinh sản ($B$) và nhập cư ($I$) làm tăng kích thước quần thể; tử vong ($D$) và xuất cư ($E$) làm giảm kích thước quần thể."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Một quần thể chim ban đầu có $500$ cá thể. Trong một năm, quần thể có tỉ lệ sinh là $12\\%$, tỉ lệ tử vong là $4\\%$, có $15$ cá thể nhập cư và $25$ cá thể xuất cư. Kích thước quần thể sau một năm là bao nhiêu?",
+      "options": [
+        "$540$ cá thể.",
+        "$550$ cá thể.",
+        "$530$ cá thể.",
+        "$515$ cá thể."
+      ],
+      "answer": 2,
+      "explanation": "Số sinh $B = 500 \times 12\\% = 60$; số tử $D = 500 \times 4\\% = 20$. Suy ra $N_1 = 500 + 60 - 20 + 15 - 25 = 530$ cá thể."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Đặc điểm nào sau đây đúng với kiểu tăng trưởng của quần thể theo tiềm năng sinh học (đường cong hình chữ J)?",
+      "options": [
+        "Xảy ra phổ biến ở các loài thú lớn trong tự nhiên có nguồn sống hạn chế.",
+        "Xảy ra khi môi trường không bị giới hạn về nguồn sống, không gian và tốc độ tăng trưởng riêng ($r$) luôn đạt cực đại.",
+        "Kích thước quần thể tăng nhanh lúc đầu rồi chậm dần và ổn định quanh sức chứa $K$.",
+        "Tốc độ tăng trưởng quần thể đạt cực đại khi $N ="
+      ],
+      "answer": 1,
+      "explanation": "Tăng trưởng theo tiềm năng sinh học (chữ J) diễn ra trong điều kiện lí tưởng không bị giới hạn bởi sức chứa môi trường."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Trong mô hình tăng trưởng thực tế của quần thể (đường cong hình chữ S) với sức chứa môi trường là $K$, tốc độ tăng trưởng của quần thể ($\nrac{dN}{dt}$) đạt giá trị lớn nhất khi kích thước quần thể $N$ ở mức nào?",
+      "options": [
+        "Khi $N$ gần bằng $0$.",
+        "Khi $N =",
+        "Khi $N = K$.",
+        "Khi $N > K$."
+      ],
+      "answer": 1,
+      "explanation": "Trong phương trình tăng trưởng logistic $"
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Trong các hiện tượng biến động số lượng cá thể dưới đây, hiện tượng nào là biến động theo chu kì?",
+      "options": [
+        "Số lượng trâu rừng ở một khu bảo tồn giảm mạnh sau một đợt dịch bệnh lở mồm long móng.",
+        "Quần thể thực vật ở rừng U Minh suy giảm đột ngột sau vụ cháy rừng năm 2002.",
+        "Số lượng thỏ tuyết và linh miêu ở Bắc Mỹ tăng giảm đều đặn theo chu kì $9 - 10\text{ năm}$.",
+        "Cá nuôi trong lồng bè trên sông chết hàng loạt do nhà máy xả thải hóa chất độc."
+      ],
+      "answer": 2,
+      "explanation": "Biến động số lượng thỏ tuyết và linh miêu diễn ra lặp lại đều đặn theo chu kì $9 - 10\text{ năm}$, là ví dụ điển hình của biến động theo chu kì nhiều năm."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Nhân tố nào sau đây là nhân tố điều chỉnh mật độ quần thể phụ thuộc mật độ?",
+      "options": [
+        "Bão lũ làm ngập lụt toàn bộ vùng đồng bằng.",
+        "Hạn hán kéo dài do hiện tượng El Nino.",
+        "Nhiệt độ mùa đông xuống quá thấp đột ngột.",
+        "Cạnh tranh thức ăn, nơi ở và tốc độ lây lan dịch bệnh kí sinh."
+      ],
+      "answer": 3,
+      "explanation": "Các nhân tố hữu sinh (cạnh tranh, vật ăn thịt, kí sinh, dịch bệnh) có cường độ tác động tăng lên khi mật độ quần thể tăng, gọi là nhân tố phụ thuộc mật độ."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Để ước tính kích thước quần thể ốc bươu vàng trong một cánh đồng lúa, người ta sử dụng phương pháp ô tiêu chuẩn với $10$ ô mẫu, mỗi ô có diện tích $1\text{ m}^2$. Tổng số ốc đếm được trong $10$ ô là $85$ con. Nếu tổng diện tích cánh đồng là $2\\,000\text{ m}^2$, ước tính kích thước quần thể ốc trên cánh đồng là bao nhiêu?",
+      "options": [
+        "$8\\,500$ con.",
+        "$17\\,000$ con.",
+        "$85\\,000$ con.",
+        "$1\\,700$ con."
+      ],
+      "answer": 1,
+      "explanation": "Mật độ trung bình là $"
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Khi ước tính kích thước quần thể cá chép trong một hồ lớn bằng phương pháp bắt – đánh dấu – thả – bắt lại, lần 1 bắt được $120$ con, đánh dấu rồi thả lại hồ. Sau một thời gian để cá phân bố đều, lần 2 bắt được $150$ con, trong đó có $30$ con mang dấu. Kích thước ước tính của quần thể cá chép trong hồ là bao nhiêu?",
+      "options": [
+        "$450$ con.",
+        "$600$ con.",
+        "$500$ con.",
+        "$750$ con."
+      ],
+      "answer": 1,
+      "explanation": "Áp dụng công thức $N ="
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Trong phương pháp bắt – đánh dấu – thả – bắt lại, nếu dấu đánh quá nổi bật khiến những cá thể mang dấu dễ bị động vật ăn thịt phát hiện và ăn mất nhiều hơn cá thể không mang dấu, thì kích thước quần thể ước tính ($N$) sẽ như thế nào so với thực tế?",
+      "options": [
+        "Lớn hơn kích thước thực tế.",
+        "Nhỏ hơn kích thước thực tế.",
+        "Bằng đúng kích thước thực tế.",
+        "Giảm về bằng $0$."
+      ],
+      "answer": 0,
+      "explanation": "Khi cá thể mang dấu bị ăn thịt nhiều hơn, số cá thể có dấu bắt lại ở lần 2 ($R$) giảm xuống; vì $N ="
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Trong nuôi trồng thủy sản, việc nuôi ghép nhiều loài cá ăn ở các tầng nước khác nhau (cá mè trắng ăn tầng mặt, cá trắm cỏ ăn tầng giữa, cá chép ăn tầng đáy) nhằm mục đích chính nào sau đây?",
+      "options": [
+        "Tăng cường sự cạnh tranh cùng loài giữa các cá thể cá chép.",
+        "Tận dụng tối đa nguồn thức ăn và không gian sống, giảm cạnh tranh giữa các loài.",
+        "Làm tăng nhiệt độ nước trong ao nuôi vào mùa đông.",
+        "Biến đổi tất cả các loài cá thành sinh vật sản xuất."
+      ],
+      "answer": 1,
+      "explanation": "Nuôi ghép các loài có ổ sinh thái dinh dưỡng và không gian khác nhau giúp tận dụng triệt để nguồn sống của ao mà không gây cạnh tranh gay gắt."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Quần thể sinh vật và đặc trưng cơ bản",
+      "question": "Cho các phát biểu sau về quần thể sinh vật:\n(1) Ở quần thể có kích thước quá lớn, cạnh tranh gay gắt làm tăng tỉ lệ tử vong và xuất cư.\n(2) Tuổi sinh lí là thời gian sống thực tế của cá thể trong điều kiện tự nhiên.\n(3) Phân bố ngẫu nhiên giúp sinh vật tận dụng nguồn sống tiềm tàng trong môi trường đồng nhất.\n(4) Khi tỉ lệ giới tính nghiêng hẳn về con đực ở loài thụ tinh ngoài, tiềm năng sinh sản của quần thể thường tăng mạnh.\nSố phát biểu đúng là:",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": 1,
+      "explanation": "Các phát biểu đúng là (1) và (3). (2) sai vì tuổi sinh lí là tuổi thọ tối đa theo lí thuyết, còn thời gian sống thực tế là tuổi sinh thái; (4) sai vì thiếu con cái làm giảm tiềm năng sinh sản."
+    }
+  ]
+}

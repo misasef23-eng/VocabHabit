@@ -1,0 +1,221 @@
+{
+  "testId": "SINH12-C8-B01",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 8: Sinh thái học quần xã và hệ sinh thái",
+  "title": "Bài 1: Quần xã sinh vật và quan hệ khác loài",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 19,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Khái niệm nào sau đây mô tả đúng nhất về quần xã sinh vật?",
+      "options": [
+        "Tập hợp các cá thể cùng loài sống trong một sinh cảnh xác định.",
+        "Tập hợp các quần thể sinh vật thuộc nhiều loài khác nhau, cùng sống trong một không gian và thời gian nhất định, có mối quan hệ gắn bó với nhau như một thể thống nhất.",
+        "Toàn bộ các nhân tố vô sinh như đất, nước, khí hậu trong một vùng địa lí.",
+        "Một chuỗi thức ăn đơn lẻ gồm thực vật, động vật ăn cỏ và động vật ăn thịt."
+      ],
+      "answer": 1,
+      "explanation": "Quần xã là cấp độ tổ chức sống trên quần thể, gồm nhiều quần thể khác loài cùng sống chung và tương tác chặt chẽ với nhau cũng như với môi trường."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Trong một quần xã sinh vật, loài có số lượng cá thể lớn, sinh khối cao hoặc hoạt động mạnh, chi phối điều kiện sống của các loài khác được gọi là gì?",
+      "options": [
+        "Loài đặc trưng.",
+        "Loài ưu thế.",
+        "Loài ngoại lai.",
+        "Loài thứ yếu."
+      ],
+      "answer": 1,
+      "explanation": "Loài ưu thế đóng vai trò quan trọng trong quần xã nhờ số lượng lớn, sinh khối cao hoặc hoạt động mạnh (ví dụ: thực vật hạt kín ở quần xã trên cạn)."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Loài có số lượng cá thể không nhất thiết lớn nhưng đóng vai trò kiểm soát, duy trì cấu trúc và độ đa dạng của cả quần xã (nếu loại bỏ loài này thì quần xã biến đổi mạnh hoặc sụp đổ) được gọi là gì?",
+      "options": [
+        "Loài ngẫu nhiên.",
+        "Loài ưu thế.",
+        "Loài chủ chốt (loài chốt đá).",
+        "Loài tiên phong."
+      ],
+      "answer": 2,
+      "explanation": "Loài chủ chốt (keystone species, ví dụ sao biển <i>Pisaster</i> hay rái cá biển) giữ cân bằng cấu trúc quần xã bằng cách khống chế các loài cạnh tranh ưu thế."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Cây cọ ở vùng đồi Phú Thọ hoặc cá cóc ở Vườn quốc gia Tam Đảo là những ví dụ điển hình cho nhóm loài nào trong quần xã?",
+      "options": [
+        "Loài đặc trưng.",
+        "Loài ngoại lai xâm hại.",
+        "Loài ngẫu nhiên.",
+        "Loài phân giải."
+      ],
+      "answer": 0,
+      "explanation": "Loài đặc trưng là loài chỉ có ở một quần xã nhất định hoặc có số lượng nhiều hơn hẳn các loài khác và trở thành nét đặc trưng của quần xã đó."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Sự phân tầng theo phương thẳng đứng của thực vật trong rừng mưa nhiệt đới (tầng vượt tán, tầng tán rừng, tầng dưới tán, tầng cây bụi và cỏ) chủ yếu do nhân tố sinh thái nào chi phối?",
+      "options": [
+        "Tốc độ gió.",
+        "Ánh sáng.",
+        "Thành phần khí $N_2$ trong không khí.",
+        "Áp suất khí quyển."
+      ],
+      "answer": 1,
+      "explanation": "Nhu cầu ánh sáng khác nhau của các loài thực vật dẫn đến sự phân tầng rõ rệt theo chiều thẳng đứng, từ đó kéo theo sự phân tầng của động vật."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Phân biệt đúng giữa \"nơi ở\" và \"ổ sinh thái\" của một loài là gì?",
+      "options": [
+        "Nơi ở và ổ sinh thái là hai khái niệm hoàn toàn đồng nhất.",
+        "Ổ sinh thái chỉ là diện tích địa lí nơi loài đó sinh sống, còn nơi ở là cách thức kiếm ăn.",
+        "Nơi ở là địa điểm cư trú của loài, còn ổ sinh thái là không gian sinh thái mà ở đó tất cả các nhân tố sinh thái nằm trong giới hạn cho phép loài tồn tại và phát triển lâu dài.",
+        "Hai loài sống trong cùng một nơi ở thì bắt buộc phải có ổ sinh thái trùng khớp hoàn toàn."
+      ],
+      "answer": 2,
+      "explanation": "Nơi ở là \"địa chỉ\" cư trú, còn ổ sinh thái phản ánh vai trò chức năng và giới hạn sinh thái tổng hợp của loài đó trong quần xã."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Theo nguyên lí loại trừ cạnh tranh (Gause), khi hai loài có ổ sinh thái trùng lặp hoàn toàn cùng sống trong một môi trường có nguồn sống hữu hạn thì kết quả lâu dài thường là gì?",
+      "options": [
+        "Cả hai loài cùng tăng trưởng theo hình chữ J mãi mãi.",
+        "Một loài có ưu thế cạnh tranh cao hơn sẽ loại trừ loài kia, hoặc chúng phải phân hóa ổ sinh thái để cùng tồn tại.",
+        "Hai loài sẽ lai với nhau tạo thành một loài mới ngay trong thế hệ đầu tiên.",
+        "Hai loài chuyển ngay sang quan hệ cộng sinh bắt buộc."
+      ],
+      "answer": 1,
+      "explanation": "Sự trùng lặp hoàn toàn ổ sinh thái gây cạnh tranh khốc liệt dẫn đến loại trừ một loài hoặc tiến hóa phân li ổ sinh thái (phân chia nguồn sống)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Năm loài chim chích cùng sinh sống trên một loài cây vân sam nhưng mỗi loài tìm kiếm sâu bọ ở các vị trí tán cây khác nhau (ngọn cây, rìa tán, thân giữa, cành thấp...). Hiện tượng này là kết quả của quá trình nào?",
+      "options": [
+        "Sự phân hóa ổ sinh thái giúp giảm cạnh tranh và cho phép các loài cùng tồn tại.",
+        "Quan hệ kí sinh giữa các loài chim chích với nhau.",
+        "Hiện tượng ức chế – cảm nhiễm giữa chim và cây vân sam.",
+        "Diễn thế nguyên sinh trên thân cây vân sam."
+      ],
+      "answer": 0,
+      "explanation": "Phân chia không gian kiếm ăn (phân hóa ổ sinh thái) làm giảm mức độ trùng lặp ổ sinh thái, nhờ đó nhiều loài gần gũi có thể cùng chung sống."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Mối quan hệ giữa vi khuẩn <i>Rhizobium</i> sống trong nốt sần rễ cây họ Đậu thuộc kiểu quan hệ nào?",
+      "options": [
+        "Hội sinh.",
+        "Hợp tác.",
+        "Cộng sinh.",
+        "Kí sinh."
+      ],
+      "answer": 2,
+      "explanation": "Trong quan hệ cộng sinh, cả hai loài đều có lợi và gắn bó chặt chẽ, bắt buộc: vi khuẩn cố định đạm cho cây, còn cây cung cấp chất hữu cơ và nơi ở cho vi khuẩn."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Chim sáo đậu trên lưng trâu rừng để ăn ve rận kí sinh trên da trâu; khi có nguy hiểm chim sáo bay lên báo động cho trâu. Tuy nhiên cả hai loài vẫn có thể sống độc lập khi tách nhau ra. Đây là mối quan hệ gì?",
+      "options": [
+        "Cộng sinh.",
+        "Hợp tác.",
+        "Hội sinh.",
+        "Vật ăn thịt – con mồi."
+      ],
+      "answer": 1,
+      "explanation": "Hợp tác là quan hệ đôi bên cùng có lợi nhưng không nhất thiết bắt buộc phải gắn bó suốt đời như cộng sinh."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Cá ép bám vào thân cá lớn để di chuyển xa, tránh kẻ thù và ăn thức ăn thừa mà không gây hại cũng không mang lại lợi ích rõ rệt cho cá lớn. Đây là ví dụ về mối quan hệ nào?",
+      "options": [
+        "Cộng sinh.",
+        "Hợp tác.",
+        "Hội sinh.",
+        "Kí sinh."
+      ],
+      "answer": 2,
+      "explanation": "Trong quan hệ hội sinh, một loài có lợi (cá ép) và loài kia không có lợi cũng không bị hại (cá lớn)."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Hiện tượng \"thủy triều đỏ\" do một số loài tảo giáp nở hoa tiết ra độc tố làm chết hàng loạt cá, tôm và các sinh vật thủy sinh khác là biểu hiện của mối quan hệ nào?",
+      "options": [
+        "Sinh vật này ăn sinh vật khác.",
+        "Kí sinh – vật chủ.",
+        "Ức chế – cảm nhiễm.",
+        "Cạnh tranh cùng loài."
+      ],
+      "answer": 2,
+      "explanation": "Ức chế – cảm nhiễm là quan hệ trong đó một loài sống bình thường nhưng vô tình tiết chất độc gây hại cho các loài khác xung quanh."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Việc thả ong mắt đỏ vào ruộng mía hoặc ruộng lúa để tiêu diệt sâu đục thân là ứng dụng của hiện tượng sinh thái nào?",
+      "options": [
+        "Khống chế sinh học.",
+        "Diễn thế nguyên sinh.",
+        "Cộng sinh bắt buộc.",
+        "Tăng trưởng theo tiềm năng sinh học."
+      ],
+      "answer": 0,
+      "explanation": "Khống chế sinh học là hiện tượng số lượng cá thể của một loài bị khống chế ở mức nhất định nhờ tác động của loài khác (như thiên địch ăn thịt hoặc kí sinh sâu hại)."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Tại sao loài ngoại lai xâm hại (như ốc bươu vàng, cây mai dương ở Việt Nam) thường bùng phát số lượng rất nhanh và đe dọa nghiêm trọng đa dạng sinh học bản địa?",
+      "options": [
+        "Vì chúng luôn có kích thước cơ thể lớn hơn tất cả các loài bản địa.",
+        "Vì chúng có khả năng quang hợp trực tiếp không cần ánh sáng.",
+        "Vì ở môi trường mới chúng thường thiếu thiên địch tự nhiên, sinh sản nhanh và cạnh tranh mạnh với loài bản địa.",
+        "Vì chúng làm tăng mạnh lượng mưa trung bình năm của khu vực."
+      ],
+      "answer": 2,
+      "explanation": "Khi du nhập vào môi trường mới thuận lợi và không có thiên địch khống chế, loài ngoại lai sinh trưởng bùng nổ, chèn ép và loại trừ các loài bản địa."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Quần xã sinh vật và quan hệ khác loài",
+      "question": "Trong một thí nghiệm, loài $A$ và loài $B$ được nuôi riêng rẽ và nuôi chung trong điều kiện giống hệt nhau. Khi nuôi chung, tốc độ tăng trưởng của cả $A$ và $B$ đều giảm mạnh so với nuôi riêng, cuối cùng loài $B$ bị tiêu diệt. Mối quan hệ giữa $A$ và $B$ là gì?",
+      "options": [
+        "Hội sinh.",
+        "Kí sinh – vật chủ.",
+        "Cạnh tranh khác loài.",
+        "Hợp tác."
+      ],
+      "answer": 2,
+      "explanation": "Trong quan hệ cạnh tranh khác loài, cả hai loài đều bị ảnh hưởng bất lợi (kí hiệu $- / -$) và loài cạnh tranh yếu hơn có thể bị loại trừ."
+    }
+  ]
+}

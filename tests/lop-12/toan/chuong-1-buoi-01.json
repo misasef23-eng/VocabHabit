@@ -1,0 +1,39 @@
+{
+  "testId": "TOAN12-C1-B01",
+  "grade": "12",
+  "subject": "Toán",
+  "chapter": "Chương 1: Ứng dụng đạo hàm để khảo sát hàm số",
+  "title": "Bài 1: Tính đơn điệu của hàm số",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Đạo hàm & xét dấu",
+      "question": "Cho hàm số $y = x^3 - 3x^2 + 2$. Hàm số nghịch biến trên khoảng nào dưới đây?",
+      "options": [
+        "$(0; 2)$",
+        "$(-\\infty; 0)$",
+        "$(2; +\\infty)$",
+        "$(-2; 0)$"
+      ],
+      "answer": 0,
+      "explanation": "Ta có $y' = 3x^2 - 6x < 0 \\Leftrightarrow 0 < x < 2$."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Hàm phân thức",
+      "question": "Hàm số $y = \\frac{x + 1}{x - 1}$ có đạo hàm $y'$ bằng:",
+      "options": [
+        "$\\frac{-2}{(x-1)^2}$",
+        "$\\frac{2}{(x-1)^2}$",
+        "$\\frac{-1}{(x-1)^2}$",
+        "$\\frac{1}{(x-1)^2}$"
+      ],
+      "answer": 0,
+      "explanation": "Áp dụng công thức $\\left(\\frac{ax+b}{cx+d}\\right)' = \\frac{ad-bc}{(cx+d)^2} = \\frac{-2}{(x-1)^2}$."
+    }
+  ]
+}

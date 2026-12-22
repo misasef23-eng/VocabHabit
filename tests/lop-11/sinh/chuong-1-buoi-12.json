@@ -1,0 +1,291 @@
+{
+  "testId": "SINH11-C1-B12",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 12: Miễn dịch ở người và động vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Nhóm nào sau đây chỉ gồm các nguyên nhân BÊN TRONG gây bệnh ở người và động vật?",
+      "options": [
+        "Vi khuẩn, virus, nấm, giun sán.",
+        "Nhiệt độ cao, dòng điện, tia tử ngoại.",
+        "Yếu tố di truyền (bạch tạng, mù màu) và thoái hoá mô do tuổi già (thoái hoá mô thần kinh, võng mạc).",
+        "Acid, kiềm, cyanide trong măng, tetrodotoxin trong cá nóc."
+      ],
+      "answer": 2,
+      "explanation": "Nguyên nhân bên ngoài gồm tác nhân sinh học, vật lí, hoá học; nguyên nhân bên trong gồm yếu tố di truyền và sự thoái hoá mô do tuổi già."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Độc tố tetrodotoxin có trong cá nóc gây bệnh và nguy hiểm tính mạng bằng cơ chế nào?",
+      "options": [
+        "Gây bỏng trên diện rộng.",
+        "Là độc tố thần kinh gây liệt vận động và ngừng hô hấp.",
+        "Gây tổn thương DNA dẫn đến ung thư da.",
+        "Phá huỷ trực tiếp tế bào hồng cầu gây thiếu máu cấp."
+      ],
+      "answer": 1,
+      "explanation": "Theo bảng ghép tác nhân hoá học (trang 73 SGK), tetrodotoxin trong cá nóc là độc tố thần kinh, gây liệt vận động, ngừng hô hấp."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Sự khác biệt cơ bản giữa cách thức gây bệnh của virus và vi khuẩn là gì?",
+      "options": [
+        "Vi khuẩn xâm nhập nhân tế bào để nhân bản, còn virus chỉ lấy dinh dưỡng trong ống tiêu hoá.",
+        "Vi khuẩn thường giải phóng độc tố huỷ hoại tế bào; còn virus xâm nhập vào tế bào, can thiệp vào hoạt động tế bào để tạo ra các phần tử virus mới làm suy yếu, huỷ hoại tế bào.",
+        "Virus chỉ gây bệnh cho thực vật, còn vi khuẩn chỉ gây bệnh cho động vật.",
+        "Vi khuẩn không có cấu tạo tế bào, còn virus là sinh vật đa bào."
+      ],
+      "answer": 1,
+      "explanation": "Theo bảng ghép tác nhân sinh học (trang 72 SGK): vi khuẩn giải phóng độc tố huỷ hoại tế bào; virus xâm nhập tế bào và can thiệp tạo các phần tử mới gây suy yếu, huỷ hoại tế bào."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Miễn dịch không đặc hiệu (miễn dịch bẩm sinh) bao gồm hai thành phần chính nào?",
+      "options": [
+        "Miễn dịch dịch thể và miễn dịch tế bào.",
+        "Hàng rào bảo vệ vật lí, hoá học và các đáp ứng không đặc hiệu (thực bào, viêm, sốt, peptide và protein chống mầm bệnh).",
+        "Tế bào B nhớ và tế bào T nhớ.",
+        "Kháng thể IgG và kháng thể IgE."
+      ],
+      "answer": 1,
+      "explanation": "Miễn dịch không đặc hiệu đáp ứng giống nhau với mọi mầm bệnh, gồm hàng rào vật lí – hoá học và các đáp ứng không đặc hiệu (thực bào, viêm, sốt, interferon, bổ thể)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Thành phần nào sau đây thuộc hàng rào bảo vệ vật lí và hoá học ở hệ tiêu hoá?",
+      "options": [
+        "Lớp sừng và vi khuẩn vô hại cạnh tranh trên bề mặt.",
+        "Lớp dịch nhầy và các lông nhỏ đẩy bụi lên hầu.",
+        "Lysozyme trong nước bọt, acid HCl và enzyme pepsin trong dạ dày.",
+        "Dòng nước tiểu và pH thấp trong âm đạo."
+      ],
+      "answer": 2,
+      "explanation": "Theo Hình 12.1, ở hệ tiêu hoá có lysozyme trong nước bọt, acid và pepsin trong dạ dày tiêu diệt vi khuẩn, virus, nấm đi vào qua thức ăn, nước uống."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Trong các đáp ứng miễn dịch không đặc hiệu, loại tế bào bạch cầu nào tiết ra độc tố chuyên tiêu diệt giun kí sinh?",
+      "options": [
+        "Đại thực bào.",
+        "Bạch cầu trung tính.",
+        "Bạch cầu ưa acid.",
+        "Tế bào B nhớ."
+      ],
+      "answer": 2,
+      "explanation": "Đại thực bào và bạch cầu trung tính thực bào mầm bệnh; tế bào giết tự nhiên diệt tế bào nhiễm virus/u; còn bạch cầu ưa acid tiết độc tố tiêu diệt giun kí sinh."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Trong phản ứng viêm, tế bào dưỡng bào và bạch cầu ưa kiềm giải phóng chất hoá học nào làm dãn mạch máu lân cận và tăng tính thấm đối với huyết tương?",
+      "options": [
+        "Interferon.",
+        "Histamin.",
+        "Adrenalin.",
+        "Insulin."
+      ],
+      "answer": 1,
+      "explanation": "Khi mô tổn thương nhiễm trùng, chất hoá học kích thích dưỡng bào và bạch cầu ưa kiềm tiết histamin làm dãn mạch, tăng tính thấm huyết tương, đưa nhiều máu và bạch cầu đến thực bào mầm bệnh."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Phản ứng sốt vừa phải (không quá $39^\\circ C$) có tác dụng bảo vệ cơ thể thông qua những cơ chế nào sau đây?",
+      "options": [
+        "Làm giảm hoạt động thực bào của bạch cầu và tăng lượng sắt trong máu.",
+        "Ức chế vi khuẩn, virus tăng sinh; làm gan tăng nhận sắt từ máu (chất cần cho vi khuẩn sinh sản) và tăng hoạt động thực bào của bạch cầu.",
+        "Làm đông đặc toàn bộ protein của tế bào cơ thể để virus không xâm nhập được.",
+        "Kích thích tuỷ xương ngừng sản xuất bạch cầu để tiết kiệm năng lượng."
+      ],
+      "answer": 1,
+      "explanation": "Sốt giúp ức chế mầm bệnh tăng sinh, làm gan tăng thu giữ sắt (khiến vi khuẩn thiếu sắt để sinh sản) và tăng cường thực bào; tuy nhiên sốt cao trên $39^\\circ C$ rất nguy hiểm (co giật, hôn mê)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Khi tế bào cơ thể bị nhiễm virus, nó tiết ra loại protein nào kích thích các tế bào chưa bị nhiễm bên cạnh sản sinh protein ức chế sự sinh sản của virus?",
+      "options": [
+        "Histamin.",
+        "Pepsin.",
+        "Interferon.",
+        "Kháng thể IgE."
+      ],
+      "answer": 2,
+      "explanation": "Interferon do tế bào nhiễm virus tiết ra không trực tiếp diệt virus mà cảnh báo, kích thích tế bào lành xung quanh tổng hợp protein ức chế virus nhân lên."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Miễn dịch đặc hiệu (miễn dịch thích ứng) chỉ có ở nhóm động vật nào?",
+      "options": [
+        "Tất cả các loài động vật từ Thân lỗ đến Thú.",
+        "Chỉ có ở động vật không xương sống.",
+        "Chỉ có ở động vật có xương sống.",
+        "Chỉ có ở loài người."
+      ],
+      "answer": 2,
+      "explanation": "Miễn dịch không đặc hiệu có ở mọi động vật, nhưng miễn dịch đặc hiệu chỉ xuất hiện ở động vật có xương sống."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Trên mỗi phân tử kháng nguyên, những nhóm amino acid nhỏ mà tế bào miễn dịch và kháng thể trực tiếp nhận biết và gắn kết được gọi là gì?",
+      "options": [
+        "Tương bào.",
+        "Quyết định kháng nguyên (epitope).",
+        "Bổ thể.",
+        "Cytokine."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi kháng nguyên thường có nhiều quyết định kháng nguyên (epitope); thụ thể kháng nguyên trên tế bào B, T và kháng thể nhận diện đặc hiệu kháng nguyên qua epitope như chìa khoá với ổ khoá."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Loại tế bào nào trực tiếp sản sinh và đưa kháng thể (globulin miễn dịch Ig) tự do vào máu?",
+      "options": [
+        "Tế bào T độc.",
+        "Đại thực bào.",
+        "Tương bào (được biệt hoá từ tế bào B hoạt hoá).",
+        "Dưỡng bào."
+      ],
+      "answer": 2,
+      "explanation": "Khi tế bào B được hoạt hoá sẽ tăng sinh và biệt hoá thành dòng tương bào (sản xuất kháng thể đưa vào máu) và dòng tế bào B nhớ."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Tế bào nào đóng vai trò trung tâm, tiết ra cytokine làm hoạt hoá cả hai nhánh miễn dịch dịch thể (tế bào B) và miễn dịch tế bào (tế bào T độc)?",
+      "options": [
+        "Tế bào T hỗ trợ.",
+        "Tế bào B nhớ.",
+        "Bạch cầu trung tính.",
+        "Tế bào giết tự nhiên."
+      ],
+      "answer": 0,
+      "explanation": "Tế bào trình diện kháng nguyên trình diện cho tế bào T hỗ trợ $\\rightarrow$ T hỗ trợ hoạt hoá tiết cytokine kích hoạt cả tế bào B (miễn dịch dịch thể) và tế bào T độc (miễn dịch tế bào)."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Để trở nên hoạt hoá trong miễn dịch tế bào, ngoài việc nhận cytokine từ tế bào T hỗ trợ, tế bào T độc còn cần điều kiện nào nữa?",
+      "options": [
+        "Tiếp xúc trực tiếp với kháng thể IgE.",
+        "Tương tác với tế bào trình diện kháng nguyên.",
+        "Gắn kết với histamin trong máu.",
+        "Chuyển hoá thành tương bào trong tuỷ xương."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục 3b Bài 12, để trở nên hoạt hoá, ngoài tế bào T hỗ trợ, tế bào T độc còn cần tương tác với tế bào trình diện kháng nguyên, sau đó phân chia tạo T độc hoạt hoá (tiết độc tố diệt tế bào nhiễm) và T độc nhớ."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "So với đáp ứng miễn dịch nguyên phát (lần đầu tiếp xúc kháng nguyên), đáp ứng miễn dịch thứ phát (lần sau tiếp xúc cùng kháng nguyên đó) có đặc điểm nào?",
+      "options": [
+        "Diễn ra chậm hơn (7 – 10 ngày) và tạo ít kháng thể hơn.",
+        "Diễn ra nhanh hơn (2 – 3 ngày), số lượng tế bào miễn dịch và kháng thể nhiều hơn, duy trì ở mức cao lâu hơn nhờ tế bào nhớ.",
+        "Chỉ có miễn dịch không đặc hiệu tham gia.",
+        "Không tạo thêm tế bào nhớ."
+      ],
+      "answer": 1,
+      "explanation": "Nhờ dòng tế bào nhớ tạo ra ở đáp ứng nguyên phát, khi gặp lại kháng nguyên đó, đáp ứng thứ phát diễn ra rất nhanh (2 – 3 ngày so với 7 – 10 ngày) và mạnh mẽ hơn nhiều."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Bản chất của việc tiêm chủng vaccine phòng bệnh cho người và vật nuôi là gì?",
+      "options": [
+        "Đưa trực tiếp kháng thể có sẵn vào cơ thể để tiêu diệt mầm bệnh tức thời.",
+        "Chủ động đưa kháng nguyên đã xử lí (không còn khả năng gây bệnh) vào cơ thể để tạo ra đáp ứng miễn dịch nguyên phát và hình thành tế bào nhớ.",
+        "Tiêm thuốc kháng sinh để tiêu diệt toàn bộ virus trong máu.",
+        "Ức chế hoàn toàn hệ miễn dịch để cơ thể không bị dị ứng."
+      ],
+      "answer": 1,
+      "explanation": "Tiêm vaccine là biện pháp chủ động tạo đáp ứng miễn dịch nguyên phát, giúp cơ thể có sẵn tế bào nhớ để phản ứng nhanh và mạnh nếu mầm bệnh thật xâm nhập."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Vì sao vaccine phòng bệnh cúm phải được sản xuất mới và tiêm nhắc lại hằng năm?",
+      "options": [
+        "Vì tế bào nhớ chống virus cúm tự chết sau đúng 1 tháng.",
+        "Vì kháng nguyên của virus cúm luôn biến đổi làm các dòng tế bào nhớ cũ không nhận ra được các chủng virus cúm mới.",
+        "Vì virus cúm phá huỷ trực tiếp tế bào T hỗ trợ giống như HIV.",
+        "Vì cơ thể người không tạo được kháng thể chống lại virus cúm."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục Em có biết Bài 12, virus cúm biến đổi kháng nguyên liên tục nên tế bào nhớ từ vaccine năm trước không nhận diện được chủng mới."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Phản ứng dị ứng (ví dụ dị ứng phấn hoa, hải sản, thuốc kháng sinh) xảy ra khi dị nguyên gắn vào phức hợp nào trên bề mặt tế bào dưỡng bào gây giải phóng ồ ạt histamin?",
+      "options": [
+        "Phức hợp IgG – tương bào.",
+        "Phức hợp kháng thể IgE – dưỡng bào.",
+        "Phức hợp interferon – đại thực bào.",
+        "Phức hợp bổ thể – hồng cầu."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 12.5, ở lần tiếp xúc đầu dị nguyên kích thích tạo kháng thể IgE gắn lên dưỡng bào; lần tiếp xúc sau dị nguyên gắn vào phức hợp IgE – dưỡng bào làm giải phóng histamin gây triệu chứng dị ứng (nặng nhất là sốc phản vệ)."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Vì sao virus HIV gây ra hội chứng suy giảm miễn dịch mắc phải (AIDS) làm suy yếu cả miễn dịch dịch thể lẫn miễn dịch tế bào?",
+      "options": [
+        "Vì HIV phá huỷ trực tiếp tất cả các tế bào biểu bì da.",
+        "Vì HIV xâm nhập, tăng sinh và tiêu diệt tế bào T hỗ trợ – tế bào giữ vai trò hoạt hoá cả miễn dịch dịch thể và miễn dịch tế bào.",
+        "Vì HIV chỉ tiêu diệt bạch cầu ưa acid.",
+        "Vì HIV ngăn cản gan sản xuất mật."
+      ],
+      "answer": 1,
+      "explanation": "HIV tấn công và tiêu diệt tế bào T hỗ trợ nên làm tê liệt dần cả hai nhánh miễn dịch dịch thể và miễn dịch tế bào, khiến cơ thể dễ mắc các bệnh cơ hội."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Miễn dịch ở người và ĐV",
+      "question": "Cơ chế gây ra bệnh tiểu đường type I thuộc nhóm bệnh tự miễn là gì?",
+      "options": [
+        "Do khối u ác tính di căn vào tuỷ xương làm giảm sản sinh bạch cầu.",
+        "Do hệ miễn dịch rối loạn, các tế bào T tấn công và tiêu diệt các tế bào sản xuất insulin của chính tuyến tuỵ.",
+        "Do dị ứng với đường glucose có trong thức ăn.",
+        "Do virus HIV xâm nhập vào tế bào tuyến tuỵ."
+      ],
+      "answer": 1,
+      "explanation": "Bệnh tự miễn xảy ra khi hệ miễn dịch mất khả năng phân biệt kháng nguyên ngoại lai với tế bào cơ thể; ở tiểu đường type I, tế bào T phá huỷ tế bào sản xuất insulin của tuyến tuỵ."
+    }
+  ]
+}

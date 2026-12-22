@@ -1,0 +1,123 @@
+{
+  "testId": "SINH12-C9-B02",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 9: Sinh quyển, bảo tồn và phát triển bền vững",
+  "title": "Bài 2: Sinh thái học phục hồi và bảo tồn",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Sinh thái học phục hồi và bảo tồn",
+      "question": "Sinh thái học phục hồi tập trung vào nhiệm vụ chính nào sau đây?",
+      "options": [
+        "Khai thác tối đa tài nguyên khoáng sản ở các vùng đất chưa có người ở.",
+        "Áp dụng các nguyên lí sinh thái học để khôi phục, tái tạo cấu trúc và chức năng của các hệ sinh thái đã bị suy thoái hoặc phá hủy.",
+        "Lai tạo các giống cây trồng biến đổi gene cho năng suất cao nhất.",
+        "Xác định tuổi địa chất của các lớp hóa thạch cổ sinh."
+      ],
+      "answer": 1,
+      "explanation": "Sinh thái học phục hồi nghiên cứu và thực hiện các biện pháp đưa hệ sinh thái bị tổn thương trở lại gần với trạng thái tự nhiên ban đầu."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Sinh thái học phục hồi và bảo tồn",
+      "question": "Biện pháp sử dụng vi khuẩn <i>Pseudomonas</i> để phân giải dầu tràn trên biển hoặc trồng cây dương xỉ, cỏ hương bài để hấp thụ kim loại nặng trong đất ô nhiễm được gọi là gì?",
+      "options": [
+        "Cải tạo sinh học (bioremediation).",
+        "Làm giàu sinh học (biological augmentation).",
+        "Bảo tồn chuyển vị (<i>ex situ</i>).",
+        "Diễn thế thứ sinh tự phát."
+      ],
+      "answer": 0,
+      "explanation": "Cải tạo sinh học sử dụng sinh vật (vi sinh vật, nấm, thực vật) để loại bỏ, phân giải hoặc bất hoạt các chất độc hại khỏi hệ sinh thái bị ô nhiễm."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Sinh thái học phục hồi và bảo tồn",
+      "question": "Biện pháp trồng bổ sung các loài cây họ Đậu để cải tạo đất nghèo dinh dưỡng hoặc thả bổ sung loài bản địa chủ chốt vào hệ sinh thái đang phục hồi được gọi là gì?",
+      "options": [
+        "Cải tạo sinh học.",
+        "Làm giàu sinh học (biological augmentation).",
+        "Khống chế sinh học.",
+        "Nhập nội loài ngoại lai."
+      ],
+      "answer": 1,
+      "explanation": "Làm giàu sinh học là việc đưa thêm các sinh vật có ích hoặc vật chất thiết yếu vào hệ sinh thái bị suy thoái để đẩy nhanh quá trình phục hồi."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Sinh thái học phục hồi và bảo tồn",
+      "question": "Đa dạng sinh học được biểu hiện ở 3 cấp độ tổ chức cơ bản nào sau đây?",
+      "options": [
+        "Đa dạng tế bào, đa dạng mô và đa dạng cơ quan.",
+        "Đa dạng di truyền (đa dạng gene), đa dạng loài và đa dạng hệ sinh thái.",
+        "Đa dạng quần thể, đa dạng chuỗi thức ăn và đa dạng khí hậu.",
+        "Đa dạng thực vật, đa dạng động vật và đa dạng nấm."
+      ],
+      "answer": 1,
+      "explanation": "Ba cấp độ nền tảng của đa dạng sinh học gồm đa dạng di truyền trong loài, đa dạng thành phần loài và đa dạng các kiểu hệ sinh thái."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Sinh thái học phục hồi và bảo tồn",
+      "question": "Nguyên nhân hàng đầu gây suy giảm nghiêm trọng đa dạng sinh học trên toàn cầu hiện nay là gì?",
+      "options": [
+        "Mất và phân mảnh sinh cảnh sống do hoạt động chuyển đổi đất, phá rừng và đô thị hóa của con người.",
+        "Sự thay đổi tự nhiên của quỹ đạo Trái Đất quanh Mặt Trời.",
+        "Sự xuất hiện của các khu bảo tồn thiên nhiên và vườn quốc gia.",
+        "Hoạt động hô hấp tự nhiên của các loài động vật hoang dã."
+      ],
+      "answer": 0,
+      "explanation": "Phá hủy và chia cắt môi trường sống làm thu hẹp diện tích sống, cô lập quần thể, đẩy nhiều loài tới bờ vực tuyệt chủng."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Sinh thái học phục hồi và bảo tồn",
+      "question": "Thành lập Vườn quốc gia Cúc Phương, Khu dự trữ sinh quyển Cần Giờ là hình thức bảo tồn nào?",
+      "options": [
+        "Bảo tồn nguyên vị (<i>in situ</i>).",
+        "Bảo tồn chuyển vị (<i>ex situ</i>).",
+        "Cải tạo sinh học.",
+        "Nông nghiệp hữu cơ."
+      ],
+      "answer": 0,
+      "explanation": "Bảo tồn nguyên vị (<i>in situ</i>) là bảo vệ loài và hệ sinh thái ngay tại môi trường sống tự nhiên của chúng (vườn quốc gia, khu bảo tồn thiên nhiên...)."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Sinh thái học phục hồi và bảo tồn",
+      "question": "Lưu giữ hạt giống quý hiếm trong ngân hàng hạt giống, nhân nuôi loài động vật cực kì nguy cấp tại vườn thú hoặc trung tâm cứu hộ là hình thức bảo tồn nào?",
+      "options": [
+        "Bảo tồn nguyên vị (<i>in situ</i>).",
+        "Bảo tồn chuyển vị (<i>ex situ</i>).",
+        "Phục hồi bằng diễn thế nguyên sinh.",
+        "Làm giàu sinh học tại chỗ."
+      ],
+      "answer": 1,
+      "explanation": "Bảo tồn chuyển vị (<i>ex situ</i>) là đưa cá thể hoặc nguồn gene (hạt giống, tinh trùng, phôi) ra khỏi sinh cảnh tự nhiên để bảo vệ, nhân giống trong điều kiện nhân tạo."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Sinh thái học phục hồi và bảo tồn",
+      "question": "Tại sao việc xây dựng các \"hành lang sinh thái\" (hành lang xanh) nối liền các mảnh rừng bị chia cắt lại có ý nghĩa lớn trong sinh thái học bảo tồn?",
+      "options": [
+        "Giúp tăng cường sự cô lập di truyền giữa các quần thể nhỏ.",
+        "Cho phép các cá thể di chuyển, trao đổi vốn gene giữa các quần thể bị phân mảnh, giảm giao phối cận huyết và nguy cơ tuyệt chủng.",
+        "Tạo điều kiện cho loài ngoại lai xâm hại dễ dàng tiêu diệt loài bản địa.",
+        "Làm giảm diện tích sinh cảnh của các loài thú lớn."
+      ],
+      "answer": 1,
+      "explanation": "Hành lang sinh thái khắc phục hậu quả của phân mảnh sinh cảnh bằng cách kết nối các quần thể nhỏ thành quần thể lớn hơn, duy trì dòng gene và đa dạng di truyền."
+    }
+  ]
+}

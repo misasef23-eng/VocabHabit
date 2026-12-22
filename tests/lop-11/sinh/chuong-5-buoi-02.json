@@ -1,0 +1,179 @@
+{
+  "testId": "SINH11-C5-B02",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 5: Mối quan hệ giữa các quá trình sinh lí và ngành nghề liên quan",
+  "title": "Bài 29: Một số ngành nghề liên quan đến sinh học cơ thể",
+  "date": "2026-12-22",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Nhóm ngành nghề nào sau đây ứng dụng trực tiếp kiến thức về giải phẫu, sinh lí người, miễn dịch và sinh sản người vào chẩn đoán, phòng và điều trị bệnh?",
+      "options": [
+        "Y học, dược học và chăm sóc sức khỏe (bác sĩ, dược sĩ, điều dưỡng, kĩ thuật viên xét nghiệm y học).",
+        "Kĩ sư cơ khí chế tạo máy và tự động hóa.",
+        "Kĩ sư lâm nghiệp và bảo vệ rừng.",
+        "Kiến trúc sư và quy hoạch đô thị."
+      ],
+      "answer": 0,
+      "explanation": "Y - dược và chăm sóc sức khỏe là lĩnh vực ứng dụng trọng tâm của sinh học cơ thể người."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Kĩ sư nông học và kĩ sư trồng trọt ứng dụng chủ yếu kiến thức thuộc mảng nào của sinh học cơ thể?",
+      "options": [
+        "Sinh lí tuần hoàn và bài tiết ở động vật có vú.",
+        "Dinh dưỡng khoáng, trao đổi nước, quang hợp, hormone thực vật và nhân giống cây trồng.",
+        "Điều khiển tập tính săn mồi của thú ăn thịt.",
+        "Phẫu thuật tim mạch ở người."
+      ],
+      "answer": 1,
+      "explanation": "Hiểu rõ sinh lí thực vật giúp kĩ sư trồng trọt xây dựng quy trình tưới tiêu, bón phân, nhân giống và phòng trừ sâu bệnh hiệu quả."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Công việc của bác sĩ thú y gắn liền với kiến thức sinh học cơ thể động vật ở nội dung nào sau đây?",
+      "options": [
+        "Thiết kế hệ thống thủy canh trồng rau sạch trong nhà kính.",
+        "Chẩn đoán, điều trị bệnh, tiêm phòng vaccine (miễn dịch), chăm sóc dinh dưỡng và hỗ trợ sinh sản cho vật nuôi.",
+        "Chiết ghép tạo giống cây ăn quả năng suất cao.",
+        "Phân tích cấu trúc địa chất mỏ khoáng sản."
+      ],
+      "answer": 1,
+      "explanation": "Bác sĩ thú y vận dụng kiến thức giải phẫu, sinh lí, miễn dịch, bệnh học và sinh sản động vật để bảo vệ sức khỏe vật nuôi."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Ngành nuôi trồng thủy sản ứng dụng kiến thức sinh học cơ thể động vật trong hoạt động nào sau đây?",
+      "options": [
+        "Điều khiển sinh sản nhân tạo cá, tôm (dùng hormone kích dục tố, tạo cá đơn tính), quản lí môi trường nước hô hấp và phòng trị bệnh thủy sản.",
+        "Thực hiện kĩ thuật thụ tinh trong ống nghiệm (IVF) cho người.",
+        "Nuôi cấy đỉnh sinh trưởng tạo cây lan hồ điệp sạch virus.",
+        "Trồng rừng phòng hộ đầu nguồn chống xói mòn."
+      ],
+      "answer": 0,
+      "explanation": "Kiến thức về hô hấp mang, áp suất thẩm thấu, dinh dưỡng và điều khiển sinh sản là nền tảng của ngành thủy sản."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Kĩ thuật viên nuôi cấy mô thực vật (in vitro) thuộc nhóm ngành nghề nào và vận dụng trực tiếp kiến thức nào?",
+      "options": [
+        "Y học; vận dụng kiến thức về phản xạ có điều kiện.",
+        "Công nghệ sinh học / Nông nghiệp công nghệ cao; vận dụng tính toàn năng của tế bào và vai trò của hormone thực vật (auxin, cytokinin).",
+        "Chăn nuôi thú y; vận dụng cơ chế điều hòa sinh tinh.",
+        "Lâm nghiệp khai thác gỗ; vận dụng cơ chế hướng trọng lực."
+      ],
+      "answer": 1,
+      "explanation": "Kĩ thuật viên nuôi cấy mô làm việc trong các phòng thí nghiệm công nghệ sinh học nông nghiệp để nhân nhanh giống cây sạch bệnh."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Chuyên gia dinh dưỡng (dinh dưỡng lâm sàng và cộng đồng) cần nắm vững kiến thức trọng tâm nào trong Sinh học 11?",
+      "options": [
+        "Quá trình thụ tinh kép ở thực vật hạt kín.",
+        "Dinh dưỡng, tiêu hóa, hấp thu, chuyển hóa năng lượng và nhu cầu dinh dưỡng theo từng giai đoạn sinh trưởng, phát triển của cơ thể người.",
+        "Các hình thức sinh sản phân mảnh ở giun dẹp.",
+        "Quang chu kì và sự ra hoa ở thực vật."
+      ],
+      "answer": 1,
+      "explanation": "Chuyên gia dinh dưỡng xây dựng khẩu phần ăn khoa học dựa trên hiểu biết về tiêu hóa, chuyển hóa năng lượng và sinh lí từng lứa tuổi/bệnh lí."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Chuyên viên phôi học lâm sàng (làm việc tại các trung tâm hỗ trợ sinh sản IVF) ứng dụng trực tiếp kiến thức nào?",
+      "options": [
+        "Hô hấp kị khí ở thực vật.",
+        "Tập tính bẩm sinh ở côn trùng.",
+        "Quá trình sinh tinh, sinh trứng, thụ tinh, phát triển phôi sớm và điều hòa sinh sản ở người.",
+        "Phương pháp chiết cành và ghép mắt cây ăn quả."
+      ],
+      "answer": 2,
+      "explanation": "Chuyên viên phôi học thực hiện xử lí tinh trùng, chọc hút trứng, thụ tinh trong ống nghiệm, nuôi cấy và đánh giá chất lượng phôi trước khi chuyển phôi."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Kĩ sư lâm nghiệp vận dụng kiến thức sinh học cơ thể thực vật vào nhiệm vụ nào sau đây?",
+      "options": [
+        "Nhân giống cây rừng, trồng và chăm sóc rừng, bảo tồn nguồn gene thực vật quý hiếm và phát triển hệ sinh thái rừng bền vững.",
+        "Sản xuất vaccine phòng bệnh cúm gia cầm.",
+        "Nuôi cấy tôm thẻ chân trắng thâm canh.",
+        "Chẩn đoán hình ảnh y khoa bằng máy MRI."
+      ],
+      "answer": 0,
+      "explanation": "Lâm nghiệp tập trung vào sinh trưởng, tái sinh, nhân giống và bảo tồn các loài cây gỗ, lâm sản và hệ sinh thái rừng."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Dược sĩ nghiên cứu và bào chế thuốc vận dụng kiến thức sinh học cơ thể trong việc nào sau đây?",
+      "options": [
+        "Thiết kế chuồng trại chăn nuôi lợn tự động.",
+        "Nghiên cứu cơ chế tác động, hấp thu, chuyển hóa và đào thải của thuốc lên các hệ cơ quan (tuần hoàn, thần kinh, nội tiết, miễn dịch...) trong cơ thể người.",
+        "Thực hiện thụ phấn bổ sung cho cây ngô ngoài đồng ruộng.",
+        "Phân loại các kiểu tập tính học được ở động vật hoang dã."
+      ],
+      "answer": 1,
+      "explanation": "Hiểu rõ sinh lí các cơ quan giúp dược sĩ phát triển thuốc an toàn, đúng đích tác dụng và hạn chế tác dụng phụ."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Ngành công nghệ sinh học ứng dụng kiến thức sinh học cơ thể để tạo ra sản phẩm nào sau đây?",
+      "options": [
+        "Thép không gỉ và vật liệu bán dẫn silicon.",
+        "Vaccine, chế phẩm sinh học, hormone tái tổ hợp, tế bào gốc phục vụ y học tái tạo và giống cây trồng sạch bệnh.",
+        "Nhiên liệu hóa thạch như than đá và dầu mỏ.",
+        "Phần mềm thiết kế đồ họa kiến trúc."
+      ],
+      "answer": 1,
+      "explanation": "Công nghệ sinh học y - nông nghiệp tạo ra các sản phẩm sinh học giá trị cao phục vụ sức khỏe và sản xuất."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Vì sao các ngành nghề liên quan đến sinh học cơ thể được đánh giá có triển vọng phát triển rất lớn trong tương lai?",
+      "options": [
+        "Do nhu cầu ngày càng tăng về chăm sóc sức khỏe con người, đảm bảo an ninh lương thực, phát triển nông nghiệp công nghệ cao và thích ứng biến đổi khí hậu.",
+        "Vì các ngành này không cần ứng dụng bất kì tiến bộ khoa học kĩ thuật nào.",
+        "Vì con người ngày nay không còn mắc các bệnh truyền nhiễm hay bệnh mạn tính.",
+        "Vì diện tích đất nông nghiệp trên toàn cầu đang tăng lên vô hạn."
+      ],
+      "answer": 0,
+      "explanation": "Già hóa dân số, dịch bệnh mới nổi, biến đổi khí hậu và nhu cầu thực phẩm sạch thúc đẩy mạnh mẽ các ngành y sinh, nông nghiệp công nghệ cao và công nghệ sinh học."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Ngành nghề SH cơ thể",
+      "question": "Một học sinh có đam mê nghiên cứu cơ chế hoạt động của hormone thực vật và muốn phát triển các trang trại rau quả trồng bằng phương pháp thủy canh, khí canh tự động hóa. Ngành học nào phù hợp nhất với học sinh này?",
+      "options": [
+        "Bác sĩ răng hàm mặt.",
+        "Nông nghiệp công nghệ cao / Công nghệ sinh học thực vật.",
+        "Nuôi trồng thủy sản nước mặn.",
+        "Bác sĩ thú y chuyên khoa chó mèo."
+      ],
+      "answer": 1,
+      "explanation": "Nông nghiệp công nghệ cao và công nghệ sinh học thực vật ứng dụng trực tiếp sinh lí thực vật vào canh tác hiện đại như thủy canh, khí canh, nhà kính thông minh."
+    }
+  ]
+}

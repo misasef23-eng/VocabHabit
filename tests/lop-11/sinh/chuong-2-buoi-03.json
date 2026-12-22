@@ -1,0 +1,137 @@
+{
+  "testId": "SINH11-C2-B03",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Cảm ứng ở sinh vật",
+  "title": "Bài 16: Thực hành cảm ứng ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành cảm ứng ở TV",
+      "question": "Trong thí nghiệm chứng minh tính hướng sáng ở cây đậu non (Hình 16.1), cốc thí nghiệm được đặt trong hộp giấy kín có đục một lỗ nhỏ ở mặt bên nhằm mục đích gì?",
+      "options": [
+        "Giữ nhiệt độ trong hộp cao hơn bên ngoài.",
+        "Tạo điều kiện ánh sáng chỉ chiếu đến cây đậu từ một phía xác định để quan sát phản ứng uốn cong hướng sáng của thân.",
+        "Ngăn cản cây đậu lấy khí $O_2$ từ không khí.",
+        "Tạo môi trường tối hoàn toàn để hạt không nảy mầm."
+      ],
+      "answer": 1,
+      "explanation": "Hộp giấy đục lỗ mặt bên tạo nguồn sáng một chiều, nhờ đó sau 5 – 7 ngày thân cây đậu non mọc uốn cong rõ rệt hướng về phía lỗ sáng."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành cảm ứng ở TV",
+      "question": "Trong thí nghiệm chứng minh tính hướng sáng ở Hình 16.1, nếu hộp giấy được đục lỗ ở ngay chính giữa phía trên nắp hộp (thẳng đứng với cốc hạt đậu) thì kết quả quan sát được là gì?",
+      "options": [
+        "Cây đậu uốn cong mạnh sang một bên thành hộp.",
+        "Cây đậu mọc thẳng đứng hướng lên trên về phía lỗ sáng nên không quan sát được sự uốn cong lệch hướng rõ rệt như khi đục lỗ mặt bên.",
+        "Hạt đậu không thể nảy mầm được.",
+        "Rễ cây đậu mọc ngược lên phía trên nắp hộp."
+      ],
+      "answer": 1,
+      "explanation": "Khi lỗ sáng nằm thẳng phía trên, ánh sáng chiếu đều từ trên xuống nên auxin phân bố đều quanh thân, cây mọc thẳng đứng lên trên (trùng với hướng trọng lực âm)."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành cảm ứng ở TV",
+      "question": "Trong thí nghiệm chứng minh tính hướng trọng lực bằng hạt ngô gắn trên hai dải băng dính (một dải dán xuôi rốn hạt hướng xuống dưới, một dải dán ngược rốn hạt hướng lên trên) rồi đặt vào ống đong có giấy thấm ẩm, kết quả thu được sau 3 – 5 ngày là gì?",
+      "options": [
+        "Ở dải dán ngược, rễ mọc thẳng lên trên còn thân mọc chúc xuống dưới.",
+        "Ở cả hai dải dán xuôi và dán ngược, rễ cây ngô đều mọc uốn cong hướng xuống dưới còn thân đều mọc hướng lên trên.",
+        "Hạt ngô ở dải dán ngược không nảy mầm được.",
+        "Cả rễ và thân ở hai dải đều mọc nằm ngang."
+      ],
+      "answer": 1,
+      "explanation": "Do rễ có tính hướng trọng lực dương và hướng nước dương, thân có tính hướng trọng lực âm nên dù đặt hạt xuôi hay ngược thì rễ vẫn cong xuống dưới (phía có nước và theo trọng lực) còn thân cong lên trên."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành cảm ứng ở TV",
+      "question": "Trong thí nghiệm đặt hai dải hạt ngô vào ống đong chứa khoảng 30 mL nước (Hình 16.2), vai trò của tờ giấy thấm cuộn tròn là gì?",
+      "options": [
+        "Ngăn không cho ánh sáng chiếu vào hạt ngô.",
+        "Hút nước mao dẫn từ đáy ống đong lên để giữ ẩm liên tục cho hạt ngô nảy mầm và cố định các dải băng dính.",
+        "Cung cấp phân bón NPK cho hạt ngô.",
+        "Làm giảm tác dụng của trọng lực lên hạt."
+      ],
+      "answer": 1,
+      "explanation": "Giấy thấm hút nước từ 30 mL nước dưới đáy ống đong lên ẩm đều, tạo điều kiện cho hạt ngô nảy mầm và giúp quan sát cả hướng nước lẫn hướng trọng lực."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành cảm ứng ở TV",
+      "question": "Trong thí nghiệm chứng minh tính hướng hoá (Hình 16.3), người ta đặt 3 – 5 g phân NPK vào một góc đáy cốc thuỷ tinh rồi gieo hạt ngô ở vị trí nào?",
+      "options": [
+        "Trực tiếp trộn lẫn hạt ngô vào đống phân NPK.",
+        "Gieo sát thành cốc ở phía đối diện với hướng đặt phân bón để dễ quan sát rễ mọc lan sang phía có phân bón.",
+        "Treo hạt ngô lơ lửng trên miệng cốc.",
+        "Đặt hạt ngô ở bên ngoài cốc thuỷ tinh."
+      ],
+      "answer": 1,
+      "explanation": "Gieo hạt ở phía đối diện với góc đặt phân NPK tạo sự phân bố nồng độ chất khoáng không đều, giúp quan sát rõ rễ mọc hướng về phía nguồn phân bón (hướng hoá dương)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành cảm ứng ở TV",
+      "question": "Trong thí nghiệm chứng minh tính hướng hoá của rễ cây ngô, nếu không có phân hỗn hợp NPK, ta có thể thay thế bằng chất nào sau đây để vẫn quan sát được phản ứng hướng hoá dương?",
+      "options": [
+        "Sỏi đá trơ không tan trong nước.",
+        "Các dạng phân đơn như phân đạm, phân lân, phân kali hoặc các muối khoáng dinh dưỡng hoà tan khác.",
+        "Dung dịch muối kim loại nặng độc hại nồng độ cao.",
+        "Cát khô hoàn toàn."
+      ],
+      "answer": 1,
+      "explanation": "Rễ cây có tính hướng hoá dương đối với các chất khoáng dinh dưỡng (đạm, lân, kali...), còn đối với hoá chất độc/kim loại nặng rễ sẽ biểu hiện hướng hoá âm (tránh xa)."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Thực hành cảm ứng ở TV",
+      "question": "Trong thí nghiệm chứng minh tính hướng hoá ở Hình 16.3, nếu thay phân NPK bằng một túi nhỏ chứa hoá chất độc hại (như muối đồng nồng độ rất cao hoặc thuốc diệt cỏ), rễ cây ngô sẽ phản ứng như thế nào?",
+      "options": [
+        "Mọc xuyên thẳng vào túi hoá chất độc.",
+        "Mọc uốn cong tránh xa góc đặt hoá chất độc (hướng hoá âm).",
+        "Mọc ngược lên khỏi mặt cát thành thân cây.",
+        "Không thay đổi hướng mọc."
+      ],
+      "answer": 1,
+      "explanation": "Hướng hoá âm là phản ứng tự vệ giúp rễ cây tránh xa chất độc hại trong môi trường đất."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Thực hành cảm ứng ở TV",
+      "question": "Trong thí nghiệm tính hướng sáng ở Bài 16, mục đích của việc bố trí thêm một cốc hạt đậu đặt ở điều kiện chiếu sáng đầy đủ bên cạnh cốc đặt trong hộp giấy đục lỗ là gì?",
+      "options": [
+        "Để dự phòng nếu cốc kia bị vỡ.",
+        "Làm lô đối chứng để so sánh hình thái cây mọc thẳng (chiếu sáng đều) với cây uốn cong (chiếu sáng một phía).",
+        "Để chứng minh cây đậu có tính hướng nước.",
+        "Để đo tốc độ thoát hơi nước của lá đậu."
+      ],
+      "answer": 1,
+      "explanation": "Trong mọi thí nghiệm sinh học, lô đối chứng (chiếu sáng đầy đủ) giúp khẳng định nguyên nhân cây uốn cong ở lô thí nghiệm là do ánh sáng chiếu từ một phía."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Thực hành cảm ứng ở TV",
+      "question": "Vì sao trong thí nghiệm hướng hoá (Hình 16.3), cốc trồng hạt ngô cần dùng là cốc thuỷ tinh (hoặc nhựa) trong suốt?",
+      "options": [
+        "Để rễ cây thực hiện quang hợp.",
+        "Để dễ dàng quan sát trực tiếp hướng mọc của hệ rễ qua thành cốc mà không cần nhổ cây lên làm đứt rễ.",
+        "Để ngăn phân NPK hoà tan trong cát ẩm.",
+        "Để làm tăng nhiệt độ cát lên trên $45^\\circ C$."
+      ],
+      "answer": 1,
+      "explanation": "Dùng cốc trong suốt và gieo hạt sát thành cốc giúp quan sát trực tiếp sự uốn cong của rễ về phía phân bón qua thành cốc."
+    }
+  ]
+}

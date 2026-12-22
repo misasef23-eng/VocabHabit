@@ -1,0 +1,207 @@
+{
+  "testId": "SINH12-C2-B02",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Di truyền nhiễm sắc thể",
+  "title": "Bài 2: Học thuyết di truyền Mendel",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Trước khi Mendel công bố các quy luật di truyền, nhiều nhà sinh học ở châu Âu vào đầu thế kỉ XIX tin vào giả thuyết nào?",
+      "options": [
+        "Thuyết di truyền pha trộn.",
+        "Thuyết di truyền nhiễm sắc thể.",
+        "Học thuyết tiến hoá tổng hợp hiện đại.",
+        "Thuyết di truyền ngoài nhân."
+      ],
+      "answer": 0,
+      "explanation": "Vào đầu thế kỉ XIX, nhiều nhà sinh học tin vào thuyết di truyền pha trộn (cho rằng vật chất di truyền như chất lỏng hoà trộn ở đời con)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Đậu Hà Lan (<i>Pisum sativum</i>) là đối tượng nghiên cứu chính rất thuận lợi của Mendel vì đặc điểm nào sau đây?",
+      "options": [
+        "Là loài cây giao phấn bắt buộc, thời gian thế hệ rất dài.",
+        "Là loài cây tự thụ phấn, thời gian thế hệ ngắn, có nhiều giống thuần chủng khác biệt rõ và mỗi cây cho nhiều hạt.",
+        "Chỉ có duy nhất một cặp tính trạng tương phản là màu hoa.",
+        "Có kích thước bộ NST rất lớn nên Mendel dễ quan sát trực tiếp dưới kính hiển vi điện tử."
+      ],
+      "answer": 1,
+      "explanation": "Đậu Hà Lan tự thụ phấn, thế hệ ngắn, dễ tạo dòng thuần chủng, có nhiều tính trạng tương phản rõ rệt, dễ lai tạo và cho nhiều hạt để thống kê."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Trong thí nghiệm lai một tính trạng màu hoa ở đậu Hà Lan (P thuần chủng: hoa tím $\\times$ hoa trắng), kết quả thu được ở $F_1$ và $F_2$ là gì?",
+      "options": [
+        "$F_1$ gồm $100\\%$ hoa hồng; $F_2$ phân li $1$ tím : $2$ hồng : $1$ trắng.",
+        "$F_1$ gồm $100\\%$ hoa tím; $F_2$ phân li khoảng $75\\%$ hoa tím : $25\\%$ hoa trắng.",
+        "$F_1$ gồm $50\\%$ hoa tím : $50\\%$ hoa trắng; $F_2$ gồm $100\\%$ hoa tím.",
+        "$F_1$ gồm $100\\%$ hoa trắng; $F_2$ phân li $3$ trắng : $1$ tím."
+      ],
+      "answer": 1,
+      "explanation": "Khi lai P thuần chủng hoa tím $\\times$ hoa trắng, $F_1$ đồng tính $100\\%$ hoa tím; cho $F_1$ tự thụ phấn thu được $F_2$ gồm $75\\%$ hoa tím và $25\\%$ hoa trắng (tỉ lệ $3:1$)."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Kết quả thí nghiệm nào của Mendel đã bác bỏ hoàn toàn thuyết di truyền pha trộn?",
+      "options": [
+        "Ở $F_1$ tất cả các cây đều có màu sắc trung gian giữa bố và mẹ.",
+        "Ở $F_1$ chỉ xuất hiện một đặc tính trội của bố hoặc mẹ, còn đặc tính lặn không biến mất mà tái xuất hiện nguyên vẹn ở $F_2$.",
+        "Cây hoa tím tự thụ phấn luôn cho đời con $100\\%$ hoa trắng.",
+        "Lai hai cây hoa trắng thuần chủng thu được đời con toàn hoa tím."
+      ],
+      "answer": 1,
+      "explanation": "Đặc tính lặn tái xuất hiện nguyên vẹn ở $F_2$ chứng tỏ các nhân tố di truyền tồn tại riêng rẽ, không hoà trộn vào nhau như chất lỏng."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Khi Mendel cho các cây $F_2$ có hoa tím tự thụ phấn để thu được thế hệ $F_3$, kết quả phân tích cho thấy tỉ lệ giữa nhóm cây hoa tím thuần chủng và nhóm cây hoa tím không thuần chủng trong tổng số cây hoa tím $F_2$ là bao nhiêu?",
+      "options": [
+        "$\\frac{1}{2}$ thuần chủng : $\\frac{1}{2}$ không thuần chủng.",
+        "$\\frac{1}{3}$ thuần chủng : $\\frac{2}{3}$ không thuần chủng.",
+        "$\\frac{3}{4}$ thuần chủng : $\\frac{1}{4}$ không thuần chủng.",
+        "$\\frac{2}{3}$ thuần chủng : $\\frac{1}{3}$ không thuần chủng."
+      ],
+      "answer": 1,
+      "explanation": "Trong số các cây hoa tím ở $F_2$ ($1 AA : 2 Aa$), có $\\frac{1}{3}$ số cây thuần chủng ($AA$, cho $F_3$ $100\\%$ hoa tím) và $\\frac{2}{3}$ số cây dị hợp ($Aa$, cho $F_3$ phân li $3$ tím : $1$ trắng)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Để kiểm chứng giả thuyết mỗi cây $F_1$ dị hợp tạo ra hai loại giao tử với tỉ lệ bằng nhau, Mendel đã sử dụng phép lai nào?",
+      "options": [
+        "Phép lai kiểm nghiệm (lai phân tích): lai cây $F_1$ hoa tím với cây hoa trắng thuần chủng.",
+        "Cho hai cây hoa trắng thuần chủng lai với nhau.",
+        "Cho cây $F_1$ lai với cây bố hoa tím thuần chủng.",
+        "Cho các cây $F_2$ hoa trắng tự thụ phấn qua nhiều thế hệ."
+      ],
+      "answer": 0,
+      "explanation": "Lai phân tích ($Aa \\times aa$) cho tỉ lệ kiểu hình $1:1$, chứng minh cây $F_1$ ($Aa$) thực sự tạo ra hai loại giao tử $A$ và $a$ với tỉ lệ ngang nhau ($\\frac{1}{2} A : \\frac{1}{2} a$)."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Cơ sở tế bào học của quy luật phân li Mendel theo di truyền học hiện đại là gì?",
+      "options": [
+        "Sự trao đổi chéo giữa các chromatid khác nguồn gốc ở kì đầu giảm phân I.",
+        "Sự phân li đồng đều của cặp allele nằm trên cặp NST tương đồng về các giao tử trong quá trình giảm phân.",
+        "Sự nhân đôi của phân tử DNA trong ti thể và lục lạp.",
+        "Sự phân li độc lập của các cặp NST tương đồng khác nhau."
+      ],
+      "answer": 1,
+      "explanation": "Cặp nhân tố di truyền của Mendel chính là cặp allele nằm trên cặp NST tương đồng; sự phân li của cặp NST tương đồng trong giảm phân kéo theo sự phân li của cặp allele về các giao tử."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Trong thí nghiệm lai hai tính trạng ở đậu Hà Lan (P thuần chủng: hạt vàng, vỏ trơn $RRYY \\times$ hạt xanh, vỏ nhăn $rryy$), tỉ lệ phân li kiểu hình ở đời $F_2$ là bao nhiêu?",
+      "options": [
+        "$1 : 2 : 1$.",
+        "$3 : 1$.",
+        "$9 : 3 : 3 : 1$.",
+        "$1 : 1 : 1 : 1$."
+      ],
+      "answer": 2,
+      "explanation": "Khi $F_1$ ($RrYy$) tự thụ phấn, hai cặp allele phân li độc lập tạo $16$ tổ hợp ở $F_2$ với tỉ lệ kiểu hình $9$ vàng, trơn : $3$ xanh, trơn : $3$ vàng, nhăn : $1$ xanh, nhăn."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Điều kiện cơ bản để hai gene quy định hai tính trạng khác nhau có thể phân li độc lập với nhau trong quá trình giảm phân là gì?",
+      "options": [
+        "Hai gene đó phải nằm sát nhau trên cùng một nhiễm sắc thể.",
+        "Hai cặp allele của hai gene đó phải nằm trên hai cặp NST tương đồng khác nhau.",
+        "Hai gene đó phải đều nằm trong ti thể.",
+        "Hai gene đó phải có trình tự nucleotide giống hệt nhau."
+      ],
+      "answer": 1,
+      "explanation": "Các cặp allele phân li độc lập với nhau khi chúng nằm trên các cặp NST tương đồng khác nhau."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Khi Mendel thực hiện phép lai kiểm nghiệm giữa cá thể $F_1$ hạt vàng, vỏ trơn ($RrYy$) với cá thể thuần chủng hạt xanh, vỏ nhăn ($rryy$), tỉ lệ kiểu hình thu được ở đời con là bao nhiêu?",
+      "options": [
+        "$9 : 3 : 3 : 1$.",
+        "$\\frac{1}{4}$ vàng, trơn : $\\frac{1}{4}$ xanh, trơn : $\\frac{1}{4}$ vàng, nhăn : $\\frac{1}{4}$ xanh, nhăn.",
+        "$\\frac{1}{2}$ vàng, trơn : $\\frac{1}{2}$ xanh, nhăn.",
+        "$100\\%$ hạt vàng, vỏ trơn."
+      ],
+      "answer": 1,
+      "explanation": "$RrYy$ tạo $4$ loại giao tử tỉ lệ bằng nhau ($\\frac{1}{4} RY : \\frac{1}{4} Ry : \\frac{1}{4} rY : \\frac{1}{4} ry$), lai với $rryy$ ($100\\% ry$) cho đời con tỉ lệ $1:1:1:1$."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Giả sử lai cây hoa đỏ thuần chủng với cây hoa trắng thuần chủng thu được đời $F_1$ tất cả đều có hoa màu hồng. Kết quả này có ủng hộ thuyết di truyền pha trộn không?",
+      "options": [
+        "Có, vì màu hồng là sự pha trộn vĩnh viễn của màu đỏ và màu trắng.",
+        "Không, vì nếu cho $F_1$ tự thụ phấn, ở $F_2$ màu đỏ và màu trắng sẽ tái xuất hiện nguyên vẹn (tỉ lệ $1$ đỏ : $2$ hồng : $1$ trắng), chứng tỏ các allele vẫn tồn tại riêng rẽ.",
+        "Có, vì mọi tính trạng màu sắc hoa đều di truyền theo kiểu pha trộn.",
+        "Không, vì cây hoa hồng không có khả năng sinh sản hữu tính."
+      ],
+      "answer": 1,
+      "explanation": "Ở $F_1$ xuất hiện màu hồng là do trội không hoàn toàn, không phải do vật chất di truyền hoà trộn; đến $F_2$ các kiểu hình ban đầu của P vẫn tái xuất hiện nguyên vẹn."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Để khẳng định một con vật có kiểu hình trội là thuần chủng hay dị hợp tử, người ta thường áp dụng phương pháp nào?",
+      "options": [
+        "Cho con vật đó lai phân tích với cá thể có kiểu hình lặn tương ứng.",
+        "Cho con vật đó lai với cá thể có kiểu hình trội bất kì.",
+        "Quan sát trực tiếp màu sắc cơ thể của con vật đó dưới ánh sáng mạnh.",
+        "Đếm tổng số NST trong tế bào sinh dưỡng của con vật đó."
+      ],
+      "answer": 0,
+      "explanation": "Lai phân tích cá thể mang kiểu hình trội với cá thể đồng hợp lặn: nếu đời con đồng tính trội thì cá thể đó thuần chủng ($AA$), nếu đời con phân li $1:1$ thì cá thể đó dị hợp ($Aa$)."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Ở đậu Hà Lan, xét hai cặp gene phân li độc lập ($R$: vỏ trơn trội hoàn toàn so với $r$: vỏ nhăn; $Y$: hạt vàng trội hoàn toàn so với $y$: hạt xanh). Cho phép lai $RrYy \\times RrYy$, theo lí thuyết tỉ lệ kiểu gene đồng hợp về cả hai cặp gene ở $F_2$ là bao nhiêu?",
+      "options": [
+        "$\\frac{1}{16}$.",
+        "$\\frac{9}{16}$.",
+        "$\\frac{4}{16}$ (tức $\\frac{1}{4}$).",
+        "$\\frac{3}{16}$."
+      ],
+      "answer": 2,
+      "explanation": "Tỉ lệ đồng hợp ở mỗi cặp là $\\frac{1}{2}$ ($RR + rr$ hoặc $YY + yy$). Vì phân li độc lập nên tỉ lệ đồng hợp cả hai cặp gene là $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$ (gồm $RRYY, RRyy, rrYY, rryy$)."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Học thuyết di truyền Mendel",
+      "question": "Ở phép lai $AaBb \\times Aabb$ (các gene phân li độc lập, trội hoàn toàn), tỉ lệ kiểu hình mang cả hai tính trạng trội ($A\\text{-}B\\text{-}$) ở đời con là bao nhiêu?",
+      "options": [
+        "$\\frac{9}{16}$.",
+        "$\\frac{3}{8}$.",
+        "$\\frac{1}{4}$.",
+        "$\\frac{1}{8}$."
+      ],
+      "answer": 1,
+      "explanation": "Phép lai $Aa \\times Aa$ cho $\\frac{3}{4} A\\text{-}$; phép lai $Bb \\times bb$ cho $\\frac{1}{2} B\\text{-}$. Tỉ lệ kiểu hình $A\\text{-}B\\text{-}$ là $\\frac{3}{4} \\times \\frac{1}{2} = \\frac{3}{8}$."
+    }
+  ]
+}

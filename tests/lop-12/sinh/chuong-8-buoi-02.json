@@ -1,0 +1,193 @@
+{
+  "testId": "SINH12-C8-B02",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 8: Sinh thái học quần xã và hệ sinh thái",
+  "title": "Bài 2: Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 16,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Một hệ sinh thái hoàn chỉnh bao gồm hai thành phần cấu trúc cơ bản là gì?",
+      "options": [
+        "Thực vật và động vật.",
+        "Thành phần vô sinh (sinh cảnh) và thành phần hữu sinh (quần xã sinh vật).",
+        "Sinh vật sản xuất và sinh vật tiêu thụ.",
+        "Chuỗi thức ăn và chu trình nước."
+      ],
+      "answer": 1,
+      "explanation": "Hệ sinh thái là hệ thống mở gồm quần xã sinh vật (thành phần hữu sinh) và môi trường vô sinh (sinh cảnh) tương tác, trao đổi vật chất và năng lượng với nhau."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Trong hệ sinh thái, nhóm sinh vật nào đóng vai trò chuyển hóa chất hữu cơ phức tạp từ xác sinh vật thành chất vô cơ trả lại cho môi trường?",
+      "options": [
+        "Sinh vật sản xuất.",
+        "Sinh vật tiêu thụ bậc 1.",
+        "Sinh vật tiêu thụ bậc 2.",
+        "Sinh vật phân giải."
+      ],
+      "answer": 3,
+      "explanation": "Sinh vật phân giải (vi khuẩn hoại sinh, nấm, một số động vật ăn mùn bã...) phân giải chất hữu cơ thành chất vô cơ, khép kín vòng tuần hoàn vật chất."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "So với hệ sinh thái rừng mưa nhiệt đới tự nhiên, hệ sinh thái đồng ruộng nhân tạo có đặc điểm nào sau đây?",
+      "options": [
+        "Độ đa dạng loài cao hơn và lưới thức ăn phức tạp hơn.",
+        "Thành phần loài ít, tính ổn định thấp và cần con người bổ sung năng lượng, vật chất (phân bón, nước tưới, chăm sóc).",
+        "Không cần năng lượng ánh sáng Mặt Trời mà chỉ dùng năng lượng hóa học.",
+        "Có khả năng tự điều chỉnh rất cao nên không bao giờ xảy ra dịch sâu hại."
+      ],
+      "answer": 1,
+      "explanation": "Hệ sinh thái nhân tạo có độ đa dạng thấp, chuỗi thức ăn ngắn nên kém bền vững và phải được con người đầu tư thêm năng lượng, vật chất."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Cho chuỗi thức ăn: $\text{Cỏ}\nightarrow \text{Châu chấu}\nightarrow \text{Ếch}\nightarrow \text{Rắn}\nightarrow \text{Đại bàng}$. Trong chuỗi thức ăn này, rắn thuộc bậc dinh dưỡng nào và là sinh vật tiêu thụ bậc mấy?",
+      "options": [
+        "Bậc dinh dưỡng cấp 3, sinh vật tiêu thụ bậc 3.",
+        "Bậc dinh dưỡng cấp 4, sinh vật tiêu thụ bậc 4.",
+        "Bậc dinh dưỡng cấp 4, sinh vật tiêu thụ bậc 3.",
+        "Bậc dinh dưỡng cấp 3, sinh vật tiêu thụ bậc 2."
+      ],
+      "answer": 2,
+      "explanation": "Cỏ là bậc dinh dưỡng 1 (SVSX), châu chấu bậc 2 (SVTT bậc 1), ếch bậc 3 (SVTT bậc 2), rắn bậc 4 (SVTT bậc 3)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Trong các loại tháp sinh thái sau, loại tháp nào luôn có dạng chuẩn (đáy rộng, đỉnh hẹp) ở mọi hệ sinh thái?",
+      "options": [
+        "Tháp số lượng.",
+        "Tháp sinh khối.",
+        "Tháp năng lượng.",
+        "Cả tháp số lượng và tháp sinh khối."
+      ],
+      "answer": 2,
+      "explanation": "Theo định luật bảo toàn và chuyển hóa năng lượng, năng lượng luôn thất thoát lớn qua mỗi bậc dinh dưỡng nên tháp năng lượng không bao giờ bị đảo ngược."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Vì sao ở hệ sinh thái dưới nước (ví dụ vùng biển khơi), tháp sinh khối đôi khi có dạng đảo ngược (sinh khối động vật phù du lớn hơn thực vật phù du tại một thời điểm khảo sát)?",
+      "options": [
+        "Vì động vật phù du tự quang hợp tạo chất hữu cơ nhiều hơn thực vật phù du.",
+        "Vì thực vật phù du có kích thước nhỏ, vòng đời rất ngắn, tốc độ sinh sản và quay vòng sinh khối cực nhanh nhưng bị tiêu thụ liên tục.",
+        "Vì hiệu suất sinh thái dưới nước lớn hơn $100\\%$.",
+        "Vì thực vật phù du không thuộc bậc dinh dưỡng cấp 1."
+      ],
+      "answer": 1,
+      "explanation": "Dù sinh khối tại một thời điểm (standing crop) của thực vật phù du nhỏ hơn, tốc độ tái tạo sinh khối theo thời gian của chúng rất lớn nên vẫn nuôi sống được bậc trên."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Trong dòng năng lượng đi qua hệ sinh thái, phần lớn năng lượng bị mất đi khi chuyển từ bậc dinh dưỡng thấp lên bậc dinh dưỡng cao liền kề (khoảng $70\\%$) là do quá trình nào?",
+      "options": [
+        "Hoạt động hô hấp tế bào tỏa nhiệt của sinh vật.",
+        "Sự tích lũy vào sinh khối mới của sinh vật tiêu thụ.",
+        "Quá trình quang hợp của sinh vật sản xuất.",
+        "Sự cố định đạm của vi khuẩn đất."
+      ],
+      "answer": 0,
+      "explanation": "Khoảng $70\\%$ năng lượng bị tiêu hao qua hô hấp (tỏa nhiệt), khoảng $10\\%$ mất qua chất thải/bài tiết, khoảng $10\\%$ qua bộ phận rơi rụng/không sử dụng, chỉ khoảng $10\\%$ truyền lên bậc trên."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Mối liên hệ giữa sản lượng sinh vật sơ cấp thô ($GPP$), sản lượng sinh vật sơ cấp tinh ($NPP$) và năng lượng tiêu hao cho hô hấp của sinh vật sản xuất ($R$) được biểu diễn bằng công thức nào?",
+      "options": [
+        "$NPP = GPP + R$.",
+        "$NPP = GPP - R$.",
+        "$GPP = NPP - R$.",
+        "$R = GPP + NPP$."
+      ],
+      "answer": 1,
+      "explanation": "Sản lượng sơ cấp tinh ($NPP$) là phần năng lượng hóa học tích lũy trong sinh khối thực vật sau khi đã trừ đi phần tiêu hao cho hô hấp ($R$), sẵn sàng cho các bậc dinh dưỡng cao hơn."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Trong một hệ sinh thái đồng cỏ, năng lượng tích lũy ở bậc dinh dưỡng cấp 1 là $2{,}5 \times 10^6\text{ kcal}$, ở bậc dinh dưỡng cấp 2 là $2{,}0 \times 10^5\text{ kcal}$ và ở bậc dinh dưỡng cấp 3 là $2{,}4 \times 10^4\text{ kcal}$. Hiệu suất sinh thái giữa bậc dinh dưỡng cấp 3 so với bậc dinh dưỡng cấp 2 là bao nhiêu?",
+      "options": [
+        "$8\\%$.",
+        "$12\\%$.",
+        "$10\\%$.",
+        "$0{,}96\\%$."
+      ],
+      "answer": 1,
+      "explanation": "Hiệu suất sinh thái $H_{3/2} ="
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Giả sử hiệu suất sinh thái giữa các bậc dinh dưỡng kế tiếp trong chuỗi thức ăn $\text{Thực vật}\nightarrow \text{Sâu ăn lá}\nightarrow \text{Chim ăn sâu}\nightarrow \text{Diểu hâu}$ đều bằng $10\\%$. Nếu sản lượng của thực vật là $10^6\text{ kcal}$ thì năng lượng tích lũy ở diều hâu là bao nhiêu?",
+      "options": [
+        "$10^5\text{ kcal}$.",
+        "$10^4\text{ kcal}$.",
+        "$10^3\text{ kcal}$.",
+        "$10^2\text{ kcal}$."
+      ],
+      "answer": 2,
+      "explanation": "Diều hâu ở bậc dinh dưỡng cấp 4 (qua 3 lần chuyển bậc): $E_4 = 10^6 \times (0{,}1)^3 = 10^3\text{ kcal}$."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Tại sao trong tự nhiên, một chuỗi thức ăn trên cạn thường hiếm khi kéo dài quá $4 - 5$ mắt xích?",
+      "options": [
+        "Vì không có đủ số lượng loài động vật ăn thịt trên Trái Đất.",
+        "Vì năng lượng bị thất thoát rất lớn qua mỗi bậc dinh dưỡng, đến bậc cao không còn đủ năng lượng duy trì quần thể mới.",
+        "Vì sinh vật phân giải ngăn cản sự hình thành bậc dinh dưỡng cấp 6.",
+        "Vì vật chất chỉ đi theo một chiều và không được tái tuần hoàn."
+      ],
+      "answer": 1,
+      "explanation": "Do mỗi bậc chỉ chuyển tiếp khoảng $10\\%$ năng lượng lên bậc trên, năng lượng suy giảm theo cấp số nhân khiến chuỗi thức ăn bị giới hạn chiều dài."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Cho lưới thức ăn gồm các loài: Cỏ ($A$) là thức ăn của thỏ ($B$), chuột ($C$) và châu chấu ($D$). Cáo ($E$) ăn thỏ và chuột; rắn ($F$) ăn chuột và ếch ($G$); ếch ăn châu chấu; đại bàng ($H$) ăn thỏ, cáo và rắn. Lưới thức ăn này có bao nhiêu chuỗi thức ăn?",
+      "options": [
+        "4.",
+        "5.",
+        "6.",
+        "7."
+      ],
+      "answer": 1,
+      "explanation": "Các chuỗi thức ăn gồm: (1) $A \to B \to H$; (2) $A \to B \to E \to H$; (3) $A \to C \to E \to H$; (4) $A \to C \to F \to H$; (5) $A \to D \to G \to F \to H$. Tổng cộng 5 chuỗi."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Hệ sinh thái, dòng năng lượng và tháp sinh thái",
+      "question": "Sự khác biệt cơ bản giữa trao đổi vật chất và dòng năng lượng trong hệ sinh thái là gì?",
+      "options": [
+        "Vật chất được tuần hoàn liên tục qua các chu trình sinh – địa – hóa, còn năng lượng đi theo một chiều từ Mặt Trời qua các bậc dinh dưỡng rồi thoát ra môi trường dưới dạng nhiệt.",
+        "Năng lượng được tuần hoàn khép kín giữa sinh vật và môi trường, còn vật chất chỉ đi theo một chiều.",
+        "Cả vật chất và năng lượng đều được tái sử dụng $100\\%$ trong quần xã sinh vật.",
+        "Vật chất chỉ di chuyển ở hệ sinh thái trên cạn, còn năng lượng chỉ chuyển hóa ở hệ sinh thái dưới nước."
+      ],
+      "answer": 0,
+      "explanation": "Hệ sinh thái là hệ mở về năng lượng (dòng một chiều, cần cung cấp liên tục từ Mặt Trời) và gần như khép kín về vật chất (tái tuần hoàn nhờ sinh vật phân giải)."
+    }
+  ]
+}

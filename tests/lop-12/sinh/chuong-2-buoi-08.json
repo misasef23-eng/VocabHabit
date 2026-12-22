@@ -1,0 +1,95 @@
+{
+  "testId": "SINH12-C2-B08",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Di truyền nhiễm sắc thể",
+  "title": "Bài 8: Thực hành quan sát đột biến NST",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành quan sát đột biến NST",
+      "question": "Trong bài thực hành quan sát một số dạng đột biến NST trên tiêu bản cố định, nguyên lí để nhận biết một bộ NST có bị đột biến hay không là gì?",
+      "options": [
+        "Quan sát dưới kính hiển vi và so sánh hình dạng, kích thước, số lượng các NST trong tiêu bản với bộ NST lưỡng bội bình thường cùng loài.",
+        "Đo nhiệt độ nóng chảy của mẫu tiêu bản cố định.",
+        "Nhỏ nước ép dứa tươi lên tiêu bản để tách chiết DNA.",
+        "So sánh màu sắc của lá cây với bảng màu tiêu chuẩn."
+      ],
+      "answer": 0,
+      "explanation": "Dựa vào sự đối chiếu hình dạng, kích thước và số lượng các NST trên tiêu bản với bộ NST bình thường cùng loài để phát hiện đột biến cấu trúc hay số lượng NST."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành quan sát đột biến NST",
+      "question": "Khi sử dụng kính hiển vi quang học để quan sát tiêu bản bộ NST, thứ tự chuyển đổi các vật kính đúng quy trình từ lúc bắt đầu tìm mẫu đến lúc quan sát rõ nhất là gì?",
+      "options": [
+        "Vật kính $100\\times \\rightarrow 40\\times \\rightarrow 10\\times$.",
+        "Vật kính $10\\times \\rightarrow 40\\times$ (nhỏ dầu soi kính) $\\rightarrow 100\\times$ (chỉnh ốc vi cấp).",
+        "Vật kính $40\\times \\rightarrow 10\\times \\rightarrow 100\\times$.",
+        "Dùng ngay vật kính $100\\times$ không cần dầu soi kính."
+      ],
+      "answer": 1,
+      "explanation": "Quy trình chuẩn: dùng vật kính $10\\times$ tìm bộ NST phân tán đều đưa vào giữa hiển vi trường $\\rightarrow$ chuyển $40\\times$ chỉnh rõ rồi nhỏ 1 giọt dầu soi kính $\\rightarrow$ chuyển $100\\times$ và chỉnh ốc vi cấp."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành quan sát đột biến NST",
+      "question": "Trong quy trình quan sát bộ NST bằng vật kính $100\\times$, tại sao cần nhỏ một giọt dầu soi kính lên vùng tiêu bản nằm giữa hiển vi trường trước khi chuyển sang vật kính $100\\times$?",
+      "options": [
+        "Để hoà tan lớp kính bảo vệ trên tiêu bản cố định.",
+        "Để nhuộm màu xanh cho các nhiễm sắc thể.",
+        "Để tăng độ hội tụ ánh sáng và độ phân giải của vật kính dầu $100\\times$, giúp quan sát hình ảnh NST sắc nét nhất.",
+        "Để ngăn các tế bào trên tiêu bản cố định không bị chết."
+      ],
+      "answer": 2,
+      "explanation": "Vật kính $100\\times$ là vật kính dầu, cần giọt dầu soi kính để giảm khúc xạ ánh sáng, giúp hình ảnh NST rõ nét nhất khi chỉnh ốc vi cấp."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành quan sát đột biến NST",
+      "question": "Sau khi kết thúc việc quan sát tiêu bản NST bằng vật kính $100\\times$, thao tác bắt buộc cần thực hiện ngay để bảo quản thiết bị là gì?",
+      "options": [
+        "Rửa trực tiếp vật kính dưới vòi nước sạch.",
+        "Dùng giấy lau chuyên dụng lau sạch dầu soi kính dính trên vật kính và trên tiêu bản.",
+        "Hơ nóng vật kính trên ngọn lửa đèn cồn cho dầu bay hơi.",
+        "Để nguyên lớp dầu trên vật kính cho lần thực hành sau."
+      ],
+      "answer": 1,
+      "explanation": "Sau khi dùng vật kính $100\\times$, phải dùng giấy lau chuyên dụng lau sạch dầu dính trên vật kính và tiêu bản để tránh làm mờ, hỏng thấu kính."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành quan sát đột biến NST",
+      "question": "Nếu tình cờ phát hiện một cây trồng có kích thước thân, lá và các cơ quan sinh dưỡng to hơn hẳn so với các cây bình thường cùng loài và biết chắc là cây đột biến NST, thì khả năng cao nhất đây là dạng đột biến nào?",
+      "options": [
+        "Đột biến mất đoạn NST.",
+        "Đột biến thể không ($2n-2$).",
+        "Đột biến đa bội.",
+        "Đột biến đảo đoạn NST."
+      ],
+      "answer": 2,
+      "explanation": "Các cơ thể thực vật đa bội thường có kích thước tế bào và cơ quan sinh dưỡng (thân, lá, hoa, quả) to hơn hẳn so với cây lưỡng bội bình thường cùng loài."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành quan sát đột biến NST",
+      "question": "Để kiểm chứng chắc chắn cây trồng có kích thước cơ quan sinh dưỡng to bất thường đúng là thể đột biến đa bội như dự đoán, cách làm trực tiếp và chính xác nhất là gì?",
+      "options": [
+        "Cân khối lượng toàn bộ quả của cây đó.",
+        "Đem trồng cây đó trong bóng tối xem lá có bị vàng không.",
+        "Làm tiêu bản tế bào (như tế bào rễ đang phân chia) để quan sát và đếm số lượng NST dưới kính hiển vi, so sánh với bộ NST lưỡng bội ($2n$) bình thường cùng loài.",
+        "Cho cây đó hút nước rửa bát để kiểm tra độ bền màng tế bào."
+      ],
+      "answer": 2,
+      "explanation": "Làm tiêu bản tế bào và đếm số lượng NST ở kì giữa dưới kính hiển vi rồi đối chiếu với bộ NST $2n$ bình thường sẽ khẳng định chính xác mức bội thể ($3n, 4n...$) của cây."
+    }
+  ]
+}

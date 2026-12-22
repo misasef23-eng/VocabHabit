@@ -1,0 +1,39 @@
+{
+  "testId": "TOAN12-C1-B02",
+  "grade": "12",
+  "subject": "Toán",
+  "chapter": "Chương 1: Ứng dụng đạo hàm để khảo sát hàm số",
+  "title": "Bài 2: Cực trị của hàm số",
+  "date": "2026-12-24",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Cực trị hàm bậc ba",
+      "question": "Điểm cực tiểu của hàm số $y = x^3 - 3x + 1$ là:",
+      "options": [
+        "$x = 1$",
+        "$x = -1$",
+        "$x = 0$",
+        "$x = 2$"
+      ],
+      "answer": 0,
+      "explanation": "$y' = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$. Đổi dấu từ âm sang dương qua $x = 1$ nên $x = 1$ là điểm cực tiểu."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Số điểm cực trị",
+      "question": "Hàm số $y = x^4 - 2x^2 + 3$ có bao nhiêu điểm cực trị?",
+      "options": [
+        "$3$",
+        "$1$",
+        "$2$",
+        "$0$"
+      ],
+      "answer": 0,
+      "explanation": "Hàm trùng phương có $a \\cdot b = 1 \\cdot (-2) < 0$ nên có 3 điểm cực trị."
+    }
+  ]
+}

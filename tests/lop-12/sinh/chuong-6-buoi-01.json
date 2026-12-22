@@ -1,0 +1,207 @@
+{
+  "testId": "SINH12-C6-B01",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 6: Phát sinh và phát triển sự sống trên Trái Đất",
+  "title": "Bài 1: Tiến hoá lớn và phát sinh sự sống",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Tiến hoá lớn là gì?",
+      "options": [
+        "Quá trình thay đổi tần số allele trong một quần thể qua vài thế hệ.",
+        "Quá trình tiến hoá hình thành loài và các đơn vị phân loại trên loài (chi, họ, bộ...) và toàn bộ sinh giới, diễn ra ở quy mô lớn trong thời gian hàng trăm triệu đến hàng tỉ năm.",
+        "Quá trình hình thành các giống cây trồng, vật nuôi mới nhờ lai tạo.",
+        "Quá trình biến đổi kích thước cơ thể của sinh vật từ nhỏ đến lớn."
+      ],
+      "answer": 1,
+      "explanation": "Tiến hoá lớn diễn ra ở quy mô lớn và thời gian địa chất rất dài, hình thành các loài, các đơn vị phân loại trên loài và toàn bộ sinh giới."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Quá trình phát sinh và phát triển sự sống trên Trái Đất được chia thành ba giai đoạn theo đúng trình tự nào sau đây?",
+      "options": [
+        "Tiến hoá hoá học -> Tiến hoá tiền sinh học -> Tiến hoá sinh học.",
+        "Tiến hoá tiền sinh học -> Tiến hoá hoá học -> Tiến hoá sinh học.",
+        "Tiến hoá sinh học -> Tiến hoá hoá học -> Tiến hoá tiền sinh học.",
+        "Tiến hoá hoá học -> Tiến hoá sinh học -> Tiến hoá tiền sinh học."
+      ],
+      "answer": 0,
+      "explanation": "Sự sống trên Trái Đất trải qua ba giai đoạn nối tiếp nhau: tiến hoá hoá học (tạo chất hữu cơ), tiến hoá tiền sinh học (tạo tế bào sơ khai) và tiến hoá sinh học (phát triển toàn bộ sinh giới)."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Tiến hoá hoá học xảy ra trên Trái Đất cách đây hơn $4$ tỉ năm có bản chất là gì?",
+      "options": [
+        "Quá trình hình thành các tế bào nhân thực đầu tiên.",
+        "Quá trình hình thành các hợp chất hữu cơ từ các chất vô cơ.",
+        "Quá trình hình thành các loài động vật có xương sống đầu tiên.",
+        "Quá trình hình thành các protobiont có màng lipid."
+      ],
+      "answer": 1,
+      "explanation": "Tiến hoá hoá học là quá trình hình thành các hợp chất hữu cơ (đơn giản đến phức tạp) từ các chất vô cơ trên Trái Đất nguyên thuỷ."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Hai nhà khoa học nào đã đề xuất giả thuyết \"súp tiền sinh học\" vào những năm 1920 về sự hình thành tự phát các hợp chất hữu cơ đơn giản trong đại dương nước nóng nguyên thuỷ?",
+      "options": [
+        "Watson và Crick.",
+        "Darwin và Wallace.",
+        "Oparin và Haldane.",
+        "Miller và Urey."
+      ],
+      "answer": 2,
+      "explanation": "Vào những năm 1920, Oparin (nhà sinh hoá học Nga) và Haldane (nhà sinh lí học, di truyền học Scotland) đã đề xuất giả thuyết súp tiền sinh học."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Trong thí nghiệm nổi tiếng vào những năm 1950 của Stanley Miller và Harold Urey kiểm chứng giả thuyết Oparin – Haldane (Hình 22.1), hỗn hợp khí mô phỏng bầu khí quyển nguyên thuỷ của Trái Đất gồm những khí nào?",
+      "options": [
+        "$O_2, CO_2, N_2$ và hơi nước.",
+        "$CH_4, NH_3, H_2$ và hơi nước ($H_2O$).",
+        "$O_2, CH_4, SO_2$ và $H_2$.",
+        "$N_2, O_3, CO_2$ và $NH_3$."
+      ],
+      "answer": 1,
+      "explanation": "Thí nghiệm Miller – Urey sử dụng hỗn hợp khí không có oxygen gồm hơi nước ($H_2O$), methane ($CH_4$), ammonia ($NH_3$) và hydrogen ($H_2$) cùng nguồn phóng tia lửa điện mô phỏng sấm sét."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Sau một tuần thực hiện thí nghiệm mô phỏng khí quyển nguyên thuỷ của Miller và Urey, kết quả thu được nào sau đây là chính xác?",
+      "options": [
+        "Tạo ra được tế bào vi khuẩn sống có khả năng tự phân đôi.",
+        "$15\\%$ lượng carbon trong khí methane chuyển thành các hợp chất hữu cơ đơn giản ($CH_2O, HCN$), sau đó kết hợp tạo $HCOOH$, urea ($NH_2CONH_2$) và một số amino acid như glycine, alanine.",
+        "Tạo ra ngay được các phân tử DNA mạch kép hoàn chỉnh.",
+        "Không thu được bất kì hợp chất hữu cơ nào vì thiếu khí oxygen."
+      ],
+      "answer": 1,
+      "explanation": "Sau một tuần phóng tia lửa điện, $15\\%$ carbon trong $CH_4$ chuyển thành các chất hữu cơ đơn giản rồi tạo thành axit formic, urea và các amino acid như glycine và alanine."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Thiên thạch Murchison ($4,5$ tỉ năm tuổi) rơi xuống Australia năm 1969 có chứa hơn $80$ loại amino acid, lipid, đường đơn và uracil là bằng chứng ủng hộ giả thuyết nào?",
+      "options": [
+        "Giả thuyết nội cộng sinh.",
+        "Giả thuyết súp tiền sinh học.",
+        "Giả thuyết hợp chất hữu cơ đầu tiên trên Trái Đất đến từ vũ trụ (nhờ các thiên thạch).",
+        "Giả thuyết chọn lọc nhân tạo."
+      ],
+      "answer": 2,
+      "explanation": "Việc tìm thấy nhiều hợp chất hữu cơ sinh học trên thiên thạch Murchison ủng hộ giả thuyết các hợp chất hữu cơ đầu tiên có thể đến từ vũ trụ."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Giai đoạn tiến hoá tiền sinh học (diễn ra cách đây khoảng $4,2 - 3,8$ tỉ năm) dẫn đến kết quả cuối cùng là sự hình thành cấu trúc nào?",
+      "options": [
+        "Các hợp chất vô cơ đơn giản.",
+        "Các tế bào sơ khai và tế bào nhân sơ đầu tiên trên Trái Đất.",
+        "Các sinh vật nhân thực đa bào có mô và cơ quan.",
+        "Các loài động vật có xương sống đầu tiên."
+      ],
+      "answer": 1,
+      "explanation": "Tiến hoá tiền sinh học hình thành nên các tế bào sơ khai (từ protobiont) và kết quả là tạo nên tế bào nhân sơ đầu tiên trên Trái Đất."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Trong giai đoạn tiến hoá tiền sinh học, cấu trúc được hình thành khi các phân tử lipid (đặc biệt là phospholipid) trong nước tạo lớp màng bao bọc lấy các phân tử hữu cơ được gọi là gì?",
+      "options": [
+        "Nucleosome.",
+        "Protobiont (siêu giọt / microsphere).",
+        "Operon.",
+        "Ribosome."
+      ],
+      "answer": 1,
+      "explanation": "Phospholipid trong nước tự lắp ráp thành lớp màng bao bọc các đại phân tử hữu cơ tạo thành protobiont (siêu giọt / microsphere)."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Một protobiont cần có những đặc tính nào để trở thành tế bào sơ khai?",
+      "options": [
+        "Chỉ cần có kích thước lớn hơn $1\text{ mm}$.",
+        "Có khả năng tăng kích thước, chuyển hoá vật chất và năng lượng, và có thể phân đôi (sinh sản).",
+        "Phải có đầy đủ nhân hoàn chỉnh, ti thể và lục lạp.",
+        "Phải có khả năng quang hợp giải phóng khí oxygen."
+      ],
+      "answer": 1,
+      "explanation": "Protobiont chứa tập hợp đại phân tử hữu cơ giúp nó tăng kích thước, chuyển hoá vật chất – năng lượng và tự phân đôi (sinh sản) sẽ hình thành nên tế bào sơ khai."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Hoá thạch tế bào nhân sơ cổ nhất từng được phát hiện có tuổi cách đây khoảng bao nhiêu năm?",
+      "options": [
+        "$4,6$ tỉ năm.",
+        "$4,2$ tỉ năm.",
+        "$3,5$ tỉ năm.",
+        "$1,8$ tỉ năm."
+      ],
+      "answer": 2,
+      "explanation": "Hoá thạch tế bào nhân sơ cổ nhất có tuổi $3,5$ tỉ năm, còn tế bào nhân thực cổ nhất có tuổi $1,8$ tỉ năm."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Theo Hình 22.2 và thuyết nội cộng sinh, màng nhân, hệ thống lưới nội chất, ti thể và lục lạp ở tế bào nhân thực được hình thành theo cơ chế nào?",
+      "options": [
+        "Đều hình thành do sự gấp nếp vào trong của màng sinh chất.",
+        "Màng nhân và lưới nội chất hình thành do màng sinh chất gấp nếp vào trong; ti thể hình thành do tế bào nhân thực sơ khai thực bào vi khuẩn dị dưỡng hiếu khí; lục lạp hình thành do thực bào vi khuẩn lam.",
+        "Ti thể và lục lạp hình thành từ sự gấp nếp của màng nhân.",
+        "Lục lạp hình thành trước ti thể nhờ thực bào vi khuẩn kị khí."
+      ],
+      "answer": 1,
+      "explanation": "Màng tế bào nhân sơ gấp nếp tạo màng nhân và lưới nội chất; sau đó qua nội cộng sinh: thực bào vi khuẩn hiếu khí tạo ti thể và thực bào vi khuẩn lam tạo lục lạp."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Sắp xếp đúng trình tự các sự kiện tiến hoá sau đây:\n(1) Các chất vô cơ tổng hợp thành chất hữu cơ đơn giản.\n(2) Hình thành tế bào nhân sơ.\n(3) Protobiont mang đặc tính sống hình thành tế bào sơ khai.\n(4) Hình thành tế bào nhân thực mang ti thể.\n(5) Hình thành tế bào nhân thực mang cả ti thể và lục lạp.",
+      "options": [
+        "(1) -> (3) -> (2) -> (4) -> (5).",
+        "(1) -> (2) -> (3) -> (4) -> (5).",
+        "(3) -> (1) -> (2) -> (5) -> (4).",
+        "(1) -> (3) -> (4) -> (2) -> (5)."
+      ],
+      "answer": 0,
+      "explanation": "Trình tự tiến hoá: chất hữu cơ đơn giản -> protobiont tạo tế bào sơ khai -> tế bào nhân sơ -> tế bào nhân thực có ti thể -> tế bào nhân thực có ti thể và lục lạp."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Tiến hoá lớn và phát sinh sự sống",
+      "question": "Nhận định nào sau đây phân biệt đúng mối quan hệ giữa tiến hoá nhỏ và tiến hoá lớn?",
+      "options": [
+        "Tiến hoá nhỏ và tiến hoá lớn là hai quá trình hoàn toàn độc lập, không có mối liên hệ nào với nhau.",
+        "Tiến hoá nhỏ diễn ra ở quy mô quần thể dẫn đến hình thành loài mới (thường khác biệt ít, cùng chi); tiến hoá lớn diễn ra trên quy mô địa chất kéo dài kết hợp các biến cố địa chất lớn làm hình thành các đơn vị phân loại trên loài và toàn bộ sinh giới.",
+        "Tiến hoá lớn xảy ra trước rồi mới dẫn đến tiến hoá nhỏ.",
+        "Tiến hoá nhỏ chỉ chịu tác động của đột biến, còn tiến hoá lớn chỉ chịu tác động của giao phối không ngẫu nhiên."
+      ],
+      "answer": 1,
+      "explanation": "Sự phát sinh chủng loại là kết quả tổng hợp của tiến hoá nhỏ (biến đổi vốn gene quần thể tạo loài mới) và tiến hoá lớn (các biến đổi quy mô lớn qua thời gian địa chất tạo các đơn vị phân loại trên loài)."
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "testId": "SINH11-C1-B02",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 2: Trao đổi nước và khoáng ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 42,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Nước chiếm khoảng bao nhiêu phần trăm khối lượng tươi của cơ thể thực vật?",
+      "options": [
+        "30 – 50%.",
+        "50 – 65%.",
+        "70 – 90%.",
+        "95 – 99%."
+      ],
+      "answer": 2,
+      "explanation": "Nước chiếm khoảng 70 – 90% khối lượng tươi của thực vật và chi phối hầu hết các quá trình sinh lí trong cây."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Trong hơn 50 nguyên tố hoá học có mặt trong cơ thể thực vật, có khoảng bao nhiêu nguyên tố được xem là nguyên tố khoáng thiết yếu?",
+      "options": [
+        "10 nguyên tố.",
+        "17 nguyên tố.",
+        "25 nguyên tố.",
+        "32 nguyên tố."
+      ],
+      "answer": 1,
+      "explanation": "Cơ thể thực vật chứa hơn 50 nguyên tố nhưng chỉ khoảng 17 nguyên tố được xem là thiết yếu (thiếu chúng cây không hoàn thành được chu kì sống)."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Nhóm nguyên tố nào sau đây chỉ gồm các nguyên tố khoáng đa lượng đối với thực vật?",
+      "options": [
+        "$Ca$, $Mg$, $N$, $P$, $K$, $S$.",
+        "$N$, $P$, $K$, $Fe$, $Mn$, $Zn$.",
+        "$Ca$, $Mg$, $Cl$, $Mo$, $S$, $K$.",
+        "$Cl$, $Fe$, $Mn$, $Mo$, $Zn$, $N$."
+      ],
+      "answer": 0,
+      "explanation": "Theo Bảng 2.1 SGK, các nguyên tố đa lượng gồm Ca, Mg, N, P, K, S; còn Cl, Fe, Mn, Mo, Zn là các nguyên tố vi lượng."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Nguyên tố khoáng nào là thành phần cấu tạo của diệp lục và tham gia hoạt hoá enzyme liên quan đến sự vận chuyển gốc phosphate?",
+      "options": [
+        "Sắt ($Fe$).",
+        "Magnesium ($Mg$).",
+        "Calcium ($Ca$).",
+        "Potassium ($K$)."
+      ],
+      "answer": 1,
+      "explanation": "$Mg$ (hấp thụ dạng $Mg^{2+}$) là thành phần của phân tử diệp lục và hoạt hoá enzyme vận chuyển gốc phosphate."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Học sinh thường nhầm lẫn vai trò của sắt ($Fe$) và magnesium ($Mg$) đối với diệp lục. Phát biểu nào sau đây chính xác?",
+      "options": [
+        "Cả $Fe$ và $Mg$ đều là nguyên tố đa lượng cấu tạo nên nhân phân tử diệp lục.",
+        "$Fe$ là thành phần cấu tạo diệp lục, còn $Mg$ chỉ hoạt hoá enzyme tổng hợp diệp lục.",
+        "$Mg$ là thành phần cấu tạo diệp lục, còn $Fe$ là thành phần của cytochrome và hoạt hoá các enzyme tổng hợp diệp lục.",
+        "$Fe$ và $Mg$ đều không liên quan đến quá trình hình thành diệp lục."
+      ],
+      "answer": 2,
+      "explanation": "$Mg$ nằm trong cấu trúc phân tử diệp lục, còn $Fe$ (dạng $Fe^{2+}, Fe^{3+}$) là thành phần cytochrome và hoạt hoá enzyme tổng hợp diệp lục nên thiếu $Fe$ lá cũng bị vàng."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Nguyên tố nào sau đây có vai trò điều tiết áp suất thẩm thấu của tế bào và tham gia thúc đẩy quá trình vận chuyển sản phẩm quang hợp về cơ quan dự trữ?",
+      "options": [
+        "Phosphorus ($P$).",
+        "Sulfur ($S$).",
+        "Potassium ($K$).",
+        "Molybdenum ($Mo$)."
+      ],
+      "answer": 2,
+      "explanation": "Potassium ($K^+$) điều tiết áp suất thẩm thấu tế bào (đóng mở khí khổng) và thúc đẩy vận chuyển sản phẩm quang hợp về cơ quan dự trữ."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Nguyên tố vi lượng nào tham gia vào quá trình dinh dưỡng nitrogen ở thực vật như cố định $N_2$ và khử nitrate?",
+      "options": [
+        "Chlorine ($Cl$).",
+        "Zinc ($Zn$).",
+        "Manganese ($Mn$).",
+        "Molybdenum ($Mo$)."
+      ],
+      "answer": 3,
+      "explanation": "Molybdenum (hấp thụ dạng $MoO_4^{2-}$) là thành phần/yếu tố tham gia cố định $N_2$ và quá trình khử nitrate."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Thực vật hấp thụ phosphorus từ đất chủ yếu dưới dạng ion nào sau đây?",
+      "options": [
+        "$P^{3+}$ và $PO_3^-$.",
+        "$PO_4^{3-}$ và $H_2PO_4^-$.",
+        "$P_2O_5$ và $HPO_4^{2-}$.",
+        "$PH_3$ và $PO_4^{3-}$."
+      ],
+      "answer": 1,
+      "explanation": "Theo Bảng 2.1, dạng hấp thụ của Phosphorus (P) ở thực vật là $PO_4^{3-}$ và $H_2PO_4^-$."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Quá trình trao đổi nước ở cơ thể thực vật trên cạn diễn ra theo ba giai đoạn kế tiếp nhau là gì?",
+      "options": [
+        "Quang hợp ở lá $\\rightarrow$ Vận chuyển ở thân $\\rightarrow$ Hấp thụ ở rễ.",
+        "Hấp thụ nước ở rễ $\\rightarrow$ Vận chuyển nước ở thân $\\rightarrow$ Thoát hơi nước ở lá.",
+        "Hấp thụ nước ở lá $\\rightarrow$ Thoát hơi nước ở thân $\\rightarrow$ Dự trữ nước ở rễ.",
+        "Vận chuyển nước ở rễ $\\rightarrow$ Hấp thụ nước ở thân $\\rightarrow$ Thoát hơi nước ở lá."
+      ],
+      "answer": 1,
+      "explanation": "Ba giai đoạn của trao đổi nước ở cây là: hấp thụ nước ở rễ, vận chuyển nước ở thân và thoát hơi nước ở lá."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Đặc điểm cấu tạo nào của tế bào lông hút giúp rễ thực vật trên cạn hấp thụ nước hiệu quả?",
+      "options": [
+        "Thành tế bào dày, phủ lớp cutin chống thấm nước, không bào nhỏ.",
+        "Thành tế bào mỏng, không phủ cutin, có không bào trung tâm lớn chứa nhiều chất tan.",
+        "Tế bào đã chết, hoá gỗ toàn bộ để tạo lực hút cơ học mạnh.",
+        "Có nhiều lục lạp giúp quang hợp tạo đường trực tiếp ở rễ."
+      ],
+      "answer": 1,
+      "explanation": "Tế bào lông hút có thành mỏng không phủ cutin nên dễ thấm nước, không bào trung tâm lớn giàu chất tan tạo áp suất thẩm thấu lớn."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Thực vật thuỷ sinh hấp thụ nước và chất khoáng từ môi trường nước chủ yếu qua bộ phận nào?",
+      "options": [
+        "Chỉ qua tế bào lông hút ở rễ.",
+        "Chỉ qua khí khổng ở mặt dưới lá.",
+        "Qua tế bào biểu bì của hầu hết các cơ quan.",
+        "Qua lớp cutin dày phủ trên thân."
+      ],
+      "answer": 2,
+      "explanation": "Khác với thực vật trên cạn hấp thụ chủ yếu qua lông hút của rễ, thực vật thuỷ sinh hấp thụ nước và khoáng qua tế bào biểu bì của hầu hết các cơ quan."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Rễ cây hấp thụ nước từ đất theo cơ chế nào?",
+      "options": [
+        "Cơ chế thụ động (thẩm thấu), từ đất (nhược trương) vào tế bào lông hút (ưu trương).",
+        "Cơ chế chủ động, tiêu tốn năng lượng ATP để bơm nước ngược chiều gradient thế nước.",
+        "Cơ chế nhập bào, nhờ màng sinh chất lõm vào bọc các giọt nước.",
+        "Cơ chế vận chuyển tích cực qua bơm $K^+$ trên thành tế bào."
+      ],
+      "answer": 0,
+      "explanation": "Dịch tế bào lông hút ưu trương hơn dịch đất (nồng độ chất tan cao hơn), nên nước di chuyển thụ động theo cơ chế thẩm thấu từ đất vào tế bào lông hút."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Nồng độ chất tan trong tế bào lông hút được duy trì ở mức cao hơn dịch đất là nhờ hai nguyên nhân nào?",
+      "options": [
+        "Quang hợp ở rễ tạo nhiều đường và lớp cutin ngăn mất nước.",
+        "Rễ hấp thụ ion khoáng, tích luỹ chất tan từ chuyển hoá và quá trình thoát hơi nước ở lá làm giảm hàm lượng nước ở tế bào phía dưới.",
+        "Sự phân giải lignin ở thành tế bào và sự đóng kín của khí khổng vào ban ngày.",
+        "Đai Caspary đẩy nước từ mạch gỗ quay ngược lại tế bào lông hút."
+      ],
+      "answer": 1,
+      "explanation": "Hai nguyên nhân duy trì nồng độ chất tan cao ở lông hút là: (1) hấp thụ ion khoáng và tích luỹ chất tan chuyển hoá; (2) thoát hơi nước ở lá làm giảm lượng nước ở các tế bào phía dưới."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "So với cơ chế hấp thụ nước ở rễ, cơ chế hấp thụ ion khoáng có điểm khác biệt cơ bản nào?",
+      "options": [
+        "Chỉ diễn ra theo cơ chế thụ động theo chiều gradient nồng độ.",
+        "Chỉ diễn ra theo cơ chế chủ động tiêu tốn năng lượng ATP.",
+        "Diễn ra theo cả hai cơ chế thụ động và chủ động (ngược chiều gradient nồng độ, cần năng lượng và chất mang).",
+        "Không phụ thuộc vào quá trình hô hấp của rễ cây."
+      ],
+      "answer": 2,
+      "explanation": "Nước chỉ hấp thụ thụ động (thẩm thấu), còn ion khoáng hấp thụ theo cả cơ chế thụ động (khuếch tán) và chủ động (ngược chiều gradient nồng độ, nhờ chất mang hoạt hoá bằng năng lượng)."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Khi nước và ion khoáng đi từ lông hút vào mạch gỗ của rễ theo con đường gian bào, đến lớp nội bì chúng gặp cấu trúc nào buộc phải đi xuyên qua màng tế bào nội bì?",
+      "options": [
+        "Cầu sinh chất.",
+        "Vành đai Caspary.",
+        "Bản rây.",
+        "Lớp cutin."
+      ],
+      "answer": 1,
+      "explanation": "Đai Caspary ở nội bì không thấm nước, buộc nước và khoáng đi theo con đường gian bào phải đi xuyên qua lớp màng tế bào nội bì để cây kiểm soát lượng chất khoáng vào mạch gỗ."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Trong con đường tế bào chất vận chuyển nước và khoáng từ lông hút vào mạch gỗ của rễ, các chất di chuyển từ tế bào này sang tế bào khác thông qua cấu trúc nào?",
+      "options": [
+        "Lỗ bên của mạch ống.",
+        "Khoảng gian bào giữa các tế bào vỏ.",
+        "Hệ thống cầu sinh chất.",
+        "Khí khổng ở biểu bì rễ."
+      ],
+      "answer": 2,
+      "explanation": "Theo con đường tế bào chất, nước và khoáng đi xuyên qua tế bào chất của các lớp tế bào trong rễ thông qua hệ thống cầu sinh chất để vào mạch gỗ ở trung trụ."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Mạch gỗ (xylem) được cấu tạo từ hai loại tế bào nào sau đây?",
+      "options": [
+        "Quản bào và mạch ống (đều là tế bào chết, thành thấm lignin).",
+        "Ống rây và tế bào kèm (đều là tế bào sống).",
+        "Quản bào (tế bào sống) và mạch ống (tế bào chết).",
+        "Tế bào biểu bì và tế bào nội bì thấm cutin."
+      ],
+      "answer": 0,
+      "explanation": "Mạch gỗ gồm quản bào và mạch ống; cả hai đều là tế bào chết, chỉ còn thành tế bào đã thấm lignin (hoá gỗ) xếp chồng lên nhau tạo ống rỗng dẫn nước."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Đặc điểm nào trên thành tế bào quản bào và mạch ống cho phép dòng mạch gỗ có thể vận chuyển nước và khoáng theo chiều ngang?",
+      "options": [
+        "Các bản rây có nhiều lỗ nhỏ.",
+        "Các lỗ bên trên thành quản bào và mạch ống.",
+        "Các tế bào kèm nằm dọc thân mạch.",
+        "Hệ thống cầu sinh chất giữa các tế bào chết."
+      ],
+      "answer": 1,
+      "explanation": "Ngoài lỗ ở đầu tận cùng để vận chuyển dọc, trên quản bào và mạch ống còn có các lỗ bên giúp dòng mạch gỗ vận chuyển theo chiều ngang."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Ba động lực chính giúp vận chuyển dòng mạch gỗ liên tục từ rễ lên đỉnh cây cao hàng trăm mét là gì?",
+      "options": [
+        "Lực đẩy áp suất rễ, lực hút của mạch rây, áp suất thẩm thấu của đất.",
+        "Lực đẩy của áp suất rễ, lực liên kết giữa các phân tử nước và lực bám vào thành mạch, lực kéo do thoát hơi nước ở lá.",
+        "Lực đẩy của quá trình quang hợp, lực hút của rễ, lực co bóp của thành mạch gỗ.",
+        "Sự chênh lệch áp suất thẩm thấu giữa cơ quan nguồn và cơ quan đích, lực bám dính, lực đẩy của rễ."
+      ],
+      "answer": 1,
+      "explanation": "Dòng mạch gỗ đi lên nhờ 3 động lực: áp suất rễ (động lực đầu dưới), lực liên kết giữa các phân tử nước & bám dính thành mạch (động lực trung gian) và lực kéo do thoát hơi nước ở lá (động lực đầu trên)."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Điểm khác biệt cơ bản về chiều vận chuyển của dòng mạch rây so với dòng mạch gỗ là gì?",
+      "options": [
+        "Dòng mạch rây chỉ vận chuyển một chiều từ rễ lên lá.",
+        "Dòng mạch rây chỉ vận chuyển một chiều từ lá xuống rễ.",
+        "Dòng mạch rây có thể vận chuyển theo hai hướng (từ lá xuống rễ hoặc từ cơ quan dự trữ lên cơ quan sử dụng), còn dòng mạch gỗ chỉ vận chuyển một chiều từ rễ lên lá.",
+        "Cả hai dòng đều vận chuyển hai chiều tuỳ thuộc vào thời điểm trong ngày."
+      ],
+      "answer": 2,
+      "explanation": "Học sinh hay nhầm mạch rây chỉ đi một chiều từ lá xuống rễ. Thực tế dịch mạch rây có thể đi hai hướng từ cơ quan nguồn (lá hoặc củ dự trữ khi nảy mầm) đến cơ quan đích (rễ, củ hoặc lá non, chồi non)."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Thành phần chính của dịch mạch rây là chất nào sau đây?",
+      "options": [
+        "Tinh bột.",
+        "Glucose.",
+        "Đường sucrose.",
+        "Cellulose."
+      ],
+      "answer": 2,
+      "explanation": "Dịch mạch rây có thành phần chính là đường sucrose, ngoài ra còn có amino acid, hormone, chất khoáng..."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Trong cấu tạo mạch rây (phloem), tế bào kèm có vai trò gì?",
+      "options": [
+        "Làm tăng độ cứng cơ học nhờ thành tế bào hoá gỗ dày.",
+        "Cung cấp năng lượng và nguyên liệu duy trì sự sống cho các tế bào ống rây.",
+        "Trực tiếp tạo ra lực kéo nước từ đất vào rễ.",
+        "Ngăn cản nước từ mạch gỗ chuyển sang mạch rây."
+      ],
+      "answer": 1,
+      "explanation": "Mạch rây gồm ống rây và tế bào kèm; tế bào kèm nằm dọc ống rây có nhiệm vụ cung cấp năng lượng và nguyên liệu duy trì hoạt động sống cho tế bào ống rây."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Ở cây trưởng thành, lượng nước thoát qua bề mặt lá (qua tầng cutin) thường chiếm tỉ lệ khoảng bao nhiêu?",
+      "options": [
+        "80 – 90%.",
+        "50 – 60%.",
+        "10 – 20%.",
+        "Dưới 1%."
+      ],
+      "answer": 2,
+      "explanation": "Ở cây non lớp cutin mỏng nên thoát hơi nước qua bề mặt lá tương đương qua khí khổng, nhưng khi cây trưởng thành cutin dày lên thì thoát qua bề mặt lá chỉ chiếm 10 – 20%."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Vì sao khi tế bào khí khổng trương nước thì khe khí khổng mở ra?",
+      "options": [
+        "Do thành ngoài dày và thành trong mỏng nên thành trong giãn nhanh hơn thành ngoài.",
+        "Do thành trong dày và thành ngoài mỏng nên khi trương nước thành ngoài giãn nhanh hơn làm cong tế bào, mở khe khí khổng.",
+        "Do toàn bộ thành tế bào khí khổng có độ dày đồng đều và giãn nở theo mọi hướng.",
+        "Do sự phân giải lớp cutin bao quanh lỗ khí khổng."
+      ],
+      "answer": 1,
+      "explanation": "Tế bào khí khổng có thành trong dày, thành ngoài mỏng; khi hút nước (trương nước), thành ngoài giãn mạnh hơn kéo thành trong cong theo, làm mở khí khổng."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Khi thực vật bị stress hạn hán, cơ chế nào sau đây làm khí khổng đóng lại để hạn chế mất nước?",
+      "options": [
+        "Cây tăng tổng hợp auxin thúc đẩy bơm $K^+$ vào tế bào khí khổng.",
+        "Cây tăng tổng hợp abscisic acid thúc đẩy bơm ion $K^+$ ra khỏi tế bào khí khổng, làm tế bào mất nước và xẹp xuống.",
+        "Cây tăng quang hợp mạnh trong tế bào khí khổng làm tăng nồng độ đường.",
+        "Tầng cutin tự động bao phủ hoàn toàn khe khí khổng."
+      ],
+      "answer": 1,
+      "explanation": "Khi bị stress (hạn hán), cây tăng tổng hợp abscisic acid, hormone này kích thích bơm $K^+$ ra khỏi tế bào khí khổng, làm giảm áp suất thẩm thấu, tế bào mất nước và đóng khí khổng."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Trong tổng lượng nước cây hấp thụ được từ đất, tỉ lệ nước bị mất đi qua quá trình thoát hơi nước là khoảng bao nhiêu?",
+      "options": [
+        "Khoảng 2%.",
+        "Khoảng 50%.",
+        "Khoảng 75%.",
+        "Khoảng 98%."
+      ],
+      "answer": 3,
+      "explanation": "Chỉ khoảng 2% lượng nước cây hấp thụ dùng cho các hoạt động sống, còn khoảng 98% thoát ra ngoài qua thoát hơi nước, tạo lực hút, giúp lấy $CO_2$ và hạ nhiệt độ lá."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Thực vật chỉ có thể hấp thụ trực tiếp nitrogen từ đất dưới hai dạng ion vô cơ nào?",
+      "options": [
+        "$N_2$ và $NH_3$.",
+        "$NO_2^-$ và $NO_3^-$.",
+        "$NH_4^+$ và $NO_3^-$.",
+        "$N_2O$ và $NH_4^+$."
+      ],
+      "answer": 2,
+      "explanation": "Thực vật không hấp thụ trực tiếp được $N_2$ tự do hay chất hữu cơ; cây chỉ hấp thụ nitrogen ở hai dạng vô cơ là $NH_4^+$ và $NO_3^-$."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Quá trình khử nitrate trong cơ thể thực vật diễn ra theo sơ đồ và hệ enzyme xúc tác nào sau đây?",
+      "options": [
+        "$NO_3^- \\xrightarrow{\\text{Nitrate reductase}} NO_2^- \\xrightarrow{\\text{Nitrite reductase}} NH_4^+$.",
+        "$NH_4^+ \\xrightarrow{\\text{Nitrite reductase}} NO_2^- \\xrightarrow{\\text{Nitrate reductase}} NO_3^-$.",
+        "$N_2 \\xrightarrow{\\text{Nitrate reductase}} NH_4^+ \\xrightarrow{\\text{Nitrite reductase}} NO_3^-$.",
+        "$NO_3^- \\xrightarrow{\\text{Nitrite reductase}} NO_2^- \\xrightarrow{\\text{Nitrate reductase}} N_2$."
+      ],
+      "answer": 0,
+      "explanation": "Quá trình khử nitrate chuyển dạng oxi hoá $NO_3^-$ thành $NO_2^-$ (nhờ nitrate reductase) rồi thành dạng khử $NH_4^+$ (nhờ nitrite reductase)."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Ý nghĩa sinh học quan trọng của quá trình hình thành amide (ví dụ: $NH_4^+ + \\text{Glutamic acid} \\rightarrow \\text{Glutamin}$) ở thực vật là gì?",
+      "options": [
+        "Tạo ra năng lượng ATP trực tiếp cho tế bào lông hút.",
+        "Giải độc cho tế bào khi lượng $NH_4^+$ tích luỹ quá nhiều, đồng thời là cơ chế dự trữ ammonium.",
+        "Chuyển hoá nitrogen hữu cơ thành khí $N_2$ thải ra không khí.",
+        "Thay thế hoàn toàn quá trình quang hợp tạo carbohydrate."
+      ],
+      "answer": 1,
+      "explanation": "Khi $NH_4^+$ tích luỹ nhiều sẽ gây độc cho tế bào, do đó kết hợp $NH_4^+$ với amino dicarboxylic tạo amide vừa giải độc vừa dự trữ ammonium."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Trong sản xuất nông nghiệp, nếu bón quá nhiều phân đạm (thừa nitrogen) cho cây lúa, ngô thì hiện tượng nào dễ xảy ra?",
+      "options": [
+        "Lá hoá vàng toàn bộ, cây còi cọc và chết sớm.",
+        "Thân và lá phát triển quá mạnh, cây yếu, dễ đổ ngã và dễ mắc sâu bệnh.",
+        "Rễ ngừng hấp thụ nước hoàn toàn và khí khổng đóng vĩnh viễn.",
+        "Hạt chín sớm bất thường, thân lùn và cứng."
+      ],
+      "answer": 1,
+      "explanation": "Thiếu N thì lá vàng, sinh trưởng chậm; ngược lại thừa N làm thân lá phát triển quá mạnh, mô yếu, cây dễ đổ và dễ nhiễm sâu bệnh."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Khi nhiệt độ vùng rễ tăng quá cao (trên $45^\\circ C$), khả năng hấp thụ nước và khoáng của cây sẽ thay đổi như thế nào?",
+      "options": [
+        "Tăng tỉ lệ thuận với nhiệt độ và đạt cực đại ở $60^\\circ C$.",
+        "Không thay đổi vì hấp thụ nước chỉ phụ thuộc vào ánh sáng.",
+        "Giảm mạnh hoặc ngừng hẳn do lông hút bị tổn thương hoặc chết, enzyme trao đổi chất bị biến đổi.",
+        "Chuyển hoàn toàn sang hấp thụ qua lá."
+      ],
+      "answer": 2,
+      "explanation": "Trong giới hạn sinh thái, tăng nhiệt độ làm tăng hấp thụ nước và khoáng; nhưng trên $45^\\circ C$, lông hút bị tổn thương/chết và enzyme bị biến tính làm giảm hoặc dừng hấp thụ."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Khi độ ẩm không khí tăng cao (ví dụ từ 40% lên 80%), quá trình trao đổi nước của cây bị ảnh hưởng như thế nào?",
+      "options": [
+        "Độ mở khí khổng tăng, tốc độ thoát hơi nước tăng mạnh.",
+        "Tỉ lệ hoạt động và độ mở khí khổng giảm, làm giảm cường độ thoát hơi nước và giảm lực hút nước.",
+        "Rễ ngừng hô hấp ngay lập tức do thiếu $O_2$ trong không khí.",
+        "Cây không thể thực hiện quá trình hấp thụ khoáng chủ động."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 2.11, độ ẩm không khí cao làm giảm tỉ lệ hoạt động và độ mở khí khổng, dẫn đến giảm cường độ thoát hơi nước và gián tiếp làm giảm hấp thụ nước, khoáng."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Vì sao khi rễ cây trồng trên cạn bị ngập úng trong thời gian dài, lá cây lại có biểu hiện héo dù xung quanh rễ có rất nhiều nước?",
+      "options": [
+        "Vì nước ngập làm rửa trôi toàn bộ lớp cutin trên lá.",
+        "Vì thiếu $O_2$ làm rễ giảm hô hấp hiếu khí, chuyển sang lên men tạo chất độc làm chết lông hút, cây không hút được nước.",
+        "Vì nước ngập làm nồng độ chất tan trong dịch đất thấp hơn dịch tế bào nên nước chảy ngược ra đất.",
+        "Vì rễ cây hút quá nhiều nước làm vỡ toàn bộ mạch gỗ trong thân."
+      ],
+      "answer": 1,
+      "explanation": "Đây là câu vận dụng rất hay gặp: ngập úng gây thiếu $O_2$ ở đất $\\rightarrow$ giảm hô hấp rễ, tích tụ chất độc từ lên men $\\rightarrow$ lông hút bị chết, rễ không hút được nước trong khi lá vẫn thoát hơi nước $\\rightarrow$ cây bị héo (hạn sinh lí)."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Trao đổi nước và khoáng ở TV",
+      "question": "Trong trồng trọt, vì sao phân hữu cơ (phân chuồng, phân xanh) thường được dùng để bón lót trước khi gieo trồng, còn phân vô cơ (đạm, kali) thường dùng để bón thúc?",
+      "options": [
+        "Vì phân hữu cơ chứa các ion khoáng tự do gây cháy rễ nếu bón thúc.",
+        "Vì phân hữu cơ phân giải chậm, cần thời gian để vi sinh vật khoáng hoá cung cấp dinh dưỡng lâu dài và cải tạo đất; phân vô cơ tan nhanh giúp cây hấp thụ kịp thời.",
+        "Vì phân vô cơ không tan trong nước nên phải rải lên mặt đất khi cây đã lớn.",
+        "Vì thực vật chỉ hấp thụ được phân hữu cơ ở giai đoạn hạt đang nảy mầm."
+      ],
+      "answer": 1,
+      "explanation": "Phân hữu cơ cần thời gian phân giải nhờ vi sinh vật đất thành muối khoáng cho cây hấp thụ và cải tạo đất nên bón lót; phân vô cơ dễ tan, cây hấp thụ ngay nên dùng bón thúc."
+    }
+  ]
+}

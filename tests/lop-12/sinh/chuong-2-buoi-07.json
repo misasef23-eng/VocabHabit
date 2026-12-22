@@ -1,0 +1,179 @@
+{
+  "testId": "SINH12-C2-B07",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Di truyền nhiễm sắc thể",
+  "title": "Bài 7: Di truyền học người và y học",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Ngành khoa học là một lĩnh vực của di truyền học người, chuyên nghiên cứu cơ chế phát sinh và di truyền của các bệnh để đề xuất biện pháp phòng tránh, chẩn đoán và chữa trị gọi là gì?",
+      "options": [
+        "Sinh học phân tử.",
+        "Di truyền y học.",
+        "Sinh thái học nhân văn.",
+        "Công nghệ tế bào thực vật."
+      ],
+      "answer": 1,
+      "explanation": "Di truyền học người thuộc nghiên cứu cơ bản, còn di truyền y học thuộc lĩnh vực nghiên cứu ứng dụng về cơ chế phát sinh, di truyền, phòng ngừa, chẩn đoán và chữa trị bệnh di truyền."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Trong sơ đồ phả hệ nghiên cứu di truyền người, các kí hiệu hình vuông tô đen và hình tròn màu trắng lần lượt biểu thị cho đối tượng nào?",
+      "options": [
+        "Nam bị bệnh và nữ bình thường.",
+        "Nữ bị bệnh và nam bình thường.",
+        "Nam bình thường và nữ bị bệnh.",
+        "Cặp vợ chồng đều bị bệnh."
+      ],
+      "answer": 0,
+      "explanation": "Trong phả hệ (Hình 13.1), hình vuông kí hiệu nam, hình tròn kí hiệu nữ; tô màu đen là người có đặc điểm/bị bệnh, để trắng là người bình thường."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Bằng phương pháp nghiên cứu phả hệ, bệnh cholesterol trong máu cao bất thường ở người (gây xơ vữa động mạch sớm ở tuổi 35 do hỏng thụ thể LDL cholesterol) được xác định di truyền theo kiểu nào?",
+      "options": [
+        "Do đột biến lặn nằm trên NST giới tính X.",
+        "Do đột biến trội nằm trên NST thường.",
+        "Do đột biến gene nằm trên NST giới tính Y.",
+        "Do đột biến gene nằm trong ti thể."
+      ],
+      "answer": 1,
+      "explanation": "Bệnh cholesterol trong máu cao bất thường do một đột biến trội nằm trên NST thường làm hỏng thụ thể tiếp nhận LDL cholesterol."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Hạn chế lớn nhất của phương pháp nghiên cứu phả hệ ở người là gì?",
+      "options": [
+        "Không thể xác định được bệnh là do gene trội hay gene lặn quy định.",
+        "Phải sử dụng hoá chất colchicine gây độc cho người bệnh.",
+        "Mỗi gia đình thường chỉ có ít con nên cần phải nghiên cứu một số lượng lớn phả hệ mới rút ra được kết luận chính xác.",
+        "Không áp dụng được cho các bệnh liên kết với giới tính."
+      ],
+      "answer": 2,
+      "explanation": "Do mỗi gia đình người có ít con, cần khảo sát nhiều phả hệ khác nhau mới đủ cơ sở thống kê để kết luận chính xác quy luật di truyền của tính trạng."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Trong phương pháp nghiên cứu di truyền tế bào để lập NST đồ (karyotype) ở người, người ta thường lấy loại tế bào nào nuôi cấy và bổ sung chất gì để tăng số lượng tế bào dừng ở kì giữa?",
+      "options": [
+        "Tế bào hồng cầu trưởng thành và cồn ethanol.",
+        "Tế bào bạch cầu và hoá chất colchicine.",
+        "Tế bào thần kinh và enzyme protease.",
+        "Tế bào biểu bì da và thuốc kháng sinh."
+      ],
+      "answer": 1,
+      "explanation": "Người ta nuôi cấy tế bào bạch cầu người và bổ sung colchicine ngăn tạo thoi phân bào để giữ nhiều tế bào dừng lại ở kì giữa, thuận lợi cho việc chụp ảnh lập NST đồ."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Trên bộ NST đồ (karyotype) của người nam bình thường, các cặp NST được sắp xếp theo nguyên tắc nào?",
+      "options": [
+        "Xếp ngẫu nhiên không theo kích thước, đánh số từ 1 đến 46.",
+        "Các cặp NST thường tương đồng xếp theo kích thước giảm dần đánh số từ 1 đến 22, cặp NST giới tính XY xếp riêng ở cuối.",
+        "Cặp NST giới tính XY xếp đầu tiên ở vị trí số 1, tiếp đến 22 cặp NST thường theo kích thước tăng dần.",
+        "Chỉ sắp xếp 23 chiếc NST đơn bội."
+      ],
+      "answer": 1,
+      "explanation": "Trên NST đồ người (Hình 13.2), 22 cặp NST thường tương đồng được xếp theo kích thước giảm dần từ 1 đến 22, còn cặp NST giới tính xếp riêng ở phía cuối."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Mục tiêu chính của kĩ thuật chọc lấy dịch ối (thực hiện ở khoảng tuần thứ 16 của thai kì) và sinh thiết nhau thai (tuần 11 – 13) trong y học tư vấn là gì?",
+      "options": [
+        "Thay thế trực tiếp các gene bị bệnh trong cơ thể thai nhi bằng virus.",
+        "Chẩn đoán trước sinh nhằm phát hiện sớm các đột biến NST (như hội chứng Down) và một số bệnh rối loạn chuyển hoá bẩm sinh ở thai nhi.",
+        "Thay đổi giới tính của thai nhi theo ý muốn của bố mẹ.",
+        "Tiêm vaccine phòng bệnh ung thư cho thai nhi trước khi sinh."
+      ],
+      "answer": 1,
+      "explanation": "Phân tích tế bào thai nhi và chỉ tiêu sinh hoá từ dịch ối hoặc nhau thai giúp chẩn đoán trước sinh các bất thường NST và khoảng 40 loại rối loạn chuyển hoá để tư vấn kịp thời."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Đối với trẻ sơ sinh được phát hiện sớm mắc bệnh rối loạn chuyển hoá di truyền galactose huyết (không dung nạp đường galactose từ sữa), biện pháp can thiệp nào giúp trẻ không biểu hiện triệu chứng bệnh?",
+      "options": [
+        "Tiêm hormone sinh trưởng hằng ngày.",
+        "Truyền máu định kì suốt đời.",
+        "Áp dụng chế độ ăn hạn chế đường lactose cho trẻ.",
+        "Sử dụng thuốc kháng sinh liều cao ngay sau khi sinh."
+      ],
+      "answer": 2,
+      "explanation": "Phát hiện sớm galactose huyết giúp bác sĩ tư vấn chế độ ăn hạn chế đường lactose, ngăn tích tụ galactose và giúp trẻ tránh biểu hiện triệu chứng bệnh lí."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Liệu pháp gene là phương pháp chữa trị bệnh di truyền dựa trên nguyên lí nào?",
+      "options": [
+        "Thay thế gene bệnh trong tế bào của người bệnh bằng gene bình thường hoặc chỉnh sửa gene bị bệnh.",
+        "Sử dụng thuốc hoá học để tiêu diệt toàn bộ tế bào mang gene lặn.",
+        "Cắt bỏ hoàn toàn cặp NST mang gene gây bệnh ra khỏi tế bào.",
+        "Áp dụng chế độ ăn kiêng đặc biệt mà không tác động đến vật chất di truyền."
+      ],
+      "answer": 0,
+      "explanation": "Liệu pháp gene chữa bệnh di truyền bằng cách đưa gene bình thường vào thay thế gene bệnh hoặc chỉnh sửa trực tiếp gene bệnh (như bằng CRISPR–Cas9) trong tế bào soma."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Năm 2018, các nhà nghiên cứu đã công bố kết quả khả quan khi dùng hệ thống chỉnh sửa gene nào để chỉnh sửa gene gây bệnh hồng cầu hình liềm trong tế bào người?",
+      "options": [
+        "Operon <i>lac</i>.",
+        "Hệ thống CRISPR–Cas9.",
+        "Kĩ thuật chọc dò dịch ối.",
+        "Kĩ thuật lai phân tích."
+      ],
+      "answer": 1,
+      "explanation": "Năm 2018, các nhà khoa học đã sử dụng hệ thống CRISPR–Cas9 để chỉnh sửa gene gây bệnh hồng cầu hình liềm trong tế bào người rồi tiêm trở lại bệnh nhân."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Tại sao các tế bào gốc tuỷ xương của bệnh nhân là đối tượng rất thích hợp cho liệu pháp gene nhằm chữa trị các bệnh di truyền về máu và thiếu hụt miễn dịch?",
+      "options": [
+        "Vì tế bào gốc tuỷ xương không chứa bất kì phân tử DNA nào.",
+        "Vì tế bào gốc tuỷ xương chỉ sống được vài ngày rồi tự phân huỷ.",
+        "Vì tế bào gốc tuỷ xương có khả năng phân chia suốt cuộc đời bệnh nhân, giúp gene bình thường được duy trì và hoạt động lâu dài mà không phải lặp lại nhiều lần.",
+        "Vì tế bào gốc tuỷ xương có thể truyền trực tiếp gene đã chỉnh sửa cho đời con."
+      ],
+      "answer": 2,
+      "explanation": "Để tránh phải thay thế gene lặp đi lặp lại, tế bào nhận gene chuyển cần có khả năng phân chia suốt đời; tế bào gốc tuỷ xương đáp ứng yêu cầu này."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Di truyền học người và y học",
+      "question": "Về lí thuyết, một người bị bệnh di truyền do allele lặn trên NST thường quy định có thể sinh ra từ gia đình có một bố/mẹ bị bệnh hoặc cả bố mẹ đều bình thường. Tuy nhiên, trong thực tế hầu hết người bị bệnh lặn lại có cả bố và mẹ đều bình thường vì sao?",
+      "options": [
+        "Vì người bị bệnh lặn không bao giờ có thể sinh con.",
+        "Vì tần số allele lặn gây bệnh trong quần thể thường rất thấp, số người dị hợp ($Aa$) bình thường nhiều hơn rất nhiều so với số người đồng hợp lặn ($aa$) bị bệnh.",
+        "Vì bệnh do allele lặn luôn chỉ xuất hiện do đột biến mới phát sinh, không di truyền từ bố mẹ.",
+        "Vì phép lai giữa hai người dị hợp $Aa \\times Aa$ luôn cho $100\\%$ con bị bệnh."
+      ],
+      "answer": 1,
+      "explanation": "Khi allele lặn hiếm, tỉ lệ người mang gene ở trạng thái dị hợp ($Aa$, kiểu hình bình thường) lớn hơn rất nhiều so với người đồng hợp lặn ($aa$), nên đa số ca bệnh sinh ra từ các cặp bố mẹ dị hợp bình thường ($Aa \\times Aa$, xác suất con bệnh $25\\%$)."
+    }
+  ]
+}

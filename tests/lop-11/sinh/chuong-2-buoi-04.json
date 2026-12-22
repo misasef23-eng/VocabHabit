@@ -1,0 +1,739 @@
+{
+  "testId": "SINH11-C2-B04",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Cảm ứng ở sinh vật",
+  "title": "Bài 17: Cảm ứng ở động vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 65,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Nhóm động vật nào sau đây có hệ thần kinh dạng lưới?",
+      "options": [
+        "Động vật có cơ thể đối xứng toả tròn thuộc ngành Ruột khoang (như thuỷ tức).",
+        "Giun dẹp, giun tròn, giun đốt.",
+        "Côn trùng, tôm, cua.",
+        "Cá, lưỡng cư, bò sát."
+      ],
+      "answer": 0,
+      "explanation": "Hệ thần kinh lưới gặp ở động vật đối xứng toả tròn thuộc ngành Ruột khoang (thuỷ tức); thân lỗ chưa có tổ chức thần kinh."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Khi kích thích nhẹ bằng đầu kim vào một điểm trên cơ thể thuỷ tức thì toàn bộ cơ thể nó co lại, trong khi kích thích nhẹ vào một chân côn trùng thì chỉ chân đó co lại. Nguyên nhân của sự khác biệt này là gì?",
+      "options": [
+        "Thuỷ tức có hệ thần kinh lưới nên xung thần kinh lan toả khắp mạng lưới làm toàn thân co; côn trùng có hệ thần kinh chuỗi hạch, mỗi hạch điều khiển một vùng xác định nên phản ứng cục bộ.",
+        "Thuỷ tức có hệ thần kinh ống phát triển hơn côn trùng.",
+        "Côn trùng không có tế bào cảm giác ở chân.",
+        "Thuỷ tức có hạch đầu phát triển rất lớn còn côn trùng thì không."
+      ],
+      "answer": 0,
+      "explanation": "Hệ thần kinh lưới truyền xung lan toả toàn cơ thể nên phản ứng toàn thân, tốn năng lượng; hệ thần kinh chuỗi hạch có các hạch điều khiển từng vùng riêng biệt nên phản ứng cục bộ, chính xác và tiết kiệm năng lượng hơn."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Ở ngành Chân khớp (như côn trùng), hạch thần kinh nào phát triển mạnh hơn hẳn các hạch khác và chi phối các hoạt động phức tạp của cơ thể?",
+      "options": [
+        "Hạch bụng cuối.",
+        "Hạch đầu (hạch não).",
+        "Hạch ngực giữa.",
+        "Hạch chân."
+      ],
+      "answer": 1,
+      "explanation": "Ở Chân khớp, hạch đầu (hạch não) phát triển mạnh, giữ vai trò trung tâm điều khiển các hoạt động phức tạp và phối hợp các giác quan."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Hệ thần kinh ống (gặp ở Cá, Lưỡng cư, Bò sát, Chim, Thú) được phân chia thành hai bộ phận cấu tạo nào?",
+      "options": [
+        "Hệ thần kinh lưới và hệ thần kinh chuỗi hạch.",
+        "Thần kinh trung ương (não bộ và tuỷ sống) và thần kinh ngoại biên (các hạch thần kinh và các dây thần kinh não, tuỷ).",
+        "Vỏ não và tiểu não.",
+        "Tế bào cảm giác và cơ xương."
+      ],
+      "answer": 1,
+      "explanation": "Hệ thần kinh ống tập trung thành ống ở phần lưng cơ thể, gồm thần kinh trung ương (não bộ, tuỷ sống) và thần kinh ngoại biên (hạch thần kinh, dây thần kinh não và tuỷ)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Cấu tạo của một tế bào thần kinh (neuron) điển hình gồm ba phần chính nào?",
+      "options": [
+        "Thân neuron, sợi nhánh và sợi trục.",
+        "Màng trước, khe synapse và màng sau.",
+        "Bao myelin, eo Ranvier và cơ xương.",
+        "Nhân tế bào, lục lạp và không bào."
+      ],
+      "answer": 0,
+      "explanation": "Hầu hết neuron cấu tạo từ 3 phần: thân, sợi nhánh (tiếp nhận và đưa thông tin về thân) và sợi trục (truyền xung thần kinh đến tế bào khác)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Chức năng chính của sợi nhánh và sợi trục trên một neuron lần lượt là gì?",
+      "options": [
+        "Sợi nhánh truyền xung đi xa; sợi trục tiếp nhận thông tin đưa về thân.",
+        "Sợi nhánh tiếp nhận thông tin và đưa về thân; sợi trục truyền xung thần kinh từ thân đến tế bào khác.",
+        "Cả hai đều chỉ có chức năng cách điện.",
+        "Sợi nhánh tổng hợp bao myelin; sợi trục tạo ra tế bào máu."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi neuron có từ một đến hàng nghìn sợi nhánh tiếp nhận thông tin đưa về thân, còn sợi trục dẫn truyền xung thần kinh đi tới neuron hoặc tế bào đáp ứng khác."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Các đoạn nhỏ trên sợi trục có bao myelin nhưng không được bao myelin bao bọc được gọi là gì?",
+      "options": [
+        "Chuỳ synapse.",
+        "Eo Ranvier.",
+        "Hạch gai sống.",
+        "Sợi nhánh."
+      ],
+      "answer": 1,
+      "explanation": "Bao myelin có tính cách điện bao bọc sợi trục nhưng bị ngắt quãng bởi các eo Ranvier, là nơi xảy ra khử cực, đảo cực và tái phân cực khi xung truyền nhảy cóc."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Khi neuron ở trạng thái nghỉ (không bị kích thích), sự chênh lệch điện thế giữa hai bên màng tế bào (điện thế nghỉ) có đặc điểm nào?",
+      "options": [
+        "Bên trong màng tích điện âm (khoảng $-70\\text{ mV}$) so với bên ngoài màng tích điện dương.",
+        "Bên trong màng tích điện dương ($+30\\text{ mV}$) so với bên ngoài màng tích điện âm.",
+        "Hai bên màng trung hoà về điện (điện thế bằng $0\\text{ mV}$).",
+        "Chỉ có điện thế nghỉ ở sợi trục không có bao myelin."
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 17.5 và 17.6, ở trạng thái nghỉ, mặt trong màng tích điện âm (khoảng $-70\\text{ mV}$) so với mặt ngoài màng tích điện dương."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Theo đồ thị điện thế hoạt động (Hình 17.6), khi neuron bị kích thích đạt ngưỡng, điện thế hoạt động diễn ra theo đúng trình tự ba giai đoạn nào?",
+      "options": [
+        "Tái phân cực $\\rightarrow$ Khử cực $\\rightarrow$ Đảo cực.",
+        "Khử cực $\\rightarrow$ Đảo cực (lên khoảng $+30\\text{ mV}$) $\\rightarrow$ Tái phân cực.",
+        "Đảo cực $\\rightarrow$ Khử cực $\\rightarrow$ Tái phân cực.",
+        "Khử cực $\\rightarrow$ Tái phân cực $\\rightarrow$ Đảo cực."
+      ],
+      "answer": 1,
+      "explanation": "Khi bị kích thích, điện thế màng biến đổi từ $-70\\text{ mV}$ tăng lên $0\\text{ mV}$ (khử cực), tiếp tục lên $+30\\text{ mV}$ (đảo cực, trong dương ngoài âm), rồi hạ về $-70\\text{ mV}$ (tái phân cực)."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Sự lan truyền xung thần kinh trên sợi thần kinh có bao myelin nhanh hơn rất nhiều so với sợi không có bao myelin là do đâu?",
+      "options": [
+        "Vì bao myelin dẫn điện rất tốt nên dòng điện chạy xuyên suốt bao myelin.",
+        "Vì bao myelin cách điện nên điện thế hoạt động lan truyền theo lối nhảy cóc từ eo Ranvier này sang eo Ranvier kế tiếp.",
+        "Vì sợi có bao myelin không xảy ra giai đoạn tái phân cực.",
+        "Vì sợi có bao myelin có chiều dài rất ngắn."
+      ],
+      "answer": 1,
+      "explanation": "Trên sợi không myelin, xung truyền liên tục từng điểm kế tiếp (chậm, 3–5 m/s); trên sợi có myelin cách điện, xung nhảy cóc qua các eo Ranvier nên rất nhanh (khoảng 120 m/s ở sợi vận động người)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Ở người, tốc độ lan truyền xung thần kinh trên sợi vận động (có bao myelin) và trên sợi giao cảm (không có bao myelin) lần lượt khoảng bao nhiêu?",
+      "options": [
+        "3 – 5 m/s và 120 m/s.",
+        "120 m/s và 3 – 5 m/s.",
+        "50 m/s và 50 m/s.",
+        "1000 m/s và 100 m/s."
+      ],
+      "answer": 1,
+      "explanation": "Sợi vận động có bao myelin truyền xung với tốc độ khoảng 120 m/s, nhanh gấp hàng chục lần sợi giao cảm không bao myelin (3 – 5 m/s)."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Diện tiếp xúc giữa tế bào thần kinh với tế bào thần kinh hoặc giữa tế bào thần kinh với tế bào khác (tế bào cơ, tế bào tuyến) được gọi là gì?",
+      "options": [
+        "Eo Ranvier.",
+        "Synapse.",
+        "Hạch thần kinh.",
+        "Thụ thể cảm giác."
+      ],
+      "answer": 1,
+      "explanation": "Synapse là diện tiếp xúc giúp truyền thông tin từ sợi trục neuron này sang neuron khác, tế bào cơ hoặc tế bào tuyến."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Chất chuyển giao thần kinh (chất trung gian hoá học) phổ biến trong synapse hoá học ở động vật có vú là những chất nào?",
+      "options": [
+        "Insulin, glucagon, ADH.",
+        "Acetylcholine, noradrenaline, dopamine, serotonin.",
+        "Pepsin, amylase, lipase.",
+        "Auxin, gibberellin, cytokinin."
+      ],
+      "answer": 1,
+      "explanation": "Ở động vật có vú, các chất chuyển giao thần kinh phổ biến trong túi synapse là acetylcholine, noradrenaline, dopamine, serotonin..."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Trong quá trình truyền tin qua synapse hoá học sử dụng acetylcholine (Hình 17.10), khi xung thần kinh đến chuỳ synapse sẽ kích thích ion nào đi từ ngoài vào trong chuỳ synapse để làm vỡ các túi chứa chất trung gian hoá học?",
+      "options": [
+        "$Na^+$.",
+        "$K^+$.",
+        "$Ca^{2+}$.",
+        "$Cl^-$."
+      ],
+      "answer": 2,
+      "explanation": "Xung thần kinh đến làm mở kênh $Ca^{2+}$; $Ca^{2+}$ tràn vào chuỳ synapse kích thích các túi chứa acetylcholine gắn vào màng trước và vỡ ra, giải phóng acetylcholine vào khe synapse."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Ở synapse hoá học, sau khi acetylcholine gắn vào thụ thể trên màng sau synapse, hiện tượng nào xảy ra trực tiếp làm xuất hiện điện thế hoạt động lan truyền ở tế bào sau?",
+      "options": [
+        "Mở kênh $Na^+$ trên màng sau synapse làm xuất hiện điện thế hoạt động lan truyền đi tiếp.",
+        "Đóng toàn bộ kênh $Na^+$ và bơm $Ca^{2+}$ ra khỏi tế bào.",
+        "Phá huỷ màng sau synapse để chất trung gian đi vào nhân.",
+        "Chuyển hoá acetylcholine thành glucose."
+      ],
+      "answer": 0,
+      "explanation": "Acetylcholine gắn vào thụ thể màng sau làm mở kênh $Na^+$, $Na^+$ đi vào gây khử cực và phát sinh điện thế hoạt động lan truyền tiếp."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Vai trò của enzyme acetylcholinesterase có ở màng sau synapse là gì?",
+      "options": [
+        "Tổng hợp acetylcholine ngay tại khe synapse.",
+        "Phân huỷ acetylcholine thành acetate và choline sau khi điện thế hoạt động đã hình thành, giúp màng sau trở về trạng thái nghỉ và tái sử dụng choline.",
+        "Kích thích túi synapse vỡ ra nhanh hơn.",
+        "Khoá chặt kênh $Ca^{2+}$ ở màng trước synapse."
+      ],
+      "answer": 1,
+      "explanation": "Enzyme acetylcholinesterase phân huỷ acetylcholine thành acetate và choline để ngừng kích thích kéo dài ở màng sau; choline quay lại chuỳ synapse tham gia tổng hợp acetylcholine mới."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Vì sao thông tin dưới dạng xung thần kinh truyền qua synapse hoá học chỉ đi theo một chiều từ màng trước sang màng sau?",
+      "options": [
+        "Vì màng trước có diện tích lớn hơn màng sau.",
+        "Vì chỉ có chuỳ synapse (màng trước) mới có túi chứa chất chuyển giao thần kinh và chỉ có màng sau mới có thụ thể tiếp nhận chất này.",
+        "Vì khe synapse có van một chiều bằng cơ trơn.",
+        "Vì xung điện không thể đi ngược trên sợi trục."
+      ],
+      "answer": 1,
+      "explanation": "Câu học sinh hay thi: chỉ màng trước có túi chứa chất trung gian hoá học và chỉ màng sau có thụ thể đặc hiệu nên tin chỉ truyền một chiều qua synapse hoá học."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Một cung phản xạ điển hình gồm 5 bộ phận theo đúng trình tự truyền thông tin nào sau đây?",
+      "options": [
+        "Thụ thể cảm giác $\\rightarrow$ Đường dẫn truyền hướng tâm (neuron cảm giác) $\\rightarrow$ Bộ phận trung ương (neuron trung gian) $\\rightarrow$ Đường dẫn truyền li tâm (neuron vận động) $\\rightarrow$ Bộ phận đáp ứng (cơ, tuyến).",
+        "Thụ thể cảm giác $\\rightarrow$ Neuron vận động $\\rightarrow$ Trung ương thần kinh $\\rightarrow$ Neuron cảm giác $\\rightarrow$ Cơ, tuyến.",
+        "Cơ, tuyến $\\rightarrow$ Neuron cảm giác $\\rightarrow$ Tuỷ sống $\\rightarrow$ Neuron vận động $\\rightarrow$ Thụ thể cảm giác.",
+        "Trung ương thần kinh $\\rightarrow$ Thụ thể cảm giác $\\rightarrow$ Neuron cảm giác $\\rightarrow$ Neuron vận động $\\rightarrow$ Cơ, tuyến."
+      ],
+      "answer": 0,
+      "explanation": "Năm bộ phận của cung phản xạ theo chiều truyền xung: thụ thể $\\rightarrow$ đường hướng tâm $\\rightarrow$ trung ương $\\rightarrow$ đường li tâm $\\rightarrow$ bộ phận đáp ứng; tổn thương bất kì bộ phận nào phản xạ đều không thực hiện được."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Thụ thể cảm giác ở tế bào tuyến tuỵ có chức năng phát hiện và điều chỉnh nồng độ glucose trong máu thuộc nhóm thụ thể nào?",
+      "options": [
+        "Thụ thể cơ học.",
+        "Thụ thể hoá học.",
+        "Thụ thể điện từ.",
+        "Thụ thể nhiệt."
+      ],
+      "answer": 1,
+      "explanation": "Theo Bảng 17.1, thụ thể hoá học phát hiện các phân tử hoá học đặc hiệu và nồng độ của chúng trong máu (như thụ thể glucose ở tế bào tuyến tuỵ)."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Thụ thể ở dạ dày truyền thông tin về độ dãn của dạ dày lên hành não để điều chỉnh co bóp và tiết dịch tiêu hoá thuộc nhóm thụ thể nào?",
+      "options": [
+        "Thụ thể cơ học.",
+        "Thụ thể điện từ.",
+        "Thụ thể đau.",
+        "Thụ thể nhiệt."
+      ],
+      "answer": 0,
+      "explanation": "Thụ thể cơ học phát hiện các biến dạng vật lí do năng lượng cơ học (như độ căng dãn của thành dạ dày)."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Các thụ thể phát hiện ánh sáng nhìn thấy, dòng điện và từ trường được xếp vào nhóm thụ thể cảm giác nào?",
+      "options": [
+        "Thụ thể cơ học.",
+        "Thụ thể hoá học.",
+        "Thụ thể điện từ.",
+        "Thụ thể nhiệt."
+      ],
+      "answer": 2,
+      "explanation": "Theo Bảng 17.1, thụ thể điện từ phát hiện các dạng năng lượng điện từ như ánh sáng nhìn thấy (tế bào que, nón ở mắt), dòng điện và từ trường."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Cảm giác đau (do thụ thể đau gửi thông tin về đồi thị và vỏ não) có vai trò sinh học quan trọng nào đối với cơ thể?",
+      "options": [
+        "Chỉ gây khó chịu mà không có lợi ích sinh học nào.",
+        "Phát hiện tổn thương mô, kích phát các phản ứng bảo vệ giúp tránh bị tổn thương hoặc tránh tổn thương nặng hơn, tăng cường cơ chế đối phó với tổn thương.",
+        "Giúp điều hoà trực tiếp thân nhiệt cơ thể.",
+        "Giúp phân biệt mùi vị thức ăn."
+      ],
+      "answer": 1,
+      "explanation": "Cảm giác đau là tín hiệu cảnh báo tổn thương mô (do va đập, acid, nhiệt, đè nén...) để cơ thể kịp thời phản ứng tự vệ và bảo vệ mô."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Trong mắt người, ánh sáng khúc xạ từ vật đi vào mắt qua hệ thống khúc xạ ánh sáng theo đúng trình tự nào trước khi tới màng lưới?",
+      "options": [
+        "Giác mạc $\\rightarrow$ Thuỷ dịch $\\rightarrow$ Thuỷ tinh thể $\\rightarrow$ Dịch kính.",
+        "Màng cứng $\\rightarrow$ Thuỷ tinh thể $\\rightarrow$ Giác mạc $\\rightarrow$ Điểm vàng.",
+        "Dịch kính $\\rightarrow$ Thuỷ tinh thể $\\rightarrow$ Thuỷ dịch $\\rightarrow$ Giác mạc.",
+        "Mống mắt $\\rightarrow$ Dây thần kinh thị giác $\\rightarrow$ Giác mạc $\\rightarrow$ Thuỷ dịch."
+      ],
+      "answer": 0,
+      "explanation": "Ánh sáng đi qua hệ thống khúc xạ theo thứ tự: giác mạc $\\rightarrow$ thuỷ dịch $\\rightarrow$ thuỷ tinh thể $\\rightarrow$ dịch kính, sau đó tới các lớp tế bào màng lưới."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Tại màng lưới (võng mạc) của mắt người, ánh sáng đi qua các lớp tế bào theo thứ tự nào để đến tế bào thụ cảm ánh sáng (tế bào que và nón)?",
+      "options": [
+        "Tế bào que và nón $\\rightarrow$ Tế bào lưỡng cực $\\rightarrow$ Tế bào hạch.",
+        "Tế bào hạch $\\rightarrow$ Tế bào lưỡng cực $\\rightarrow$ Tế bào que và nón (sau đó xung thần kinh truyền ngược lại từ tế bào que, nón $\\rightarrow$ lưỡng cực $\\rightarrow$ hạch $\\rightarrow$ dây thần kinh thị giác).",
+        "Tế bào lưỡng cực $\\rightarrow$ Tế bào que và nón $\\rightarrow$ Tế bào hạch.",
+        "Chỉ có một lớp tế bào nón tiếp xúc trực tiếp với dịch kính."
+      ],
+      "answer": 1,
+      "explanation": "Chi tiết rất hay ra thi HSG/THPT: Ánh sáng xuyên qua tế bào hạch $\\rightarrow$ tế bào lưỡng cực $\\rightarrow$ tế bào que và nón; xung thần kinh lại đi ngược từ tế bào que, nón $\\rightarrow$ lưỡng cực $\\rightarrow$ hạch $\\rightarrow$ dây TK thị giác."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Vùng phân tích thị giác và vùng phân tích thính giác trên vỏ não người lần lượt nằm ở hai thuỳ nào?",
+      "options": [
+        "Thuỳ trán và thuỳ đỉnh.",
+        "Thuỳ chẩm (thị giác) và thuỳ thái dương (thính giác).",
+        "Thuỳ thái dương (thị giác) và thuỳ chẩm (thính giác).",
+        "Thuỳ đỉnh (thị giác) và thuỳ trán (thính giác)."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 17.13, vùng thị giác nằm ở thuỳ chẩm, vùng thính giác (cùng vị giác, khứu giác) nằm ở thuỳ thái dương."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Nếu học sinh đọc sách ở khoảng cách quá gần trong thời gian dài (hoặc thiếu ánh sáng) khiến thuỷ tinh thể phồng lên và giữ nguyên trạng thái phồng, hậu quả nào sẽ xảy ra?",
+      "options": [
+        "Mắt bị viễn thị, chỉ nhìn rõ vật ở rất xa.",
+        "Khả năng hội tụ ánh sáng tăng quá mức làm ảnh của vật ở xa rơi trước màng lưới (tật cận thị), chỉ nhìn rõ vật ở gần và nhìn mờ vật ở xa.",
+        "Mất hoàn toàn khả năng phân biệt màu sắc.",
+        "Ánh sáng không thể đi qua giác mạc."
+      ],
+      "answer": 1,
+      "explanation": "Thuỷ tinh thể luôn ở trạng thái phồng làm tăng độ hội tụ, ảnh vật ở xa hội tụ trước võng mạc gây cận thị."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Quá trình thu nhận âm thanh ở tai người diễn ra theo đúng trình tự đường truyền nào sau đây?",
+      "options": [
+        "Sóng âm $\\rightarrow$ Ống tai $\\rightarrow$ Màng nhĩ $\\rightarrow$ Chuỗi xương tai giữa (búa, đe, bàn đạp) $\\rightarrow$ Màng cửa sổ bầu dục $\\rightarrow$ Sóng áp lực trong ốc tai $\\rightarrow$ Tế bào có lông $\\rightarrow$ Thuỳ thái dương.",
+        "Sóng âm $\\rightarrow$ Màng cửa sổ tròn $\\rightarrow$ Chuỗi xương tai $\\rightarrow$ Màng nhĩ $\\rightarrow$ Ốc tai $\\rightarrow$ Thuỳ chẩm.",
+        "Sóng âm $\\rightarrow$ Ống bán khuyên $\\rightarrow$ Nang cầu $\\rightarrow$ Màng nhĩ $\\rightarrow$ Tiểu não.",
+        "Sóng âm $\\rightarrow$ Ống tai $\\rightarrow$ Ốc tai $\\rightarrow$ Màng nhĩ $\\rightarrow$ Dây thần kinh thị giác."
+      ],
+      "answer": 0,
+      "explanation": "Sóng âm làm rung màng nhĩ $\\rightarrow$ chuỗi xương tai giữa khuếch đại làm rung cửa sổ bầu dục $\\rightarrow$ tạo sóng áp lực trong ốc tai kích thích tế bào có lông $\\rightarrow$ dây TK thính giác về thuỳ thái dương."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Cơ quan tiền đình nằm ở tai trong đảm nhiệm chức năng giữ thăng bằng cơ thể được cấu tạo từ những bộ phận nào?",
+      "options": [
+        "Vành tai, ống tai ngoài và màng nhĩ.",
+        "Xương búa, xương đe và xương bàn đạp.",
+        "Nang cầu, nang bầu dục và ba ống bán khuyên.",
+        "Màng mái, màng nền và cửa sổ tròn."
+      ],
+      "answer": 2,
+      "explanation": "Theo Hình 17.15, cơ quan tiền đình ở tai trong gồm nang cầu, nang bầu dục và 3 ống bán khuyên chứa dịch lỏng và tế bào có lông."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Xung thần kinh xuất phát từ cơ quan tiền đình truyền về hành não và tiểu não sẽ đi tiếp theo hai hướng nào để giúp cơ thể giữ thăng bằng và cảm nhận tư thế ngay cả khi nhắm mắt?",
+      "options": [
+        "Đến các nhóm cơ cơ thể (điều chỉnh co dãn giữ thăng bằng) và lên vỏ não (cho cảm nhận về vị trí, chuyển động của cơ thể).",
+        "Đến dạ dày và đến tim.",
+        "Quay ngược lại màng nhĩ và chuỗi xương tai.",
+        "Chỉ đi xuống tuỷ sống rồi dừng lại."
+      ],
+      "answer": 0,
+      "explanation": "Từ hành não và tiểu não, xung đi tới các nhóm cơ giúp chỉnh tư thế giữ thăng bằng, đồng thời lên vỏ não cho ta cảm nhận vị trí, hướng chuyển động dù đang nhắm mắt."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Lượng thông tin mà cơ thể người tiếp nhận từ môi trường là lớn nhất thông qua loại thụ thể nào?",
+      "options": [
+        "Thụ thể thính giác.",
+        "Thụ thể quang học (thị giác).",
+        "Thụ thể vị giác.",
+        "Thụ thể khứu giác."
+      ],
+      "answer": 1,
+      "explanation": "Trong các giác quan của người, lượng thông tin tiếp nhận qua thụ thể quang học (mắt) chiếm tỉ lệ lớn nhất."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Đặc điểm nào sau đây thuộc về phản xạ KHÔNG điều kiện (PXKĐK)?",
+      "options": [
+        "Hình thành trong đời sống cá thể, không di truyền.",
+        "Dễ mất nếu không được củng cố thường xuyên.",
+        "Di truyền, sinh ra đã có, rất bền vững, số lượng có giới hạn, trung ương nằm ở tuỷ sống và thân não.",
+        "Luôn đòi hỏi có sự tham gia bắt buộc của vỏ não."
+      ],
+      "answer": 2,
+      "explanation": "Theo Bảng 17.3, PXKĐK mang tính bẩm sinh, di truyền, bền vững, số lượng có hạn, tác nhân kích thích thích ứng với thụ thể và trung ương ở tuỷ sống, thân não."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Đặc điểm nào sau đây chỉ có ở phản xạ CÓ điều kiện (PXCĐK) mà KHÔNG có ở phản xạ không điều kiện?",
+      "options": [
+        "Bền vững suốt đời và di truyền cho thế hệ sau.",
+        "Trung ương chỉ nằm ở tuỷ sống.",
+        "Số lượng không giới hạn, hình thành trong đời sống cá thể, có sự tham gia của vỏ não và dễ mất nếu không được củng cố.",
+        "Tác nhân kích thích bắt buộc phải là tác nhân thích ứng bẩm sinh."
+      ],
+      "answer": 2,
+      "explanation": "PXCĐK có sự tham gia của vỏ não, hình thành qua học tập, số lượng không giới hạn, không di truyền và sẽ tắt dần nếu không củng cố."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Phản xạ nào sau đây là phản xạ KHÔNG điều kiện?",
+      "options": [
+        "Dừng xe trước vạch kẻ khi thấy đèn tín hiệu giao thông chuyển sang màu đỏ.",
+        "Người run lập cập khi mặc không đủ ấm trong thời tiết lạnh giá.",
+        "Nghe tiếng chuông báo giờ ăn trưa liền tiết nước bọt.",
+        "Chó chạy lại ngồi xuống khi nghe chủ gọi tên."
+      ],
+      "answer": 1,
+      "explanation": "Run lập cập khi trời lạnh (hoặc thở nhanh khi phòng thiếu $O_2$) là phản xạ sinh lí bẩm sinh (PXKĐK); dừng xe khi đèn đỏ là PXCĐK hình thành do học tập."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Phản xạ nuốt, co dãn dạ dày, tiết dịch vị và tiết nước bọt khi thức ăn chạm lưỡi được xếp vào nhóm phản xạ không điều kiện nào?",
+      "options": [
+        "Phản xạ sinh dưỡng.",
+        "Phản xạ tự vệ.",
+        "Phản xạ định hướng.",
+        "Phản xạ sinh dục."
+      ],
+      "answer": 0,
+      "explanation": "Phân loại PXKĐK theo chức năng gồm: sinh dưỡng (nuốt, tiết dịch tiêu hoá...), tự vệ, sinh dục, vận động, định hướng."
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Theo thí nghiệm của I. Pavlov (bật đèn/rung chuông kết hợp cho chó ăn), điều kiện nào sau đây là SAI khi thành lập phản xạ có điều kiện?",
+      "options": [
+        "Phải dựa trên một phản xạ không điều kiện hoặc phản xạ có điều kiện đã hình thành vững chắc.",
+        "Phải kết hợp lặp lại một số lần nhất định (khoảng 20 – 30 lần).",
+        "Kích thích không điều kiện (thức ăn) phải tác động trước kích thích có điều kiện (ánh đèn) một thời gian dài.",
+        "Kích thích có điều kiện (ánh đèn/tiếng chuông) phải tác động trước hoặc đồng thời với kích thích không điều kiện (thức ăn)."
+      ],
+      "answer": 2,
+      "explanation": "Đây là lỗi hay nhầm: kích thích có điều kiện (tín hiệu) bắt buộc phải tác động TRƯỚC hoặc ĐỒNG THỜI với kích thích không điều kiện thì mới hình thành liên kết thần kinh."
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Trong thí nghiệm của B. F. Skinner (chuột nhấn bàn đạp trong hộp để nhận thức ăn), điều kiện thành lập phản xạ có điều kiện là gì?",
+      "options": [
+        "Chỉ cần chiếu ánh sáng mạnh vào mắt chuột một lần duy nhất.",
+        "Các hành động lặp đi lặp lại kèm theo phần thưởng (hoặc hình phạt).",
+        "Cắt bỏ hoàn toàn vỏ não của chuột.",
+        "Cho chuột nhịn đói liên tục mà không có bàn đạp."
+      ],
+      "answer": 1,
+      "explanation": "Theo Skinner, PXCĐK hình thành khi một hành động ngẫu nhiên lặp đi lặp lại và được củng cố bằng phần thưởng (thức ăn) hoặc hình phạt."
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Bản chất sinh học ở cấp độ tế bào thần kinh của quá trình hình thành phản xạ có điều kiện là gì?",
+      "options": [
+        "Làm mất hoàn toàn bao myelin trên tất cả sợi trục.",
+        "Tăng cường kết nối giữa các neuron khi bị kích thích nhiều lần: hình thành thêm chuỳ synapse, kéo dài chuỳ synapse, tăng nhánh nhỏ sợi nhánh hoặc thay đổi cấu tạo, chức năng thụ thể màng sau synapse.",
+        "Biến đổi neuron cảm giác thành tế bào cơ xương.",
+        "Tăng số lượng tuỷ sống trong cơ thể."
+      ],
+      "answer": 1,
+      "explanation": "Học tập và hình thành PXCĐK làm tăng cường liên hệ synapse giữa các vùng thần kinh trên vỏ não (Pavlov) hoặc trong hệ thống thưởng (Skinner) giúp thông tin đi qua synapse dễ dàng hơn."
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Nếu một người bị xuất huyết não làm tổn thương diện rộng ở vùng hồi trán lên (vùng vận động trên vỏ não) thì hậu quả nào thường xảy ra?",
+      "options": [
+        "Chỉ mất cảm giác vị giác ở đầu lưỡi.",
+        "Liệt nửa người hoặc liệt toàn thân (nếu tổn thương diện hẹp có thể mất khả năng nói, liệt tay hoặc liệt chân).",
+        "Tăng cường trí nhớ ngắn hạn.",
+        "Không ảnh hưởng đến vận động cơ xương."
+      ],
+      "answer": 1,
+      "explanation": "Vùng vận động nằm ở hồi trán lên; tổn thương diện hẹp gây mất vận động cục bộ (nói, tay, chân), tổn thương diện rộng gây liệt nửa người hoặc toàn thân."
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Cơ chế giảm đau của các thuốc tác động lên thần kinh trung ương như morphin và codein là gì?",
+      "options": [
+        "Làm đóng kênh $Na^+$ trên dây thần kinh cảm giác ở da.",
+        "Có cấu trúc tương tự endorphins, enkephalin nội sinh, ức chế giải phóng chất chuyển giao thần kinh ở não (chất P, glutamic acid) nên làm giảm cảm giác đau.",
+        "Phá huỷ hoàn toàn các thụ thể đau ở da.",
+        "Phân huỷ acetylcholine ở cơ xương."
+      ],
+      "answer": 1,
+      "explanation": "Morphin và codein tác động lên TKTW, ức chế giải phóng chất P và glutamic acid ở não làm giảm đau, tạo khoan khoái nhưng gây nghiện và lệ thuộc nếu dùng kéo dài."
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Thuốc gây tê cục bộ như procaine, novocaine tác động lên thần kinh ngoại biên để làm giảm cảm giác đau theo cơ chế nào?",
+      "options": [
+        "Làm giảm tính thấm của màng tế bào thần kinh đối với $Na^+$, ngăn chặn khử cực, đảo cực và tái phân cực trên sợi thần kinh cảm giác nên xung đau không truyền được về đồi thị và vỏ não.",
+        "Ức chế giải phóng dopamine trong vỏ não.",
+        "Tăng cường mở kênh $Ca^{2+}$ ở mọi synapse trong não.",
+        "Làm tăng tốc độ lan truyền xung thần kinh lên 200 m/s."
+      ],
+      "answer": 0,
+      "explanation": "Thuốc gây tê ngoại biên (procaine, novocaine) ngăn dòng $Na^+$ qua màng $\\rightarrow$ không hình thành điện thế hoạt động trên sợi cảm giác $\\rightarrow$ chặn tín hiệu đau truyền về não."
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Độc tố tetrodotoxin trong cá nóc làm đóng kênh $Na^+$ trên các sợi thần kinh. Vì sao người ăn phải cá nóc nhiễm độc có thể nhanh chóng tử vong?",
+      "options": [
+        "Vì kênh $Na^+$ đóng làm tăng huyết áp lên 300 mmHg.",
+        "Vì ngăn cản khử cực và phát sinh điện thế hoạt động, làm tê liệt dẫn truyền xung thần kinh tới các cơ (đặc biệt là cơ hô hấp), dẫn đến liệt vận động và ngừng hô hấp.",
+        "Vì tetrodotoxin phá huỷ toàn bộ tế bào hồng cầu.",
+        "Vì tetrodotoxin kích thích cơ tim co liên tục không nghỉ."
+      ],
+      "answer": 1,
+      "explanation": "Đóng kênh $Na^+$ chặn hoàn toàn sự phát sinh và lan truyền xung thần kinh $\\rightarrow$ liệt toàn bộ cơ xương kể cả cơ hoành, cơ liên sườn $\\rightarrow$ ngừng thở và tử vong."
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Vi khuẩn <i>Clostridium botulinum</i> trong thức ăn ôi thiu tiết độc tố botulinum ngăn cản giải phóng acetylcholine ở chuỳ synapse thần kinh – cơ xương. Hậu quả trực tiếp khi ăn phải thức ăn chứa độc tố này là gì?",
+      "options": [
+        "Cơ xương co cứng liên tục không thể dãn ra.",
+        "Xung thần kinh không truyền được sang cơ xương gây liệt cơ mềm, nặng nhất là liệt cơ hô hấp dẫn đến ngừng thở và tử vong.",
+        "Tốc độ truyền xung qua synapse tăng gấp đôi.",
+        "Chỉ gây mất cảm giác đau ở da mà không ảnh hưởng vận động."
+      ],
+      "answer": 1,
+      "explanation": "Không giải phóng được acetylcholine vào khe synapse thần kinh – cơ $\\rightarrow$ màng tế bào cơ không khử cực được $\\rightarrow$ cơ không co được (liệt cơ, liệt hô hấp)."
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Vì sao những chất kích thích mạnh như heroin, cocaine cực kì nguy hiểm cho hệ thần kinh và xã hội?",
+      "options": [
+        "Vì chúng chỉ gây buồn ngủ nhẹ rồi tự đào thải hoàn toàn.",
+        "Vì chỉ sau một số lần sử dụng đã gây nghiện và lệ thuộc nặng; nếu ngừng dùng cơ thể đau đớn, khủng hoảng tinh thần, giảm trí nhớ, rối loạn cảm giác và không làm chủ được hành vi.",
+        "Vì chúng làm tăng kích thước vỏ não gấp đôi.",
+        "Vì chúng chỉ tác động lên hệ tiêu hoá mà không ảnh hưởng não bộ."
+      ],
+      "answer": 1,
+      "explanation": "Heroin, cocaine tác động mạnh lên hệ thần kinh gây lệ thuộc nhanh, huỷ hoại sức khoẻ tâm thần, trí nhớ và dễ dẫn tới hành vi nguy hiểm cho bản thân và xã hội."
+    },
+    {
+      "id": "q44",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Ở người, vỏ não chiếm khoảng bao nhiêu phần trăm khối lượng toàn não và có diện tích bề mặt xấp xỉ bao nhiêu nhờ các nếp gấp?",
+      "options": [
+        "20% khối lượng não, diện tích khoảng $100\\ cm^2$.",
+        "50% khối lượng não, diện tích khoảng $500\\ cm^2$.",
+        "Khoảng 80% khối lượng toàn não, diện tích đạt xấp xỉ $1000\\ cm^2$ với độ dày gần 5 mm.",
+        "95% khối lượng não, diện tích $100\\ m^2$."
+      ],
+      "answer": 2,
+      "explanation": "Theo mục Em có biết Bài 17, vỏ não chiếm ~80% khối lượng não, cuộn gấp nhiều lần tạo diện tích ~ $1000\\ cm^2$ và dày gần 5 mm."
+    },
+    {
+      "id": "q45",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Nếu một con ếch bị cắt đứt hoàn toàn dây thần kinh vận động đi tới chân sau bên phải, khi kích thích nhẹ bằng acid loãng vào da chân sau bên phải thì hiện tượng gì xảy ra?",
+      "options": [
+        "Chân sau bên phải co mạnh hơn bình thường.",
+        "Chân sau bên phải không co được vì đường dẫn truyền li tâm trong cung phản xạ đã bị đứt.",
+        "Cả 4 chân đều không nhận được cảm giác đau.",
+        "Xung thần kinh tự nhảy qua khoảng trống để làm chân co."
+      ],
+      "answer": 1,
+      "explanation": "Bất kì một bộ phận nào của cung phản xạ bị tổn thương (ở đây là đường dẫn truyền li tâm) thì phản xạ ở cơ quan đáp ứng đó không thể thực hiện được."
+    },
+    {
+      "id": "q46",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Vì sao các động vật không xương sống (như côn trùng, giun) có hầu hết các phản xạ là phản xạ không điều kiện, còn các loài Thú lại có rất nhiều phản xạ có điều kiện?",
+      "options": [
+        "Vì động vật không xương sống không có thụ thể cảm giác.",
+        "Vì động vật không xương sống có hệ thần kinh kém phát triển (không có bán cầu đại não phát triển), còn Thú có hệ thần kinh rất phát triển, đặc biệt là vỏ bán cầu đại não thuận lợi cho học tập và rút kinh nghiệm.",
+        "Vì động vật không xương sống sống trong nước còn Thú sống trên cạn.",
+        "Vì Thú không có phản xạ không điều kiện."
+      ],
+      "answer": 1,
+      "explanation": "Bán cầu đại não (vỏ não) là trung ương hình thành PXCĐK; ở Thú bán cầu đại não phát triển mạnh nên rất thuận lợi cho học tập, tạo nhiều PXCĐK."
+    },
+    {
+      "id": "q47",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Trong quá trình truyền tin qua synapse hoá học, nếu dùng một chất ức chế đặc hiệu làm mất hoạt tính của enzyme acetylcholinesterase ở màng sau synapse thì hiện tượng gì sẽ xảy ra ở tế bào cơ xương?",
+      "options": [
+        "Cơ xương không bao giờ co được nữa.",
+        "Acetylcholine không bị phân huỷ nên tiếp tục gắn vào thụ thể màng sau, gây kích thích liên tục làm cơ xương co cứng kéo dài.",
+        "Kênh $Ca^{2+}$ ở màng trước ngừng hoạt động ngay lập tức.",
+        "Màng sau synapse tự phân giải thành choline."
+      ],
+      "answer": 1,
+      "explanation": "Câu vận dụng/HSG hay gặp: thiếu acetylcholinesterase làm acetylcholine tồn đọng trong khe synapse $\\rightarrow$ mở kênh $Na^+$ liên tục $\\rightarrow$ khử cực kéo dài gây co cứng cơ."
+    },
+    {
+      "id": "q48",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Khi đo điện thế hoạt động trên một sợi trục thần kinh, ưu thế của một neuron có nhiều sợi nhánh so với neuron chỉ có một sợi nhánh là gì?",
+      "options": [
+        "Tốc độ truyền xung trên sợi trục tăng gấp 10 lần.",
+        "Tăng diện tích tiếp nhận thông tin, cho phép neuron liên kết và xử lí thông tin đồng thời từ rất nhiều neuron khác nhau.",
+        "Không cần có bao myelin vẫn truyền xung nhảy cóc được.",
+        "Giúp neuron tự phân chia tạo ra nhiều neuron mới mỗi ngày."
+      ],
+      "answer": 1,
+      "explanation": "Nhiều sợi nhánh giúp neuron tạo được hàng trăm đến hàng nghìn synapse để thu nhận, tích hợp lượng thông tin phong phú từ nhiều nguồn khác nhau."
+    },
+    {
+      "id": "q49",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "So với hệ thần kinh chuỗi hạch, ưu điểm nổi bật nhất của hệ thần kinh ống ở động vật có xương sống là gì?",
+      "options": [
+        "Không cần có thụ thể cảm giác vẫn phản ứng được.",
+        "Số lượng tế bào thần kinh rất lớn tập trung cao độ ở não bộ và tuỷ sống, cho phép xử lí thông tin phức tạp, phản ứng cực kì nhanh, chính xác và hình thành nhiều phản xạ có điều kiện.",
+        "Xung thần kinh lan truyền chậm hơn nên ít tốn năng lượng.",
+        "Mỗi đốt cơ thể hoạt động hoàn toàn độc lập không cần não bộ."
+      ],
+      "answer": 1,
+      "explanation": "Hệ thần kinh ống có sự tập trung hoá và đầu hoá cao (não bộ phát triển), xử lí thông tin phức tạp và cho khả năng học tập vượt trội."
+    },
+    {
+      "id": "q50",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Cảm giác khứu giác ở động vật KHÔNG đảm nhiệm vai trò nào sau đây?",
+      "options": [
+        "Tìm kiếm thức ăn, chọn thức ăn thích hợp và tránh kẻ thù.",
+        "Tìm bạn tình (nhờ pheromone), định hướng đường đi (ở kiến) và nhận ra con mới sinh (ở thú).",
+        "Hỗ trợ cảm giác vị giác, làm tăng hoạt động tiêu hoá và hấp thụ chất dinh dưỡng.",
+        "Tiếp nhận sóng áp lực âm thanh để giữ thăng bằng cơ thể."
+      ],
+      "answer": 3,
+      "explanation": "Theo Bảng 17.2, khứu giác thực hiện các vai trò A, B, C; còn giữ thăng bằng và nghe âm thanh là vai trò của tai (cơ quan tiền đình và ốc tai)."
+    },
+    {
+      "id": "q51",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Hiện tượng nào sau đây thuộc chức năng của cảm giác xúc giác ở người và động vật?",
+      "options": [
+        "Phân biệt màu đỏ và màu xanh của quả chín.",
+        "Cảm nhận vật trơn hay thô ráp, giữ vật chính xác không bị tuột rơi, và giúp nuốt khi thức ăn trong miệng đã được nhai nhỏ tạo thành viên.",
+        "Nhận biết nồng độ $CO_2$ trong máu động mạch.",
+        "Nhận biết hướng từ trường Trái Đất khi chim di cư."
+      ],
+      "answer": 1,
+      "explanation": "Theo Bảng 17.2, xúc giác giúp cảm nhận bề mặt/hình dạng vật, tránh trượt ngã, cầm nắm chính xác, nhận biết viên thức ăn để nuốt và chọn thức ăn."
+    },
+    {
+      "id": "q52",
+      "type": "mcq",
+      "tag": "Cảm ứng ở động vật",
+      "question": "Khi kích thích ở giữa một sợi trục thần kinh tách rời khỏi cơ thể, xung thần kinh sẽ lan truyền như thế nào?",
+      "options": [
+        "Chỉ truyền về phía thân neuron.",
+        "Chỉ truyền về phía chuỳ synapse.",
+        "Lan truyền theo cả hai chiều dọc sợi trục tính từ điểm bị kích thích (nhưng trong cơ thể sống, qua cung phản xạ có synapse hoá học nên chỉ truyền một chiều).",
+        "Đứng yên tại chỗ không lan truyền."
+      ],
+      "answer": 2,
+      "explanation": "Điểm học sinh hay nhầm: trên một sợi trục đơn lẻ, xung lan truyền hai chiều từ điểm kích thích; nhưng trong cung phản xạ, do có synapse hoá học nên xung chỉ truyền một chiều."
+    }
+  ]
+}

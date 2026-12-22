@@ -1,0 +1,235 @@
+{
+  "testId": "SINH12-C4-B01",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 4: Di truyền quần thể",
+  "title": "Bài 1: Quần thể và đặc trưng di truyền",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Dưới góc độ di truyền học, quần thể là gì?",
+      "options": [
+        "Tập hợp các cá thể khác loài sống trong cùng một khu vực địa lí.",
+        "Tập hợp các cá thể cùng loài, có khả năng giao phối với nhau, sống trong cùng khu vực địa lí, ở cùng một thời điểm.",
+        "Tập hợp tất cả các cá thể cùng loài sống ở mọi thời điểm khác nhau trên Trái Đất.",
+        "Tập hợp các cá thể sinh sản vô tính hoàn toàn không có quan hệ với nhau."
+      ],
+      "answer": 1,
+      "explanation": "Quần thể là tập hợp các cá thể cùng loài, có khả năng giao phối với nhau, sống trong cùng khu vực địa lí, ở cùng một thời điểm."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Tập hợp sinh vật nào sau đây là một quần thể?",
+      "options": [
+        "Tất cả các loài cá đang sống trong một hồ nước tự nhiên.",
+        "Các cây lúa trên một cánh đồng ở vụ Đông Xuân năm ngoái và vụ Mùa năm nay.",
+        "Các cá thể ruồi giấm (Drosophila melanogaster) sống trong một vườn cây ăn quả ở cùng một thời điểm.",
+        "Các cá thể hổ nuôi nhốt trong các chuồng riêng biệt ở nhiều vườn thú khác nhau trên thế giới."
+      ],
+      "answer": 2,
+      "explanation": "Quần thể phải thoả mãn đủ các điều kiện: cùng loài, cùng khu vực địa lí, cùng thời điểm và có khả năng giao phối với nhau."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Vốn gene của một quần thể là gì?",
+      "options": [
+        "Tập hợp tất cả các kiểu hình của mọi cá thể trong quần thể.",
+        "Tập hợp các loại allele của tất cả các gene trong mọi cá thể của một quần thể tại một thời điểm xác định.",
+        "Tổng số NST có trong một tế bào sinh dưỡng của một cá thể đại diện.",
+        "Tỉ lệ phần trăm các cá thể có kiểu gene dị hợp trong quần thể."
+      ],
+      "answer": 1,
+      "explanation": "Vốn gene là tập hợp các loại allele của tất cả các gene trong mọi cá thể của một quần thể tại một thời điểm xác định."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Hai đặc trưng di truyền cơ bản của một quần thể là gì?",
+      "options": [
+        "Mật độ cá thể và kích thước quần thể.",
+        "Nhóm tuổi và kiểu phân bố cá thể.",
+        "Tần số các allele và tần số các kiểu gene.",
+        "Tỉ lệ giới tính và mức sinh sản."
+      ],
+      "answer": 2,
+      "explanation": "Các đặc trưng di truyền của quần thể là tần số allele và tần số kiểu gene (phân biệt với các đặc trưng sinh thái học quần thể)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Khi một quần thể ban đầu bị chia cắt thành hai quần thể bởi trở ngại địa lí (núi, sông, biển...) hoặc một nhóm ít cá thể di cư đến nơi ở mới, vì sao cấu trúc di truyền của quần thể mới thường khác với quần thể gốc ngay từ khi mới hình thành?",
+      "options": [
+        "Vì trở ngại địa lí lập tức gây đột biến đồng loạt tất cả các gene.",
+        "Vì sự phân chia các cá thể mang các kiểu gene khác nhau vào quần thể mới là hoàn toàn ngẫu nhiên.",
+        "Vì các cá thể di cư luôn có kiểu gene đồng hợp lặn.",
+        "Vì ở nơi ở mới không xảy ra quá trình giảm phân."
+      ],
+      "answer": 1,
+      "explanation": "Các cá thể mang kiểu gene khác nhau được phân chia ngẫu nhiên về các quần thể mới dẫn đến tần số allele và tần số kiểu gene khác biệt ngay từ khi hình thành."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Một quần thể được gọi là có độ đa dạng di truyền (đa hình di truyền) cao khi nào?",
+      "options": [
+        "Khi quần thể chỉ có một loại allele duy nhất cho mỗi gene.",
+        "Khi $100\\%$ cá thể trong quần thể có kiểu gene đồng hợp tử trội.",
+        "Khi quần thể có nhiều loại allele và tần số các kiểu gene dị hợp tử cao.",
+        "Khi kích thước quần thể rất nhỏ và thường xuyên giao phối gần."
+      ],
+      "answer": 2,
+      "explanation": "Quần thể có nhiều loại allele và tần số kiểu gene dị hợp tử cao là quần thể đa dạng di truyền, giúp tăng khả năng thích nghi với sự biến động của môi trường."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Một quần thể ruồi giấm gồm $200$ cá thể, trong đó có $80$ con kiểu gene $BB$, $70$ con kiểu gene $Bb$ và $50$ con kiểu gene $bb$. Tần số kiểu gene của quần thể này là bao nhiêu?",
+      "options": [
+        "$0,4\\,BB : 0,35\\,Bb : 0,25\\,bb$.",
+        "$0,8\\,BB : 0,7\\,Bb : 0,5\\,bb$.",
+        "$0,575\\,BB : 0,425\\,Bb : 0\\,bb$.",
+        "$0,4\\,BB : 0,25\\,Bb : 0,35\\,bb$."
+      ],
+      "answer": 0,
+      "explanation": "Tần số $BB = \\frac{80}{200} = 0,4$; $Bb = \\frac{70}{200} = 0,35$; $bb = \\frac{50}{200} = 0,25$."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Với quần thể ruồi giấm gồm $80\\,BB$, $70\\,Bb$ và $50\\,bb$, tần số allele $B$ và $b$ lần lượt là bao nhiêu?",
+      "options": [
+        "$p(B) = 0,400$; $q(b) = 0,600$.",
+        "$p(B) = 0,575$; $q(b) = 0,425$.",
+        "$p(B) = 0,550$; $q(b) = 0,450$.",
+        "$p(B) = 0,625$; $q(b) = 0,375$."
+      ],
+      "answer": 1,
+      "explanation": "Tổng số allele là $200 \\times 2 = 400$. $p(B) = \\frac{80 \\times 2 + 70}{400} = 0,575$; $q(b) = \\frac{50 \\times 2 + 70}{400} = 0,425$."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Một quần thể thực vật lưỡng bội có cấu trúc di truyền là $0,36\\,AA : 0,48\\,Aa : 0,16\\,aa$. Tần số allele $A$ và $a$ của quần thể này lần lượt là bao nhiêu?",
+      "options": [
+        "$0,36$ và $0,64$.",
+        "$0,48$ và $0,52$.",
+        "$0,60$ và $0,40$.",
+        "$0,84$ và $0,16$."
+      ],
+      "answer": 2,
+      "explanation": "$p(A) = 0,36 + \\frac{0,48}{2} = 0,60$; $q(a) = 1 - 0,60 = 0,40$."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Một quần thể thực vật có $500$ cá thể, trong đó có $150$ cây kiểu gene $AA$, $200$ cây kiểu gene $Aa$ và $150$ cây kiểu gene $aa$. Tần số allele $A$ trong quần thể là bao nhiêu?",
+      "options": [
+        "$0,3$.",
+        "$0,4$.",
+        "$0,5$.",
+        "$0,7$."
+      ],
+      "answer": 2,
+      "explanation": "$p(A) = \\frac{150 \\times 2 + 200}{500 \\times 2} = \\frac{500}{1000} = 0,5$."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Ở một quần thể động vật, xét một gene có $2$ allele $A$ và $a$ nằm trên NST thường. Tần số kiểu gene $AA = 0,2$, tần số allele $a = 0,5$. Tần số kiểu gene $Aa$ và $aa$ lần lượt là bao nhiêu?",
+      "options": [
+        "$0,3\\,Aa$ và $0,5\\,aa$.",
+        "$0,6\\,Aa$ và $0,2\\,aa$.",
+        "$0,5\\,Aa$ và $0,3\\,aa$.",
+        "$0,4\\,Aa$ và $0,4\\,aa$."
+      ],
+      "answer": 1,
+      "explanation": "Ta có $p(A) = 1 - 0,5 = 0,5$. Mà $p(A) = AA + \\frac{Aa}{2} \\Rightarrow 0,5 = 0,2 + \\frac{Aa}{2} \\Rightarrow Aa = 0,6$. Do đó $aa = 1 - 0,2 - 0,6 = 0,2$."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Một quần thể người có $182$ người nhóm máu $MM$, $172$ người nhóm máu $MN$ và $44$ người nhóm máu $NN$. Tần số allele $M$ trong quần thể này (làm tròn đến 3 chữ số thập phân) là bao nhiêu?",
+      "options": [
+        "$0,327$.",
+        "$0,457$.",
+        "$0,673$.",
+        "$0,725$."
+      ],
+      "answer": 2,
+      "explanation": "Tổng số người là $182 + 172 + 44 = 398$. Tần số allele $M = \\frac{182 \\times 2 + 172}{398 \\times 2} = \\frac{536}{796} \\approx 0,673$."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Xét một gene có $3$ allele ($A_1, A_2, A_3$) nằm trên NST thường ở một quần thể gồm $1000$ cá thể với số lượng từng kiểu gene như sau: $200\\,A_1A_1$, $100\\,A_1A_2$, $200\\,A_1A_3$, $150\\,A_2A_2$, $150\\,A_2A_3$, $200\\,A_3A_3$. Tần số của ba allele $A_1, A_2, A_3$ lần lượt là bao nhiêu?",
+      "options": [
+        "$0,30;\\; 0,30;\\; 0,40$.",
+        "$0,35;\\; 0,275;\\; 0,375$.",
+        "$0,35;\\; 0,30;\\; 0,35$.",
+        "$0,20;\\; 0,35;\\; 0,45$."
+      ],
+      "answer": 1,
+      "explanation": "Tổng số allele $= 2000$. $p(A_1) = \\frac{200 \\times 2 + 100 + 200}{2000} = 0,35$; $p(A_2) = \\frac{150 \\times 2 + 100 + 150}{2000} = 0,275$; $p(A_3) = 1 - 0,35 - 0,275 = 0,375$."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Một quần thể có cấu trúc di truyền gồm $3$ kiểu gene $AA, Aa, aa$. Biết rằng nếu loại bỏ hoàn toàn các cá thể $aa$ khỏi quần thể thì trong số các cá thể còn lại, tần số allele $a$ bằng $\\frac{1}{3}$. Tỉ lệ giữa số cá thể $AA$ và số cá thể $Aa$ trong quần thể ban đầu là bao nhiêu?",
+      "options": [
+        "$1 : 1$.",
+        "$1 : 2$.",
+        "$2 : 1$.",
+        "$1 : 3$."
+      ],
+      "answer": 1,
+      "explanation": "Trong nhóm gồm $x\\,AA$ và $y\\,Aa$, tần số $a = \\frac{y}{2(x+y)} = \\frac{1}{3} \\Rightarrow 3y = 2x + 2y \\Rightarrow y = 2x$, tức là $AA : Aa = 1 : 2$."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Ở một quần thể động vật có tỉ lệ đực : cái là $1 : 1$, xét gene nằm trên vùng không tương đồng của NST X có $2$ allele $A$ và $a$. Ở giới cái có cấu trúc di truyền $0,36\\,X^AX^A : 0,48\\,X^AX^a : 0,16\\,X^aX^a$; ở giới đực có $0,6\\,X^AY : 0,4\\,X^aY$. Tần số allele $A$ chung của cả quần thể là bao nhiêu?",
+      "options": [
+        "$0,4$.",
+        "$0,5$.",
+        "$0,6$.",
+        "$0,8$."
+      ],
+      "answer": 2,
+      "explanation": "Tần số $X^A$ ở giới cái $= 0,36 + \\frac{0,48}{2} = 0,6$; ở giới đực $= 0,6$. Do cả hai giới đều có tần số $X^A = 0,6$ nên tần số chung của quần thể là $\\frac{2 \\times 0,6 + 1 \\times 0,6}{3} = 0,6$."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Quần thể và đặc trưng di truyền",
+      "question": "Ở một quần thể động vật (tỉ lệ đực : cái $= 1 : 1$), gene quy định màu mắt nằm trên vùng không tương đồng của NST X có $2$ allele $A$ và $a$. Giới cái có $0,4\\,X^AX^A : 0,4\\,X^AX^a : 0,2\\,X^aX^a$; giới đực có $0,3\\,X^AY : 0,7\\,X^aY$. Tần số allele $A$ trong toàn bộ vốn gene của quần thể là bao nhiêu?",
+      "options": [
+        "$0,45$.",
+        "$0,50$.",
+        "$0,55$.",
+        "$0,60$."
+      ],
+      "answer": 1,
+      "explanation": "Giới cái đóng góp $\\frac{2}{3}$ số NST X với $p_{\\text{cái}}(A) = 0,4 + \\frac{0,4}{2} = 0,6$; giới đực đóng góp $\\frac{1}{3}$ số NST X với $p_{\\text{đực}}(A) = 0,3$. Vậy $p(A) = \\frac{2}{3}(0,6) + \\frac{1}{3}(0,3) = 0,50$."
+    }
+  ]
+}

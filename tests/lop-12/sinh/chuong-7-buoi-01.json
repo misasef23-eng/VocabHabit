@@ -1,0 +1,179 @@
+{
+  "testId": "SINH12-C7-B01",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 7: Sinh thái học cá thể và quần thể",
+  "title": "Bài 1: Môi trường và nhân tố sinh thái",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Trong tự nhiên, có bao nhiêu loại môi trường sống chủ yếu của sinh vật?",
+      "options": [
+        "3 loại.",
+        "4 loại.",
+        "5 loại.",
+        "2 loại."
+      ],
+      "answer": 1,
+      "explanation": "Sinh vật sống trong 4 loại môi trường chủ yếu: môi trường trên cạn, môi trường nước, môi trường đất và môi trường sinh vật."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Nhóm nhân tố sinh thái nào sau đây chỉ gồm các nhân tố vô sinh?",
+      "options": [
+        "Ánh sáng, nhiệt độ, độ ẩm, vi sinh vật phân giải.",
+        "Nhiệt độ, độ pH đất, nồng độ $O_2$ hòa tan, tốc độ gió.",
+        "Độ mặn nước biển, lượng mưa, giun đất, hàm lượng khoáng.",
+        "Ánh sáng, địa hình, thực vật bậc cao, độ ẩm không khí."
+      ],
+      "answer": 1,
+      "explanation": "Nhân tố vô sinh là các yếu tố không sống của môi trường (vật lí, hóa học, thổ nhưỡng); vi sinh vật, giun đất và thực vật thuộc nhóm nhân tố hữu sinh."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Cá rô phi nuôi ở Việt Nam có giới hạn chịu đựng về nhiệt độ từ $5{,}6^\\circ\text{C}$ đến $42^\\circ\text{C}$, trong đó khoảng thuận lợi từ $20^\\circ\text{C}$ đến $35^\\circ\text{C}$. Nhận định nào sau đây đúng về giới hạn sinh thái của loài cá này?",
+      "options": [
+        "Ở nhiệt độ $18^\\circ\text{C}$, cá rô phi sinh trưởng và phát triển tốt nhất.",
+        "Nhiệt độ $42^\\circ\text{C}$ được gọi là điểm gây chết dưới của cá rô phi.",
+        "Khoảng nhiệt độ từ $5{,}6^\\circ\text{C}$ đến $20^\\circ\text{C}$ là khoảng chống chịu, làm ức chế các hoạt động sinh lí của cá.",
+        "Khi nhiệt độ xuống $10^\\circ\text{C}$, tất cả các cá thể cá rô phi đều chết ngay lập tức."
+      ],
+      "answer": 2,
+      "explanation": "Từ $5{,}6^\\circ\text{C}$ đến $20^\\circ\text{C}$ và từ $35^\\circ\text{C}$ đến $42^\\circ\text{C}$ là hai khoảng chống chịu; ngoài hai điểm gây chết ($<5{,}6^\\circ\text{C}$ và $>42^\\circ\text{C}$) cá mới chết."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Loài sinh vật có giới hạn sinh thái rộng đối với nhiều nhân tố sinh thái thường có đặc điểm nào sau đây?",
+      "options": [
+        "Vùng phân bố địa lí rộng và khả năng thích nghi cao với sự biến đổi của môi trường.",
+        "Vùng phân bố hẹp, chỉ tồn tại ở một kiểu sinh cảnh đặc thù.",
+        "Luôn có kích thước cơ thể lớn và tuổi thọ sinh lí rất cao.",
+        "Không chịu tác động của các nhân tố hữu sinh trong quần xã."
+      ],
+      "answer": 0,
+      "explanation": "Sinh vật rộng sinh thái chịu được biên độ dao động lớn của nhiều nhân tố môi trường nên dễ phân bố rộng khắp."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Khi trồng cây lúa, cùng một yếu tố nhiệt độ nhưng ở giai đoạn nảy mầm hạt cần nhiệt độ khác với giai đoạn trổ bông và chín. Hiện tượng này minh họa cho quy luật sinh thái nào?",
+      "options": [
+        "Quy luật tác động tổng hợp của các nhân tố sinh thái.",
+        "Quy luật tác động không đồng đều của các nhân tố sinh thái lên chức phận sống và giai đoạn phát triển.",
+        "Quy luật giới hạn sinh thái về nhân tố ánh sáng.",
+        "Quy luật nhịp sinh học theo chu kì mùa."
+      ],
+      "answer": 1,
+      "explanation": "Cùng một nhân tố sinh thái có thể tác động khác nhau đến các giai đoạn phát triển hoặc các quá trình sinh lí khác nhau của cùng một cơ thể."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Xét quy luật tác động tổng hợp của các nhân tố sinh thái, trong thực tiễn trồng trọt nếu bón đầy đủ phân đạm, lân, kali nhưng đất bị khô hạn kéo dài thì năng suất cây trồng vẫn giảm mạnh. Giải thích nào sau đây chính xác nhất?",
+      "options": [
+        "Cây trồng không có nhu cầu sử dụng khoáng khi thiếu ánh sáng.",
+        "Phân khoáng chỉ có tác dụng ở khoảng chống chịu của nhiệt độ.",
+        "Các nhân tố sinh thái tác động đồng thời, khi một nhân tố (nước) rơi vào mức giới hạn sẽ kìm hãm tác động thuận lợi của các nhân tố khác.",
+        "Thiếu nước làm thay đổi ngay lập tức bản chất di truyền của hạt giống."
+      ],
+      "answer": 2,
+      "explanation": "Các nhân tố sinh thái tác động tổng hợp lên sinh vật; nước là dung môi hòa tan và vận chuyển chất khoáng nên thiếu nước làm giảm mạnh hiệu quả bón phân."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Nhịp sinh học là gì?",
+      "options": [
+        "Sự thay đổi ngẫu nhiên các hoạt động sinh lí của sinh vật khi gặp thiên tai.",
+        "Những biến đổi có tính chu kì của các hoạt động sinh lí, tập tính ở sinh vật phù hợp với sự biến đổi có chu kì của môi trường.",
+        "Tốc độ phân chia tế bào trung bình trong giai đoạn trưởng thành của động vật.",
+        "Mối quan hệ trao đổi chất giữa động vật ăn thịt và con mồi."
+      ],
+      "answer": 1,
+      "explanation": "Nhịp sinh học phản ánh sự thích nghi theo chu kì (ngày đêm, mùa, thủy triều...) của sinh vật với sự thay đổi có chu kì của môi trường."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Hiện tượng lá cây me đất xòe ra vào ban ngày và khép lại vào ban đêm, hoặc chuột hoạt động mạnh về đêm là ví dụ về loại nhịp sinh học nào?",
+      "options": [
+        "Nhịp ngày đêm.",
+        "Nhịp mùa.",
+        "Nhịp nhiều năm.",
+        "Nhịp tuần trăng."
+      ],
+      "answer": 0,
+      "explanation": "Sự đóng mở lá theo sáng tối và tập tính kiếm ăn ban đêm biến đổi theo chu kì $24\text{ giờ}$ của Trái Đất (nhịp ngày đêm)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Tại sao khi con người di chuyển bằng máy bay qua nhiều múi giờ liên tiếp thường bị rối loạn giấc ngủ và mệt mỏi (hội chứng lệch múi giờ)?",
+      "options": [
+        "Do áp suất khí quyển trên máy bay làm biến đổi cấu trúc DNA.",
+        "Do con người không có đồng hồ sinh học nội sinh.",
+        "Do đồng hồ sinh học nội sinh của cơ thể chưa kịp điều chỉnh đồng bộ với chu kì sáng tối mới của môi trường.",
+        "Do nồng độ $CO_2$ tại điểm đến cao hơn hẳn điểm xuất phát."
+      ],
+      "answer": 2,
+      "explanation": "Nhịp sinh học ở người được điều khiển bởi đồng hồ sinh học bên trong và cần thời gian để tái đồng bộ với chu kì ngày đêm ở múi giờ mới."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Giun đất đào hang làm đất tơi xốp, thoáng khí và phân giun làm tăng độ màu mỡ của đất; rừng cây giúp điều hòa khí hậu và giữ nước chống xói mòn. Các ví dụ này thể hiện mối quan hệ nào?",
+      "options": [
+        "Nhân tố vô sinh quyết định hoàn toàn sự tồn tại của sinh vật.",
+        "Sinh vật không chỉ chịu tác động của môi trường mà còn tác động trở lại làm biến đổi môi trường.",
+        "Sự phân hóa ổ sinh thái giữa các loài động vật đất.",
+        "Quá trình tiến hóa nhỏ ở cấp độ quần thể."
+      ],
+      "answer": 1,
+      "explanation": "Mối quan hệ giữa sinh vật và môi trường là tác động qua lại hai chiều; sinh vật cải tạo và làm biến đổi tính chất vật lí, hóa học của môi trường sống."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Khi chiếu sáng bổ sung vào ban đêm cho vườn thanh long vào mùa đông, người nông dân đã ứng dụng hiểu biết về quy luật sinh thái nào để kích thích cây ra hoa trái vụ?",
+      "options": [
+        "Quy luật giới hạn sinh thái về độ ẩm đất.",
+        "Ảnh hưởng của quang chu kì (nhịp sinh học theo độ dài ngày đêm) lên sự sinh sản của thực vật.",
+        "Quy luật tự tỉa thưa trong quần thể thực vật.",
+        "Cơ chế khống chế sinh học giữa các loài."
+      ],
+      "answer": 1,
+      "explanation": "Thanh long là cây ngày dài; thắp đèn ban đêm làm kéo dài thời gian chiếu sáng (phá vỡ đêm dài), kích thích cây ra hoa trái vụ."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Môi trường và nhân tố sinh thái",
+      "question": "Một loài côn trùng có ngưỡng nhiệt phát triển là $10^\\circ\text{C}$ và tổng nhiệt hữu hiệu cho một chu kì sống (từ trứng đến trưởng thành) là $450\text{ độ}\\cdot\text{ngày}$. Nếu nhiệt độ trung bình môi trường là $25^\\circ\text{C}$, thời gian hoàn thành một thế hệ của loài côn trùng này là bao nhiêu ngày?",
+      "options": [
+        "$18\text{ ngày}$.",
+        "$45\text{ ngày}$.",
+        "$30\text{ ngày}$.",
+        "$25\text{ ngày}$."
+      ],
+      "answer": 2,
+      "explanation": "Áp dụng công thức tổng nhiệt hữu hiệu $S = (T - C) \\cdot D \\Rightarrow D ="
+    }
+  ]
+}

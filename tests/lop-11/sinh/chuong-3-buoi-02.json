@@ -1,0 +1,781 @@
+{
+  "testId": "SINH11-C3-B02",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 3: Sinh trưởng và phát triển ở sinh vật",
+  "title": "Bài 20: Sinh trưởng và phát triển ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 69,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Đặc điểm nổi bật nhất của sinh trưởng ở thực vật so với hầu hết động vật bậc cao là gì?",
+      "options": [
+        "Thực vật chỉ sinh trưởng trong năm đầu tiên rồi ngừng hẳn.",
+        "Thực vật có hình thức sinh trưởng không giới hạn, diễn ra trong suốt đời sống tại các vị trí có mô phân sinh (ngọn thân, đỉnh cành, chóp rễ...).",
+        "Tất cả các tế bào trên cơ thể thực vật đều có khả năng phân chia suốt đời.",
+        "Thực vật không có quá trình phân hoá tế bào."
+      ],
+      "answer": 1,
+      "explanation": "Nhờ có các mô phân sinh duy trì khả năng phân chia liên tục, thực vật sinh trưởng không giới hạn suốt đời (tăng chiều cao, đường kính, ra cành lá mới) nhưng chỉ diễn ra ở một số vị trí nhất định có mô phân sinh."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Theo Hình 20.2, loại ánh sáng đơn sắc nào có tác dụng kích thích mạnh tỉ lệ nảy mầm của hạt rau diếp (<i>Lactuca sativa</i>) so với điều kiện tối?",
+      "options": [
+        "Ánh sáng xanh lục.",
+        "Ánh sáng đỏ.",
+        "Tia hồng ngoại xa.",
+        "Bóng tối hoàn toàn."
+      ],
+      "answer": 1,
+      "explanation": "Ánh sáng (đặc biệt ánh sáng đỏ tác động lên sắc tố phytochrome) kích thích rõ rệt sự nảy mầm của hạt rau diếp so với để trong tối."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Nhiệt độ tối ưu cho sinh trưởng và phát triển của đa số cây trồng nhiệt đới và cây trồng ôn đới lần lượt là khoảng bao nhiêu?",
+      "options": [
+        "5 – $10^\\circ C$ và 20 – $30^\\circ C$.",
+        "20 – $30^\\circ C$ (cây nhiệt đới) và 15 – $20^\\circ C$ (cây ôn đới).",
+        "35 – $45^\\circ C$ và 25 – $35^\\circ C$.",
+        "10 – $15^\\circ C$ và 5 – $10^\\circ C$."
+      ],
+      "answer": 1,
+      "explanation": "Cây trồng nhiệt đới sinh trưởng tối ưu ở 20 – $30^\\circ C$, còn cây vùng ôn đới tối ưu ở 15 – $20^\\circ C$."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Dựa vào Hình 20.3 (Ảnh hưởng của nhiệt độ đến tỉ lệ nảy mầm và thời gian nảy mầm của hạt táo Berber), trong khoảng nhiệt độ từ $15^\\circ C$ đến $35^\\circ C$, khi tăng nhiệt độ thì:",
+      "options": [
+        "Tỉ lệ nảy mầm tăng dần (đạt cao nhất 100% ở $35^\\circ C$) và thời gian nảy mầm rút ngắn dần (từ 10 ngày xuống còn 4 ngày).",
+        "Tỉ lệ nảy mầm giảm dần và thời gian nảy mầm kéo dài thêm.",
+        "Cả tỉ lệ nảy mầm và thời gian nảy mầm đều giảm xuống 0.",
+        "Nhiệt độ không ảnh hưởng đến thời gian nảy mầm."
+      ],
+      "answer": 0,
+      "explanation": "Trong giới hạn thích hợp (15 – $35^\\circ C$), tăng nhiệt độ làm tăng hoạt tính enzyme nên tăng tỉ lệ nảy mầm và rút ngắn thời gian nảy mầm; vượt quá $35^\\circ C$ (đến 40 – $45^\\circ C$) tỉ lệ nảy mầm giảm mạnh."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Quả cà chua trồng bị thối đen ở phần đỉnh quả (Hình 20.4) là biểu hiện điển hình của việc cây bị thiếu nguyên tố khoáng nào?",
+      "options": [
+        "Nitrogen ($N$).",
+        "Calcium ($Ca$).",
+        "Potassium ($K$).",
+        "Iron ($Fe$)."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 20.4, cây cà chua trồng trong điều kiện thiếu calcium ($Ca$) sẽ làm quả hình thành bị hỏng (thối) ở đỉnh quả."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Mô phân sinh ở thực vật là gì?",
+      "options": [
+        "Nhóm các tế bào chết đã hoá gỗ giúp nâng đỡ thân cây.",
+        "Nhóm các tế bào chưa phân hoá, có khả năng phân chia tạo tế bào mới trong suốt đời sống của thực vật.",
+        "Nhóm tế bào biểu bì lá chuyên thực hiện thoát hơi nước.",
+        "Nhóm tế bào dự trữ tinh bột trong củ khoai tây."
+      ],
+      "answer": 1,
+      "explanation": "Mô phân sinh gồm các tế bào chưa phân hoá, giữ khả năng phân chia liên tục tạo tế bào mới cho sự sinh trưởng của cây."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Sự phân bố ba loại mô phân sinh (đỉnh, bên, lóng) ở cây Một lá mầm và cây Hai lá mầm khác nhau như thế nào?",
+      "options": [
+        "Cả cây Một lá mầm và cây Hai lá mầm đều có đủ cả 3 loại mô phân sinh.",
+        "Mô phân sinh đỉnh có ở cả hai nhóm; mô phân sinh bên chỉ có ở cây Hai lá mầm; mô phân sinh lóng chỉ có ở cây Một lá mầm.",
+        "Mô phân sinh bên chỉ có ở cây Một lá mầm; mô phân sinh lóng chỉ có ở cây Hai lá mầm.",
+        "Cây Một lá mầm chỉ có mô phân sinh lóng, không có mô phân sinh đỉnh."
+      ],
+      "answer": 1,
+      "explanation": "Kiến thức nền cực kì hay thi: MPS đỉnh (cả 1 và 2 lá mầm), MPS bên (chỉ có ở 2 lá mầm), MPS lóng (chỉ có ở 1 lá mầm như lúa, ngô, tre)."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Vì sao ở cây Một lá mầm (như lúa, ngô, cỏ lồng vực), thân cây vẫn có thể tiếp tục cao lên ngay cả khi mô phân sinh đỉnh ngọn đã bị cắt bỏ?",
+      "options": [
+        "Vì chúng có tầng sinh mạch phát triển rất mạnh.",
+        "Vì ở các mắt thân của cây Một lá mầm có mô phân sinh lóng hoạt động làm tăng chiều dài của các lóng thân.",
+        "Vì các tế bào biểu bì tự giãn dài gấp 10 lần.",
+        "Vì rễ cây đẩy thân cây trồi lên trên mặt đất."
+      ],
+      "answer": 1,
+      "explanation": "Nhờ có mô phân sinh lóng phân chia kéo dài các lóng thân nên cây Một lá mầm vẫn cao lên được khi mất đỉnh sinh trưởng."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trong kĩ thuật nhân giống vô tính <i>in vitro</i> (nuôi cấy mô tế bào thực vật), loại mô nào thường được ưu tiên chọn làm vật liệu nuôi cấy để tạo cây hoàn chỉnh nhanh và sạch bệnh?",
+      "options": [
+        "Mô phân sinh đỉnh.",
+        "Tế bào mạch gỗ đã hoá gỗ.",
+        "Lớp bần già ở vỏ cây.",
+        "Tế bào lông hút ở rễ già."
+      ],
+      "answer": 0,
+      "explanation": "Tế bào mô phân sinh đỉnh chưa phân hoá, phân chia nhanh và thường sạch virus nên là vật liệu lí tưởng để nhân giống <i>in vitro</i>."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Sinh trưởng sơ cấp ở thực vật là kết quả hoạt động của những loại mô phân sinh nào và mang lại kết quả gì?",
+      "options": [
+        "Hoạt động của mô phân sinh đỉnh và mô phân sinh lóng, làm tăng chiều cao của cây và chiều dài của rễ.",
+        "Hoạt động của mô phân sinh bên, làm tăng đường kính thân và rễ.",
+        "Hoạt động của tầng sinh bần, tạo lớp vỏ bảo vệ thân.",
+        "Chỉ do hoạt động của tầng sinh mạch ở cây Hai lá mầm."
+      ],
+      "answer": 0,
+      "explanation": "Sinh trưởng sơ cấp làm tăng chiều dài của thân và rễ nhờ hoạt động phân chia của mô phân sinh đỉnh và mô phân sinh lóng."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Nhóm thực vật nào sau đây CHỈ có sinh trưởng sơ cấp mà KHÔNG có sinh trưởng thứ cấp?",
+      "options": [
+        "Cây Hai lá mầm thân gỗ lâu năm (lim, sến, xoài, bưởi).",
+        "Cây Một lá mầm (lúa, ngô, tre, cau) và cây Hai lá mầm thân thảo.",
+        "Tất cả các loài cây Hai lá mầm.",
+        "Chỉ có thực vật thuỷ sinh."
+      ],
+      "answer": 1,
+      "explanation": "Cây Một lá mầm và cây Hai lá mầm thân thảo chỉ có sinh trưởng sơ cấp (chủ yếu tăng chiều cao, hạn chế tăng đường kính); sinh trưởng thứ cấp chỉ biểu hiện rõ ở cây Hai lá mầm thân gỗ lâu năm."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Học sinh hay nhầm rằng cây Hai lá mầm thân gỗ trưởng thành không còn sinh trưởng sơ cấp. Phát biểu nào sau đây đúng?",
+      "options": [
+        "Đúng, khi trưởng thành toàn bộ cây Hai lá mầm chỉ còn sinh trưởng thứ cấp.",
+        "Sai, ở cây Hai lá mầm thân gỗ trưởng thành, sinh trưởng sơ cấp vẫn tiếp tục diễn ra ở đỉnh chồi, phần thân non và chóp rễ non mới hình thành; phần thân và rễ còn lại chuyển sang sinh trưởng thứ cấp.",
+        "Sai, cây Hai lá mầm thân gỗ hoàn toàn không có sinh trưởng thứ cấp.",
+        "Đúng, vì mô phân sinh đỉnh tự tiêu biến sau năm đầu tiên."
+      ],
+      "answer": 1,
+      "explanation": "Ở cây thân gỗ, cả hai kiểu sinh trưởng cùng tồn tại: sơ cấp ở các đầu ngọn/chóp rễ giúp cây cao và dài thêm; thứ cấp ở thân/cành/rễ già giúp tăng đường kính."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trong sinh trưởng thứ cấp ở thân cây Hai lá mầm thân gỗ (Hình 20.7), tầng sinh mạch (tầng phát sinh mạch dẫn) phân chia tạo ra những cấu trúc nào?",
+      "options": [
+        "Mạch gỗ thứ cấp nằm ở phía trong và mạch rây thứ cấp nằm ở phía ngoài, làm tăng đường kính của thân.",
+        "Mạch rây thứ cấp ở phía trong và mạch gỗ thứ cấp ở phía ngoài.",
+        "Lớp bần thay thế biểu bì ở mặt ngoài cùng.",
+        "Các tế bào lông hút ở thân cây."
+      ],
+      "answer": 0,
+      "explanation": "Tầng sinh mạch tạo mạch gỗ thứ cấp vào trong và mạch rây thứ cấp ra ngoài; còn tầng sinh bần tạo lớp bần bảo vệ ở phía ngoài."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Khi quan sát lát cắt ngang thân một cây gỗ lâu năm (Hình 20.7), vì sao ngoài việc tính tuổi cây, người ta còn có thể suy đoán được đặc điểm khí hậu (lượng mưa, nhiệt độ) trong quá khứ tại nơi cây sinh sống?",
+      "options": [
+        "Vì màu sắc của vỏ cây thay đổi theo từng tuần.",
+        "Vì kích thước (độ rộng) của mỗi vòng gỗ hằng năm phụ thuộc vào điều kiện môi trường: năm mưa thuận gió hoà vòng gỗ rộng, năm khô hạn bất lợi vòng gỗ hẹp.",
+        "Vì số lượng lá rụng được lưu lại bên trong lõi gỗ.",
+        "Vì tầng sinh bần chỉ hoạt động vào năm có bão."
+      ],
+      "answer": 1,
+      "explanation": "Điều kiện khí hậu thuận lợi (đủ nước, ấm áp) làm tầng sinh mạch phân chia mạnh tạo lớp gỗ dày (vòng gỗ rộng); năm hạn hán lạnh giá vòng gỗ hẹp hơn."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Hormone thực vật (phytohormone) được chia thành hai nhóm dựa vào hoạt tính sinh học là gì?",
+      "options": [
+        "Nhóm kích thích sinh trưởng (auxin, gibberellin, cytokinin) và nhóm ức chế sinh trưởng (abscisic acid, ethylene).",
+        "Nhóm kích thích (auxin, ethylene) và nhóm ức chế (gibberellin, cytokinin, ABA).",
+        "Nhóm nội sinh (chỉ có auxin) và nhóm ngoại sinh (4 loại còn lại).",
+        "Nhóm protein và nhóm lipid."
+      ],
+      "answer": 0,
+      "explanation": "3 hormone kích thích: auxin, gibberellin, cytokinin; 2 hormone ức chế: abscisic acid (ABA) và ethylene."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Loại auxin nội sinh phổ biến nhất ở thực vật là chất nào, và trong cơ thể cây auxin được vận chuyển chủ yếu theo chiều nào?",
+      "options": [
+        "IAA (3-indolacetic acid), được tổng hợp ở cơ quan đang sinh trưởng mạnh (chồi ngọn, lá non, phấn hoa, phôi hạt) và vận chuyển hướng gốc đến rễ theo mạch rây.",
+        "NAA, vận chuyển hướng ngọn theo mạch gỗ.",
+        "2,4-D, khuếch tán qua không khí.",
+        "IAA, chỉ vận chuyển từ rễ lên ngọn theo mạch gỗ."
+      ],
+      "answer": 0,
+      "explanation": "IAA là auxin tự nhiên phổ biến nhất (NAA, 2,4-D là auxin ngoại sinh/tổng hợp), vận chuyển hướng gốc theo mạch rây."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Tác dụng sinh lí nào sau đây KHÔNG phải là của hormone auxin?",
+      "options": [
+        "Tạo ưu thế ngọn, ức chế sự phát triển của chồi bên.",
+        "Kích thích rễ bên phát triển, thúc đẩy phân hoá mô mạch.",
+        "Làm tăng kích thước quả, làm chậm quá trình chín và hạn chế rụng lá, rụng quả.",
+        "Thúc đẩy quả chín nhanh và kích thích sự rụng lá hàng loạt."
+      ],
+      "answer": 3,
+      "explanation": "Thúc đẩy quả chín nhanh và kích thích rụng lá là tác dụng của ethylene (đối kháng với auxin)."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Hormone thực vật nào được vận chuyển theo CẢ HAI CHIỀU (hướng ngọn theo mạch gỗ và hướng gốc theo mạch rây) và có tác dụng nổi bật là tăng chiều dài thân, lóng, phá ngủ hạt và làm dài cuống chùm nho không hạt?",
+      "options": [
+        "Auxin.",
+        "Gibberellin (GA).",
+        "Cytokinin.",
+        "Ethylene."
+      ],
+      "answer": 1,
+      "explanation": "Gibberellin tổng hợp ở quả non, lá non, đỉnh chồi, đỉnh rễ; vận chuyển cả 2 chiều theo mạch gỗ và mạch rây; kích thích kéo dài thân/lóng, nảy mầm hạt/củ, tăng kích thước cuống và quả nho không hạt."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Loại hormone thực vật nào được tổng hợp nhiều nhất ở mô phân sinh đỉnh rễ, vận chuyển lên các cơ quan khác theo mạch gỗ, có vai trò kích thích phân chia tế bào, giảm ưu thế ngọn và làm chậm sự già hoá?",
+      "options": [
+        "Auxin.",
+        "Gibberellin.",
+        "Cytokinin.",
+        "Abscisic acid."
+      ],
+      "answer": 2,
+      "explanation": "Cytokinin tổng hợp nhiều ở đỉnh rễ, đi theo mạch gỗ lên trên, kích thích phân bào, làm chậm già hoá, giảm ưu thế ngọn (kích thích chồi bên) và phối hợp auxin phân hoá chồi trong nuôi cấy mô."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trong kĩ thuật nuôi cấy mô, tế bào thực vật (Hình 20.10), khi muốn kích thích mô sẹo (callus) phân hoá tạo ra CHỒI thì cần điều chỉnh tỉ lệ nồng độ auxin và kinetin (cytokinin tổng hợp) trong môi trường thạch như thế nào?",
+      "options": [
+        "Auxin nồng độ cao (3 mg/L), kinetin nồng độ rất thấp (0,02 mg/L).",
+        "Auxin nồng độ rất thấp (0,003 mg/L), kinetin nồng độ cao (1 mg/L).",
+        "Chỉ dùng abscisic acid nồng độ cao.",
+        "Không bổ sung cả auxin và kinetin."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 20.10, tỉ lệ Auxin/Cytokinin cao (3 / 0,02) kích thích ra RỄ; tỉ lệ Auxin/Cytokinin thấp (0,003 / 1) kích thích tạo CHỒI; cân bằng thích hợp (3 / 0,2) duy trì mô sẹo."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Hormone thực vật nào được tăng cường tổng hợp khi cây gặp các điều kiện môi trường bất lợi (stress như hạn hán, ngập úng, mặn, bệnh lí), giúp thúc đẩy đóng khí khổng và tăng khả năng chống chịu?",
+      "options": [
+        "Auxin.",
+        "Gibberellin.",
+        "Cytokinin.",
+        "Abscisic acid (ABA)."
+      ],
+      "answer": 3,
+      "explanation": "ABA được gọi là \"hormone stress\": thúc đẩy đóng khí khổng, ức chế nảy mầm hạt, ức chế sinh trưởng cành/lóng, kích thích hoá già và tăng khả năng chống chịu stress."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Điểm đặc biệt duy nhất của hormone ethylene ($C_2H_4$) so với tất cả các hormone thực vật khác là gì?",
+      "options": [
+        "Chỉ được tổng hợp ở rễ cây.",
+        "Là hormone thực vật duy nhất tồn tại ở thể khí, được vận chuyển bằng con đường khuếch tán trong phạm vi hẹp.",
+        "Là hormone duy nhất kích thích kéo dài lóng thân.",
+        "Chỉ được vận chuyển một chiều theo mạch gỗ."
+      ],
+      "answer": 1,
+      "explanation": "Ethylene ($C_2H_4$) là hormone thể khí duy nhất, vận chuyển bằng khuếch tán; được tổng hợp nhiều khi quả chín, già hoá, tổn thương cơ học hoặc hạn hán."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Ngoài tác dụng thúc đẩy sự chín của quả và kích thích rụng lá, hoa, quả, hormone ethylene còn có vai trò sinh lí nào sau đây?",
+      "options": [
+        "Kích thích hình thành lông hút, rễ phụ và kích thích sự ra hoa ở một số loài như dứa, xoài, dưa chuột.",
+        "Ức chế hoàn toàn sự ra hoa ở cây dứa.",
+        "Làm chậm sự già hoá của lá và quả.",
+        "Kéo dài cuống quả nho không hạt."
+      ],
+      "answer": 0,
+      "explanation": "Ethylene thúc đẩy chín quả, rụng lá/hoa/quả, kích thích tạo lông hút và rễ phụ, đồng thời kích thích ra hoa ở dứa, xoài, dưa chuột."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trong đời sống, người ta thường đặt một quả chuối hoặc quả táo đã chín vào trong thùng kín đựng chuối xanh (hoặc xoài xanh) để quả xanh nhanh chín đồng loạt. Cơ sở khoa học của mẹo này là gì?",
+      "options": [
+        "Quả chín toả nhiệt làm chín quả xanh.",
+        "Quả chín sản sinh nhiều khí ethylene khuếch tán trong không gian kín, kích thích các quả xanh xung quanh tăng hô hấp và chín nhanh.",
+        "Quả chín tiết ra auxin bám vào vỏ quả xanh.",
+        "Quả chín hấp thụ hết $CO_2$ trong thùng."
+      ],
+      "answer": 1,
+      "explanation": "Ethylene tồn tại ở thể khí nên dễ khuếch tán từ quả chín sang kích thích các quả xanh kế cận chín nhanh đồng loạt."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Quy luật về \"tương quan chung\" giữa nhóm hormone kích thích và nhóm hormone ức chế trong suốt chu kì phát triển của cây (cả cây một năm và lâu năm) diễn ra như thế nào?",
+      "options": [
+        "Giai đoạn cây non sinh trưởng mạnh: hormone kích thích chiếm ưu thế; khi chuyển sang sinh sản và già hoá: tác động của hormone kích thích giảm dần, hormone ức chế tăng dần.",
+        "Giai đoạn cây non: hormone ức chế cao nhất; giai đoạn già: hormone kích thích cao nhất.",
+        "Tỉ lệ hai nhóm hormone luôn không đổi từ lúc hạt nảy mầm đến lúc cây chết.",
+        "Cây lâu năm không tuân theo quy luật tương quan chung."
+      ],
+      "answer": 0,
+      "explanation": "Theo chu kì phát triển, tác động của nhóm hormone kích thích giảm dần còn nhóm hormone ức chế tăng dần từ giai đoạn sinh dưỡng sang sinh sản và già hoá."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Dựa vào Bảng 20.1 (Tương quan riêng giữa các hormone), cặp hormone nào đối kháng trực tiếp trong điều tiết quá trình NẢY MẦM CỦA HẠT?",
+      "options": [
+        "Auxin (kích thích) và Cytokinin (ức chế).",
+        "Gibberellin (kích thích) và Abscisic acid (ức chế).",
+        "Ethylene (kích thích) và Gibberellin (ức chế).",
+        "Auxin (kích thích) và Ethylene (ức chế)."
+      ],
+      "answer": 1,
+      "explanation": "Tỉ lệ GA/ABA quyết định trạng thái ngủ nghỉ hay nảy mầm của hạt: GA kích thích nảy mầm còn ABA ức chế nảy mầm."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Dựa vào Bảng 20.1, cặp hormone nào đối kháng nhau trong điều tiết quá trình PHÁT TRIỂN CỦA CHỒI BÊN?",
+      "options": [
+        "Auxin (ức chế chồi bên) và Cytokinin (kích thích chồi bên).",
+        "Gibberellin (ức chế) và Ethylene (kích thích).",
+        "Abscisic acid (kích thích) và Cytokinin (ức chế).",
+        "Auxin (kích thích) và Abscisic acid (ức chế)."
+      ],
+      "answer": 0,
+      "explanation": "Auxin từ đỉnh ngọn ức chế chồi bên (tạo ưu thế ngọn), ngược lại cytokinin từ rễ lên kích thích chồi bên phát triển."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Dựa vào Bảng 20.1, nhóm hormone nào có tác dụng ỨC CHẾ sự già hoá của mô, cơ quan ở thực vật?",
+      "options": [
+        "Ethylene và Abscisic acid.",
+        "Auxin, Gibberellin và Cytokinin.",
+        "Chỉ có Ethylene.",
+        "Chỉ có Abscisic acid."
+      ],
+      "answer": 1,
+      "explanation": "Theo Bảng 20.1, cả 3 hormone kích thích (Auxin, GA, Cytokinin) đều ức chế sự già hoá mô/cơ quan, còn Ethylene và ABA kích thích sự già hoá."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Tại sao khi sử dụng các hormone ngoại sinh (như NAA, GA tổng hợp) phun lên cây trồng làm thực phẩm cho người, cần phải tuân thủ tuyệt đối liều lượng, nồng độ khuyến cáo và thời gian cách li?",
+      "options": [
+        "Vì hormone ngoại sinh rất dễ bị cây phân giải ngay lập tức sau 1 phút.",
+        "Vì thực vật không có enzyme phân giải các hormone ngoại sinh, nếu lạm dụng sẽ gây tồn dư trong nông sản ảnh hưởng xấu đến sức khoẻ người sử dụng.",
+        "Vì hormone ngoại sinh làm chết toàn bộ vi sinh vật quang hợp.",
+        "Vì thực vật không hấp thụ được hormone ngoại sinh."
+      ],
+      "answer": 1,
+      "explanation": "Chi tiết rất quan trọng trong SGK (trang 137): thực vật không có enzyme phân giải hormone ngoại sinh nên tồn dư sẽ gây mất an toàn thực phẩm cho người ăn."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Auxin tổng hợp như 2,4-D khi dùng ở nồng độ phù hợp là chất kích thích sinh trưởng, nhưng khi dùng ở nồng độ cao lại được sử dụng làm gì trong nông nghiệp?",
+      "options": [
+        "Phân bón lá cung cấp đạm.",
+        "Thuốc diệt cỏ lá rộng hiệu quả (và ít ảnh hưởng đến các loài cây ngũ cốc lá hẹp).",
+        "Chất bảo quản rau tươi trong tủ lạnh.",
+        "Thuốc trừ sâu sinh học diệt bọ gậy."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục Khoa học và đời sống Bài 20, 2,4-D ở nồng độ cao là thuốc diệt cỏ lá rộng phổ biến; còn 2,4,5-T trong quá trình sản xuất tạo tạp chất dioxin cực độc gây quái thai."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Quá trình phát triển của thực vật có hoa trải qua 5 giai đoạn kế tiếp nhau theo đúng trình tự nào (Hình 20.12)?",
+      "options": [
+        "Giai đoạn hạt $\\rightarrow$ Giai đoạn non trẻ $\\rightarrow$ Giai đoạn trưởng thành $\\rightarrow$ Giai đoạn sinh sản $\\rightarrow$ Giai đoạn già.",
+        "Giai đoạn hạt $\\rightarrow$ Giai đoạn sinh sản $\\rightarrow$ Giai đoạn non trẻ $\\rightarrow$ Giai đoạn già.",
+        "Giai đoạn phôi $\\rightarrow$ Giai đoạn ấu trùng $\\rightarrow$ Giai đoạn nhộng $\\rightarrow$ Giai đoạn trưởng thành.",
+        "Giai đoạn non trẻ $\\rightarrow$ Giai đoạn hạt $\\rightarrow$ Giai đoạn trưởng thành $\\rightarrow$ Giai đoạn già."
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 20.12, thực vật có hoa trải qua 5 giai đoạn: hạt, non trẻ, trưởng thành, sinh sản (mốc đánh dấu là sự xuất hiện của hoa) và già."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Sự kiện nào là mốc đánh dấu sự chuyển từ giai đoạn sinh trưởng sinh dưỡng sang giai đoạn phát triển sinh sản ở thực vật có hoa?",
+      "options": [
+        "Hạt bắt đầu hút nước trương lên.",
+        "Rễ cái mọc thêm rễ bên đầu tiên.",
+        "Sự xuất hiện của hoa.",
+        "Lá đầu tiên bị vàng và rụng xuống."
+      ],
+      "answer": 2,
+      "explanation": "Sự xuất hiện của hoa là dấu hiệu đặc trưng cho thấy cây đã bước vào giai đoạn phát triển sinh sản."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Sự ra hoa của nhiều loài thực vật phụ thuộc vào tương quan độ dài ngày và đêm trong ngày được gọi là hiện tượng gì?",
+      "options": [
+        "Xuân hoá.",
+        "Quang chu kì.",
+        "Hướng sáng dương.",
+        "Ưu thế ngọn."
+      ],
+      "answer": 1,
+      "explanation": "Quang chu kì là sự phụ thuộc của quá trình ra hoa (và một số phản ứng sinh lí khác) vào tương quan độ dài ngày và đêm."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Nhóm cây nào sau đây thuộc thực vật ĐÊM DÀI (thực vật ngày ngắn – ra hoa trong điều kiện ngày ngắn, đêm dài)?",
+      "options": [
+        "Hoa cúc, thược dược, cà tím, đậu tương, mía.",
+        "Thanh long, dâu tây, cà rốt, củ cải đường, hành.",
+        "Cà chua, lạc, hướng dương.",
+        "Thanh long, cà chua, mía."
+      ],
+      "answer": 0,
+      "explanation": "Theo mục IV.2b Bài 20: cây đêm dài (ngày ngắn) gồm cúc, thược dược, cà tím, đậu tương, mía; cây đêm ngắn (ngày dài) gồm thanh long, dâu tây, cà rốt, củ cải đường, hành; trung tính gồm cà chua, lạc, hướng dương."
+    },
+    {
+      "id": "q35",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Cây trung tính (như cà chua, lạc, hướng dương) có đặc điểm ra hoa như thế nào đối với quang chu kì?",
+      "options": [
+        "Chỉ ra hoa khi độ dài ban đêm lớn hơn 14 giờ.",
+        "Chỉ ra hoa khi được chiếu sáng liên tục 24/24 giờ.",
+        "Ra hoa không phụ thuộc vào độ dài thời gian chiếu sáng (tương quan ngày – đêm) trong ngày, mà chủ yếu phụ thuộc vào tuổi/số lá của cây.",
+        "Không bao giờ ra hoa nếu trồng ở vùng nhiệt đới."
+      ],
+      "answer": 2,
+      "explanation": "Thực vật trung tính ra hoa khi đạt đủ tuổi sinh lí, không phụ thuộc vào độ dài ngày hay đêm."
+    },
+    {
+      "id": "q36",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Hiện tượng một số loài cây có nguồn gốc ôn đới (như cà rốt, cải bắp) chỉ ra hoa sau khi trải qua một khoảng thời gian tiếp xúc với nhiệt độ thấp được gọi là gì?",
+      "options": [
+        "Quang chu kì.",
+        "Sự xuân hoá.",
+        "Ứng động nhiệt.",
+        "Ngủ nghỉ bắt buộc."
+      ],
+      "answer": 1,
+      "explanation": "Xuân hoá là hiện tượng cây chỉ ra hoa khi có khoảng thời gian tiếp xúc nhiệt độ thấp thích hợp (ví dụ cà rốt 1 – $10^\\circ C$ trong 10 – 12 tuần; cải bắp 5 – $8^\\circ C$ trong 6 – 8 tuần)."
+    },
+    {
+      "id": "q37",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Hàm lượng chất dinh dưỡng nitrogen ($N$) trong đất ảnh hưởng như thế nào đến thời gian ra hoa của thực vật có hoa?",
+      "options": [
+        "Đất giàu nitrogen làm cây ra hoa rất sớm ngay khi mới có 2 lá.",
+        "Trong điều kiện đất giàu nitrogen, cây thường kéo dài thời gian sinh trưởng sinh dưỡng và chậm ra hoa; ngược lại trên đất nghèo dinh dưỡng cây có xu hướng ra hoa sớm.",
+        "Nitrogen hoàn toàn không ảnh hưởng đến sự ra hoa.",
+        "Đất nghèo dinh dưỡng khiến cây không bao giờ ra hoa."
+      ],
+      "answer": 1,
+      "explanation": "Đất giàu đạm kích thích mạnh phát triển thân lá (sinh dưỡng) nên chậm ra hoa; đất nghèo dinh dưỡng làm cây chuyển sớm sang sinh sản để duy trì nòi giống."
+    },
+    {
+      "id": "q38",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Nông dân trồng thanh long (cây đêm ngắn / ngày dài) vào mùa đông (tháng 9 – 12, ngày ngắn đêm dài) thường thắp đèn ban đêm (6 – 10 giờ/đêm trong 15 – 20 ngày liên tiếp) nhằm mục đích gì?",
+      "options": [
+        "Phá vỡ đêm dài thành đêm ngắn để kích thích cây thanh long ra hoa trái vụ.",
+        "Kìm hãm không cho thanh long ra hoa để cây chỉ phát triển thân cành.",
+        "Tăng nhiệt độ không khí lên $45^\\circ C$ để thanh long chín nhanh.",
+        "Thay thế hoàn toàn việc tưới nước cho thanh long."
+      ],
+      "answer": 0,
+      "explanation": "Theo Bảng 20.3, thanh long là cây đêm ngắn; vào mùa thu – đông đêm dài nên thắp đèn ban đêm giúp cắt ngắn thời gian tối, kích thích cây ra hoa trái vụ."
+    },
+    {
+      "id": "q39",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trái ngược với thanh long, khi nông dân thắp đèn ban đêm (4 – 6 giờ/đêm) cho ruộng hoa cúc (cây đêm dài) trồng vụ đông thì thu được kết quả gì?",
+      "options": [
+        "Hoa cúc nở rất sớm ngay khi cây còn lùn.",
+        "Phá vỡ đêm dài nên ức chế sự ra hoa sớm, kéo dài thời gian sinh trưởng sinh dưỡng giúp thân to khoẻ và điều khiển hoa nở muộn đúng dịp Tết với đường kính bông lớn.",
+        "Toàn bộ ruộng hoa cúc bị chết do sốc ánh sáng.",
+        "Hoa cúc chuyển thành cây trung tính."
+      ],
+      "answer": 1,
+      "explanation": "Hoa cúc là cây đêm dài (ngày ngắn); thắp đèn ngắt đêm kìm hãm ra hoa sớm để cây tích luỹ sinh khối, thân cao khoẻ và nở hoa to đúng dịp Tết."
+    },
+    {
+      "id": "q40",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Để trồng cây lấy lá hoặc lấy thân (như rau cải, rau xà lách, mía) đạt năng suất cao, người nông dân thường muốn kéo dài giai đoạn sinh trưởng sinh dưỡng và kìm hãm sự ra hoa bằng biện pháp nào?",
+      "options": [
+        "Trồng trên đất thật nghèo dinh dưỡng và để khô hạn.",
+        "Bón đủ phân đạm (nitrogen), tưới đủ nước và điều chỉnh chế độ chiếu sáng phù hợp (ví dụ thắp đèn ngắt đêm cho mía – cây đêm dài).",
+        "Phun ethylene liều cao ngay khi cây mới mọc.",
+        "Xử lí lạnh kéo dài để thúc đẩy xuân hoá."
+      ],
+      "answer": 1,
+      "explanation": "Bón đủ đạm, nước và tác động quang chu kì ngăn trổ cờ (ở mía) giúp cây tập trung dinh dưỡng phát triển thân lá, tránh tiêu hao chất hữu cơ cho ra hoa."
+    },
+    {
+      "id": "q41",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trong sản xuất hoa cảnh, để thúc đẩy các loại cây như xà lách, bắp cải, lay ơn ra hoa nhanh hoặc kích thích hoa loa kèn, hoa ly nở đúng dịp, người ta có thể ứng dụng biện pháp nào?",
+      "options": [
+        "Sử dụng hormone ngoại sinh nhóm gibberellin (cho xà lách, bắp cải, lay ơn) hoặc xử lí nhiệt độ thấp / xuân hoá (cho loa kèn, hoa ly).",
+        "Phun abscisic acid nồng độ cao lên chồi hoa.",
+        "Cắt bỏ toàn bộ hệ rễ của cây.",
+        "Phun thuốc diệt cỏ 2,4-D nồng độ cao."
+      ],
+      "answer": 0,
+      "explanation": "Theo mục V Bài 20, gibberellin ngoại sinh thúc đẩy ra hoa ở xà lách, bắp cải, lay ơn; xử lí nhiệt độ thấp rút ngắn sinh trưởng sinh dưỡng kích thích loa kèn, ly ra hoa."
+    },
+    {
+      "id": "q42",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Nhà bạn Lan trồng các loại rau lấy ngọn và lá như mùng tơi, rau đay, rau bí. Để tăng số lượng nhánh và năng suất rau thu hoạch, biện pháp đơn giản và hiệu quả nhất là gì?",
+      "options": [
+        "Không tưới nước trong 1 tuần để cây ra hoa sớm.",
+        "Bấm ngọn (cắt bỏ chồi đỉnh) để loại bỏ ưu thế ngọn do auxin gây ra, kích thích các chồi bên phát triển mạnh tạo nhiều cành nhánh.",
+        "Phun thêm auxin nồng độ cao vào chồi đỉnh.",
+        "Cắt bỏ toàn bộ lá già sát gốc."
+      ],
+      "answer": 1,
+      "explanation": "Đỉnh sinh trưởng tổng hợp nhiều auxin gây ưu thế ngọn ức chế chồi bên; bấm ngọn làm giảm auxin, giúp chồi bên bật mạnh tạo nhiều nhánh non."
+    },
+    {
+      "id": "q43",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Để kéo dài thời gian bảo quản củ khoai tây hoặc hạt giống mà không bị mọc mầm sớm, người ta ứng dụng hiểu biết về hormone thực vật như thế nào?",
+      "options": [
+        "Phun dung dịch gibberellin nồng độ cao lên củ khoai tây.",
+        "Sử dụng chất ức chế sinh trưởng (như abscisic acid) hoặc bảo quản nơi khô, mát, tối để duy trì trạng thái ngủ nghỉ của hạt/củ.",
+        "Ngâm hạt giống vào nước ấm $40^\\circ C$ rồi cất vào kho.",
+        "Phun cytokinin đều đặn mỗi tuần."
+      ],
+      "answer": 1,
+      "explanation": "ABA và điều kiện khô, lạnh, tối giúp duy trì trạng thái ngủ nghỉ, ức chế enzyme nảy mầm ở hạt và củ giống."
+    },
+    {
+      "id": "q44",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trong các cơ quan sinh dưỡng của thực vật là rễ, thân và lá, cơ quan nào có kiểu sinh trưởng GIỚI HẠN (đạt đến kích thước nhất định thì ngừng lớn) và cơ quan nào sinh trưởng KHÔNG GIỚI HẠN?",
+      "options": [
+        "Cả rễ, thân và lá đều sinh trưởng không giới hạn.",
+        "Rễ và thân sinh trưởng không giới hạn (nhờ mô phân sinh đỉnh, bên); còn lá sinh trưởng có giới hạn (đạt kích thước đặc trưng loài rồi già và rụng).",
+        "Lá sinh trưởng không giới hạn, còn thân và rễ sinh trưởng có giới hạn.",
+        "Chỉ có hoa và quả sinh trưởng không giới hạn."
+      ],
+      "answer": 1,
+      "explanation": "Thân và rễ có mô phân sinh hoạt động suốt đời nên sinh trưởng không giới hạn; lá không có mô phân sinh duy trì lâu dài nên sinh trưởng có giới hạn."
+    },
+    {
+      "id": "q45",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Hormone thực vật nào sau đây KHÔNG được vận chuyển theo hệ thống mạch dẫn (mạch gỗ hay mạch rây)?",
+      "options": [
+        "Auxin.",
+        "Gibberellin.",
+        "Cytokinin.",
+        "Ethylene."
+      ],
+      "answer": 3,
+      "explanation": "Auxin vận chuyển theo mạch rây, cytokinin theo mạch gỗ, GA và ABA theo cả mạch gỗ và mạch rây; chỉ ethylene tồn tại thể khí nên khuếch tán qua gian bào và không khí."
+    },
+    {
+      "id": "q46",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Khi cây bị ngập úng hoặc khô hạn kéo dài, hàm lượng hai loại hormone nào trong cây thường tăng mạnh?",
+      "options": [
+        "Auxin và Gibberellin.",
+        "Cytokinin và Gibberellin.",
+        "Abscisic acid và Ethylene.",
+        "Auxin và Cytokinin."
+      ],
+      "answer": 2,
+      "explanation": "Các yếu tố stress bất lợi (hạn hán, ngập úng, tổn thương cơ học) kích thích cây tăng tổng hợp mạnh ABA (đóng khí khổng, chống chịu) và ethylene (già hoá, rụng lá giảm mất nước)."
+    },
+    {
+      "id": "q47",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trong quá trình chín của quả, tương quan giữa hai hormone nào đóng vai trò quyết định?",
+      "options": [
+        "Gibberellin và Cytokinin.",
+        "Auxin (ức chế sự chín) và Ethylene (kích thích sự chín).",
+        "Abscisic acid và Gibberellin.",
+        "Cytokinin và Abscisic acid."
+      ],
+      "answer": 1,
+      "explanation": "Theo Bảng 20.1, auxin ức chế sự chín của quả, còn ethylene thúc đẩy mạnh quá trình chín; khi quả đạt kích thước tối đa, auxin giảm và ethylene tăng mạnh làm quả chín."
+    },
+    {
+      "id": "q48",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Tại sao ở các vùng nhiệt đới nóng quanh năm (như đồng bằng Nam Bộ Việt Nam), cây cải bắp hoặc cà rốt trồng từ hạt vẫn sinh trưởng tạo bắp/củ tốt nhưng rất khó ra hoa tự nhiên nếu không xử lí lạnh?",
+      "options": [
+        "Vì thiếu ánh sáng đỏ.",
+        "Vì đây là những loài cây ôn đới đòi hỏi trải qua giai đoạn xuân hoá (nhiệt độ thấp 1 – $10^\\circ C$ nhiều tuần) mới phân hoá mầm hoa được.",
+        "Vì đất miền Nam có quá ít nitrogen.",
+        "Vì chúng là cây Một lá mầm."
+      ],
+      "answer": 1,
+      "explanation": "Cải bắp và cà rốt cần giai đoạn xuân hoá ở nhiệt độ thấp kéo dài nhiều tuần để ra hoa; nhiệt độ cao quanh năm khiến cây không đủ điều kiện xuân hoá."
+    },
+    {
+      "id": "q49",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trong cấu tạo thân cây gỗ Hai lá mầm trưởng thành (Hình 20.7), lớp tế bào nào nằm ngoài cùng có tác dụng bảo vệ thân khỏi mất nước và ngăn sinh vật gây hại xâm nhập?",
+      "options": [
+        "Mạch gỗ thứ cấp.",
+        "Tầng sinh mạch.",
+        "Lớp bần (do tầng sinh bần phân chia tạo ra thay thế lớp biểu bì cũ đã già).",
+        "Lõi gỗ ở chính giữa thân."
+      ],
+      "answer": 2,
+      "explanation": "Tầng sinh bần (tầng phát sinh vỏ) tạo lớp bần bao bọc bên ngoài thân gỗ, chống mất nước và bảo vệ thân khỏi tác nhân gây hại."
+    },
+    {
+      "id": "q50",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Khi xử lí gibberellin cho chùm nho không hạt (Hình 20.9), chiều dài chùm nho tăng từ 107 mm lên 184 mm và quả to hơn hẳn là do tác dụng nào của gibberellin?",
+      "options": [
+        "Kích thích phân chia và giãn dài tế bào làm tăng chiều dài cuống và thân mang quả, tạo không gian rộng cho các quả nho tăng kích thước.",
+        "Làm tăng số lượng hạt cứng trong mỗi quả nho.",
+        "Ức chế sự vận chuyển nước vào chùm nho.",
+        "Thúc đẩy quả nho chín rụng sớm hơn."
+      ],
+      "answer": 0,
+      "explanation": "GA kích thích kéo dài cuống và trục chùm nho, giúp các quả không bị chèn ép nhau và tăng kích thước quả rõ rệt."
+    },
+    {
+      "id": "q51",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Một học sinh cho rằng: \"Hormone thực vật được tổng hợp ở một nơi nhưng không thể vận chuyển đến cơ quan khác\". Nhận định này đúng hay sai?",
+      "options": [
+        "Đúng, mọi hormone thực vật chỉ tác động tại đúng tế bào sinh ra nó.",
+        "Sai, đa số hormone thực vật (auxin, GA, cytokinin, ABA) được tổng hợp ở cơ quan nhất định rồi vận chuyển theo mạch gỗ hoặc mạch rây đến điều tiết hoạt động ở các cơ quan khác.",
+        "Đúng, vì thực vật không có hệ mạch dẫn.",
+        "Sai, vì hormone thực vật được vận chuyển bằng hệ tuần hoàn máu."
+      ],
+      "answer": 1,
+      "explanation": "Hormone thực vật có hoạt tính sinh học cao, tổng hợp lượng nhỏ ở một bộ phận và vận chuyển đến bộ phận đích (qua mạch gỗ, mạch rây hoặc khuếch tán)."
+    },
+    {
+      "id": "q52",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Trong Hình 20.1 (Ảnh hưởng của chế độ tưới nước đến chỉ số diện tích lá của cây ngô), đường biểu diễn nào cho thấy cây ngô đạt chỉ số diện tích lá cao nhất sau 60 ngày gieo hạt?",
+      "options": [
+        "Chế độ tưới đủ nước (đạt khoảng $4\\ m^2\\text{ lá}/m^2\\text{ đất}$).",
+        "Chế độ thiếu nước ít.",
+        "Chế độ thiếu nước nhiều.",
+        "Cả ba chế độ đều cho chỉ số diện tích lá bằng nhau."
+      ],
+      "answer": 0,
+      "explanation": "Nước tham gia trực tiếp vào quá trình giãn dài tế bào và quang hợp nên tưới đủ nước giúp cây ngô có chỉ số diện tích lá và chiều cao lớn nhất."
+    },
+    {
+      "id": "q53",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Sự khác biệt về chu kì sinh sản giữa cây một năm (như lúa, ngô, ớt) và cây lâu năm (như xoài, nhãn, bưởi) là gì?",
+      "options": [
+        "Cây một năm không có giai đoạn hạt.",
+        "Cây một năm hoàn thành toàn bộ 5 giai đoạn phát triển (chỉ sinh sản một lần) trong vòng 1 năm rồi chết; ở cây lâu năm, giai đoạn sinh sản lặp lại nhiều lần qua nhiều năm.",
+        "Cây lâu năm không bao giờ bước vào giai đoạn già.",
+        "Cây một năm có sinh trưởng thứ cấp mạnh hơn cây lâu năm."
+      ],
+      "answer": 1,
+      "explanation": "Cây một năm chỉ trải qua một chu kì sinh sản trong 1 năm rồi kết thúc vòng đời; cây lâu năm lặp lại giai đoạn sinh sản nhiều lần trong vòng đời."
+    },
+    {
+      "id": "q54",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Tác nhân hoá học nào là tạp chất cực độc sinh ra trong quá trình sản xuất chất diệt cỏ 2,4,5-T mà chỉ cần hàm lượng rất nhỏ đã có thể gây ra quái thai ở người?",
+      "options": [
+        "IAA.",
+        "Kinetin.",
+        "Dioxin.",
+        "Ethylene."
+      ],
+      "answer": 2,
+      "explanation": "Theo mục Khoa học và đời sống Bài 20, quá trình sản xuất 2,4,5-T tạo ra tạp chất dioxin – một trong những chất độc nhất từng biết, gây quái thai và ung thư."
+    },
+    {
+      "id": "q55",
+      "type": "mcq",
+      "tag": "Sinh trưởng và phát triển ở TV",
+      "question": "Ba nguyên tắc quan trọng cần tuân thủ để nâng cao hiệu quả tác động khi sử dụng hormone ngoại sinh trong sản xuất nông nghiệp là gì?",
+      "options": [
+        "Đúng liều lượng, đúng nồng độ, đảm bảo tính đối kháng và sự phối hợp giữa các loại hormone.",
+        "Phun càng đặc càng tốt, phun vào buổi trưa nắng gắt, trộn tất cả 5 loại hormone với nhau.",
+        "Chỉ phun vào rễ, không bao giờ phun lên lá.",
+        "Chỉ sử dụng cho cây Một lá mầm."
+      ],
+      "answer": 0,
+      "explanation": "Dùng hormone ngoại sinh phải đúng liều lượng, đúng nồng độ và chú ý tương quan đối kháng/phối hợp giữa các hormone để đạt hiệu quả và an toàn."
+    }
+  ]
+}

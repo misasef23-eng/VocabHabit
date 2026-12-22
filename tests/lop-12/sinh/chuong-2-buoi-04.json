@@ -1,0 +1,207 @@
+{
+  "testId": "SINH12-C2-B04",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Di truyền nhiễm sắc thể",
+  "title": "Bài 4: Di truyền giới tính và liên kết giới tính",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Phát biểu nào sau đây đúng về nhiễm sắc thể (NST) giới tính?",
+      "options": [
+        "NST giới tính chỉ chứa duy nhất các gene quy định giới tính, không chứa gene nào khác.",
+        "Ở tất cả mọi loài động vật, cặp NST giới tính luôn là cặp không tương đồng.",
+        "NST giới tính chứa các gene quy định giới tính và cả các gene quy định những tính trạng không liên quan đến giới tính.",
+        "Ở người, NST X và NST Y hoàn toàn không có bất kì vùng tương đồng nào."
+      ],
+      "answer": 2,
+      "explanation": "NST giới tính mang cả gene quy định giới tính và nhiều gene quy định tính trạng thường (ví dụ màu mắt, đông máu...); ở người X và Y có 2 vùng tương đồng PAR1 và PAR2 ở hai đầu."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Ở người, gene nào nằm trên NST giới tính Y giữ vai trò quyết định sự phát triển giới tính nam?",
+      "options": [
+        "Gene <i>SRY</i>.",
+        "Gene <i>FOX2</i>.",
+        "Gene <i>RPE65</i>.",
+        "Gene <i>ERα</i>."
+      ],
+      "answer": 0,
+      "explanation": "Ở người, gene <i>SRY</i> nằm trên đoạn không tương đồng ở đầu vai ngắn của NST Y quyết định giới tính nam."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Ở các loài chim, một số loài cá và côn trùng (như tằm), kiểu NST giới tính quy định con đực và con cái lần lượt là gì?",
+      "options": [
+        "Con đực XY, con cái XX.",
+        "Con đực XO, con cái XX.",
+        "Con đực ZZ, con cái ZW.",
+        "Con đực ZW, con cái ZZ."
+      ],
+      "answer": 2,
+      "explanation": "Theo Bảng 10.1, ở chim, một số loài cá và côn trùng, giới tính theo kiểu ZZ–ZW, trong đó con đực là ZZ (đồng giao tử) và con cái là ZW (dị giao tử)."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Ở một số loài côn trùng như châu chấu và dế, bộ NST giới tính của con cái và con đực lần lượt là gì?",
+      "options": [
+        "Cái ZW, đực ZZ.",
+        "Cái XX, đực XO (chỉ có 1 NST X).",
+        "Cái XO, đực XX.",
+        "Cái XY, đực XX."
+      ],
+      "answer": 1,
+      "explanation": "Châu chấu, dế có kiểu di truyền giới tính XX–XO: con cái có cặp XX ($22A + XX$), con đực chỉ có một NST X ($22A + X$)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Ở một số loài ong và kiến, giới tính của cá thể được xác định dựa vào yếu tố nào?",
+      "options": [
+        "Cặp NST giới tính ZW và ZZ.",
+        "Nhiệt độ ấp trứng của môi trường.",
+        "Mức bội thể của cơ thể (con cái $2n$ từ trứng thụ tinh, con đực $n$ từ trứng không thụ tinh).",
+        "Sự có mặt của gene <i>SRY</i> trên NST Y."
+      ],
+      "answer": 2,
+      "explanation": "Ở ong và kiến, trứng được thụ tinh phát triển thành con cái lưỡng bội ($2n$), còn trứng không được thụ tinh phát triển thành con đực đơn bội ($n$)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Ở một số loài bò sát như rùa và cá sấu, yếu tố nào đóng vai trò quyết định giới tính của cá thể?",
+      "options": [
+        "Cặp NST giới tính XY.",
+        "Điều kiện nhiệt độ của môi trường trong quá trình phát triển phôi.",
+        "Mức bội thể đơn bội hay lưỡng bội của hợp tử.",
+        "Chế độ dinh dưỡng của con mẹ trước khi đẻ trứng."
+      ],
+      "answer": 1,
+      "explanation": "Ở một số loài như rùa và cá sấu, nhiệt độ môi trường trong quá trình ấp trứng/phát triển phôi là yếu tố quyết định giới tính."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Trong thí nghiệm của Morgan (1910) về tính trạng màu mắt ở ruồi giấm, khi thực hiện phép lai nghịch: P thuần chủng cái mắt trắng ($X^aX^a$) $\\times$ đực mắt đỏ ($X^AY$), kết quả kiểu hình thu được ở $F_1$ là gì?",
+      "options": [
+        "$100\\%$ ruồi $F_1$ mắt đỏ.",
+        "$100\\%$ ruồi $F_1$ mắt trắng.",
+        "$50\\%$ ruồi cái mắt đỏ : $50\\%$ ruồi đực mắt trắng.",
+        "$50\\%$ ruồi cái mắt trắng : $50\\%$ ruồi đực mắt đỏ."
+      ],
+      "answer": 2,
+      "explanation": "$X^aX^a \\times X^AY$ tạo $50\\% X^AX^a$ (cái mắt đỏ) và $50\\% X^aY$ (đực mắt trắng) — hiện tượng di truyền chéo đặc trưng cho gene nằm trên vùng không tương đồng của NST X."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Ở người, bệnh di truyền nào sau đây do allele <strong>trội</strong> nằm trên NST giới tính X quy định?",
+      "options": [
+        "Bệnh máu khó đông.",
+        "Bệnh mù màu đỏ – lục.",
+        "Bệnh còi xương do giảm phosphate máu.",
+        "Tật có túm lông trên vành tai."
+      ],
+      "answer": 2,
+      "explanation": "Ở người, máu khó đông và mù màu do allele lặn trên X; bệnh còi xương do giảm phosphate máu do allele trội trên X; túm lông vành tai do gene trên Y."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Đặc điểm di truyền của tính trạng do gene nằm trên vùng không tương đồng của NST giới tính Y ở người (như tật có túm lông trên vành tai) là gì?",
+      "options": [
+        "Chỉ biểu hiện ở nam giới và luôn di truyền trực tiếp từ bố cho con trai.",
+        "Biểu hiện chủ yếu ở nữ giới và di truyền từ mẹ cho con gái.",
+        "Di truyền chéo từ bố cho con gái rồi sang cháu trai.",
+        "Biểu hiện đồng đều ở cả hai giới nam và nữ."
+      ],
+      "answer": 0,
+      "explanation": "Vì chỉ nam giới có NST Y và truyền NST Y trực tiếp cho con trai, nên tính trạng do gene trên vùng không tương đồng của Y luôn di truyền thẳng từ bố sang con trai."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Trong thực tiễn nuôi tằm lấy tơ, người ta vận dụng di truyền liên kết với giới tính như thế nào để nâng cao hiệu quả kinh tế?",
+      "options": [
+        "Dùng tia X làm biến đổi toàn bộ tằm cái thành tằm đực.",
+        "Dựa vào màu sắc trứng do gene trên NST giới tính quy định để sớm chọn trứng nở ra tằm đực vì tằm đực cho nhiều tơ hơn.",
+        "Chỉ nuôi tằm cái vì tằm cái có kích thước kén lớn hơn gấp đôi tằm đực.",
+        "Ấp trứng tằm ở nhiệt độ cao để $100\\%$ trứng nở ra tằm đực."
+      ],
+      "answer": 1,
+      "explanation": "Dựa vào dấu chuẩn màu sắc trứng do gene trên NST giới tính quy định, người nuôi chọn lọc sớm trứng nở ra tằm đực để thu sản lượng tơ cao hơn."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Hiện tượng bất hoạt một trong hai NST giới tính X ở mỗi tế bào cơ thể của nữ giới và động vật có vú cái có ý nghĩa sinh học gì?",
+      "options": [
+        "Làm cho nữ giới dễ mắc các bệnh di truyền lặn trên NST X hơn nam giới.",
+        "Loại bỏ hoàn toàn một NST X ra khỏi nhân tế bào để bộ NST giảm xuống còn $45$.",
+        "Đảm bảo lượng sản phẩm do các gene nằm trên NST X tạo ra ở hai giới đực và cái là như nhau.",
+        "Ngăn cản sự hình thành giao tử ở giới cái."
+      ],
+      "answer": 2,
+      "explanation": "Do giới cái có 2 NST X còn giới đực chỉ có 1 NST X, cơ chế bất hoạt đa số các gene trên một NST X ở giới cái giúp cân bằng liều lượng sản phẩm gene giữa hai giới."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Tại sao các bệnh di truyền do allele lặn nằm trên vùng không tương đồng của NST X ở người (như mù màu, máu khó đông) thường biểu hiện ở nam giới nhiều hơn hẳn so với nữ giới?",
+      "options": [
+        "Vì nam giới nhận cả hai NST X từ bố và mẹ.",
+        "Vì nam giới chỉ có 1 NST X nên chỉ cần mang 1 allele lặn ($X^aY$) đã biểu hiện bệnh, còn nữ giới phải mang đồng hợp lặn ($X^aX^a$) mới biểu hiện bệnh.",
+        "Vì allele lặn trên NST X không thể tồn tại trong tế bào của nữ giới.",
+        "Vì nam giới có tốc độ đột biến trên NST X cao gấp $100$ lần nữ giới."
+      ],
+      "answer": 1,
+      "explanation": "Ở nam giới ($XY$), chỉ cần 1 allele lặn trên X đã biểu hiện thành bệnh, trong khi nữ giới ($XX$) dị hợp $X^AX^a$ vẫn có kiểu hình bình thường."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Ở gà (kiểu giới tính đực ZZ, cái ZW), để phân biệt một tính trạng do gene nằm trên NST thường với tính trạng do gene nằm trên NST Z không có allele tương đồng trên W, ta nên dùng phép lai nào?",
+      "options": [
+        "Phép lai thuận nghịch giữa hai dòng thuần chủng mang tính trạng tương phản.",
+        "Phép lai giữa hai cá thể có cùng kiểu hình trội.",
+        "Cho một con gà trống lai với nhiều con gà mái cùng kiểu hình.",
+        "Phép lai giữa hai cá thể đồng hợp lặn."
+      ],
+      "answer": 0,
+      "explanation": "Nếu gene nằm trên NST thường thì kết quả phép lai thuận và lai nghịch giống nhau, đồng đều ở hai giới; nếu gene nằm trên NST Z thì kết quả lai thuận nghịch khác nhau và phân li kiểu hình khác nhau giữa hai giới."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Di truyền giới tính và liên kết giới tính",
+      "question": "Ở người, bệnh mù màu đỏ – lục do allele lặn $a$ nằm trên vùng không tương đồng của NST X quy định (allele $A$ quy định nhìn màu bình thường). Một cặp vợ chồng đều nhìn màu bình thường nhưng người vợ có bố bị mù màu. Xác suất để cặp vợ chồng này sinh ra một người con bị mù màu là bao nhiêu?",
+      "options": [
+        "$0\\%$.",
+        "$50\\%$.",
+        "$25\\%$.",
+        "$12,5\\%$."
+      ],
+      "answer": 2,
+      "explanation": "Vợ bình thường có bố bị mù màu ($X^aY$) nên chắc chắn có kiểu gene $X^AX^a$; chồng bình thường có kiểu gene $X^AY$. Phép lai $X^AX^a \\times X^AY$ sinh con $X^aY$ (bị mù màu) với xác suất $\\frac{1}{4} = 25\\%$."
+    }
+  ]
+}

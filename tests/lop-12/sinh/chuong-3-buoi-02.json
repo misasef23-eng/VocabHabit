@@ -1,0 +1,487 @@
+{
+  "testId": "SINH12-C3-B02",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 3: Mở rộng học thuyết di truyền nhiễm sắc thể",
+  "title": "Bài 2: Tương tác kiểu gene - môi trường và chọn giống",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 42,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Trong mối quan hệ giữa kiểu gene, môi trường và kiểu hình, vai trò của môi trường là gì?",
+      "options": [
+        "Trực tiếp quy định trình tự amino acid trong chuỗi polypeptide.",
+        "Cung cấp nguyên liệu cho tế bào chuyển hoá vật chất, năng lượng và cung cấp tín hiệu điều hoà biểu hiện gene.",
+        "Trực tiếp làm biến đổi trình tự nucleotide trong DNA của mọi tế bào.",
+        "Thay thế hoàn toàn vai trò của kiểu gene trong việc hình thành mọi tính trạng."
+      ],
+      "answer": 1,
+      "explanation": "Gene chỉ dẫn bộ máy phân tử tạo protein, còn môi trường cung cấp nguyên liệu cho chuyển hoá vật chất, năng lượng và tín hiệu điều hoà biểu hiện gene."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Hiện tượng cùng một kiểu gene nhưng trong các điều kiện môi trường khác nhau có thể biểu hiện thành những kiểu hình khác nhau được gọi là gì?",
+      "options": [
+        "Đột biến gene.",
+        "Biến dị tổ hợp.",
+        "Thường biến.",
+        "Đột biến số lượng NST."
+      ],
+      "answer": 2,
+      "explanation": "Thường biến là những biến đổi kiểu hình của cùng một kiểu gene dưới tác động trực tiếp của điều kiện môi trường mà không làm thay đổi kiểu gene."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Tập hợp các kiểu hình của cùng một kiểu gene tương ứng với các điều kiện môi trường khác nhau được gọi là gì?",
+      "options": [
+        "Mức phản ứng của kiểu gene.",
+        "Vốn gene của quần thể.",
+        "Giới hạn sinh thái của loài.",
+        "Biến dị tổ hợp."
+      ],
+      "answer": 0,
+      "explanation": "Theo định nghĩa SGK, tập hợp các kiểu hình của cùng một kiểu gene tương ứng với các điều kiện môi trường khác nhau gọi là mức phản ứng của kiểu gene."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Ví dụ nào sau đây minh hoạ cho hiện tượng thường biến?",
+      "options": [
+        "Lợn bị đột biến gene điều hoà làm tăng lượng cơ bắp tạo giống lợn siêu nạc.",
+        "Hoa phù dung (Hibiscus mutabilis) trên cùng một cây buổi sáng có màu trắng, đầu giờ chiều chuyển sang màu hồng.",
+        "Cây hoa bốn giờ có cành lá khảm do tế bào chứa hai loại lục lạp khác nhau.",
+        "Người mắc hội chứng Down có 3 NST số 21."
+      ],
+      "answer": 1,
+      "explanation": "Hoa phù dung trên cùng một cây có cùng kiểu gene nhưng thay đổi màu sắc từ trắng sang hồng theo điều kiện ánh sáng, nhiệt độ trong ngày là một ví dụ điển hình về thường biến."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Ở ruồi giấm có kiểu gene đột biến đồng hợp quy định cánh cụt, nếu nuôi ấu trùng ở nhiệt độ dưới $29^\\circ\\text{C}$ thì ruồi có cánh cụt, còn nếu nuôi ở nhiệt độ $31^\\circ\\text{C}$ thì ruồi có kiểu hình nào?",
+      "options": [
+        "Không có cánh.",
+        "Cánh cong và xẻ thuỳ.",
+        "Cánh phát triển dài gần như bình thường.",
+        "Chết ngay ở giai đoạn ấu trùng."
+      ],
+      "answer": 2,
+      "explanation": "Ấu trùng ruồi giấm mang kiểu gene đồng hợp cánh cụt khi nuôi ở nhiệt độ $31^\\circ\\text{C}$ có cánh phát triển dài gần như bình thường, chứng tỏ môi trường ảnh hưởng đến sự biểu hiện kiểu hình của kiểu gene."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Nhận định nào sau đây nêu đúng bản chất của sự di truyền tính trạng qua các thế hệ?",
+      "options": [
+        "Bố mẹ truyền trực tiếp các tính trạng đã hình thành sẵn cho con cái.",
+        "Bố mẹ truyền cho con cái kiểu gene quy định mức phản ứng, không truyền trực tiếp các tính trạng.",
+        "Môi trường di truyền trực tiếp các thường biến cho thế hệ sau qua giao tử.",
+        "Mọi tính trạng của cơ thể đều chỉ phụ thuộc vào kiểu gene mà không chịu tác động của môi trường."
+      ],
+      "answer": 1,
+      "explanation": "Bản chất của sự di truyền tính trạng là di truyền mức phản ứng của kiểu gene; các đặc điểm kiểu hình của cơ thể không trực tiếp được di truyền từ thế hệ này sang thế hệ khác."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Bệnh phenylketonuria (PKU) ở người do nguyên nhân di truyền nào gây ra?",
+      "options": [
+        "Đột biến gene trội trên NST giới tính X.",
+        "Đột biến thừa một NST số 21.",
+        "Đột biến gene lặn trên NST thường làm mất khả năng tổng hợp enzyme chuyển hoá amino acid phenylalanine.",
+        "Đột biến gene nằm trong ti thể làm rối loạn hô hấp tế bào."
+      ],
+      "answer": 2,
+      "explanation": "Bệnh PKU do đột biến gene lặn trên NST thường làm mất enzyme chuyển hoá phenylalanine, khiến amino acid này tích tụ trong tế bào gây tổn thương não và chậm phát triển trí tuệ."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Biện pháp ứng dụng hiểu biết về mức phản ứng để giảm thiểu hoặc ngăn ngừa triệu chứng bệnh lí ở trẻ sơ sinh mang kiểu gene gây bệnh phenylketonuria (PKU) là gì?",
+      "options": [
+        "Bổ sung liều cao đường galactose vào khẩu phần ăn hằng ngày.",
+        "Phát hiện sớm và áp dụng chế độ ăn kiêng, hạn chế thực phẩm chứa phenylalanine.",
+        "Dùng thuốc kháng sinh đặc hiệu để tiêu diệt enzyme phân giải phenylalanine.",
+        "Tiêm hormone tăng trưởng từ khi mới sinh."
+      ],
+      "answer": 1,
+      "explanation": "Nếu phát hiện sớm trẻ mang gene bệnh PKU và áp dụng chế độ ăn hạn chế phenylalanine thì triệu chứng bệnh lí sẽ giảm thiểu hoặc không biểu hiện."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Ở trẻ em bị bệnh rối loạn chuyển hoá galactosemia (do gene lặn làm mất khả năng tạo enzyme chuyển hoá đường galactose), biện pháp điều chỉnh môi trường nào giúp giảm nhẹ triệu chứng bệnh?",
+      "options": [
+        "Tăng cường bổ sung sữa giàu đường lactose và galactose.",
+        "Kiêng hoàn toàn các loại protein thực vật.",
+        "Áp dụng chế độ ăn kiêng, hạn chế thực phẩm chứa đường galactose và lactose (như sữa thông thường).",
+        "Cho trẻ vận động cường độ cao để tiêu thụ hết lượng đường trong máu."
+      ],
+      "answer": 2,
+      "explanation": "Loại bỏ hoặc hạn chế nguồn cung cấp đường galactose (và lactose vốn phân giải thành galactose) trong thức ăn giúp ngăn galactose tích tụ gây độc trong máu và tế bào."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Ở giống thỏ Himalaya, khi nuôi ở nhiệt độ môi trường từ $25^\\circ\\text{C}$ trở xuống thì đuôi, tai, đầu các chi và mõm có lông màu đen, toàn thân màu trắng; khi nuôi ở nhiệt độ từ $30^\\circ\\text{C}$ trở lên thì lông toàn thân màu trắng. Hiện tượng này phản ánh điều gì?",
+      "options": [
+        "Nhiệt độ cao đã gây đột biến gene làm mất khả năng tổng hợp sắc tố melanin.",
+        "Sự biểu hiện kiểu hình màu lông của kiểu gene thỏ Himalaya phụ thuộc vào nhiệt độ môi trường.",
+        "Thỏ Himalaya có hai kiểu gene khác nhau ở các bộ phận khác nhau trên cơ thể.",
+        "Màu lông đen là đột biến có hại chỉ xuất hiện khi nhiệt độ thấp."
+      ],
+      "answer": 1,
+      "explanation": "Cùng một kiểu gene thỏ Himalaya nhưng ở các vùng cơ thể có nhiệt độ khác nhau (đầu mút cơ thể lạnh hơn) hoặc nhiệt độ môi trường khác nhau cho màu lông khác nhau (thường biến)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Nếu cạo một mảng lông trắng trên lưng con thỏ Himalaya đang nuôi ở $25^\\circ\\text{C}$ rồi chườm túi nước đá liên tục vào vị trí đó cho đến khi lông mọc lại, mảng lông mới mọc lên sẽ có màu gì?",
+      "options": [
+        "Màu đen.",
+        "Màu trắng.",
+        "Màu xám nhạt.",
+        "Không mọc lại lông."
+      ],
+      "answer": 0,
+      "explanation": "Việc chườm đá làm hạ nhiệt độ vùng lưng xuống thấp, kích hoạt enzyme tổng hợp sắc tố melanin hoạt động nên lông mọc lại ở vùng đó sẽ có màu đen."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Trong mục Khoa học và đời sống về béo phì, hormone leptin do một số gene mã hoá có chức năng gì?",
+      "options": [
+        "Kích thích cảm giác thèm ăn liên tục.",
+        "Kìm hãm sự thèm ăn của cơ thể.",
+        "Phân giải trực tiếp mô mỡ thừa dưới da.",
+        "Chuyển hoá đường glucose thành tinh bột dự trữ."
+      ],
+      "answer": 1,
+      "explanation": "Gene mã hoá hormone leptin có chức năng kìm hãm sự thèm ăn; nếu gene này bị đột biến thì cơ thể ăn không bao giờ cảm thấy no nên rất dễ bị béo phì."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Vì sao con sinh ra từ những phụ nữ mang thai bị đói ăn (hoặc ăn rất ít đường và tinh bột) lại dễ bị béo phì khi lớn lên trong môi trường đầy đủ thức ăn?",
+      "options": [
+        "Vì thiếu dinh dưỡng làm đột biến mất đoạn NST chứa gene leptin.",
+        "Vì môi trường trong tử cung người mẹ làm thay đổi vĩnh viễn sự biểu hiện một số gene của thai nhi theo hướng luôn thèm ăn để tăng cơ hội sống sót.",
+        "Vì trẻ sinh ra có số lượng ti thể ít hơn bình thường nên không tiêu hoá được thức ăn.",
+        "Vì người mẹ đã truyền các tế bào mỡ thừa qua nhau thai sang cho con."
+      ],
+      "answer": 1,
+      "explanation": "Thai nhi \"cảm nhận\" sự đói ăn qua thức ăn của mẹ nên thay đổi biểu hiện gene theo hướng luôn thèm ăn; khi sinh ra gặp điều kiện đủ thức ăn, việc ăn quá nhiều dễ dẫn đến béo phì."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Trong sản xuất nông nghiệp, mối tương ứng giữa bộ ba \"kiểu gene – môi trường – kiểu hình\" thể hiện qua ba yếu tố nào sau đây?",
+      "options": [
+        "Năng suất – Giống – Điều kiện canh tác.",
+        "Giống – Điều kiện canh tác, chăm sóc – Năng suất.",
+        "Phân bón – Giống – Khí hậu.",
+        "Thời vụ – Năng suất – Giống."
+      ],
+      "answer": 1,
+      "explanation": "Trong nông nghiệp, kiểu gene quy định mức phản ứng chính là giống (vật nuôi, cây trồng), điều kiện canh tác/chăm sóc là môi trường và kiểu hình là năng suất."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Trong trồng trọt và chăn nuôi, để giống tạo ra vừa cho năng suất cao vừa thích nghi được với nhiều môi trường và điều kiện canh tác khác nhau, nhà chọn giống thường hướng tới mục tiêu nào?",
+      "options": [
+        "Tạo giống có mức phản ứng càng hẹp càng tốt về mọi tính trạng.",
+        "Tạo giống có mức phản ứng rộng và giới hạn phản ứng lớn về các tính trạng liên quan đến năng suất.",
+        "Chỉ cải tạo môi trường mà không cần quan tâm đến kiểu gene của giống.",
+        "Chỉ sử dụng các giống có nguồn gốc nhập ngoại bất kể điều kiện khí hậu."
+      ],
+      "answer": 1,
+      "explanation": "Giống có mức phản ứng rộng và giới hạn phản ứng lớn về năng suất sẽ thích nghi tốt với nhiều điều kiện canh tác và cho năng suất tối đa cao."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Vì sao người nông dân khi sử dụng giống cây trồng mới cần tuân thủ nghiêm ngặt hướng dẫn của nhà sản xuất về thời vụ, chủng loại và liều lượng phân bón?",
+      "options": [
+        "Vì phân bón sẽ trực tiếp tạo ra các đột biến có lợi trong giống cây đó.",
+        "Vì giống mới không có khả năng tự quang hợp như giống cũ.",
+        "Vì qua khảo nghiệm giống, nhà sản xuất đã xác định được điều kiện môi trường thích hợp nhất để kiểu gene của giống biểu hiện kiểu hình năng suất tối ưu.",
+        "Vì tuân thủ hướng dẫn sẽ làm thay đổi kiểu gene của giống theo hướng tốt hơn."
+      ],
+      "answer": 2,
+      "explanation": "Khảo nghiệm giống giúp xác định điều kiện môi trường tối ưu trong mức phản ứng của giống để đạt năng suất và chất lượng cao nhất."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Hai chị em sinh đôi cùng trứng có kiểu gene hoàn toàn giống nhau nhưng lớn lên sống ở hai gia đình có chế độ dinh dưỡng, vận động và môi trường giáo dục khác nhau thì có chiều cao, cân nặng và thành tích học tập khác nhau. Nguyên nhân là do đâu?",
+      "options": [
+        "Hai người có bộ NST giới tính khác nhau.",
+        "Đã xảy ra đột biến đa bội ở một trong hai người.",
+        "Kiểu hình là kết quả tương tác giữa kiểu gene và điều kiện môi trường sống.",
+        "Gene quy định chiều cao và năng lực học tập là gene ngoài nhân."
+      ],
+      "answer": 2,
+      "explanation": "Sinh đôi cùng trứng có cùng kiểu gene nhưng sống ở các môi trường khác nhau nên biểu hiện các kiểu hình khác nhau trong phạm vi mức phản ứng của kiểu gene đó."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Trong giáo dục và phát triển thể chất ở người, hiểu biết về mức phản ứng được vận dụng nhằm mục đích gì?",
+      "options": [
+        "Làm biến đổi trình tự gene trong nhân tế bào học sinh.",
+        "Xây dựng chế độ dinh dưỡng, vận động, sinh hoạt và môi trường học tập phù hợp để phát huy tối đa sức khoẻ, tầm vóc và năng lực học tập do kiểu gene quy định.",
+        "Loại bỏ hoàn toàn vai trò của yếu tố di truyền đối với thể chất con người.",
+        "Đảm bảo mọi cá thể đều đạt chiều cao và năng lực giống hệt nhau bất kể kiểu gene."
+      ],
+      "answer": 1,
+      "explanation": "Môi trường dinh dưỡng, vận động và học tập tối ưu giúp mỗi người đạt tới giới hạn cao nhất trong mức phản ứng của kiểu gene mình."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Theo khái niệm trong chọn giống vật nuôi, \"dòng\" được hiểu là gì?",
+      "options": [
+        "Một tập hợp các cá thể khác loài nhưng sống trong cùng một trang trại.",
+        "Toàn bộ các cá thể vật nuôi của một quốc gia.",
+        "Một nhóm vật nuôi trong giống, mang những đặc điểm chung của giống nhưng có đặc điểm riêng đã ổn định.",
+        "Một cá thể duy nhất mang đột biến mới phát sinh chưa được nhân giống."
+      ],
+      "answer": 2,
+      "explanation": "Dòng là một nhóm vật nuôi trong giống, mang những đặc điểm chung của giống nhưng có đặc điểm riêng đã ổn định."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Quy trình tạo giống vật nuôi và cây trồng bằng phương pháp lai hữu tính thường được tiến hành theo đúng trình tự ba bước nào sau đây?",
+      "options": [
+        "Tạo các dòng thuần chủng khác nhau $\\rightarrow$ Lai các dòng tìm tổ hợp đặc tính mong muốn $\\rightarrow$ Nhân giống và chọn lọc ra giống thuần chủng.",
+        "Lai khác loài $\\rightarrow$ Gây đột biến bằng colchicine $\\rightarrow$ Nuôi cấy mô tế bào.",
+        "Nhân giống đại trà $\\rightarrow$ Tạo dòng thuần chủng $\\rightarrow$ Lai kiểm nghiệm.",
+        "Chọn lọc cá thể ngẫu nhiên $\\rightarrow$ Gây đột biến phóng xạ $\\rightarrow$ Lai phân tích."
+      ],
+      "answer": 0,
+      "explanation": "Tạo giống bằng lai hữu tính gồm 3 bước: (1) tạo các dòng thuần chủng khác nhau; (2) lai các dòng tìm cá thể có tổ hợp đặc tính mong muốn; (3) nhân giống và chọn lọc ra giống thuần chủng."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Phép lai giữa các dòng, giống thuần chủng khác nhau nhằm tìm tổ hợp lai cho con lai có năng suất và sức chống chịu cao hơn hẳn các dòng bố mẹ (ưu thế lai cao) được gọi là gì?",
+      "options": [
+        "Phép lai phân tích.",
+        "Phép lai kinh tế.",
+        "Phép lai thuận nghịch.",
+        "Phép lai trở lại."
+      ],
+      "answer": 1,
+      "explanation": "Phép lai các dòng, giống thuần chủng khác nhau để tạo con lai có ưu thế lai cao (năng suất, sức chống chịu vượt trội) dùng cho mục đích thương phẩm gọi là phép lai kinh tế."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Giống gà đặc sản nào của tỉnh Hưng Yên được hình thành từ quá trình chọn lọc và nhân giống lâu đời, hiện nay được công nhận là giống quốc gia?",
+      "options": [
+        "Giống gà Hồ.",
+        "Giống gà Ri.",
+        "Giống gà Đông Tảo.",
+        "Giống gà Mía."
+      ],
+      "answer": 2,
+      "explanation": "Giống gà Đông Tảo của tỉnh Hưng Yên là sản phẩm của quá trình chọn lọc và nhân giống lâu đời, hiện được công nhận là giống quốc gia."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Giống lợn siêu nạc, năng suất cao nổi tiếng của Đan Mạch được tạo ra bằng cách lai giữa giống lợn địa phương với giống Large White rồi tiếp tục lai tạo và chọn lọc là giống nào?",
+      "options": [
+        "Lợn Landrace.",
+        "Lợn Yorkshire.",
+        "Lợn Ỉ.",
+        "Lợn Móng Cái."
+      ],
+      "answer": 0,
+      "explanation": "Giống lợn Landrace của Đan Mạch được lai tạo từ giống lợn địa phương với giống Large White, sau đó tiếp tục lai tạo và chọn lọc thành giống lợn siêu nạc, năng suất cao."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Giống bò cao sản Blanc-Blue-Belgium (BBB) nổi tiếng thế giới được lai tạo từ cặp giống bố mẹ nào và có đặc điểm nổi bật gì?",
+      "options": [
+        "Lai giữa bò vàng Việt Nam và bò Sind; cho sản lượng sữa cao gấp đôi.",
+        "Lai giữa bò thuần chủng của Bỉ và bò Shorthorn của Anh; tăng trưởng cơ bắp cao hơn $40\\%$ so với bò thường, bò đực trưởng thành nặng $900 - 1\\,250\\text{ kg}$.",
+        "Lai giữa bò Hà Lan và bò Úc; chịu hạn tốt trên sa mạc.",
+        "Lai giữa bò địa phương Pháp và bò Angus; chỉ nặng $300 - 400\\text{ kg}$ nhưng thịt rất thơm."
+      ],
+      "answer": 1,
+      "explanation": "Bò BBB được lai tạo từ bò thuần chủng Bỉ và bò Shorthorn Anh, khả năng tăng trưởng cơ bắp cao hơn $40\\%$, con đực trưởng thành nặng $900 - 1\\,250\\text{ kg}$."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Giống lúa ST25 ở Sóc Trăng (được công nhận là gạo ngon nhất thế giới năm 2019) có nguồn gốc khởi đầu từ đâu?",
+      "options": [
+        "Gây đột biến đa bội hoá giống lúa Đài thơm 8.",
+        "Chuyển gene tổng hợp tiền chất vitamin A vào giống lúa địa phương.",
+        "Chọn lọc từ một cây lúa đột biến có thân màu tím, hạt dài trong giống lúa CD20, sau đó lai tạo hàng chục năm với các dòng khác nhau.",
+        "Nhập nội trực tiếp từ Thái Lan và nhân giống thuần chủng."
+      ],
+      "answer": 2,
+      "explanation": "Giống ST25 được tạo ra từ cây lúa đột biến thân tím, hạt dài trong giống CD20, qua lai tạo hàng chục năm với các dòng khác nhau tạo nên nhiều giống ST, trong đó có ST25."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Giống lúa nào được trồng nhiều ở Đồng bằng sông Cửu Long và Đông Nam Bộ, do Công ty Cổ phần giống cây trồng Miền Nam (SSC) lai tạo, có đặc điểm không bị đổ, bông to, chăm sóc tốt đạt mức $10\\text{ tấn/ha}$?",
+      "options": [
+        "Giống lúa ST25.",
+        "Giống lúa Đài thơm 8.",
+        "Giống lúa CD20.",
+        "Giống lúa VT 505."
+      ],
+      "answer": 1,
+      "explanation": "Giống Đài thơm 8 do SSC lai tạo, trồng phổ biến ở ĐBSCL và Đông Nam Bộ, không bị đổ, bông lúa to, đạt tới $10\\text{ tấn/ha}$ và gạo ngon."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Giống lúa lai KC06-1 được trồng chủ yếu ở Đồng bằng sông Cửu Long và Đông Nam Bộ đạt năng suất trong khoảng nào?",
+      "options": [
+        "$4,5 - 5,5\\text{ tấn/ha}$.",
+        "$6,0 - 7,0\\text{ tấn/ha}$.",
+        "$8,5 - 10\\text{ tấn/ha}$.",
+        "$12,0 - 15,0\\text{ tấn/ha}$."
+      ],
+      "answer": 2,
+      "explanation": "Giống lúa lai KC06-1 đạt năng suất $8,5 - 10\\text{ tấn/ha}$, thuộc nhóm có năng suất cao nhất trong các giống lúa chủ yếu ở Việt Nam."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Để xác định chính xác mức phản ứng của một kiểu gene ở thực vật, nhà khoa học nên thực hiện theo cách nào sau đây?",
+      "options": [
+        "Đem nhiều hạt từ một quần thể cây giao phấn trồng ở cùng một mảnh vườn.",
+        "Tạo ra nhiều cây có cùng kiểu gene (nhân giống vô tính như giâm, chiết cành) rồi trồng ở nhiều điều kiện môi trường khác nhau và theo dõi kiểu hình.",
+        "Lai hai giống cây khác nhau rồi trồng toàn bộ con lai $F_1$ trong nhà kính có điều kiện cố định.",
+        "Xử lí hạt giống bằng tia phóng xạ rồi trồng trên cùng một loại đất."
+      ],
+      "answer": 1,
+      "explanation": "Mức phản ứng là tập hợp kiểu hình của cùng một kiểu gene trong các môi trường khác nhau, nên phải dùng các cá thể đồng nhất về kiểu gene và đặt vào các môi trường khác nhau."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Giả sử hai giống lúa thuần chủng X và Y được trồng khảo nghiệm trên hai loại đất (đất nghèo dinh dưỡng và đất giàu dinh dưỡng), thu được năng suất như sau:\n• Giống X: $5,2\\text{ tấn/ha}$ (đất nghèo) và $5,8\\text{ tấn/ha}$ (đất giàu).\n• Giống Y: $4,0\\text{ tấn/ha}$ (đất nghèo) và $9,5\\text{ tấn/ha}$ (đất giàu).\n• Nhận xét nào sau đây là chính xác nhất?",
+      "options": [
+        "Giống X có mức phản ứng về năng suất rộng hơn giống Y.",
+        "Giống Y luôn cho năng suất cao hơn giống X trong mọi điều kiện canh tác.",
+        "Giống Y có mức phản ứng rộng hơn; nên trồng giống X ở vùng đất nghèo khó cải tạo và trồng giống Y ở vùng thâm canh giàu dinh dưỡng.",
+        "Năng suất của cả hai giống đều hoàn toàn không phụ thuộc vào môi trường."
+      ],
+      "answer": 2,
+      "explanation": "Biên độ biến thiên năng suất của giống Y ($4,0 - 9,5\\text{ tấn/ha}$) rộng hơn giống X ($5,2 - 5,8\\text{ tấn/ha}$). Ở đất nghèo giống X ổn định và cao hơn, còn ở đất giàu dinh dưỡng giống Y phát huy tối đa tiềm năng."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "So sánh giữa thường biến và đột biến, nhận định nào sau đây là sai?",
+      "options": [
+        "Thường biến không làm thay đổi kiểu gene, còn đột biến làm thay đổi vật chất di truyền (DNA hoặc NST).",
+        "Thường biến xảy ra đồng loạt theo hướng xác định tương ứng với điều kiện môi trường.",
+        "Thường biến được di truyền trực tiếp qua sinh sản hữu tính, còn đột biến không di truyền được.",
+        "Thường biến giúp cá thể thích nghi kịp thời với sự thay đổi của môi trường trong đời sống của nó."
+      ],
+      "answer": 2,
+      "explanation": "Thường biến chỉ biến đổi kiểu hình, không làm biến đổi kiểu gene nên không di truyền trực tiếp cho đời sau; còn đột biến là biến dị di truyền."
+    },
+    {
+      "id": "q31",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Một người nông dân nhập giống lúa Đài thơm 8 về trồng trên vùng đất phèn mặn, thiếu nước tưới và không bón phân đúng quy trình nên chỉ thu được năng suất $4\\text{ tấn/ha}$ (thấp hơn nhiều so với mức $10\\text{ tấn/ha}$ ghi trên bao bì). Giải thích nào sau đây đúng nhất theo kiến thức di truyền học?",
+      "options": [
+        "Giống lúa đã bị thoái hoá do đột biến gene trong quá trình vận chuyển.",
+        "Kiểu gene của giống quy định tiềm năng năng suất cao nhưng điều kiện môi trường canh tác không thuận lợi nên kiểu hình không đạt mức tối ưu.",
+        "Giống Đài thơm 8 chỉ có mức phản ứng hẹp về mọi tính trạng.",
+        "Năng suất lúa hoàn toàn do môi trường quyết định, không liên quan đến giống."
+      ],
+      "answer": 1,
+      "explanation": "Kiểu hình (năng suất) là kết quả tương tác giữa kiểu gene (giống) và môi trường (điều kiện canh tác); thiếu điều kiện chăm sóc phù hợp khiến giống không đạt giới hạn năng suất cao nhất."
+    },
+    {
+      "id": "q32",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Giả sử một giống ngô lai $F_1$ có ưu thế lai rất cao về năng suất hạt. Nếu người nông dân giữ lại hạt của vụ $F_1$ này để làm giống cho các vụ sau ($F_2, F_3$) thì điều gì sẽ xảy ra?",
+      "options": [
+        "Năng suất các vụ sau tăng lên gấp đôi nhờ hiện tượng thường biến.",
+        "Toàn bộ cây vụ sau đều đồng nhất và giữ nguyên năng suất như $F_1$.",
+        "Tỉ lệ kiểu gene dị hợp giảm dần, tỉ lệ đồng hợp tăng lên (kể cả đồng hợp lặn có hại) làm giảm ưu thế lai và năng suất sụt giảm.",
+        "Giống ngô sẽ chuyển thành giống thuần chủng có năng suất cao hơn $F_1$."
+      ],
+      "answer": 2,
+      "explanation": "Con lai $F_1$ từ phép lai kinh tế có kiểu gene dị hợp cao; nếu dùng làm giống cho các vụ sau sẽ phân li kiểu gene, làm giảm dị hợp và mất dần ưu thế lai."
+    },
+    {
+      "id": "q33",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Xét thí nghiệm kiểm chứng giả thuyết về màu lông của thỏ Himalaya: người ta cạo một mảng lông đen ở tai con thỏ Himalaya đang nuôi ở $20^\\circ\\text{C}$, sau đó giữ ấm vùng tai đó ở nhiệt độ $32^\\circ\\text{C}$ cho đến khi lông mọc trở lại. Dự đoán nào sau đây là đúng?",
+      "options": [
+        "Lông mọc lại ở tai vẫn có màu đen vì kiểu gene ở tai quy định lông đen.",
+        "Lông mọc lại ở tai có màu trắng vì nhiệt độ cao làm enzyme tổng hợp sắc tố melanin không hoạt động.",
+        "Toàn bộ lông trên thân con thỏ đều chuyển sang màu đen.",
+        "Lông mọc lại ở tai có màu đen xen kẽ màu trắng."
+      ],
+      "answer": 1,
+      "explanation": "Ở nhiệt độ $\\ge 30^\\circ\\text{C}$, enzyme xúc tác tổng hợp sắc tố melanin bị bất hoạt nên dù ở vùng tai, lông mọc lại trong điều kiện giữ ấm $32^\\circ\\text{C}$ vẫn có màu trắng."
+    },
+    {
+      "id": "q34",
+      "type": "mcq",
+      "tag": "Tương tác kiểu gene - môi trường và chọn giống",
+      "question": "Tại sao trong y học, việc sàng lọc sơ sinh sớm để phát hiện các bệnh rối loạn chuyển hoá bẩm sinh như PKU hay galactosemia lại có ý nghĩa quyết định đối với tương lai của trẻ?",
+      "options": [
+        "Giúp các bác sĩ lập tức thay thế toàn bộ bộ NST của trẻ bằng liệu pháp gene.",
+        "Giúp xác định chính xác giới tính di truyền của trẻ sơ sinh.",
+        "Giúp can thiệp kịp thời bằng chế độ dinh dưỡng đặc biệt để điều chỉnh sự biểu hiện kiểu hình, ngăn ngừa tổn thương não không hồi phục.",
+        "Giúp trẻ tạo ra miễn dịch vĩnh viễn và tự tổng hợp được enzyme bị thiếu sau 1 tuổi."
+      ],
+      "answer": 2,
+      "explanation": "Tuy không thay đổi được kiểu gene lặn gây bệnh, việc điều chỉnh môi trường (chế độ ăn kiêng sớm) giúp triệu chứng bệnh lí giảm thiểu hoặc không biểu hiện, bảo vệ sự phát triển trí tuệ của trẻ."
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "testId": "SINH12-C6-B02",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 6: Phát sinh và phát triển sự sống trên Trái Đất",
+  "title": "Bài 2: Các đại địa chất",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 18,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Theo Bảng 22.1, Trái Đất được hình thành cách đây khoảng bao nhiêu triệu năm?",
+      "options": [
+        "$2500$ triệu năm.",
+        "$3500$ triệu năm.",
+        "$4000$ triệu năm.",
+        "$4600$ triệu năm."
+      ],
+      "answer": 3,
+      "explanation": "Theo Bảng 22.1, Trái Đất hình thành cách đây khoảng $4600$ triệu năm ($4,6$ tỉ năm)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Theo Bảng 22.1, sự tích luỹ và gia tăng khí oxygen trong khí quyển do quá trình quang hợp bắt đầu xảy ra mạnh mẽ ở đại (liên đại) nào?",
+      "options": [
+        "Đại Thái cổ (Archean).",
+        "Đại Nguyên sinh (Proterozoic).",
+        "Đại Cổ sinh (Paleozoic).",
+        "Đại Trung sinh (Mesozoic)."
+      ],
+      "answer": 1,
+      "explanation": "Đại Nguyên sinh ($2500 - 541$ triệu năm trước) đánh dấu sự tích luỹ oxygen trong khí quyển từ quang hợp, sự xuất hiện sinh vật nhân thực đơn bào, đa bào cổ nhất và động vật thân mềm, tảo."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Sự tích luỹ khí oxygen trong bầu khí quyển Trái Đất cách đây khoảng $2,5$ tỉ năm đã gây ra tác động như thế nào đối với các sinh vật tồn tại trước đó?",
+      "options": [
+        "Giúp tất cả các sinh vật kị khí nguyên thuỷ phát triển mạnh mẽ gấp nhiều lần.",
+        "Gây độc và tiêu diệt nhiều loài vi sinh vật kị khí bắt buộc, đồng thời tạo điều kiện chọn lọc và phát triển mạnh các sinh vật hô hấp hiếu khí (tạo nhiều năng lượng hơn).",
+        "Không gây bất kì ảnh hưởng nào đến hệ sinh vật thời kì đó.",
+        "Làm ngừng hoàn toàn quá trình quang hợp trên Trái Đất."
+      ],
+      "answer": 1,
+      "explanation": "Oxygen độc hại với nhiều sinh vật kị khí nguyên thuỷ nhưng mở ra con đường hô hấp hiếu khí hiệu quả cao và hình thành tầng ozone bảo vệ sinh vật lên cạn sau này."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Theo Bảng 22.1, sự \"bùng nổ\" phát sinh của các loài động vật không xương sống và sự xuất hiện của động vật có dây sống diễn ra ở kỉ nào của đại Cổ sinh?",
+      "options": [
+        "Kỉ Cambrian ($541 - 485$ triệu năm trước).",
+        "Kỉ Ordovician ($485 - 444$ triệu năm trước).",
+        "Kỉ Silurian ($444 - 419$ triệu năm trước).",
+        "Kỉ Devonian ($419 - 359$ triệu năm trước)."
+      ],
+      "answer": 0,
+      "explanation": "Kỉ Cambrian nổi tiếng với sự \"bùng nổ\" phát sinh các ngành động vật không xương sống và xuất hiện động vật có dây sống."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Theo Bảng 22.1, thực vật lên cạn và cá không hàm xuất hiện vào kỉ nào?",
+      "options": [
+        "Kỉ Cambrian.",
+        "Kỉ Ordovician.",
+        "Kỉ Devonian.",
+        "Kỉ Permian."
+      ],
+      "answer": 1,
+      "explanation": "Ở kỉ Ordovician ($485 - 444$ triệu năm trước), động vật không xương sống và tảo ngự trị, xuất hiện cá không hàm và thực vật lên cạn."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Thực vật có mạch và động vật chân khớp trên cạn xuất hiện vào kỉ nào của đại Cổ sinh?",
+      "options": [
+        "Kỉ Cambrian.",
+        "Kỉ Ordovician.",
+        "Kỉ Silurian.",
+        "Kỉ Carboniferous."
+      ],
+      "answer": 2,
+      "explanation": "Kỉ Silurian ($444 - 419$ triệu năm trước) đánh dấu sự xuất hiện của thực vật có mạch và động vật chân khớp, động vật không xương sống sống trên cạn."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Động vật lưỡng cư xuất hiện và thực vật hạt trần phát sinh vào kỉ nào?",
+      "options": [
+        "Kỉ Silurian.",
+        "Kỉ Devonian.",
+        "Kỉ Permian.",
+        "Kỉ Triassic."
+      ],
+      "answer": 1,
+      "explanation": "Kỉ Devonian ($419 - 359$ triệu năm trước) có sự phát sinh bọ ba thuỳ, côn trùng không cánh, cá có hàm, xuất hiện lưỡng cư và phát sinh thực vật hạt trần."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Theo Bảng 22.1, lưỡng cư ngự trị, bò sát đầu tiên xuất hiện và dương xỉ, rêu, thực vật hạt trần phát triển mạnh diễn ra ở kỉ nào?",
+      "options": [
+        "Kỉ Devonian.",
+        "Kỉ Carboniferous (Than đá).",
+        "Kỉ Permian.",
+        "Kỉ Jurassic."
+      ],
+      "answer": 1,
+      "explanation": "Kỉ Than đá ($359 - 299$ triệu năm trước) có lưỡng cư ngự trị, xuất hiện bò sát đầu tiên, nhiều dạng côn trùng và dương xỉ, rêu, hạt trần phát triển mạnh."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Khủng long và động vật có vú đầu tiên xuất hiện vào kỉ nào của đại Trung sinh?",
+      "options": [
+        "Kỉ Triassic (Tam điệp).",
+        "Kỉ Jurassic.",
+        "Kỉ Cretaceous (Phấn trắng).",
+        "Kỉ Permian."
+      ],
+      "answer": 0,
+      "explanation": "Kỉ Tam điệp ($252 - 201$ triệu năm trước) xuất hiện khủng long và động vật có vú đầu tiên; thực vật hạt trần và dương xỉ ngự trị."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Chim cổ đại có răng đầu tiên và thực vật có hoa xuất hiện vào kỉ nào?",
+      "options": [
+        "Kỉ Triassic.",
+        "Kỉ Jurassic.",
+        "Kỉ Cretaceous.",
+        "Kỉ Tertiary."
+      ],
+      "answer": 1,
+      "explanation": "Ở kỉ Jurassic ($201 - 145$ triệu năm trước), khủng long phát sinh và ngự trị, xuất hiện chim cổ đại có răng đầu tiên và thực vật có hoa đầu tiên."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Cuối kỉ nào đã xảy ra sự kiện tuyệt diệt hàng loạt khủng long cùng chim cổ đại có răng, đồng thời thực vật có hoa phân hoá mạnh?",
+      "options": [
+        "Kỉ Permian.",
+        "Kỉ Triassic.",
+        "Kỉ Jurassic.",
+        "Kỉ Cretaceous (Phấn trắng)."
+      ],
+      "answer": 3,
+      "explanation": "Kỉ Phấn trắng ($145 - 66$ triệu năm trước) chứng kiến khủng long đạt đỉnh cao rồi tuyệt diệt vào cuối kỉ cùng chim cổ đại có răng; thực vật có hoa phân hoá mạnh."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Các nhóm linh trưởng phát sinh và thực vật có hoa ngự trị vào kỉ nào của đại Tân sinh?",
+      "options": [
+        "Kỉ Cretaceous.",
+        "Kỉ Tertiary (Đệ tam).",
+        "Kỉ Quaternary (Đệ tứ).",
+        "Kỉ Jurassic."
+      ],
+      "answer": 1,
+      "explanation": "Kỉ Đệ tam ($66 - 2,6$ triệu năm trước) phát sinh các nhóm linh trưởng, nhiều loài thú, chim, côn trùng và thực vật có hoa ngự trị."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Theo Bảng 22.1, loài người xuất hiện vào kỉ nào và đại nào?",
+      "options": [
+        "Kỉ Đệ tam, đại Trung sinh.",
+        "Kỉ Phấn trắng, đại Trung sinh.",
+        "Kỉ Đệ tam, đại Tân sinh.",
+        "Kỉ Đệ tứ (Quaternary), đại Tân sinh (Cenozoic)."
+      ],
+      "answer": 3,
+      "explanation": "Loài người xuất hiện ở kỉ Đệ tứ ($2,6$ triệu năm trước – nay) thuộc đại Tân sinh."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Các đại địa chất",
+      "question": "Dựa vào bản đồ trôi dạt lục địa trong Bảng 22.1, siêu lục địa duy nhất Pangaea tồn tại ở kỉ nào và tách thành hai lục địa lớn Laurasia và Gondwana ở kỉ nào?",
+      "options": [
+        "Pangaea ở kỉ Jurassic; Laurasia và Gondwana ở kỉ Permian.",
+        "Pangaea ở kỉ Permian; Laurasia và Gondwana ở kỉ Jurassic.",
+        "Pangaea ở kỉ Cretaceous; Laurasia và Gondwana ở kỉ Quaternary.",
+        "Pangaea ở kỉ Cambrian; Laurasia và Gondwana ở kỉ Devonian."
+      ],
+      "answer": 1,
+      "explanation": "Ở kỉ Permian các lục địa hợp thành siêu lục địa Pangaea; đến kỉ Jurassic tách thành lục địa phía Bắc (Laurasia) và phía Nam (Gondwana)."
+    }
+  ]
+}

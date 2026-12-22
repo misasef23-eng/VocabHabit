@@ -1,0 +1,347 @@
+{
+  "testId": "SINH11-C1-B10",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 10: Tuần hoàn ở động vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 30,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Hệ tuần hoàn của động vật được cấu tạo từ ba bộ phận cơ bản nào sau đây?",
+      "options": [
+        "Tim, phổi và hệ mạch máu.",
+        "Dịch tuần hoàn, tim và hệ thống mạch máu.",
+        "Hồng cầu, bạch cầu và tiểu cầu.",
+        "Động mạch, tĩnh mạch và các van tim."
+      ],
+      "answer": 1,
+      "explanation": "Hệ tuần hoàn gồm 3 bộ phận: dịch tuần hoàn (máu hoặc hỗn hợp máu – dịch mô), tim (bơm hút và đẩy máu) và hệ thống mạch máu (động mạch, mao mạch, tĩnh mạch)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Nhóm động vật nào sau đây có hệ tuần hoàn hở?",
+      "options": [
+        "Giun đốt, cá xương, chim.",
+        "Đa số Chân khớp (côn trùng, tôm, cua) và một số Thân mềm (ốc, trai).",
+        "Mực ống, bạch tuộc, lưỡng cư.",
+        "Cá sụn, bò sát, thú."
+      ],
+      "answer": 1,
+      "explanation": "Hệ tuần hoàn hở có ở đa số Chân khớp và một số Thân mềm (lưu ý mực ống, bạch tuộc thuộc Thân mềm nhưng có hệ tuần hoàn kín; Giun đốt cũng có hệ tuần hoàn kín)."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Đặc điểm nào sau đây chỉ có ở hệ tuần hoàn hở mà KHÔNG có ở hệ tuần hoàn kín?",
+      "options": [
+        "Máu chảy trong động mạch dưới áp lực cao hoặc trung bình.",
+        "Máu trao đổi chất với tế bào thông qua dịch mô ở thành mao mạch.",
+        "Không có mao mạch, máu chảy vào xoang cơ thể trộn lẫn với dịch mô và trao đổi chất trực tiếp với tế bào.",
+        "Tim thu hồi máu về nhanh nhờ hệ tĩnh mạch."
+      ],
+      "answer": 2,
+      "explanation": "Ở hệ tuần hoàn hở, tim bơm máu áp lực thấp vào động mạch rồi tràn vào xoang cơ thể trộn lẫn dịch mô, trao đổi trực tiếp với tế bào rồi về tim qua các ống góp."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Hệ tuần hoàn kín dạng tuần hoàn đơn gặp ở nhóm động vật nào?",
+      "options": [
+        "Cá xương và Cá sụn.",
+        "Lưỡng cư và Bò sát.",
+        "Chim và Thú.",
+        "Giun đốt và Côn trùng."
+      ],
+      "answer": 0,
+      "explanation": "Cá xương và cá sụn có hệ tuần hoàn đơn (tim 2 ngăn, 1 vòng tuần hoàn, máu chảy dưới áp lực trung bình); Lưỡng cư, Bò sát, Chim, Thú có hệ tuần hoàn kép."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "So với hệ tuần hoàn đơn ở cá xương, ưu điểm nổi bật của hệ tuần hoàn kép ở Thú và Chim là gì?",
+      "options": [
+        "Máu đi nuôi cơ thể là máu pha giàu $CO_2$.",
+        "Máu được tim bơm đi hai lần (sau khi qua phổi lại quay về tim rồi mới bơm đi nuôi cơ thể) nên máu chảy dưới áp lực cao, vận tốc nhanh, đáp ứng nhu cầu trao đổi chất cao.",
+        "Không cần có mao mạch ở các cơ quan.",
+        "Tim chỉ cần có 2 ngăn nên tiết kiệm năng lượng."
+      ],
+      "answer": 1,
+      "explanation": "Ở tuần hoàn đơn, máu qua mao mạch mang bị giảm áp lực mạnh rồi mới đi nuôi cơ thể; ở tuần hoàn kép, máu từ phổi về tim được tâm thất trái bơm mạnh tạo áp lực cao đi nuôi cơ thể."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Ở tim người, tên gọi và vị trí đúng của các van tim ngăn cách giữa tâm nhĩ với tâm thất là gì?",
+      "options": [
+        "Van 3 lá ở giữa tâm nhĩ phải và tâm thất phải; van 2 lá ở giữa tâm nhĩ trái và tâm thất trái.",
+        "Van 2 lá ở bên phải; van 3 lá ở bên trái.",
+        "Van động mạch phổi ở giữa tâm nhĩ phải và tâm thất phải.",
+        "Van động mạch chủ ở giữa tâm nhĩ trái và tâm thất trái."
+      ],
+      "answer": 0,
+      "explanation": "Học sinh rất hay nhầm bên trái – bên phải: van 3 lá nằm giữa nhĩ phải – thất phải, van 2 lá nằm giữa nhĩ trái – thất trái; van động mạch nằm giữa tâm thất và động mạch."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Trong hệ tuần hoàn người, mạch máu nào sau đây mang máu giàu $O_2$?",
+      "options": [
+        "Động mạch phổi và tĩnh mạch chủ.",
+        "Tĩnh mạch phổi và động mạch chủ.",
+        "Động mạch phổi và động mạch chủ.",
+        "Tĩnh mạch phổi và tĩnh mạch chủ."
+      ],
+      "answer": 1,
+      "explanation": "Đây là câu bẫy kinh điển: động mạch chỉ là mạch đưa máu RA KHỎI tim, tĩnh mạch đưa máu VỀ tim. Động mạch phổi mang máu giàu $CO_2$ lên phổi; tĩnh mạch phổi mang máu giàu $O_2$ từ phổi về tâm nhĩ trái."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Hệ dẫn truyền tim giúp tim có tính tự động bao gồm các thành phần theo đúng trình tự lan truyền xung điện nào?",
+      "options": [
+        "Nút xoang nhĩ $\\rightarrow$ Nút nhĩ thất $\\rightarrow$ Bó His $\\rightarrow$ Mạng lưới Purkinje.",
+        "Nút nhĩ thất $\\rightarrow$ Nút xoang nhĩ $\\rightarrow$ Mạng lưới Purkinje $\\rightarrow$ Bó His.",
+        "Bó His $\\rightarrow$ Nút xoang nhĩ $\\rightarrow$ Nút nhĩ thất $\\rightarrow$ Mạng lưới Purkinje.",
+        "Mạng lưới Purkinje $\\rightarrow$ Bó His $\\rightarrow$ Nút nhĩ thất $\\rightarrow$ Nút xoang nhĩ."
+      ],
+      "answer": 0,
+      "explanation": "Nút xoang nhĩ tự động phát xung điện lan ra cơ tâm nhĩ (làm 2 tâm nhĩ co), rồi đến nút nhĩ thất $\\rightarrow$ bó His $\\rightarrow$ mạng Purkinje lan khắp cơ tâm thất (làm 2 tâm thất co)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Ở người trưởng thành khoẻ mạnh lúc nghỉ ngơi, một chu kì tim kéo dài 0,8 giây (75 nhịp/phút). Trong mỗi chu kì tim, thời gian tâm nhĩ co, tâm thất co và dãn chung lần lượt là bao nhiêu?",
+      "options": [
+        "0,3 s; 0,1 s; 0,4 s.",
+        "0,1 s; 0,3 s; 0,4 s.",
+        "0,2 s; 0,2 s; 0,4 s.",
+        "0,1 s; 0,4 s; 0,3 s."
+      ],
+      "answer": 1,
+      "explanation": "Chu kì tim 0,8 s gồm: pha tâm nhĩ co 0,1 s, pha tâm thất co 0,3 s và pha dãn chung 0,4 s."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Với chu kì tim chuẩn 0,8 giây ở người trưởng thành, trong một chu kì tim, tâm nhĩ nghỉ (dãn) và tâm thất nghỉ (dãn) lần lượt trong bao lâu?",
+      "options": [
+        "Tâm nhĩ dãn 0,4 s; tâm thất dãn 0,4 s.",
+        "Tâm nhĩ dãn 0,7 s; tâm thất dãn 0,5 s.",
+        "Tâm nhĩ dãn 0,5 s; tâm thất dãn 0,7 s.",
+        "Tâm nhĩ dãn 0,1 s; tâm thất dãn 0,3 s."
+      ],
+      "answer": 1,
+      "explanation": "Học sinh hay trả lời 0,4 s (chỉ tính pha dãn chung). Thực tế tâm nhĩ chỉ co 0,1 s nên dãn $0,8 - 0,1 = 0,7\\text{ s}$; tâm thất chỉ co 0,3 s nên dãn $0,8 - 0,3 = 0,5\\text{ s}$."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Một vận động viên có nhịp tim lúc nghỉ ngơi là 60 nhịp/phút. Thời gian của một chu kì tim ở người này là bao nhiêu giây?",
+      "options": [
+        "0,8 s.",
+        "1,0 s.",
+        "1,2 s.",
+        "0,6 s."
+      ],
+      "answer": 1,
+      "explanation": "Thời gian một chu kì tim $= \\frac{60\\text{ giây}}{60\\text{ nhịp}} = 1,0\\text{ s}$."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Đặc điểm cấu tạo nào sau đây của thành mao mạch phù hợp nhất với chức năng trao đổi chất giữa máu và tế bào cơ thể?",
+      "options": [
+        "Gồm ba lớp dày có nhiều sợi đàn hồi và cơ trơn.",
+        "Có các van một chiều ngăn máu chảy ngược.",
+        "Chỉ cấu tạo từ một lớp tế bào biểu mô dẹt và có các lỗ nhỏ cho phép các chất đi qua.",
+        "Có đường kính rất lớn giúp máu chảy với vận tốc cực đại."
+      ],
+      "answer": 2,
+      "explanation": "Mao mạch đường kính chỉ 5 – $10\\ \\mu m$, thành gồm 1 lớp tế bào biểu mô dẹt có lỗ nhỏ, tổng diện tích 500 – $700\\ m^2$ và máu chảy chậm nhất giúp trao đổi chất tối ưu qua dịch mô."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Trị số huyết áp động mạch bình thường ở cánh tay người trưởng thành (huyết áp tâm thu / huyết áp tâm trương) là bao nhiêu?",
+      "options": [
+        "80 – 90 mmHg / 50 – 60 mmHg.",
+        "110 – 120 mmHg / 70 – 80 mmHg.",
+        "140 – 160 mmHg / 90 – 100 mmHg.",
+        "200 – 250 mmHg / 110 – 120 mmHg."
+      ],
+      "answer": 1,
+      "explanation": "Huyết áp tâm thu (tối đa, ứng với tâm thất co) bình thường là 110 – 120 mmHg; huyết áp tâm trương (tối thiểu, ứng với tâm thất dãn) là 70 – 80 mmHg."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Sự biến động của huyết áp trong suốt chiều dài hệ mạch diễn ra như thế nào?",
+      "options": [
+        "Cao nhất ở động mạch, thấp nhất ở mao mạch rồi tăng cao trở lại ở tĩnh mạch chủ.",
+        "Giảm dần liên tục từ động mạch chủ $\\rightarrow$ động mạch nhỏ $\\rightarrow$ mao mạch $\\rightarrow$ tĩnh mạch nhỏ $\\rightarrow$ tĩnh mạch chủ.",
+        "Tăng dần từ động mạch đến tĩnh mạch chủ.",
+        "Giữ nguyên không đổi ở tất cả các loại mạch máu."
+      ],
+      "answer": 1,
+      "explanation": "Do ma sát giữa máu với thành mạch và giữa các phần tử máu, huyết áp giảm dần liên tục suốt từ động mạch đến mao mạch và thấp nhất ở tĩnh mạch chủ (gần bằng 0)."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Mối liên hệ giữa vận tốc máu và tổng tiết diện mạch máu trong hệ mạch như thế nào?",
+      "options": [
+        "Vận tốc máu tỉ lệ thuận với tổng tiết diện mạch máu.",
+        "Vận tốc máu tỉ lệ nghịch với tổng tiết diện mạch máu (chậm nhất ở mao mạch nơi tổng tiết diện lớn nhất).",
+        "Vận tốc máu luôn giảm dần đều giống như huyết áp, thấp nhất ở tĩnh mạch chủ.",
+        "Vận tốc máu không phụ thuộc vào tổng tiết diện mạch máu."
+      ],
+      "answer": 1,
+      "explanation": "Học sinh hay nhầm vận tốc máu thấp nhất ở tĩnh mạch. Thực tế vận tốc máu tỉ lệ nghịch với tổng tiết diện: nhanh nhất ở động mạch chủ, chậm nhất ở mao mạch (tổng tiết diện lớn nhất), rồi tăng dần lại ở tĩnh mạch."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Các tĩnh mạch lớn ở chân có cấu trúc đặc biệt nào giúp máu chảy ngược chiều trọng lực từ chân trở về tim?",
+      "options": [
+        "Lớp cơ trơn dày hơn động mạch chủ.",
+        "Các van tĩnh mạch một chiều.",
+        "Hệ thống nút xoang phát xung điện tại thành tĩnh mạch.",
+        "Áp suất máu cao hơn 120 mmHg."
+      ],
+      "answer": 1,
+      "explanation": "Các tĩnh mạch lớn ở chân có van tĩnh mạch một chiều phối hợp với sự co bóp cơ xương giúp đẩy máu theo một chiều từ chân về tim."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Thụ thể áp lực và thụ thể hoá học (thụ thể $O_2$ và $CO_2$) tham gia điều hoà hoạt động tim mạch nằm ở vị trí nào?",
+      "options": [
+        "Trong tâm thất trái và tĩnh mạch chủ dưới.",
+        "Ở xoang động mạch cảnh và gốc cung động mạch chủ.",
+        "Trên thành các mao mạch ở chân.",
+        "Trong phế nang phổi và cầu thận."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục V Bài 10, thụ thể áp lực và thụ thể hoá học nằm ở xoang động mạch cảnh và gốc cung động mạch chủ, gửi thông tin về trung khu điều hoà tim mạch ở hành não."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Khi huyết áp động mạch giảm đột ngột, cơ chế điều hoà thần kinh – thể dịch sẽ phản ứng như thế nào để đưa huyết áp tăng trở lại?",
+      "options": [
+        "Trung khu hành não tăng xung trên dây giao cảm làm tim đập nhanh, mạnh, co mạch máu nhỏ; đồng thời kích thích tuyến trên thận tăng tiết adrenalin và noradrenalin.",
+        "Trung khu hành não tăng xung trên dây đối giao cảm làm tim đập chậm và dãn mạch ngoại vi.",
+        "Tuyến tuỵ tăng tiết insulin làm tăng nồng độ glucose máu.",
+        "Giảm xung trên dây giao cảm và ức chế tuyến trên thận tiết adrenalin."
+      ],
+      "answer": 0,
+      "explanation": "Khi huyết áp giảm, dây giao cảm cùng adrenalin và noradrenalin (từ tuỷ tuyến trên thận) kích thích tim đập nhanh, mạnh và co mạch máu nhỏ làm tăng huyết áp trở lại."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Khi huyết áp tăng cao, trung khu điều hoà tim mạch ở hành não sẽ phát xung thần kinh theo dây nào để hạ huyết áp về bình thường?",
+      "options": [
+        "Tăng xung trên dây giao cảm.",
+        "Tăng xung trên dây đối giao cảm làm tim giảm nhịp và làm dãn các mạch máu ngoại vi.",
+        "Kích thích tuỷ tuyến trên thận tăng tiết adrenalin.",
+        "Ngừng hoàn toàn hoạt động của nút xoang nhĩ."
+      ],
+      "answer": 1,
+      "explanation": "Khi huyết áp tăng cao, xung thần kinh tăng trên dây đối giao cảm làm giảm nhịp tim và dãn mạch máu ngoại vi giúp hạ huyết áp."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Chức năng chính của hệ tuần hoàn bạch huyết là gì?",
+      "options": [
+        "Vận chuyển khí $O_2$ từ phổi đến các tế bào cơ xương.",
+        "Tiếp nhận lipid hấp thụ từ ruột non và thu hồi dịch mô đưa về hệ tuần hoàn máu.",
+        "Tạo ra xung điện kích thích nút xoang nhĩ hoạt động.",
+        "Trực tiếp lọc máu tạo nước tiểu đầu."
+      ],
+      "answer": 1,
+      "explanation": "Hệ tuần hoàn bạch huyết có chức năng tiếp nhận lipid hấp thụ từ ruột non và thu hồi phần dịch mô dư thừa trả về hệ tuần hoàn máu."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Vì sao người luyện tập thể dục thể thao đều đặn vài tháng có nhịp tim lúc nghỉ ngơi giảm đi (ví dụ từ 75 xuống 50 nhịp/phút) nhưng lưu lượng tim vẫn giữ nguyên?",
+      "options": [
+        "Vì mạch máu bị xơ vữa làm máu chảy chậm lại.",
+        "Vì cơ tim phát triển, thành tim dày, buồng tim dãn rộng và co mạnh hơn làm tăng thể tích tâm thu (lượng máu bơm mỗi nhịp tăng).",
+        "Vì nhu cầu $O_2$ của cơ thể giảm xuống bằng một nửa.",
+        "Vì số lượng hồng cầu giảm đi đáng kể."
+      ],
+      "answer": 1,
+      "explanation": "Lưu lượng tim $=$ Nhịp tim $\\times$ Thể tích tâm thu. Khi luyện tập, thể tích tâm thu tăng nên lúc nghỉ tim chỉ cần đập ít nhịp hơn vẫn đảm bảo đủ lưu lượng máu."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Dựa vào bảng nhịp tim của một số loài thú (Voi: 25–40; Trâu: 40–50; Lợn: 60–90; Mèo: 110–130; Chuột: 720–780 nhịp/phút), nhận xét nào sau đây đúng?",
+      "options": [
+        "Nhịp tim tỉ lệ nghịch với kích thước cơ thể; động vật càng nhỏ có tỉ lệ $S/V$ lớn, mất nhiệt nhanh nên chuyển hoá mạnh và tim đập càng nhanh.",
+        "Nhịp tim tỉ lệ thuận với kích thước cơ thể; động vật càng lớn tim đập càng nhanh.",
+        "Động vật ăn cỏ luôn có nhịp tim nhanh hơn động vật ăn thịt.",
+        "Nhịp tim không có mối liên hệ nào với tốc độ trao đổi chất."
+      ],
+      "answer": 0,
+      "explanation": "Động vật kích thước càng nhỏ thì tỉ lệ diện tích bề mặt/thể tích ($S/V$) càng lớn, mất nhiều nhiệt nên cần tốc độ chuyển hoá và vận chuyển $O_2$ cao $\\rightarrow$ nhịp tim càng nhanh."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Tác hại lâu dài của việc lạm dụng rượu, bia đối với hệ tim mạch là gì?",
+      "options": [
+        "Làm giảm huyết áp vĩnh viễn và tăng độ đàn hồi thành mạch.",
+        "Làm tim đập nhanh, mạnh gây tăng huyết áp kéo dài, dẫn đến suy yếu cơ tim, rối loạn nhịp tim, tổn thương mạch máu, xuất huyết não.",
+        "Làm tăng thể tích tâm thu tương tự như tập thể dục thể thao.",
+        "Giúp ngăn ngừa hoàn toàn bệnh xơ vữa động mạch."
+      ],
+      "answer": 1,
+      "explanation": "Rượu bia làm tim đập nhanh, tăng huyết áp; kéo dài sẽ gây suy yếu cơ tim, loạn nhịp tim, tổn thương mạch máu và nguy cơ xuất huyết não."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Tuần hoàn ở động vật",
+      "question": "Hươu cao cổ có huyết áp ở động mạch chủ rất cao (khoảng 250 mmHg) để bơm máu lên não. Khi cúi đầu xuống uống nước, cấu trúc nào giúp bảo vệ não của chúng không bị tổn thương do áp lực máu quá lớn?",
+      "options": [
+        "Tim tự động ngừng đập trong suốt thời gian uống nước.",
+        "Các van một chiều và các xoang mạch máu giúp giảm lượng máu lớn dồn về não, ngăn áp lực cao gây tổn thương não.",
+        "Thành động mạch cổ tự động hoá gỗ cứng lại.",
+        "Máu chuyển hướng đi qua hệ tuần hoàn hở ở cổ."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục Em có biết Bài 10, khi hươu cao cổ cúi đầu uống nước, hệ thống van một chiều và các xoang mạch giúp giảm lượng máu dồn về não, tránh tăng áp lực gây tổn thương não."
+    }
+  ]
+}

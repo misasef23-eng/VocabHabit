@@ -1,0 +1,137 @@
+{
+  "testId": "SINH12-C9-B01",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 9: Sinh quyển, bảo tồn và phát triển bền vững",
+  "title": "Bài 1: Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 11,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+      "question": "Sinh quyển là gì?",
+      "options": [
+        "Toàn bộ phần vỏ cứng của Trái Đất chứa các mỏ khoáng sản.",
+        "Toàn bộ sinh vật sống trên Trái Đất cùng với các nhân tố vô sinh của môi trường tạo thành hệ sinh thái lớn nhất.",
+        "Một khu rừng mưa nhiệt đới có độ đa dạng sinh học cao nhất.",
+        "Tập hợp tất cả các loài động vật sống trong đại dương."
+      ],
+      "answer": 1,
+      "explanation": "Sinh quyển là cấp độ tổ chức sống lớn nhất trên Trái Đất, bao gồm toàn bộ các hệ sinh thái (thủy quyển, tầng thấp khí quyển và phần trên thạch quyển có sinh vật)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+      "question": "Khu sinh học (biome) trên cạn nào có độ đa dạng sinh học cao nhất, lượng mưa lớn quanh năm và sự phân tầng thực vật phức tạp nhất?",
+      "options": [
+        "Đồng rêu đới lạnh (tundra).",
+        "Rừng lá kim phương Bắc (taiga).",
+        "Rừng mưa nhiệt đới.",
+        "Thảo nguyên ôn đới."
+      ],
+      "answer": 2,
+      "explanation": "Rừng mưa nhiệt đới phân bố gần xích đạo, khí hậu nóng ẩm quanh năm, tạo điều kiện cho độ đa dạng loài và cấu trúc phân tầng phát triển tối đa."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+      "question": "Đặc điểm nổi bật của khu sinh học rừng lá kim phương Bắc (taiga) là gì?",
+      "options": [
+        "Mùa đông dài và lạnh, thực vật ưu thế là các loài cây hạt trần lá kim (thông, vân sam, tùng).",
+        "Nhiệt độ nóng quanh năm, lượng mưa dưới $250\text{ mm/năm}$, chủ yếu là xương rồng.",
+        "Có lớp đất đóng băng vĩnh cửu, không có cây thân gỗ, chủ yếu là rêu và địa y.",
+        "Thực vật chủ yếu là cây lá rộng rụng lá vào mùa thu như sồi, phong."
+      ],
+      "answer": 0,
+      "explanation": "Rừng taiga phân bố ở vùng cận Bắc Cực, khí hậu lạnh, mùa sinh trưởng ngắn, đặc trưng bởi các loài cây lá kim chịu lạnh."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+      "question": "Trong khu sinh học nước mặn, vùng nào thường có độ đa dạng sinh học và năng suất sinh học cao nhất?",
+      "options": [
+        "Vùng đáy sâu đại dương tối hoàn toàn.",
+        "Vùng ven bờ (gồm rạn san hô, rừng ngập mặn, cửa sông).",
+        "Vùng khơi tầng sâu không có ánh sáng.",
+        "Vùng băng trôi giữa đại dương."
+      ],
+      "answer": 1,
+      "explanation": "Vùng ven bờ giàu ánh sáng, giàu dinh dưỡng từ lục địa đổ ra và có nhiều vi sinh cảnh (rạn san hô, cửa sông, rừng ngập mặn) nên có đa dạng và năng suất sinh học cao nhất."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+      "question": "Trong chu trình carbon, quá trình nào đưa carbon từ khí quyển (dưới dạng $CO_2$) vào quần xã sinh vật?",
+      "options": [
+        "Hô hấp hiếu khí của động vật.",
+        "Quang hợp của sinh vật sản xuất (thực vật, tảo, vi khuẩn lam).",
+        "Sự phân giải xác hữu cơ của nấm và vi khuẩn hoại sinh.",
+        "Sự đốt cháy nhiên liệu hóa thạch trong công nghiệp."
+      ],
+      "answer": 1,
+      "explanation": "Sinh vật sản xuất hấp thụ $CO_2$ từ khí quyển để tổng hợp chất hữu cơ thông qua quang hợp, mở đầu cho dòng carbon trong quần xã."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+      "question": "Nguyên nhân chủ yếu làm mất cân bằng chu trình carbon hiện nay, dẫn đến gia tăng hiệu ứng nhà kính và biến đổi khí hậu toàn cầu là gì?",
+      "options": [
+        "Đốt quá nhiều nhiên liệu hóa thạch (than đá, dầu mỏ, khí đốt) kết hợp với nạn phá rừng làm giảm hấp thụ $CO_2$.",
+        "Quá trình cố định nitrogen của vi khuẩn nốt sần tăng mạnh.",
+        "Lượng mưa trên toàn cầu giảm xuống bằng $0$.",
+        "Hoạt động quang hợp của thực vật phù du đại dương tăng đột biến."
+      ],
+      "answer": 0,
+      "explanation": "Đốt nhiên liệu hóa thạch giải phóng lượng lớn $CO_2$ tích tụ hàng triệu năm vào khí quyển, trong khi phá rừng làm mất bể hấp thụ $CO_2$ tự nhiên."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+      "question": "Trong chu trình nitrogen, thực vật trên cạn hấp thụ nitrogen từ đất chủ yếu dưới dạng nào?",
+      "options": [
+        "Khí nitrogen phân tử ($N_2$).",
+        "Ion ammonium ($NH_4^+$) và ion nitrate ($NO_3^-$).",
+        "Khí ammonia ($NH_3$) trực tiếp qua khí khổng.",
+        "Protein nguyên vẹn trong xác động vật."
+      ],
+      "answer": 1,
+      "explanation": "Thực vật không sử dụng trực tiếp $N_2$ khí quyển mà hấp thụ nitrogen dạng khoáng hòa tan là $NH_4^+$ và $NO_3^-$ qua hệ rễ."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+      "question": "Quá trình chuyển hóa ion nitrate ($NO_3^-$) trong đất yếm khí thành khí $N_2$ bay trở lại khí quyển, làm giảm độ phì nhiêu của đất trồng là quá trình nào?",
+      "options": [
+        "Cố định nitrogen sinh học.",
+        "Amôn hóa.",
+        "Nitrat hóa.",
+        "Phản nitrat hóa."
+      ],
+      "answer": 3,
+      "explanation": "Vi khuẩn phản nitrat hóa hoạt động mạnh trong điều kiện đất bí, ngập úng (thiếu $O_2$), khử $NO_3^-$ thành $N_2$ gây thất thoát đạm; do đó cần cày xới làm tơi xốp đất."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Sinh quyển, khu sinh học và chu trình sinh - địa - hóa",
+      "question": "Khi thiết kế một hệ sinh thái nhân tạo khép kín cỡ nhỏ trong bình thủy tinh (như bình terrarium hoặc bể thủy sinh kín), yếu tố nào bắt buộc phải có để hệ tồn tại lâu dài?",
+      "options": [
+        "Chỉ cần động vật ăn thịt và nước sạch, không cần thực vật và ánh sáng.",
+        "Đầy đủ sinh vật sản xuất, sinh vật tiêu thụ, sinh vật phân giải, nền giá thể ẩm và nguồn ánh sáng phù hợp.",
+        "Chỉ cần cho thật nhiều phân hóa học và đặt bình trong bóng tối hoàn toàn.",
+        "Bắt buộc phải có loài ngoại lai xâm hại để làm tăng độ đa dạng."
+      ],
+      "answer": 1,
+      "explanation": "Hệ sinh thái khép kín chỉ duy trì được vòng tuần hoàn vật chất và dòng năng lượng khi có đủ 3 nhóm sinh vật (SVSX, SVTT, SVPG) cùng nguồn ánh sáng cung cấp năng lượng."
+    }
+  ]
+}

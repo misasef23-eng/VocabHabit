@@ -1,0 +1,319 @@
+{
+  "testId": "SINH11-C1-B08",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 8: Dinh dưỡng và tiêu hoá ở động vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 28,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Quá trình dinh dưỡng ở động vật và người gồm bốn giai đoạn theo đúng trình tự nào sau đây?",
+      "options": [
+        "Tiêu hoá $\\rightarrow$ Lấy thức ăn $\\rightarrow$ Hấp thụ $\\rightarrow$ Đồng hoá.",
+        "Lấy thức ăn $\\rightarrow$ Tiêu hoá thức ăn $\\rightarrow$ Hấp thụ chất dinh dưỡng $\\rightarrow$ Đồng hoá các chất.",
+        "Lấy thức ăn $\\rightarrow$ Hấp thụ $\\rightarrow$ Tiêu hoá $\\rightarrow$ Thải phân.",
+        "Đồng hoá $\\rightarrow$ Tiêu hoá $\\rightarrow$ Hấp thụ $\\rightarrow$ Lấy thức ăn."
+      ],
+      "answer": 1,
+      "explanation": "Quá trình dinh dưỡng ở động vật gồm 4 giai đoạn: lấy thức ăn, tiêu hoá thức ăn, hấp thụ chất dinh dưỡng và đồng hoá các chất."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Loài động vật nào sau đây lấy thức ăn theo kiểu ăn lọc?",
+      "options": [
+        "Muỗi, rệp, ong.",
+        "Trai, hàu, sò, cá voi tấm sừng.",
+        "Hổ, báo, đại bàng.",
+        "Voi, thằn lằn, rắn."
+      ],
+      "answer": 1,
+      "explanation": "Trai, hàu, sò có tấm mang lọc sinh vật nhỏ trong nước; cá voi lọc sinh vật phù du — đều thuộc kiểu ăn lọc."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Kiểu lấy thức ăn nào đặc trưng cho muỗi, rệp và nhện?",
+      "options": [
+        "Ăn lọc.",
+        "Ăn hút.",
+        "Ăn thức ăn rắn kích cỡ lớn.",
+        "Hấp thụ trực tiếp qua da."
+      ],
+      "answer": 1,
+      "explanation": "Muỗi, rệp, nhện có cấu tạo miệng thích nghi với việc đục lỗ và hút dịch lỏng từ cơ thể động vật hoặc thực vật (ăn hút)."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Động vật thuộc ngành Thân lỗ (bọt biển) chưa có cơ quan tiêu hoá nên thức ăn được tiêu hoá theo hình thức nào?",
+      "options": [
+        "Tiêu hoá nội bào (nhờ tế bào cổ áo có roi hoặc tế bào amip thực bào và tiêu hoá bằng enzyme của lysosome).",
+        "Tiêu hoá ngoại bào hoàn toàn trong ống tiêu hoá.",
+        "Tiêu hoá ngoại bào trước rồi đến nội bào trong túi tiêu hoá.",
+        "Chỉ tiêu hoá cơ học mà không có tiêu hoá hoá học."
+      ],
+      "answer": 0,
+      "explanation": "Ở động vật chưa có cơ quan tiêu hoá (Thân lỗ), thức ăn là vụn hữu cơ nhỏ được thực bào và tiêu hoá hoàn toàn bên trong tế bào (nội bào)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Ở động vật có túi tiêu hoá (ngành Ruột khoang, Giun dẹp), quá trình tiêu hoá thức ăn diễn ra như thế nào?",
+      "options": [
+        "Chỉ có tiêu hoá nội bào.",
+        "Chỉ có tiêu hoá ngoại bào.",
+        "Tiêu hoá ngoại bào (nhờ enzyme tiết vào lòng túi phân giải thành mảnh nhỏ) kết hợp với tiêu hoá nội bào (tế bào thành túi thực bào mảnh nhỏ).",
+        "Tiêu hoá nội bào trước rồi mới đến tiêu hoá ngoại bào."
+      ],
+      "answer": 2,
+      "explanation": "Trong túi tiêu hoá (như ở thuỷ tức), thức ăn được tiêu hoá ngoại bào trước thành các mảnh nhỏ, sau đó tiếp tục được tiêu hoá nội bào trong các tế bào thành túi."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Học sinh hay nhầm rằng trong ống tiêu hoá của người có cả tiêu hoá nội bào và ngoại bào. Phát biểu nào sau đây đúng?",
+      "options": [
+        "Trong ống tiêu hoá, thức ăn chỉ được tiêu hoá ngoại bào (gồm tiêu hoá cơ học và tiêu hoá hoá học).",
+        "Trong ống tiêu hoá, thức ăn được tiêu hoá nội bào ở dạ dày và ngoại bào ở ruột non.",
+        "Trong ống tiêu hoá chỉ diễn ra tiêu hoá hoá học, không có tiêu hoá cơ học.",
+        "Trong ống tiêu hoá, tiêu hoá nội bào là chủ yếu còn ngoại bào là thứ yếu."
+      ],
+      "answer": 0,
+      "explanation": "Ở động vật có ống tiêu hoá (hầu hết ĐVKXS và ĐVCXS), thức ăn đi theo một chiều và được tiêu hoá hoàn toàn ngoại bào nhờ hoạt động cơ học và enzyme tiêu hoá."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Trong hệ tiêu hoá của người, quá trình tiêu hoá hoá học tinh bột bắt đầu diễn ra ở đâu và nhờ enzyme nào?",
+      "options": [
+        "Ở khoang miệng nhờ enzyme amylase trong nước bọt thuỷ phân tinh bột thành đường maltose.",
+        "Ở dạ dày nhờ enzyme pepsin và HCl.",
+        "Ở thực quản nhờ dịch nhầy thực quản.",
+        "Ở ruột già nhờ vi khuẩn lên men."
+      ],
+      "answer": 0,
+      "explanation": "Tại khoang miệng, enzyme amylase trong nước bọt bắt đầu thuỷ phân một phần tinh bột chín thành đường đôi maltose."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Tại dạ dày người, tiêu hoá hoá học chủ yếu biến đổi nhóm chất dinh dưỡng nào?",
+      "options": [
+        "Tinh bột thành glucose nhờ amylase.",
+        "Protein thành các chuỗi peptide ngắn nhờ enzyme pepsin và HCl.",
+        "Lipid thành glycerol và acid béo nhờ dịch mật.",
+        "Cellulose thành đường đơn nhờ cellulase."
+      ],
+      "answer": 1,
+      "explanation": "Dịch vị dạ dày chứa HCl và enzyme pepsin thực hiện phân giải protein thành các đoạn peptide."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Vai trò chính xác của dịch mật (do gan sản xuất) trong quá trình tiêu hoá lipid ở ruột non là gì?",
+      "options": [
+        "Chứa enzyme lipase trực tiếp thuỷ phân lipid thành glycerol và acid béo.",
+        "Làm giảm sức căng bề mặt các giọt lipid lớn, tách thành các giọt lipid nhỏ (nhũ tương hoá) làm tăng diện tích tác động của lipase.",
+        "Thuỷ phân protein thành amino acid.",
+        "Trung hoà hoàn toàn enzyme amylase của tuyến tuỵ."
+      ],
+      "answer": 1,
+      "explanation": "Đây là bẫy rất phổ biến: dịch mật KHÔNG chứa enzyme tiêu hoá lipid, mà chỉ nhũ tương hoá lipid thành giọt nhỏ giúp lipase trong dịch tuỵ và dịch ruột tác động hiệu quả hơn."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Tại ruột non, nhóm enzyme protease (trypsin, chymotrypsin, peptidase, dipeptidase) thuỷ phân protein và peptide thành sản phẩm cuối cùng nào?",
+      "options": [
+        "Đường đơn.",
+        "Acid béo và glycerol.",
+        "Amino acid.",
+        "Nucleotide."
+      ],
+      "answer": 2,
+      "explanation": "Các enzyme protease ở dịch tuỵ và dịch ruột thuỷ phân hoàn toàn protein và peptide thành đơn phân là các amino acid để cơ thể hấp thụ."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Cơ quan nào là nơi diễn ra quá trình hấp thụ chất dinh dưỡng chủ yếu ở người và có tổng diện tích hấp thụ khoảng bao nhiêu?",
+      "options": [
+        "Dạ dày, diện tích khoảng 20 – $30\\ m^2$.",
+        "Ruột non, diện tích khoảng 250 – $300\\ m^2$.",
+        "Ruột già, diện tích khoảng 100 – $120\\ m^2$.",
+        "Thực quản, diện tích khoảng 50 – $70\\ m^2$."
+      ],
+      "answer": 1,
+      "explanation": "Ruột non có nhiều nếp gấp, lông ruột và vi nhung mao trên tế bào niêm mạc ruột tạo diện tích hấp thụ rất lớn từ 250 – $300\\ m^2$."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Sau khi đi qua tế bào niêm mạc ruột non, các chất dinh dưỡng đơn giản được hấp thụ vào hai hệ thống nào?",
+      "options": [
+        "Hệ tiêu hoá và hệ hô hấp.",
+        "Hệ tuần hoàn máu và hệ tuần hoàn bạch huyết.",
+        "Hệ bài tiết và hệ thần kinh.",
+        "Hệ ống khí và xoang cơ thể."
+      ],
+      "answer": 1,
+      "explanation": "Các chất dinh dưỡng sau khi hấp thụ qua niêm mạc ruột non sẽ đi vào mao mạch máu (đường đơn, amino acid, khoáng, vitamin tan trong nước...) và mao mạch bạch huyết (lipid, vitamin tan trong dầu)."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Ở ruột non, các chất dinh dưỡng đơn giản được hấp thụ theo những phương thức vận chuyển nào?",
+      "options": [
+        "Chỉ vận chuyển thụ động.",
+        "Chỉ vận chuyển chủ động.",
+        "Cả hai phương thức: vận chuyển chủ động và vận chuyển thụ động.",
+        "Chỉ bằng hình thức thực bào."
+      ],
+      "answer": 2,
+      "explanation": "Các chất dinh dưỡng đơn giản (glucose, amino acid, ion khoáng, nước...) được niêm mạc ruột non hấp thụ theo cả cơ chế chủ động và thụ động."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Trong 6 nhóm chất dinh dưỡng cần thiết cho cơ thể người, 3 nhóm chất cung cấp năng lượng trực tiếp cho cơ thể là gì?",
+      "options": [
+        "Carbohydrate, lipid và protein.",
+        "Vitamin, chất khoáng và nước.",
+        "Carbohydrate, vitamin và nước.",
+        "Protein, chất khoáng và chất xơ."
+      ],
+      "answer": 0,
+      "explanation": "Cơ thể cần 6 nhóm chất dinh dưỡng, nhưng chỉ có carbohydrate, lipid và protein là các nhóm chất cung cấp năng lượng."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Giá trị năng lượng do 1 g carbohydrate, 1 g protein và 1 g lipid cung cấp cho cơ thể lần lượt là bao nhiêu?",
+      "options": [
+        "9,3 kcal; 4,1 kcal; 4,1 kcal.",
+        "4,1 kcal; 4,1 kcal; 9,3 kcal.",
+        "4,1 kcal; 9,3 kcal; 4,1 kcal.",
+        "2,0 kcal; 4,1 kcal; 7,5 kcal."
+      ],
+      "answer": 1,
+      "explanation": "1 g carbohydrate hoặc 1 g protein cung cấp 4,1 kcal; 1 g lipid cung cấp 9,3 kcal."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Một khẩu phần ăn cung cấp 300 g carbohydrate, 70 g protein và 60 g lipid. Tổng năng lượng mà khẩu phần ăn này cung cấp là bao nhiêu?",
+      "options": [
+        "1763 kcal.",
+        "2075 kcal.",
+        "2450 kcal.",
+        "1920 kcal."
+      ],
+      "answer": 1,
+      "explanation": "Tổng năng lượng = $(300 + 70) \\times 4,1 + 60 \\times 9,3 = 1517 + 558 = 2075\\text{ kcal}$."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Theo Bảng 8.1 (Nhu cầu năng lượng và protein theo lứa tuổi), lứa tuổi nào ở nam giới có nhu cầu năng lượng (2820 kcal/ngày) và protein (74 g/ngày) cao nhất?",
+      "options": [
+        "10 – 11 tuổi.",
+        "12 – 14 tuổi.",
+        "15 – 19 tuổi.",
+        "20 – 29 tuổi."
+      ],
+      "answer": 2,
+      "explanation": "Giai đoạn 15 – 19 tuổi là thời kì đang lớn mạnh về thể chất nên nhu cầu năng lượng (2820 kcal/ngày) và protein (74 g/ngày) ở nam đạt mức cao nhất."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Theo Bảng 8.1, so với phụ nữ trưởng thành bình thường cùng lứa tuổi, phụ nữ mang thai 3 tháng cuối cần bổ sung thêm bao nhiêu năng lượng và protein mỗi ngày?",
+      "options": [
+        "+250 kcal và +10 g protein.",
+        "+450 kcal và +31 g protein.",
+        "+500 kcal và +13 đến 19 g protein.",
+        "+100 kcal và +5 g protein."
+      ],
+      "answer": 1,
+      "explanation": "Phụ nữ mang thai 3 tháng giữa cần +250 kcal/+10 g protein; 3 tháng cuối cần +450 kcal/+31 g protein; phụ nữ cho con bú cần +500 kcal/+13 đến 19 g protein."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Mỗi ngày, cơ thể người trưởng thành trung bình mất đi khoảng bao nhiêu lít nước qua nước tiểu, phân, mồ hôi và hơi thở?",
+      "options": [
+        "0,5 – 0,8 L.",
+        "1,5 – 2 L.",
+        "4 – 5 L.",
+        "6 – 8 L."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi ngày người trưởng thành mất khoảng 1,5 – 2 L nước nên cần ăn, uống bù lại đủ lượng nước đã mất."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Vì sao một số người lớn khi uống sữa tươi lại thường bị đau bụng, đầy hơi và tiêu chảy?",
+      "options": [
+        "Do trong sữa tươi có chứa quá nhiều enzyme pepsin gây loét dạ dày.",
+        "Do ống tiêu hoá giảm hoặc ngừng sản xuất enzyme lactase nên đường lactose không được tiêu hoá, xuống ruột già bị vi khuẩn lên men.",
+        "Do người lớn không còn khả năng hấp thụ đường đơn glucose ở ruột non.",
+        "Do dị ứng với nước có trong sữa."
+      ],
+      "answer": 1,
+      "explanation": "Khi thiếu enzyme lactase, lactose trong sữa không được thuỷ phân thành galactose và glucose, đi vào ruột già và bị vi khuẩn lên men sinh khí gây đau bụng, đầy hơi, tiêu chảy."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Vì sao trong chế độ ăn uống hằng ngày của con người cần phải ăn đa dạng nhiều loại thực phẩm khác nhau?",
+      "options": [
+        "Để tăng cảm giác no nhanh mà không cần hấp thụ chất dinh dưỡng.",
+        "Vì không có loại thực phẩm đơn lẻ nào chứa đầy đủ tất cả các chất dinh dưỡng thiết yếu với tỉ lệ cân đối cho cơ thể.",
+        "Vì mỗi loại thực phẩm chỉ được tiêu hoá tại một cơ quan duy nhất.",
+        "Để làm tăng tốc độ phân giải cellulose ở dạ dày người."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi thực phẩm chỉ giàu một số nhóm chất nhất định; ăn đa dạng giúp đảm bảo cung cấp đủ 6 nhóm chất dinh dưỡng, đặc biệt là các chất thiết yếu cơ thể không tự tổng hợp được."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Dinh dưỡng và tiêu hoá ở ĐV",
+      "question": "Biện pháp nào sau đây KHÔNG hợp lí để phòng tránh các bệnh về đường tiêu hoá?",
+      "options": [
+        "Ăn uống điều độ, đúng giờ, đảm bảo vệ sinh an toàn thực phẩm.",
+        "Hạn chế đồ ăn quá mặn, đồ chiên xào nhiều dầu mỡ, rượu bia.",
+        "Vận động mạnh hoặc chạy bộ ngay lập tức sau khi vừa ăn no.",
+        "Xây dựng chế độ ăn cân đối, đủ chất và đủ lượng."
+      ],
+      "answer": 2,
+      "explanation": "Vận động mạnh ngay sau khi ăn làm máu dồn về cơ xương, giảm lượng máu đến hệ tiêu hoá, gây rối loạn co bóp và tăng nguy cơ đau dạ dày."
+    }
+  ]
+}

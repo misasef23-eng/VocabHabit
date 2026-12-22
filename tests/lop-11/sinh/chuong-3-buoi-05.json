@@ -1,0 +1,123 @@
+{
+  "testId": "SINH11-C3-B05",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 3: Sinh trưởng và phát triển ở sinh vật",
+  "title": "Bài 23: Thực hành sinh trưởng và phát triển ở động vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở ĐV",
+      "question": "Trong bài thực hành quan sát biến thái ở động vật (Bài 23), hai đối tượng mẫu vật chính được sử dụng để quan sát quá trình phát triển qua biến thái hoàn toàn là gì?",
+      "options": [
+        "Bướm tằm (sâu, nhộng, bướm trưởng thành) và ếch (nòng nọc, ếch trưởng thành).",
+        "Châu chấu và gà.",
+        "Gián và thỏ.",
+        "Tôm và cá chép."
+      ],
+      "answer": 0,
+      "explanation": "Bài 23 quan sát hai mẫu vật điển hình của biến thái hoàn toàn là bướm (sâu $\\rightarrow$ nhộng $\\rightarrow$ bướm) và ếch (nòng nọc $\\rightarrow$ ếch)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở ĐV",
+      "question": "Trong trường hợp không chuẩn bị được mẫu vật sống là bướm tằm, giáo viên có thể thay thế bằng nhóm động vật nào sau đây để vẫn quan sát được CÙNG KIỂU biến thái hoàn toàn?",
+      "options": [
+        "Châu chấu, cào cào, dế, bọ ngựa.",
+        "Cánh cam, bọ rùa, muỗi, ruồi.",
+        "Tôm, cua, gián.",
+        "Thằn lằn, rắn, chim sẻ."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục Lưu ý Bài 23, cánh cam, bọ rùa, muỗi, ruồi có cùng kiểu biến thái hoàn toàn như bướm; còn châu chấu, cào cào, dế, bọ ngựa, tôm, gián thuộc biến thái không hoàn toàn."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở ĐV",
+      "question": "Khi quan sát và so sánh hình thái ngoài của nòng nọc và ếch trưởng thành, đặc điểm nào sau đây chỉ có ở NÒNG NỌC mà mất đi ở ếch trưởng thành?",
+      "options": [
+        "Có đuôi dài dẹp bên để bơi, hô hấp bằng mang và chưa có bốn chân (ở giai đoạn đầu).",
+        "Có 4 chi phát triển để nhảy trên cạn.",
+        "Hô hấp chủ yếu bằng phổi và da ẩm.",
+        "Không có mắt và miệng."
+      ],
+      "answer": 0,
+      "explanation": "Nòng nọc thích nghi hoàn toàn đời sống dưới nước (có đuôi bơi, thở mang); khi biến thái thành ếch thì mọc 4 chân, tiêu biến đuôi và mang, hình thành phổi sống lưỡng cư."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở ĐV",
+      "question": "Khi quan sát hình thái ngoài của sâu bướm, nhộng và bướm trưởng thành, đặc điểm nào giúp phân biệt rõ giai đoạn NHỘNG với hai giai đoạn còn lại?",
+      "options": [
+        "Cơ thể hình trụ nhiều đốt, có nhiều chân giả và miệng gặm nhai ăn lá liên tục.",
+        "Cơ thể nằm yên trong kén/vỏ nhộng bọc kín, không di chuyển và không ăn uống, bên trong diễn ra sự biến đổi cấu trúc cơ thể.",
+        "Có hai đôi cánh lớn phủ vảy phấn, vòi hút mật cuộn tròn và 3 đôi chân dài.",
+        "Sống hoàn toàn dưới nước và thở bằng mang."
+      ],
+      "answer": 1,
+      "explanation": "Sâu ăn lá mạnh, di chuyển bằng chân ngực và chân bụng; nhộng nằm bất động không ăn trong vỏ kén để tái cấu trúc; bướm có cánh bay và vòi hút mật."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở ĐV",
+      "question": "Khía cạnh tiến hoá thích nghi chung nổi bật nhất của các giai đoạn phát triển ở cả bướm (sâu – nhộng – bướm) và ếch (nòng nọc – ếch) là gì?",
+      "options": [
+        "Phân tách rõ ràng về môi trường sống hoặc nguồn thức ăn giữa ấu trùng và con trưởng thành, giúp tránh cạnh tranh nội loài và mở rộng tối đa khả năng khai thác nguồn sống, thích nghi điều kiện bất lợi.",
+        "Làm cho cả hai loài chỉ sống được ở một môi trường duy nhất suốt đời.",
+        "Giúp cả hai loài rút ngắn thời gian sinh sản xuống còn 1 giờ.",
+        "Giúp cả hai loài không cần đến yếu tố nhiệt độ môi trường."
+      ],
+      "answer": 0,
+      "explanation": "Nòng nọc sống nước ăn thực vật/vụn hữu cơ còn ếch lên cạn ăn côn trùng; sâu ăn lá còn bướm hút mật — đây là sự thích nghi tiến hoá giúp giảm cạnh tranh và tăng tỉ lệ sống sót."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở ĐV",
+      "question": "Khi sưu tầm mẫu vật nòng nọc và ếch ngoài tự nhiên cho bài thực hành Bài 23, lưu ý an toàn quan trọng nào được nhấn mạnh trong sách giáo khoa?",
+      "options": [
+        "Nòng nọc có nọc độc chết người nên không được chạm vào.",
+        "Phải hết sức cẩn thận vì nòng nọc và ếch thường sống ở các vùng nước lớn, ao hồ nên dễ gây nguy hiểm đuối nước, đặc biệt đối với người không biết bơi.",
+        "Phải bắt nòng nọc vào lúc 12 giờ đêm mới quan sát được.",
+        "Phải sấy khô nòng nọc trước khi quan sát hình thái bơi."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục Lưu ý Bài 23, cần đảm bảo an toàn khi thu mẫu gần ao hồ, vùng nước lớn để tránh nguy cơ đuối nước."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở ĐV",
+      "question": "Nếu trong bài thực hành Bài 23, học sinh quan sát thêm hình ảnh các giai đoạn phát triển của châu chấu, dế và gián để so sánh với bướm và ếch, thì tiêu chí trực quan dễ nhận biết nhất để phân loại chúng vào hai nhóm biến thái là gì?",
+      "options": [
+        "Màu sắc sáng hay tối của cơ thể.",
+        "Ấu trùng có hình thái gần giống con trưởng thành và lớn dần qua lột xác (biến thái không hoàn toàn: châu chấu, dế, gián) hay ấu trùng khác hẳn con trưởng thành và trải qua biến đổi cấu tạo lớn/giai đoạn nhộng (biến thái hoàn toàn: bướm, ếch).",
+        "Kích thước lớn hơn hay nhỏ hơn 5 cm.",
+        "Số lượng trứng đẻ ra trong một lần."
+      ],
+      "answer": 1,
+      "explanation": "Dựa vào mức độ giống nhau giữa ấu trùng và trưởng thành cùng sự có mặt của giai đoạn chuyển đổi lớn (nhộng ở côn trùng, tiêu biến đuôi/mang ở ếch) để phân biệt hai kiểu biến thái."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Thực hành ST & PT ở ĐV",
+      "question": "Trong quy trình viết báo cáo thực hành Bài 23, ngoài việc mô tả và so sánh hình thái sâu – nhộng – bướm và nòng nọc – ếch, nội dung kết luận quan trọng cần rút ra là gì?",
+      "options": [
+        "Xác định được kiểu phát triển của bướm và ếch đều là phát triển qua biến thái hoàn toàn và giải thích được ý nghĩa thích nghi tiến hoá của từng giai đoạn.",
+        "Kết luận rằng bướm phát triển qua biến thái hoàn toàn còn ếch phát triển không qua biến thái.",
+        "Kết luận rằng cả bướm và ếch đều phát triển qua biến thái không hoàn toàn.",
+        "Kết luận rằng nòng nọc là một loài cá nhỏ không liên quan đến ếch."
+      ],
+      "answer": 0,
+      "explanation": "Lỗi học sinh hay mắc là nhầm ếch là biến thái không hoàn toàn (vì thấy không có kén nhộng). Thực tế ếch là biến thái hoàn toàn vì nòng nọc có hình thái, cấu tạo và sinh lí khác hẳn ếch trưởng thành."
+    }
+  ]
+}

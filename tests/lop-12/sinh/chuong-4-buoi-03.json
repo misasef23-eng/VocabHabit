@@ -1,0 +1,291 @@
+{
+  "testId": "SINH12-C4-B03",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 4: Di truyền quần thể",
+  "title": "Bài 3: Quần thể tự thụ phấn và giao phối gần",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 25,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Quần thể giao phối gần (giao phối cận huyết) là gì?",
+      "options": [
+        "Quần thể chỉ gồm các cá thể sinh sản vô tính.",
+        "Quần thể mà các cá thể có quan hệ họ hàng gần gũi (gần giống nhau hoặc giống nhau về kiểu gene) thường giao phối với nhau.",
+        "Quần thể mà các cá thể ở các vùng địa lí xa nhau giao phối với nhau.",
+        "Quần thể có kích thước vô cùng lớn và giao phối hoàn toàn ngẫu nhiên."
+      ],
+      "answer": 1,
+      "explanation": "Quần thể giao phối gần (cận huyết ở động vật, tự thụ phấn ở thực vật) là quần thể mà các cá thể có quan hệ họ hàng gần gũi thường xuyên giao phối với nhau."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Vì sao hiện tượng tự thụ phấn ở thực vật và tự thụ tinh ở một số động vật bậc thấp được xem là trường hợp đặc biệt (mức độ nghiêm ngặt nhất) của giao phối cận huyết?",
+      "options": [
+        "Vì chúng làm tăng rất nhanh tỉ lệ kiểu gene dị hợp tử.",
+        "Vì chúng làm thay đổi mạnh mẽ tần số các loại allele qua từng thế hệ.",
+        "Vì trong các trường hợp đó, giao tử đực và giao tử cái đều xuất phát từ cùng một cá thể nên có cùng kiểu gene.",
+        "Vì chúng chỉ tạo ra các cá thể có kiểu gene đồng hợp trội."
+      ],
+      "answer": 2,
+      "explanation": "Trong tự thụ phấn và tự thụ tinh, bố và mẹ là cùng một cá thể nên có kiểu gene giống hệt nhau, là mức độ giao phối cận huyết chặt chẽ nhất."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Qua nhiều thế hệ tự thụ phấn hoặc giao phối cận huyết (không có tác động của các nhân tố tiến hoá khác), cấu trúc di truyền của quần thể biến đổi theo xu hướng nào?",
+      "options": [
+        "Tần số allele thay đổi, tần số kiểu gene không đổi.",
+        "Tần số allele không đổi, tăng tỉ lệ dị hợp, giảm tỉ lệ đồng hợp.",
+        "Tần số allele không đổi, giảm dần tỉ lệ kiểu gene dị hợp và tăng dần tỉ lệ kiểu gene đồng hợp.",
+        "Cả tần số allele và tần số kiểu gene đều không đổi."
+      ],
+      "answer": 2,
+      "explanation": "Giao phối cận huyết và tự thụ phấn không làm thay đổi tần số allele, nhưng làm giảm dần tần số kiểu gene dị hợp và tăng dần tần số kiểu gene đồng hợp."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Một quần thể cây ngô ở thế hệ xuất phát $G_0$ gồm $100\\%$ cá thể có kiểu gene dị hợp $Aa$. Nếu cho tự thụ phấn bắt buộc qua các thế hệ, sau mỗi thế hệ tự thụ phấn thì tần số kiểu gene dị hợp $Aa$ thay đổi như thế nào?",
+      "options": [
+        "Giảm đi một nửa ($\\frac{1}{2}$) so với thế hệ ngay trước đó.",
+        "Tăng gấp đôi so với thế hệ ngay trước đó.",
+        "Giảm đi $\\frac{1}{4}$ so với thế hệ ngay trước đó.",
+        "Giữ nguyên không đổi qua các thế hệ."
+      ],
+      "answer": 0,
+      "explanation": "Khi $Aa \\times Aa$ sẽ tạo $\\frac{1}{4}\\,AA : \\frac{1}{2}\\,Aa : \\frac{1}{4}\\,aa$, do đó qua mỗi thế hệ tự thụ phấn, tỉ lệ dị hợp $Aa$ luôn giảm đi $\\frac{1}{2}$."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Từ một quần thể xuất phát $G_0$ gồm $100\\%$ cá thể dị hợp $Aa$, sau $n$ thế hệ tự thụ phấn bắt buộc, tần số các kiểu gene $AA$, $Aa$ và $aa$ lần lượt là bao nhiêu?",
+      "options": [
+        "$AA = \\left(\\frac{1}{2}\\right)^n;\\; Aa = \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{2};\\; aa = \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{2}$.",
+        "$AA = \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{2};\\; Aa = \\left(\\frac{1}{2}\\right)^n;\\; aa = \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{2}$.",
+        "$AA = 1 - \\left(\\frac{1}{2}\\right)^n;\\; Aa = \\left(\\frac{1}{2}\\right)^n;\\; aa = 0$.",
+        "$AA = \\frac{1}{2^n};\\; Aa = \\frac{1}{2^n};\\; aa = 1 - \\frac{2}{2^n}$."
+      ],
+      "answer": 1,
+      "explanation": "Theo Bảng 18.2 SGK, từ $100\\%\\,Aa$, sau $n$ thế hệ tự thụ phấn có $Aa = \\left(\\frac{1}{2}\\right)^n$ và $AA = aa = \\frac{1 - \\left(\\frac{1}{2}\\right)^n}{2}$."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Vì sao quần thể tự thụ phấn và giao phối gần thường có độ đa dạng di truyền thấp hơn quần thể ngẫu phối?",
+      "options": [
+        "Vì quần thể tự thụ phấn có số lượng NST ít hơn quần thể ngẫu phối.",
+        "Vì qua nhiều thế hệ, quần thể chủ yếu gồm các dòng thuần có kiểu gene đồng hợp và rất ít cá thể dị hợp.",
+        "Vì giao phối gần loại bỏ hoàn toàn các allele trội ra khỏi quần thể.",
+        "Vì ở quần thể tự thụ phấn không xảy ra quá trình giảm phân."
+      ],
+      "answer": 1,
+      "explanation": "Giao phối cận huyết làm tăng mạnh tỉ lệ đồng hợp và giảm dị hợp, phân hoá quần thể thành các dòng thuần nên kém đa dạng di truyền."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Nguyên nhân di truyền dẫn đến hiện tượng suy thoái cận huyết ở các quần thể giao phối gần là gì?",
+      "options": [
+        "Do tần số allele lặn có hại tăng vọt trong quần thể.",
+        "Do các đột biến lặn có hại vốn ẩn giấu ở trạng thái dị hợp dễ bị đưa về trạng thái đồng hợp lặn và biểu hiện ra kiểu hình gây hại.",
+        "Do các allele trội có lợi bị đột biến thành allele lặn.",
+        "Do sự mất đoạn đồng loạt của các NST giới tính."
+      ],
+      "answer": 1,
+      "explanation": "Giao phối cận huyết không làm tăng tần số allele lặn nhưng làm tăng xác suất các allele lặn có hại gặp nhau tạo kiểu gene đồng hợp lặn, gây giảm sức sống và khả năng sinh sản."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Luật Hôn nhân và Gia đình ở Việt Nam quy định cấm kết hôn giữa những người có họ hàng gần trong phạm vi mấy đời?",
+      "options": [
+        "Trong vòng $2$ đời.",
+        "Trong vòng $3$ đời.",
+        "Trong vòng $5$ đời.",
+        "Trong vòng $7$ đời."
+      ],
+      "answer": 1,
+      "explanation": "Luật Hôn nhân và Gia đình ở nước ta cấm kết hôn giữa những người có họ hàng gần trong vòng $3$ đời để tránh đưa các đột biến lặn có hại về trạng thái đồng hợp gây bệnh di truyền và tử vong ở đời sau."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Trong công tác chọn, tạo giống, giao phối cận huyết (tự thụ phấn) vẫn được con người chủ động sử dụng nhằm mục đích nào sau đây?",
+      "options": [
+        "Làm tăng ngay lập tức sức sống và năng suất của đàn vật nuôi thương phẩm.",
+        "Làm tăng nhanh độ đa dạng di truyền của quần thể giống.",
+        "Tạo ra các dòng thuần chủng đồng hợp về các gene có lợi, sau đó lai các dòng thuần với nhau để tìm tổ hợp lai có ưu thế lai cao.",
+        "Ngăn chặn hoàn toàn sự phát sinh đột biến gene ở cây trồng."
+      ],
+      "answer": 2,
+      "explanation": "Giao phối cận huyết giúp tạo nhanh các dòng thuần chủng, loại bỏ dòng mang gene lặn xấu, giữ lại dòng thuần có gene tốt để làm nguyên liệu lai tạo ưu thế lai."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Một quần thể thực vật xuất phát $G_0$ gồm $100\\%$ cá thể dị hợp $Aa$. Sau $3$ thế hệ tự thụ phấn bắt buộc, tỉ lệ kiểu gene $AA : Aa : aa$ ở thế hệ $G_3$ là bao nhiêu?",
+      "options": [
+        "$\\frac{3}{8}\\,AA : \\frac{1}{4}\\,Aa : \\frac{3}{8}\\,aa$.",
+        "$\\frac{7}{16}\\,AA : \\frac{1}{8}\\,Aa : \\frac{7}{16}\\,aa$.",
+        "$\\frac{15}{32}\\,AA : \\frac{1}{16}\\,Aa : \\frac{15}{32}\\,aa$.",
+        "$\\frac{1}{4}\\,AA : \\frac{1}{2}\\,Aa : \\frac{1}{4}\\,aa$."
+      ],
+      "answer": 1,
+      "explanation": "Sau $n = 3$ thế hệ: $Aa = \\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$; $AA = aa = \\frac{1 - \\frac{1}{8}}{2} = \\frac{7}{16}$."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Một quần thể thực vật tự thụ phấn ở thế hệ xuất phát $P$ có thành phần kiểu gene là $0,3\\,AA : 0,4\\,Aa : 0,3\\,aa$. Sau $2$ thế hệ tự thụ phấn bắt buộc, thành phần kiểu gene của quần thể ở $F_2$ là bao nhiêu?",
+      "options": [
+        "$0,45\\,AA : 0,10\\,Aa : 0,45\\,aa$.",
+        "$0,40\\,AA : 0,20\\,Aa : 0,40\\,aa$.",
+        "$0,35\\,AA : 0,30\\,Aa : 0,35\\,aa$.",
+        "$0,25\\,AA : 0,50\\,Aa : 0,25\\,aa$."
+      ],
+      "answer": 0,
+      "explanation": "Sau $n = 2$ thế hệ: $Aa = 0,4 \\times \\left(\\frac{1}{2}\\right)^2 = 0,10$. Lượng $Aa$ giảm đi là $0,4 - 0,1 = 0,3$, chia đều cho $AA$ và $aa$ (mỗi loại tăng $0,15$). Vậy $AA = 0,3 + 0,15 = 0,45;\\; aa = 0,3 + 0,15 = 0,45$."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Một quần thể thực vật có cấu trúc di truyền ở thế hệ $P$ là $0,2\\,AA : 0,8\\,Aa$. Cho quần thể tự thụ phấn bắt buộc qua $3$ thế hệ. Tỉ lệ cá thể có kiểu hình lặn ($aa$) ở thế hệ $F_3$ là bao nhiêu?",
+      "options": [
+        "$0,10$.",
+        "$0,20$.",
+        "$0,35$.",
+        "$0,40$."
+      ],
+      "answer": 2,
+      "explanation": "Ở $F_3$: $Aa = 0,8 \\times \\left(\\frac{1}{2}\\right)^3 = 0,1$. Do $P$ không có $aa$ nên ở $F_3$, $aa = \\frac{0,8 - 0,1}{2} = 0,35$."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Một quần thể thực vật tự thụ phấn ở thế hệ $P$ có $0,6\\,AA : 0,4\\,Aa$. Ở thế hệ $F_n$, tỉ lệ kiểu gene đồng hợp trội $AA$ chiếm $77,5\\%$. Giá trị của $n$ là bao nhiêu?",
+      "options": [
+        "$n = 2$.",
+        "$n = 3$.",
+        "$n = 4$.",
+        "$n = 5$."
+      ],
+      "answer": 1,
+      "explanation": "Ta có $AA(F_n) = 0,6 + \\frac{0,4\\left(1 - \\frac{1}{2^n}\\right)}{2} = 0,775 \\Rightarrow 0,2\\left(1 - \\frac{1}{2^n}\\right) = 0,175 \\Rightarrow 1 - \\frac{1}{2^n} = 0,875 \\Rightarrow \\frac{1}{2^n} = \\frac{1}{8} \\Rightarrow n = 3$."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Một quần thể thực vật ở thế hệ xuất phát $P$ có cấu trúc di truyền $0,5\\,AA : 0,4\\,Aa : 0,1\\,aa$. Nếu cho quần thể này tự thụ phấn liên tiếp qua $5$ thế hệ (không có chọn lọc, đột biến), tần số allele $A$ ở thế hệ $F_5$ bằng bao nhiêu?",
+      "options": [
+        "$0,50$.",
+        "$0,60$.",
+        "$0,70$.",
+        "$0,85$."
+      ],
+      "answer": 2,
+      "explanation": "Tự thụ phấn không làm thay đổi tần số allele, nên tần số $A$ ở $F_5$ vẫn bằng ở $P$: $p(A) = 0,5 + \\frac{0,4}{2} = 0,70$."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Tại sao nhiều loài thực vật tự thụ phấn nghiêm ngặt trong tự nhiên như đậu Hà Lan lại không bị thoái hoá giống khi tự thụ phấn qua hàng trăm thế hệ?",
+      "options": [
+        "Vì đậu Hà Lan không bao giờ xảy ra đột biến gene lặn.",
+        "Vì đậu Hà Lan có cơ chế giữ nguyên $100\\%$ kiểu gene dị hợp qua mọi thế hệ.",
+        "Vì các quần thể này đã tự thụ phấn lâu đời nên vốn đã chủ yếu gồm các dòng thuần đồng hợp về các allele có lợi, còn các dòng mang allele lặn có hại đã bị chọn lọc tự nhiên đào thải từ trước.",
+        "Vì mọi tính trạng ở đậu Hà Lan đều do gene ngoài nhân quy định."
+      ],
+      "answer": 2,
+      "explanation": "Các loài tự thụ phấn nghiêm ngặt lâu đời đã hình thành các dòng thuần ổn định mang các gene có lợi; các đột biến lặn gây hại đã sớm bộc lộ ở trạng thái đồng hợp và bị đào thải."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Một quần thể cây tự thụ phấn có cấu trúc di truyền ở thế hệ $P$ là $0,4\\,AA : 0,6\\,Aa$. Giả sử kiểu gene $aa$ bị chết ở giai đoạn hạt (không nảy mầm được). Tính tỉ lệ kiểu gene $AA$ trong số các cây trưởng thành ở thế hệ $F_1$?",
+      "options": [
+        "$0,55$.",
+        "$\\frac{11}{17}$.",
+        "$\\frac{11}{20}$.",
+        "$\\frac{6}{17}$."
+      ],
+      "answer": 1,
+      "explanation": "Sau tự thụ phấn từ $P$, hợp tử $F_1$ có tỉ lệ: $AA = 0,4 + \\frac{0,6}{4} = 0,55$; $Aa = \\frac{0,6}{2} = 0,30$; $aa = 0,15$ (chết). Tỉ lệ cây trưởng thành $AA = \\frac{0,55}{0,55 + 0,30} = \\frac{0,55}{0,85} = \\frac{11}{17}$."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Ở một quần thể thực vật tự thụ phấn, thế hệ xuất phát $P$ có cấu trúc di truyền $0,4\\,AABb : 0,4\\,AaBb : 0,2\\,aabb$ (hai cặp gene phân li độc lập). Tỉ lệ cá thể có kiểu gene đồng hợp lặn về cả hai cặp gene ($aabb$) ở thế hệ $F_1$ là bao nhiêu?",
+      "options": [
+        "$0,200$.",
+        "$0,225$.",
+        "$0,250$.",
+        "$0,300$."
+      ],
+      "answer": 1,
+      "explanation": "Ở $F_1$, kiểu gene $aabb$ được tạo ra từ: $0,4\\,AaBb$ tự thụ phấn cho $0,4 \\times \\frac{1}{16} = 0,025\\,aabb$; và $0,2\\,aabb$ tự thụ phấn cho $0,2\\,aabb$. Tổng $aabb = 0,025 + 0,2 = 0,225$."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Một quần thể thực vật tự thụ phấn có cấu trúc di truyền $P$: $100\\%\\,AaBb$ (hai cặp gene phân li độc lập). Tỉ lệ cá thể có kiểu gene đồng hợp về cả hai cặp gene ở thế hệ $F_2$ là bao nhiêu?",
+      "options": [
+        "$\\frac{1}{4}$.",
+        "$\\frac{1}{16}$.",
+        "$\\frac{9}{16}$.",
+        "$\\frac{7}{16}$."
+      ],
+      "answer": 2,
+      "explanation": "Sau $2$ thế hệ tự thụ phấn, ở mỗi cặp gene tỉ lệ đồng hợp là $1 - \\left(\\frac{1}{2}\\right)^2 = \\frac{3}{4}$. Vì $2$ cặp gene phân li độc lập nên tỉ lệ đồng hợp cả $2$ cặp gene $= \\frac{3}{4} \\times \\frac{3}{4} = \\frac{9}{16}$."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "So với tốc độ suy giảm tỉ lệ kiểu gene dị hợp trong quần thể tự thụ phấn bắt buộc, tốc độ suy giảm tỉ lệ kiểu gene dị hợp trong quần thể động vật giao phối gần (giữa các cá thể cùng đàn có quan hệ họ hàng) diễn ra như thế nào?",
+      "options": [
+        "Nhanh hơn nhiều so với tự thụ phấn bắt buộc.",
+        "Chậm hơn và phụ thuộc vào mức độ giống nhau về kiểu gene giữa cá thể bố và mẹ.",
+        "Hoàn toàn giống hệt như tự thụ phấn bắt buộc (luôn giảm chính xác $\\frac{1}{2}$ mỗi thế hệ).",
+        "Không bao giờ làm giảm tỉ lệ kiểu gene dị hợp."
+      ],
+      "answer": 1,
+      "explanation": "Theo SGK, đối với quần thể giao phối cận huyết ở động vật, mức độ suy giảm dị hợp và gia tăng đồng hợp phụ thuộc vào mức độ giống nhau về kiểu gene giữa bố và mẹ, nên diễn ra chậm hơn so với tự thụ phấn (nơi bố và mẹ có kiểu gene giống nhau $100\\%$)."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Quần thể tự thụ phấn và giao phối gần",
+      "question": "Cho một quần thể thực vật ở thế hệ $P$ gồm $0,2\\,AA : 0,6\\,Aa : 0,2\\,aa$. Nếu thế hệ $P$ tự thụ phấn $1$ thế hệ thu được $F_1$, sau đó cho toàn bộ các cá thể $F_1$ giao phối ngẫu nhiên với nhau thu được $F_2$ (không có chọn lọc, đột biến, di – nhập gene). Cấu trúc di truyền của quần thể ở thế hệ $F_2$ là bao nhiêu?",
+      "options": [
+        "$0,35\\,AA : 0,30\\,Aa : 0,35\\,aa$.",
+        "$0,425\\,AA : 0,15\\,Aa : 0,425\\,aa$.",
+        "$0,25\\,AA : 0,50\\,Aa : 0,25\\,aa$.",
+        "$0,20\\,AA : 0,60\\,Aa : 0,20\\,aa$."
+      ],
+      "answer": 2,
+      "explanation": "Ở $P$, $p(A) = 0,2 + \\frac{0,6}{2} = 0,5;\\; q(a) = 0,5$. Tự thụ phấn ở $F_1$ không làm thay đổi tần số allele nên ở $F_1$ vẫn có $p = q = 0,5$. Khi $F_1$ ngẫu phối tạo $F_2$ đạt cân bằng Hardy – Weinberg: $0,25\\,AA : 0,50\\,Aa : 0,25\\,aa$."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "SAMEE Quiz — Kiểm tra sau buổi học",
+  "short_name": "SAMEE Quiz",
+  "description": "Ứng dụng kiểm tra kiến thức Toán, Hóa, Sinh theo Khối lớp – Môn học – Chương.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f5f3",
+  "theme_color": "#a23c3e",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "testId": "SINH12-C6-B03",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 6: Phát sinh và phát triển sự sống trên Trái Đất",
+  "title": "Bài 3: Cây sự sống và phát sinh chủng loại",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Cây sự sống và phát sinh chủng loại",
+      "question": "Dựa trên bằng chứng phân tử (sự giống nhau về trình tự rRNA của các sinh vật), các nhà khoa học đã chia thế giới sống hiện nay thành ba lãnh giới (miền / domain) nào?",
+      "options": [
+        "Động vật, Thực vật và Nấm.",
+        "Vi khuẩn, Nguyên sinh vật và Động vật.",
+        "Lãnh giới Vi khuẩn, lãnh giới Archaea và lãnh giới Sinh vật nhân thực.",
+        "Lãnh giới Virus, lãnh giới Vi khuẩn và lãnh giới Sinh vật nhân thực."
+      ],
+      "answer": 2,
+      "explanation": "Dựa vào rRNA, sinh giới được chia thành 3 lãnh giới: Vi khuẩn (Bacteria), Archaea và Sinh vật nhân thực (Eukarya)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Cây sự sống và phát sinh chủng loại",
+      "question": "Trong sơ đồ cây sự sống (Hình 22.3), vì sao các nhà khoa học cho rằng không thể xác định được một cá thể/loài tổ tiên chung duy nhất hoàn hảo cho tất cả mọi loài trên Trái Đất?",
+      "options": [
+        "Vì các lãnh giới hoàn toàn không có chung nguồn gốc.",
+        "Vì ở giai đoạn tiền sử, giữa các sinh vật thuộc các nhánh tiến hoá khác nhau đã xảy ra sự truyền gene ngang từ loài này sang loài khác (qua biến nạp, tải nạp, tiếp hợp và thực bào).",
+        "Vì không có bất kì bằng chứng phân tử nào ở vi khuẩn.",
+        "Vì rRNA của sinh vật nhân thực và vi khuẩn không liên quan gì đến nhau."
+      ],
+      "answer": 1,
+      "explanation": "Hiện tượng truyền gene ngang mạnh mẽ giữa các nhánh tế bào sơ khai thời tiền sử tạo nên mạng lưới ở gốc cây sự sống, khiến gốc cây bắt nguồn từ nhiều quần thể tế bào tổ tiên."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Cây sự sống và phát sinh chủng loại",
+      "question": "Quan sát sơ đồ cây tiến hoá ở trang 120 (gồm Cá lưỡng tiêm [ngoài nhóm], Cá mút đá, Cá hồi, Ếch, Cá sấu, Sư tử với các đặc điểm phát sinh lần lượt: Có xương sống -> Hàm bản lề -> $4$ chi -> Màng ối -> Lông mao). Hai loài nào trong sơ đồ có đặc điểm \"màng ối\" nhưng <strong>không</strong> có \"lông mao\"?",
+      "options": [
+        "Ếch và Cá sấu.",
+        "Chỉ có Cá sấu.",
+        "Cá hồi và Cá mút đá.",
+        "Cá sấu và Sư tử."
+      ],
+      "answer": 1,
+      "explanation": "Đặc điểm \"màng ối\" nằm trước nhánh tách Cá sấu và Sư tử (cả hai đều có màng ối), còn \"lông mao\" là đặc điểm phát sinh riêng của nhánh Sư tử. Do đó chỉ có Cá sấu có màng ối mà không có lông mao."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Cây sự sống và phát sinh chủng loại",
+      "question": "Trên sơ đồ cây phát sinh chủng loại ở trang 120, loài nào sau đây có đặc điểm \"có xương sống\" nhưng <strong>chưa</strong> có \"hàm bản lề\"?",
+      "options": [
+        "Cá lưỡng tiêm.",
+        "Cá mút đá.",
+        "Cá hồi.",
+        "Ếch."
+      ],
+      "answer": 1,
+      "explanation": "Cá lưỡng tiêm là ngoài nhóm (chưa có xương sống); điểm phát sinh \"có xương sống\" xuất hiện trước nhánh Cá mút đá, còn \"hàm bản lề\" xuất hiện sau nhánh Cá mút đá."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Cây sự sống và phát sinh chủng loại",
+      "question": "Khi đọc một sơ đồ cây phát sinh chủng loại, nếu ta xoay hai nhánh chị em quanh một điểm phân nhánh (trục nút) thì mối quan hệ họ hàng giữa các loài trên sơ đồ sẽ thay đổi như thế nào?",
+      "options": [
+        "Giữ nguyên không thay đổi.",
+        "Làm đảo ngược hoàn toàn mối quan hệ họ hàng giữa các loài.",
+        "Biến loài tổ tiên thành loài hậu duệ.",
+        "Làm mất các đặc điểm phát sinh chung."
+      ],
+      "answer": 0,
+      "explanation": "Trên cây phát sinh chủng loại, việc xoay các nhánh quanh điểm phân nhánh không làm thay đổi cấu trúc phân nhánh hay mối quan hệ họ hàng giữa các loài."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Cây sự sống và phát sinh chủng loại",
+      "question": "Phát biểu nào sau đây đúng về bản chất của sơ đồ cây sự sống (cây phát sinh chủng loại)?",
+      "options": [
+        "Là kết luận bất biến, vĩnh viễn không bao giờ thay đổi.",
+        "Chỉ mang tính giả thuyết khoa học và có thể được điều chỉnh, cập nhật khi các nhà khoa học tìm thấy thêm bằng chứng mới.",
+        "Chỉ phản ánh kết quả của tiến hoá nhỏ mà không liên quan đến tiến hoá lớn.",
+        "Chỉ xây dựng dựa trên đặc điểm hình thái bên ngoài mà không dùng dữ liệu DNA."
+      ],
+      "answer": 1,
+      "explanation": "Cây phát sinh chủng loại là giả thuyết khoa học dưới dạng sơ đồ giải thích quan hệ tiến hoá và luôn được cập nhật khi có thêm dữ liệu hoá thạch và phân tử mới."
+    }
+  ]
+}

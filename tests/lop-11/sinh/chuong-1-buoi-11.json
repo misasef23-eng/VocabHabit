@@ -1,0 +1,95 @@
+{
+  "testId": "SINH11-C1-B11",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 11: Thực hành tuần hoàn ở động vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 10,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành tuần hoàn",
+      "question": "Khi thực hành đếm nhịp tim bằng cách bắt mạch ở cổ tay, ta đặt ba ngón tay (trỏ, giữa, áp út) ấn nhẹ vào vị trí nào?",
+      "options": [
+        "Giữa mu bàn tay.",
+        "Rãnh quay ở cổ tay (phía ngón cái).",
+        "Mỏm khuỷu tay.",
+        "Đốt giữa của ngón út."
+      ],
+      "answer": 1,
+      "explanation": "Tay để ngửa, dùng 3 ngón tay ấn vào rãnh quay cổ tay để cảm nhận nhịp mạch đập (do sóng mạch truyền từ tim ra động mạch quay)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành tuần hoàn",
+      "question": "Khi đo huyết áp bằng huyết áp kế điện tử ở cánh tay, tư thế và thao tác nào sau đây là ĐÚNG?",
+      "options": [
+        "Vừa chạy bộ xong đo ngay để lấy giá trị chính xác nhất.",
+        "Nói chuyện liên tục trong lúc máy đang bơm hơi để giữ tinh thần thoải mái.",
+        "Ngồi nghỉ vài phút trước khi đo, đặt cánh tay ngang với vị trí của tim, quấn bọc cao su phía trên khuỷu tay khoảng 1 cm, giữ nguyên tư thế và không nói chuyện.",
+        "Nếu muốn đo lại lần hai thì đo ngay lập tức sau 10 giây."
+      ],
+      "answer": 2,
+      "explanation": "Cần nghỉ ngơi trước đo, tay ngang tim, quấn băng trên khuỷu 1 cm, không nói chuyện hay căng thẳng; nếu đo lại cần đợi khoảng 3 phút."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành tuần hoàn",
+      "question": "Trên màn hình kết quả của máy đo huyết áp điện tử hiển thị 3 chỉ số từ trên xuống dưới lần lượt là 118, 76 và 72. Ý nghĩa của ba chỉ số này lần lượt là gì?",
+      "options": [
+        "Huyết áp tâm thu (118 mmHg), huyết áp tâm trương (76 mmHg) và nhịp tim (72 nhịp/phút).",
+        "Huyết áp tâm trương (118 mmHg), huyết áp tâm thu (76 mmHg) và nhịp thở (72 lần/phút).",
+        "Nhịp tim (118 nhịp/phút), huyết áp tâm thu (76 mmHg) và huyết áp tâm trương (72 mmHg).",
+        "Lưu lượng tim, thể tích tâm thu và nhịp tim."
+      ],
+      "answer": 0,
+      "explanation": "Trên máy đo huyết áp điện tử, số trên cùng là huyết áp tâm thu, số ở giữa là huyết áp tâm trương và số dưới cùng là nhịp tim."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành tuần hoàn",
+      "question": "Trong thí nghiệm nghiên cứu tính tự động của tim ếch, mục đích của việc dùng kim chọc tuỷ phá tuỷ sống ếch trước khi mổ là gì?",
+      "options": [
+        "Làm tim ếch ngừng đập hoàn toàn trước khi quan sát.",
+        "Làm ếch bất động (mất phản xạ vận động) để dễ thao tác mổ và loại bỏ ảnh hưởng của thần kinh trung ương tới tim.",
+        "Kích thích dây thần kinh giao cảm làm tim đập nhanh hơn.",
+        "Làm đông máu ếch để không bị chảy máu khi mổ."
+      ],
+      "answer": 1,
+      "explanation": "Phá tuỷ sống giúp ếch không cử động gây khó khăn khi mổ, đồng thời loại trừ ảnh hưởng điều khiển từ tuỷ sống đến hoạt động tự động của tim."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành tuần hoàn",
+      "question": "Khi buộc chặt sợi chỉ ngăn cách giữa xoang tĩnh mạch với tim ếch trong thí nghiệm tính tự động của tim, hiện tượng xảy ra là gì?",
+      "options": [
+        "Cả xoang tĩnh mạch và phần tim phía dưới đều ngừng đập vĩnh viễn.",
+        "Xoang tĩnh mạch vẫn đập bình thường theo nhịp cũ, còn phần tim phía dưới (tâm nhĩ, tâm thất) ngừng đập một lúc rồi đập trở lại nhưng chậm hơn.",
+        "Phần tim phía dưới đập nhanh gấp đôi xoang tĩnh mạch.",
+        "Xoang tĩnh mạch ngừng đập còn tâm thất đập bình thường."
+      ],
+      "answer": 1,
+      "explanation": "Nút phát nhịp chính (hạch xoang) nằm ở xoang tĩnh mạch; khi thắt chỉ chặn xung truyền xuống, xoang tĩnh mạch vẫn đập bình thường còn phần dưới ngừng lát rồi tự phát nhịp yếu hơn nhờ các nút phụ."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành tuần hoàn",
+      "question": "Vì sao trong thí nghiệm tìm hiểu tác động của adrenalin lên hoạt động của tim ếch, người ta phải tách tim rời khỏi cơ thể ếch (giữ lại xoang tĩnh mạch) và đặt vào cốc dung dịch sinh lí?",
+      "options": [
+        "Vì adrenalin không tác dụng được khi tim còn nằm trong lồng ngực.",
+        "Để loại bỏ hoàn toàn sự chi phối của hệ thần kinh và các hormone khác trong cơ thể ếch, đảm bảo thay đổi nhịp tim chỉ do adrenalin gây ra.",
+        "Vì nếu không tách rời thì dung dịch sinh lí sẽ làm ếch sống lại.",
+        "Để loại bỏ nút xoang nhĩ khỏi tim ếch."
+      ],
+      "answer": 1,
+      "explanation": "Tách tim rời khỏi cơ thể (giữ xoang tĩnh mạch để tim tự đập) giúp cô lập yếu tố thí nghiệm, khẳng định tác dụng làm tăng nhịp và lực co tim là do trực tiếp adrenalin trong dung dịch sinh lí."
+    }
+  ]
+}

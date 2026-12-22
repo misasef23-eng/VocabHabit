@@ -1,0 +1,179 @@
+{
+  "testId": "SINH11-C2-B01",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Cảm ứng ở sinh vật",
+  "title": "Bài 14: Khái quát về cảm ứng ở sinh vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 15,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Cảm ứng ở sinh vật được định nghĩa là gì?",
+      "options": [
+        "Sự tiếp nhận và phản ứng của sinh vật đối với những thay đổi của môi trường (trong và ngoài), đảm bảo cho sinh vật thích ứng với môi trường sống.",
+        "Quá trình sinh vật lấy chất dinh dưỡng từ môi trường để tổng hợp chất hữu cơ.",
+        "Quá trình sinh vật tăng kích thước và khối lượng cơ thể theo thời gian.",
+        "Sự thay đổi cấu trúc vật chất di truyền qua các thế hệ."
+      ],
+      "answer": 0,
+      "explanation": "Cảm ứng là sự tiếp nhận và phản ứng của sinh vật đối với kích thích từ môi trường trong và ngoài để thích ứng, tồn tại và phát triển."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Điểm khác biệt cơ bản giữa cảm ứng ở thực vật và cảm ứng ở động vật có hệ thần kinh là gì?",
+      "options": [
+        "Cảm ứng ở thực vật luôn diễn ra nhanh hơn cảm ứng ở động vật.",
+        "Cảm ứng ở thực vật thường diễn ra chậm, khó nhận thấy; còn ở động vật diễn ra nhanh và đa dạng hơn.",
+        "Thực vật chỉ phản ứng với kích thích bên trong, còn động vật chỉ phản ứng với kích thích bên ngoài.",
+        "Cảm ứng ở thực vật thực hiện qua cung phản xạ có tuỷ sống tham gia."
+      ],
+      "answer": 1,
+      "explanation": "Do chưa có hệ thần kinh, cảm ứng ở thực vật thường chậm, biểu hiện qua cử động dinh dưỡng hoặc sinh trưởng (trừ vài ngoại lệ như cây trinh nữ); ở động vật diễn ra nhanh và đa dạng."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Hiện tượng đồng tử mắt người co lại khi ánh sáng mạnh chiếu vào mắt thể hiện vai trò nào của cảm ứng?",
+      "options": [
+        "Giúp tận dụng tối đa nguồn ánh sáng cho quang hợp.",
+        "Giúp cơ thể tự vệ, tránh cho mắt bị tổn thương trước kích thích bất lợi, đảm bảo thích nghi và tồn tại.",
+        "Giúp mắt tăng cường hấp thụ năng lượng nhiệt từ môi trường.",
+        "Giúp tăng tốc độ lan truyền xung thần kinh trên dây vận động."
+      ],
+      "answer": 1,
+      "explanation": "Đồng tử co lại làm giảm lượng ánh sáng mạnh đi vào võng mạc, bảo vệ tế bào thụ cảm ánh sáng khỏi bị tổn thương."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Cơ chế cảm ứng chung ở sinh vật diễn ra theo đúng trình tự các bước nào sau đây?",
+      "options": [
+        "Xử lí thông tin $\\rightarrow$ Tiếp nhận kích thích $\\rightarrow$ Dẫn truyền thông tin $\\rightarrow$ Đáp ứng.",
+        "Tiếp nhận kích thích $\\rightarrow$ Dẫn truyền thông tin kích thích $\\rightarrow$ Xử lí thông tin $\\rightarrow$ Đáp ứng.",
+        "Dẫn truyền thông tin $\\rightarrow$ Tiếp nhận kích thích $\\rightarrow$ Đáp ứng $\\rightarrow$ Xử lí thông tin.",
+        "Tiếp nhận kích thích $\\rightarrow$ Đáp ứng $\\rightarrow$ Dẫn truyền thông tin $\\rightarrow$ Xử lí thông tin."
+      ],
+      "answer": 1,
+      "explanation": "Mọi quá trình cảm ứng ở cả thực vật và động vật đều gồm 4 khâu kế tiếp: tiếp nhận kích thích, dẫn truyền thông tin, xử lí thông tin và đáp ứng."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Ở thực vật, thông tin kích thích sau khi được thụ thể trên màng tế bào tiếp nhận sẽ được truyền đến bộ phận xử lí thông tin và đáp ứng thông qua đâu?",
+      "options": [
+        "Hệ thống dây thần kinh cảm giác và tuỷ sống.",
+        "Qua tế bào chất dưới dạng dòng điện tử hoặc chất hoá học.",
+        "Qua hệ tuần hoàn kín nhờ lực đẩy của tim.",
+        "Qua hệ thống ống khí phân nhánh khắp thân cây."
+      ],
+      "answer": 1,
+      "explanation": "Ở thực vật, kích thích được thụ thể trên màng tế bào tiếp nhận rồi truyền qua tế bào chất dưới dạng dòng điện tử hoặc chất hoá học (hormone, ion)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Trong cơ chế cảm ứng ở thực vật, ba bộ phận (tiếp nhận kích thích, xử lí thông tin và đáp ứng) được đảm nhiệm bởi cơ quan nào?",
+      "options": [
+        "Chỉ do chóp rễ thực hiện.",
+        "Chỉ do hoa và quả thực hiện.",
+        "Cả ba bộ phận đều là các cơ quan như rễ, thân hoặc lá.",
+        "Do hệ thần kinh lưới nằm trong thân cây thực hiện."
+      ],
+      "answer": 2,
+      "explanation": "Ở thực vật chưa có hệ thần kinh chuyên hoá, cả ba chức năng tiếp nhận, xử lí và đáp ứng đều nằm ở các cơ quan sinh dưỡng như rễ, thân, lá."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Ở động vật có hệ thần kinh, cảm ứng được thực hiện dựa trên cơ sở của cấu trúc nào?",
+      "options": [
+        "Hệ thống mạch gỗ và mạch rây.",
+        "Cung phản xạ.",
+        "Mạng lưới cầu sinh chất.",
+        "Các tế bào mô phân sinh đỉnh."
+      ],
+      "answer": 1,
+      "explanation": "Cảm ứng ở động vật có hệ thần kinh diễn ra theo nguyên tắc phản xạ thông qua cung phản xạ."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Trong ví dụ khi lỡ tay chạm vào gai nhọn rồi tay lập tức rụt lại ở người, bộ phận xử lí thông tin và cơ quan đáp ứng lần lượt là gì?",
+      "options": [
+        "Thụ thể đau ở da và dây thần kinh cảm giác.",
+        "Tuỷ sống (và não bộ) và cơ xương ở tay.",
+        "Da tay và mạch máu ở cánh tay.",
+        "Xương cánh tay và các khớp ngón tay."
+      ],
+      "answer": 1,
+      "explanation": "Khi chạm gai nhọn, thụ thể đau truyền tin về tuỷ sống và não bộ (xử lí thông tin), từ đó xung theo dây vận động đến cơ xương (cơ quan đáp ứng) làm tay rụt lại."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Hiện tượng một người quay đầu lại khi nghe tiếng người khác gọi tên mình từ phía sau có phải là cảm ứng không?",
+      "options": [
+        "Có, vì đây là sự tiếp nhận kích thích âm thanh từ môi trường ngoài qua tai và tạo phản ứng quay đầu phù hợp.",
+        "Không, vì chỉ những phản ứng vô thức không có sự tham gia của não bộ mới là cảm ứng.",
+        "Không, vì âm thanh không phải là tác nhân kích thích từ môi trường.",
+        "Có, nhưng chỉ được coi là cảm ứng nếu người đó không nghe thấy tiếng gọi."
+      ],
+      "answer": 0,
+      "explanation": "Người nghe tiếng gọi (tiếp nhận kích thích âm thanh) $\\rightarrow$ não xử lí $\\rightarrow$ cơ cổ co quay đầu lại (đáp ứng), hoàn toàn thoả mãn khái niệm cảm ứng ở động vật."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Mức độ, tính chính xác và hình thức cảm ứng ở các loài động vật khác nhau phụ thuộc chủ yếu vào yếu tố nào?",
+      "options": [
+        "Kích thước lớn hay nhỏ của hệ tiêu hoá.",
+        "Mức độ tiến hoá và cấu tạo của bộ phận phụ trách cảm ứng (hệ thần kinh và giác quan).",
+        "Số lượng lá có trên cơ thể.",
+        "Nhiệt độ của nước uống hằng ngày."
+      ],
+      "answer": 1,
+      "explanation": "Ở động vật, tốc độ, độ chính xác và sự đa dạng của cảm ứng phụ thuộc vào cấu tạo của hệ thần kinh (chưa có HTK $\\rightarrow$ lưới $\\rightarrow$ chuỗi hạch $\\rightarrow$ ống)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Nhận định nào sau đây là SAI khi so sánh cảm ứng ở thực vật và động vật?",
+      "options": [
+        "Cả thực vật và động vật đều có khả năng cảm ứng để thích nghi với môi trường.",
+        "Cả hai đều khởi đầu bằng việc tiếp nhận kích thích nhờ các thụ thể.",
+        "Chỉ ở động vật mới có cơ chế truyền thông tin kích thích, còn thực vật đáp ứng trực tiếp không cần dẫn truyền.",
+        "Cảm ứng ở động vật có hệ thần kinh diễn ra theo nguyên tắc phản xạ."
+      ],
+      "answer": 2,
+      "explanation": "Thực vật vẫn có quá trình dẫn truyền thông tin kích thích qua tế bào chất dưới dạng dòng điện tử hoặc chất hoá học (như auxin, ion)."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Khái quát cảm ứng",
+      "question": "Nếu một sinh vật mất hoàn toàn khả năng cảm ứng với các thay đổi của môi trường thì hậu quả tất yếu nào sẽ xảy ra?",
+      "options": [
+        "Sinh vật sẽ sinh trưởng nhanh gấp đôi do không tốn năng lượng phản ứng.",
+        "Sinh vật không thể tìm kiếm nguồn sống, không tránh được tác nhân gây hại nên không thể thích nghi, tồn tại và phát triển.",
+        "Sinh vật tự chuyển đổi từ dị dưỡng sang tự dưỡng.",
+        "Tốc độ trao đổi chất của sinh vật tăng lên cực đại."
+      ],
+      "answer": 1,
+      "explanation": "Cảm ứng là đặc điểm thích nghi thiết yếu giúp sinh vật tận dụng nguồn sống và tự vệ; mất cảm ứng sinh vật sẽ nhanh chóng bị đào thải và chết."
+    }
+  ]
+}

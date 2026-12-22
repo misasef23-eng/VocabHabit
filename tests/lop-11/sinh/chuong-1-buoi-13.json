@@ -1,0 +1,263 @@
+{
+  "testId": "SINH11-C1-B13",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Trao đổi chất và chuyển hoá năng lượng ở sinh vật",
+  "title": "Bài 13: Bài tiết và cân bằng nội môi",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Theo Bảng 13.1, cơ quan bài tiết chủ yếu thải sắc tố mật bilirubin ra khỏi cơ thể người là cơ quan nào?",
+      "options": [
+        "Phổi.",
+        "Thận.",
+        "Da.",
+        "Hệ tiêu hoá."
+      ],
+      "answer": 3,
+      "explanation": "Phổi thải $CO_2$; thận thải nước tiểu (nước, urea, uric acid, creatinin, ion); da thải mồ hôi; hệ tiêu hoá thải bilirubin."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Đơn vị cấu tạo và chức năng của thận người (mỗi thận có khoảng 1 triệu đơn vị) là gì?",
+      "options": [
+        "Phế nang.",
+        "Nephron (đơn vị thận), gồm cầu thận và ống thận.",
+        "Lông ruột.",
+        "Bể thận."
+      ],
+      "answer": 1,
+      "explanation": "Mỗi quả thận có khoảng 1 triệu nephron; mỗi nephron gồm cầu thận (quản cầu + nang Bowman) và ống thận, đổ chung vào ống góp."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "So với huyết tương trong máu, thành phần của dịch lọc cầu thận (nước tiểu đầu) có điểm khác biệt cơ bản nào?",
+      "options": [
+        "Chứa rất nhiều tế bào hồng cầu và bạch cầu.",
+        "Có thành phần tương tự máu nhưng KHÔNG có tế bào máu và protein huyết tương.",
+        "Không chứa glucose và các amino acid.",
+        "Có nồng độ urea cao gấp 100 lần huyết tương."
+      ],
+      "answer": 1,
+      "explanation": "Quá trình lọc ở cầu thận giữ lại tế bào máu và các phân tử lớn như protein huyết tương, chỉ cho nước và các chất hoà tan kích thước nhỏ đi qua vào nang Bowman."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Mỗi ngày có khoảng 1700 – 1800 L máu chảy qua thận tạo ra khoảng 180 L dịch lọc cầu thận, nhưng chỉ có khoảng 1,5 – 2 L nước tiểu chính thức được thải ra ngoài là nhờ quá trình nào?",
+      "options": [
+        "Quá trình tái hấp thụ nước và các chất dinh dưỡng ở ống thận và ống góp.",
+        "Quá trình lọc ở cầu thận bị tắc nghẽn một phần.",
+        "Quá trình tiết thêm nước từ máu vào ống thận.",
+        "Sự bay hơi nước tiểu trong bàng quang."
+      ],
+      "answer": 0,
+      "explanation": "Khoảng 99% lượng dịch lọc cầu thận (nước, glucose, amino acid, $Na^+$, $HCO_3^-$...) được các tế bào ống thận và ống góp tái hấp thụ trả về máu."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Trong quá trình hình thành nước tiểu ở nephron, các chất độc và ion dư thừa như $H^+$, $K^+$ được tế bào thành ống thận đưa từ máu vào dịch lọc ở giai đoạn nào?",
+      "options": [
+        "Giai đoạn lọc ở cầu thận.",
+        "Giai đoạn tái hấp thụ.",
+        "Giai đoạn tiết.",
+        "Giai đoạn lưu trữ ở bàng quang."
+      ],
+      "answer": 2,
+      "explanation": "Hình thành nước tiểu gồm 3 giai đoạn chính: lọc ở cầu thận, tái hấp thụ ở ống thận và tiết chất thải ($H^+$, $K^+$, chất độc) ở ống thận vào dịch lọc."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Nội môi của cơ thể người và động vật được tạo nên từ những thành phần nào?",
+      "options": [
+        "Máu, bạch huyết và dịch mô.",
+        "Chỉ gồm nước tiểu và mồ hôi.",
+        "Dịch tiêu hoá và không khí trong phế nang.",
+        "Tế bào chất bên trong các tế bào."
+      ],
+      "answer": 0,
+      "explanation": "Nội môi là môi trường bên trong cơ thể (bao quanh các tế bào), được tạo bởi máu, bạch huyết và dịch mô."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Vì sao nói cân bằng nội môi là trạng thái \"cân bằng động\"?",
+      "options": [
+        "Vì các chỉ số nội môi luôn giữ ở một con số tuyệt đối cố định không bao giờ thay đổi.",
+        "Vì các chỉ số lí, hoá của môi trường trong luôn có xu hướng thay đổi do kích thích trong và ngoài, nhưng luôn dao động ổn định xung quanh một khoảng giá trị xác định.",
+        "Vì cơ thể luôn di chuyển liên tục trong không gian.",
+        "Vì các hệ cơ quan không có cơ chế liên hệ ngược."
+      ],
+      "answer": 1,
+      "explanation": "Cân bằng nội môi là cân bằng động vì các chỉ số (như glucose máu 3,9 – 6,4 mmol/L) luôn biến động liên tục nhưng được hệ thống điều hoà giữ ổn định trong một giới hạn nhất định."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Một hệ thống điều hoà cân bằng nội môi điển hình gồm ba bộ phận theo đúng trình tự hoạt động nào?",
+      "options": [
+        "Bộ phận điều khiển $\\rightarrow$ Bộ phận tiếp nhận $\\rightarrow$ Bộ phận thực hiện.",
+        "Bộ phận tiếp nhận kích thích $\\rightarrow$ Bộ phận điều khiển $\\rightarrow$ Bộ phận thực hiện (và có liên hệ ngược).",
+        "Bộ phận thực hiện $\\rightarrow$ Bộ phận tiếp nhận $\\rightarrow$ Bộ phận điều khiển.",
+        "Bộ phận tiếp nhận $\\rightarrow$ Bộ phận thực hiện $\\rightarrow$ Bộ phận điều khiển."
+      ],
+      "answer": 1,
+      "explanation": "Theo Hình 13.3, kích thích tác động vào bộ phận tiếp nhận (thụ thể) $\\rightarrow$ bộ phận điều khiển (trung ương thần kinh/tuyến nội tiết) $\\rightarrow$ bộ phận thực hiện (thận, gan, phổi, tim, mạch máu...), kết quả đáp ứng quay lại tác động bộ phận tiếp nhận (liên hệ ngược)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Khi áp suất thẩm thấu của máu tăng cao (ví dụ ăn mặn, ra nhiều mồ hôi), cơ thể điều hoà trở về bình thường bằng cơ chế nào?",
+      "options": [
+        "Vùng dưới đồi kích thích tuyến yên tăng tiết ADH làm tăng tái hấp thụ nước ở ống thận và ống góp; đồng thời gây cảm giác khát để uống nước.",
+        "Tuyến yên ngừng tiết ADH làm thận tăng thải nước tiểu loãng.",
+        "Tuyến tuỵ tăng tiết glucagon làm tăng nồng độ đường máu.",
+        "Phổi ngừng thải $CO_2$ để giữ nước."
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 13.4, áp suất thẩm thấu máu tăng kích thích vùng dưới đồi gây cảm giác khát (uống nước) và kích thích tuyến yên tiết ADH làm tăng tái hấp thụ nước ở ống thận và ống góp."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Thận tham gia duy trì ổn định pH máu (khoảng 7,35) thông qua hoạt động nào sau đây?",
+      "options": [
+        "Thải khí $CO_2$ trực tiếp ra không khí.",
+        "Điều chỉnh tiết ion $H^+$ vào dịch lọc và tái hấp thụ $HCO_3^-$ từ dịch lọc trả về máu.",
+        "Chuyển hoá glucose thành glycogen dự trữ.",
+        "Tiết hormone insulin vào huyết tương."
+      ],
+      "answer": 1,
+      "explanation": "Thận điều hoà pH máu bằng cách tiết $H^+$ vào dịch lọc và tái hấp thụ $HCO_3^-$ trả về máu; còn phổi duy trì pH máu qua thải $CO_2$."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Sau bữa ăn giàu tinh bột, nồng độ glucose trong máu tăng cao trên mức bình thường. Cơ chế điều hoà của tuỵ và gan diễn ra như thế nào?",
+      "options": [
+        "Tế bào $\\beta$ tuyến tuỵ tăng tiết insulin kích thích tế bào cơ thể tăng nhận glucose và gan chuyển glucose thành glycogen dự trữ.",
+        "Tế bào $\\alpha$ tuyến tuỵ tăng tiết glucagon kích thích gan phân giải glycogen thành glucose.",
+        "Tế bào $\\beta$ tuyến tuỵ tăng tiết glucagon làm giảm hấp thụ glucose ở ruột non.",
+        "Tuyến yên tiết ADH làm thận thải hết glucose qua nước tiểu."
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 13.5, khi glucose máu tăng, tế bào $\\beta$ tuyến tuỵ tiết insulin giúp tế bào tăng nhận glucose và gan chuyển glucose thành glycogen dự trữ, đưa glucose máu về mức 3,9 – 6,4 mmol/L."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Khi cơ thể đói kéo dài làm nồng độ glucose máu giảm xuống dưới 3,9 mmol/L, cơ chế nào giúp đưa đường huyết tăng trở lại?",
+      "options": [
+        "Tế bào $\\beta$ tuyến tuỵ tăng tiết insulin.",
+        "Tế bào $\\alpha$ tuyến tuỵ tăng tiết glucagon kích thích gan phân giải glycogen dự trữ thành glucose đưa vào máu.",
+        "Thận tổng hợp glucose từ $CO_2$ và nước.",
+        "Phổi tăng nhịp thở để hấp thụ glucose."
+      ],
+      "answer": 1,
+      "explanation": "Khi glucose máu giảm, tế bào $\\alpha$ tuyến tuỵ tăng tiết glucagon tác động lên gan phân giải glycogen thành glucose giải phóng vào máu."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Tại sao ăn quá nhiều protein động vật trong thời gian dài lại làm tăng nguy cơ hình thành sỏi thận?",
+      "options": [
+        "Vì protein động vật làm tắc nghẽn trực tiếp niệu đạo.",
+        "Vì ăn nhiều protein động vật tạo ra nhiều uric acid và tăng thải calcium qua nước tiểu, dễ kết tinh lắng đọng tạo sỏi thận.",
+        "Vì protein động vật ức chế hoàn toàn sự lọc ở cầu thận.",
+        "Vì protein động vật làm loãng máu quá mức."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục IV Bài 13, ăn nhiều protein động vật sinh nhiều uric acid và làm tăng thải $Ca^{2+}$ qua nước tiểu, tạo điều kiện kết tinh hình thành sỏi thận."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Vì sao uống rượu bia lại khiến người uống thường xuyên đi tiểu nhiều nhưng đồng thời vẫn cảm thấy rất khát nước?",
+      "options": [
+        "Vì rượu kích thích tuyến yên tiết quá nhiều ADH.",
+        "Vì rượu ức chế tuyến yên giải phóng ADH làm giảm tái hấp thụ nước ở ống thận và ống góp, nên thải nhiều nước tiểu và làm tăng áp suất thẩm thấu máu gây khát.",
+        "Vì rượu chuyển hoá trực tiếp thành muối $NaCl$ trong thận.",
+        "Vì rượu làm tăng tái hấp thụ nước lên 100%."
+      ],
+      "answer": 1,
+      "explanation": "Rượu ức chế tuyến yên tiết ADH $\\rightarrow$ ống thận và ống góp giảm tái hấp thụ nước $\\rightarrow$ thải nhiều nước tiểu $\\rightarrow$ cơ thể mất nước, áp suất thẩm thấu máu tăng kích thích vùng dưới đồi gây khát."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Một người uống lượng nước vượt quá nhu cầu cơ thể kéo dài mỗi ngày (ví dụ 6 – 7 L/ngày khi không lao động nặng) có thể gây hại cho thận như thế nào?",
+      "options": [
+        "Không bao giờ gây hại vì uống càng nhiều nước thận càng khoẻ.",
+        "Gây loãng máu, tăng áp lực thải nước liên tục qua thận, lâu ngày có thể dẫn đến suy giảm chức năng thận (suy thận).",
+        "Làm tăng nồng độ chất thải trong nước tiểu gây sỏi thận ngay lập tức.",
+        "Làm tuyến yên tăng tiết insulin."
+      ],
+      "answer": 1,
+      "explanation": "Uống quá ít nước gây cô đặc nước tiểu (dễ sỏi thận), còn uống thừa nước quá mức gây loãng máu và tăng gánh nặng lọc thải nước cho thận, lâu ngày dễ gây suy thận."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Dựa vào Bảng 13.2 (Kết quả xét nghiệm sinh hoá máu của một bệnh nhân), các chỉ số sau đây: Glucose = 8,2 mmol/L (bình thường 3,9 – 6,4); Uric acid = 370 $\\mu mol/L$ (bình thường 150 – 360); Creatinin = 110 $\\mu mol/L$ (bình thường 53 – 97). Nhận định nào sau đây đúng về tình trạng sức khoẻ của người này?",
+      "options": [
+        "Tất cả các chỉ số đều hoàn toàn bình thường.",
+        "Người này có dấu hiệu bất thường về đường huyết (nguy cơ tiểu đường), tăng uric acid (nguy cơ gout/sỏi thận) và tăng creatinin (nguy cơ suy giảm chức năng thận), cần đến bác sĩ khám và điều chỉnh chế độ ăn.",
+        "Người này bị hạ đường huyết cấp tính và thiếu máu nặng.",
+        "Người này bị tăng cholesterol và triglyceride máu nghiêm trọng."
+      ],
+      "answer": 1,
+      "explanation": "Cả 3 chỉ số Glucose (8,2), Uric acid (370) và Creatinin (110) đều vượt ngưỡng bình thường, cảnh báo mất cân bằng nội môi và nguy cơ bệnh lí chuyển hoá, bệnh thận."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Vì sao những người bị bệnh suy thận nặng bắt buộc phải chạy thận nhân tạo định kì hoặc ghép thận để duy trì sự sống?",
+      "options": [
+        "Vì thận bị suy không còn sản xuất được hormone insulin cho cơ thể.",
+        "Vì thận mất khả năng lọc máu và bài tiết, khiến các chất độc hại, nước và muối dư thừa tích tụ trong máu gây mất cân bằng nội môi, ngộ độc tế bào và tử vong.",
+        "Vì suy thận làm ngừng hoàn toàn quá trình trao đổi khí ở phổi.",
+        "Vì thận là cơ quan duy nhất hấp thụ thức ăn từ ruột non."
+      ],
+      "answer": 1,
+      "explanation": "Chạy thận nhân tạo thay thế chức năng lọc máu của thận, giúp loại bỏ chất thải độc hại (urea, creatinin...), nước và ion dư thừa để duy trì cân bằng nội môi."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Bài tiết và cân bằng nội môi",
+      "question": "Các loài chim biển và rùa biển uống nước biển có nồng độ muối rất cao nhưng vẫn duy trì được cân bằng muối và nước nhờ cơ chế đặc biệt nào?",
+      "options": [
+        "Uống thêm nước ngọt dự trữ trong phổi.",
+        "Thải lượng muối dư thừa qua tuyến muối ở mũi (chim biển) hoặc tuyến muối cạnh mắt (rùa biển).",
+        "Chuyển hoá toàn bộ muối $NaCl$ thành tinh bột dự trữ.",
+        "Không hấp thụ bất kì ion khoáng nào qua ruột."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục Em có biết Bài 13, chim biển thải muối thừa qua tuyến muối ở mũi, còn rùa biển thải muối thừa qua tuyến muối cạnh mắt giúp duy trì cân bằng thẩm thấu."
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#a23c3e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="SAMEE Quiz" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <title>SAMEE Quiz — Quản lý &amp; Tạo đề</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css?v=4.9.8" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="page-main">
+    <div class="container">
+      <!-- Màn hình chặn khi đang ở vai trò Học sinh -->
+      <div id="student-guard" class="card student-only" style="text-align: center; padding: 40px 24px;">
+        <h2 style="margin: 0 0 8px;">Khu vực dành riêng cho Giáo viên</h2>
+        <p class="muted" style="max-width: 480px; margin: 0 auto 20px;">
+          Công cụ Quản lý &amp; Tạo đề chỉ hiển thị khi bạn đang sử dụng vai trò Giáo viên. Nếu bạn là học sinh, hãy quay lại kho đề để làm bài.
+        </p>
+        <div class="row" style="justify-content: center;">
+          <a href="./index.html" class="btn-link">← Quay lại làm bài</a>
+          <button id="switch-to-teacher-btn" type="button" class="outline-primary">Chuyển sang vai trò Giáo viên</button>
+        </div>
+      </div>
+
+      <!-- Khu vực Giáo viên -->
+      <div id="editor-app" class="teacher-only">
+        <!-- PHẦN 1: QUẢN LÝ FILE ĐỀ CỦA GIÁO VIÊN -->
+        <div class="card">
+          <div class="page-title-bar" style="margin-bottom: 14px;">
+            <div>
+              <h1>Quản lý kho đề</h1>
+              <div class="muted" style="font-size: 13.5px;">Lưu đề trên máy, bấm <strong>Gửi link</strong> rồi dán vào nhóm Zalo / Messenger — học sinh chỉ cần bấm vào link để làm bài</div>
+            </div>
+            <div class="row">
+              <input type="file" id="import-bank-file" accept=".json,application/json,text/plain" multiple hidden />
+              <button id="import-bank-btn" type="button" class="outline-primary btn-sm">Nhập file đề (.json)</button>
+              <button id="share-all-btn" type="button" class="secondary btn-sm">Chia sẻ cả bộ đề</button>
+              <button id="new-test-btn" type="button" class="btn-sm">+ Soạn đề mới</button>
+            </div>
+          </div>
+
+          <div id="saved-tests-list"></div>
+
+          <!-- Bảng link gửi học sinh -->
+          <div id="link-panel" class="link-panel hidden">
+            <div class="link-panel-head">
+              <strong id="link-panel-title">Link gửi học sinh</strong>
+              <span id="link-panel-size" class="badge"></span>
+            </div>
+            <div id="link-panel-warn" class="link-warn hidden"></div>
+            <textarea id="link-panel-text" class="link-text" readonly rows="6"></textarea>
+            <div class="row" style="margin-top: 10px;">
+              <button id="link-share-btn" type="button">Chia sẻ (Zalo / Messenger)</button>
+              <button id="link-copy-btn" type="button" class="outline-primary">Sao chép tin nhắn</button>
+              <button id="link-close-btn" type="button" class="secondary">Đóng</button>
+            </div>
+            <div id="link-panel-status" class="send-status hidden" role="status"></div>
+          </div>
+
+          <!-- Địa chỉ web của lớp -->
+          <details id="class-url-box" class="class-url-box">
+            <summary>Địa chỉ web lớp học (cài một lần để link gửi học sinh mở được)</summary>
+            <div class="muted" style="font-size: 13px; margin: 8px 0;">
+              Nhập địa chỉ nơi bạn đã đưa web này lên mạng (ví dụ GitHub Pages, Netlify, Cloudflare Pages).
+              Nếu bạn đang mở web ngay trên máy (localhost) thì học sinh không thể mở link, nên bước này là bắt buộc.
+            </div>
+            <div class="row">
+              <input id="class-url-input" placeholder="https://ten-ban.github.io/samee-quiz/" style="flex: 1; min-width: 220px;" />
+              <button id="class-url-save" type="button" class="btn-sm">Lưu địa chỉ</button>
+            </div>
+            <div id="class-url-status" class="muted" style="font-size: 13px; margin-top: 6px;"></div>
+          </details>
+        </div>
+
+        <!-- PHẦN 2: THÔNG TIN CHUNG CỦA ĐỀ -->
+        <div class="card" id="editor-form-card">
+          <div class="page-title-bar" style="margin-bottom: 14px;">
+            <div>
+              <h2 id="editor-mode-title" style="margin: 0; font-size: 19px;">Soạn đề kiểm tra mới</h2>
+              <div class="muted" style="font-size: 13px;">Điền thông tin buổi học, nhập câu hỏi trực tiếp bằng bàn phím công thức và xem trước ngay</div>
+            </div>
+            <div class="row">
+              <button id="save-test-top-btn" type="button" class="outline-primary btn-sm">Lưu vào kho đề</button>
+              <button id="save-share-top-btn" type="button" class="btn-sm">Lưu &amp; Gửi link cho HS</button>
+            </div>
+          </div>
+
+          <div class="grid-3">
+            <div>
+              <label for="meta-grade">Khối lớp *</label>
+              <select id="meta-grade">
+                <option value="12">Lớp 12</option>
+                <option value="11">Lớp 11</option>
+              </select>
+            </div>
+            <div>
+              <label for="meta-subject">Môn học *</label>
+              <select id="meta-subject">
+                <option value="Toán">Toán</option>
+                <option value="Hóa">Hóa</option>
+                <option value="Sinh">Sinh</option>
+              </select>
+            </div>
+            <div>
+              <label for="meta-time">Thời gian làm bài (phút)</label>
+              <input id="meta-time" type="number" min="1" max="180" value="15" />
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-top: 12px;">
+            <div>
+              <label for="meta-chapter">Chương / Chủ đề *</label>
+              <input id="meta-chapter" list="chapter-suggestions" placeholder="Ví dụ: Chương 1: Ứng dụng đạo hàm để khảo sát hàm số" />
+              <datalist id="chapter-suggestions"></datalist>
+            </div>
+            <div>
+              <label for="meta-title">Tên buổi học / Đề kiểm tra *</label>
+              <input id="meta-title" placeholder="Ví dụ: Bài 3: Giá trị lớn nhất và giá trị nhỏ nhất" />
+            </div>
+          </div>
+
+          <div class="grid-2" style="margin-top: 12px;">
+            <div>
+              <label for="meta-date">Ngày học</label>
+              <input id="meta-date" type="date" />
+            </div>
+            <div>
+              <label for="meta-testid">Mã đề (tự động tạo)</label>
+              <input id="meta-testid" placeholder="Ví dụ: TOAN12-C1-B03" />
+            </div>
+          </div>
+        </div>
+
+        <!-- PHẦN 3 (MẶC ĐỊNH): DANH SÁCH CÂU HỎI & XEM TRƯỚC CÔNG THỨC -->
+        <div class="card">
+          <div class="row" style="justify-content: space-between; margin-bottom: 14px;">
+            <div class="row" style="gap: 8px;">
+              <strong style="font-size: 16px;">Danh sách câu hỏi &amp; Xem trước công thức</strong>
+              <span class="badge" id="q-count-badge">0 câu</span>
+            </div>
+            <div class="row">
+              <button id="toggle-keypad-btn" type="button" class="outline-primary btn-sm">∑ Bàn phím công thức</button>
+              <button id="add-question-btn" type="button" class="secondary btn-sm">+ Thêm câu hỏi</button>
+            </div>
+          </div>
+
+          <div id="questions-editor-list"></div>
+
+          <div class="row" style="justify-content: space-between; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border);">
+            <button id="add-question-bottom-btn" type="button" class="secondary">+ Thêm câu hỏi</button>
+            <div class="row">
+              <button id="save-test-btn" type="button" class="outline-primary">Lưu vào kho đề</button>
+              <button id="save-share-btn" type="button">Lưu &amp; Gửi link cho HS</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- PHẦN 4 (PHỤ, ĐỂ XUỐNG DƯỚI): DÁN NHANH CẢ ĐỀ -->
+        <div class="card">
+          <details id="quick-paste-details">
+            <summary class="editor-section-summary">
+              <div>
+                <strong>Dán nhanh cả đề (tự tách câu hỏi)</strong>
+                <span class="muted" style="font-size: 13px; font-weight: 400; margin-left: 8px;">Dành cho trường hợp đã có sẵn đề dạng văn bản muốn dán một lượt</span>
+              </div>
+              <span class="chapter-chevron">▶</span>
+            </summary>
+
+            <div style="margin-top: 14px;">
+              <textarea
+                id="quick-paste-input"
+                class="paste-textarea"
+                placeholder="Câu 1 [Đạo hàm]: Cho hàm số $y = x^3 - 3x^2 + 2$. Hàm số nghịch biến trên khoảng nào?&#10;*A. $(0; 2)$&#10;B. $(-\infty; 0)$&#10;C. $(2; +\infty)$&#10;D. $(-2; 0)$&#10;Giải thích: Ta có $y' = 3x^2 - 6x < 0 \Leftrightarrow 0 < x < 2$.&#10;&#10;Câu 2 [Hàm phân thức]: Đạo hàm của $y = \frac{x+1}{x-1}$ là:&#10;A. $\frac{-2}{(x-1)^2}$&#10;B. $\frac{2}{(x-1)^2}$&#10;C. $\frac{-1}{(x-1)^2}$&#10;D. $\frac{1}{(x-1)^2}$&#10;Đáp án: A&#10;Giải thích: Dùng công thức $\frac{ad-bc}{(cx+d)^2}$."
+              ></textarea>
+
+              <div class="row" style="justify-content: space-between; margin-top: 10px;">
+                <div class="row">
+                  <button id="parse-replace-btn" type="button">Tách thành câu hỏi</button>
+                  <button id="parse-append-btn" type="button" class="outline-primary">Tách &amp; nối thêm</button>
+                  <button id="fill-sample-btn" type="button" class="secondary btn-sm">Điền mẫu thử</button>
+                </div>
+                <span class="muted" id="parse-status" style="font-size: 13px;">Hỗ trợ cả <code>*A.</code> lẫn dòng <code>Đáp án: A</code></span>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- BÀN PHÍM CÔNG THỨC NỔI (CHO NGƯỜI KHÔNG BIẾT LATEX) -->
+  <div id="math-keypad-dock" class="math-keypad-dock hidden no-print" aria-label="Bàn phím công thức Toán Hóa Sinh">
+    <div class="math-keypad-inner">
+      <div class="math-keypad-bar">
+        <div class="math-keypad-tabs" id="math-keypad-tabs">
+          <button type="button" class="mk-tab active" data-mktab="123">123</button>
+          <button type="button" class="mk-tab" data-mktab="fx">f(x)</button>
+          <button type="button" class="mk-tab" data-mktab="sym">#&amp;¬</button>
+        </div>
+        <div class="row" style="gap: 8px;">
+          <span class="muted" id="mk-target-hint" style="font-size: 12px;">Bấm vào ô câu hỏi / đáp án rồi chọn ký hiệu</span>
+          <button type="button" id="mk-close-btn" class="secondary btn-sm">Ẩn ✕</button>
+        </div>
+      </div>
+      <div id="math-keypad-grid" class="math-keypad-grid"></div>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script type="module" src="./js/editor.js?v=4.9.8"></script>
+</body>
+</html>

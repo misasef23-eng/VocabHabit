@@ -1,0 +1,235 @@
+{
+  "testId": "SINH12-C1-B04",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 1: Di truyền phân tử",
+  "title": "Bài 4: Điều hoà biểu hiện gene",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 20,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Hai nhà khoa học tiên phong phát hiện ra cơ chế điều hoà biểu hiện gene của operon <i>lac</i> ở vi khuẩn <i>E. coli</i> vào những năm 1950 là ai?",
+      "options": [
+        "Watson và Crick.",
+        "Monod và Jacob.",
+        "Mendel và Morgan.",
+        "Darwin và Wallace."
+      ],
+      "answer": 1,
+      "explanation": "Monod và Jacob là hai nhà khoa học đã nghiên cứu và phát hiện ra cơ chế điều hoà hoạt động của operon <i>lac</i> ở <i>E. coli</i>."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Trong thí nghiệm của Monod và Jacob trên <i>E. coli</i>, kết quả ở lô thí nghiệm (môi trường có lactose và amino acid đánh dấu phóng xạ) so với lô đối chứng (không có lactose) là gì?",
+      "options": [
+        "Lượng cả ba enzyme phân giải lactose ở lô thí nghiệm giảm mạnh về 0.",
+        "Chỉ có duy nhất enzyme $\\beta$-galactosidase tăng mạnh, hai enzyme còn lại không đổi.",
+        "Lượng cả ba enzyme $\\beta$-galactosidase, permease và transacetylase đánh dấu phóng xạ tăng mạnh.",
+        "Cả hai lô đều tổng hợp ba loại enzyme với lượng lớn như nhau."
+      ],
+      "answer": 2,
+      "explanation": "Trong môi trường có lactose (lô thí nghiệm), lượng ba enzyme $\\beta$-galactosidase, permease và transacetylase tăng mạnh, chứng tỏ lactose kích hoạt tổng hợp đồng thời cả ba enzyme."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Cấu trúc của một operon <i>lac</i> ở vi khuẩn <i>E. coli</i> bao gồm những thành phần nào?",
+      "options": [
+        "Gene điều hoà <i>lacI</i>, vùng khởi động P, vùng vận hành O và ba gene cấu trúc <i>lacZ</i>, <i>lacY</i>, <i>lacA</i>.",
+        "Vùng điều hoà (gồm promoter P và operator O) và ba gene cấu trúc <i>lacZ</i>, <i>lacY</i>, <i>lacA</i>.",
+        "Chỉ gồm ba gene cấu trúc <i>lacZ</i>, <i>lacY</i>, <i>lacA</i> và một vùng kết thúc.",
+        "Vùng khởi động P, gene điều hoà <i>lacI</i> và gene cấu trúc <i>lacZ</i>."
+      ],
+      "answer": 1,
+      "explanation": "Operon <i>lac</i> gồm vùng điều hoà (trình tự P và O) cùng ba gene cấu trúc (<i>lacZ</i>, <i>lacY</i>, <i>lacA</i>). Gene điều hoà <i>lacI</i> không nằm trong cấu trúc của operon <i>lac</i>."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Trong operon <i>lac</i>, ba gene cấu trúc <i>lacZ</i>, <i>lacY</i> và <i>lacA</i> lần lượt quy định các loại enzyme nào?",
+      "options": [
+        "Permease, $\\beta$-galactosidase, transacetylase.",
+        "Transacetylase, permease, $\\beta$-galactosidase.",
+        "$\\beta$-galactosidase, permease, transacetylase.",
+        "RNA polymerase, $\\beta$-galactosidase, permease."
+      ],
+      "answer": 2,
+      "explanation": "Gene <i>lacZ</i> quy định $\\beta$-galactosidase (phân giải lactose), <i>lacY</i> quy định permease (vận chuyển lactose vào tế bào), <i>lacA</i> quy định transacetylase (khử chất độc)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Theo quy ước thống nhất của các nhà di truyền học, cách viết kí hiệu tên gene và sản phẩm protein của gene đó khác nhau như thế nào?",
+      "options": [
+        "Tên gene viết in nghiêng, còn sản phẩm protein của gene viết không in nghiêng.",
+        "Tên gene viết in hoa toàn bộ, còn sản phẩm protein viết chữ thường.",
+        "Tên gene viết không in nghiêng, còn sản phẩm protein viết in nghiêng.",
+        "Cả tên gene và sản phẩm protein đều phải viết in nghiêng và gạch chân."
+      ],
+      "answer": 0,
+      "explanation": "Các nhà di truyền học thống nhất viết tên gene in nghiêng (ví dụ <i>lacI</i>), còn sản phẩm protein của gene viết không in nghiêng (LacI)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Trong cơ chế điều hoà hoạt động của operon <i>lac</i>, khi môi trường không có lactose, điều gì ngăn cản quá trình phiên mã các gene cấu trúc?",
+      "options": [
+        "Đồng phân của lactose gắn vào vùng promoter P làm RNA polymerase không liên kết được.",
+        "Protein ức chế LacI liên kết với vùng vận hành O khiến RNA polymerase không thể liên kết với promoter P để phiên mã.",
+        "Gene điều hoà <i>lacI</i> ngừng phiên mã nên không tạo ra yếu tố kích hoạt operon.",
+        "Các gene cấu trúc <i>lacZ</i>, <i>lacY</i>, <i>lacA</i> bị cắt rời khỏi phân tử DNA vi khuẩn."
+      ],
+      "answer": 1,
+      "explanation": "Khi không có lactose, protein ức chế LacI bám vào operator O, cản trở RNA polymerase liên kết với promoter P nên các gene cấu trúc không được phiên mã."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Khi môi trường có lactose, vì sao protein ức chế LacI không thể liên kết với vùng vận hành O của operon <i>lac</i>?",
+      "options": [
+        "Vì lactose trực tiếp phân giải protein ức chế LacI thành các amino acid.",
+        "Vì lactose ức chế gene điều hoà <i>lacI</i> khiến tế bào không tổng hợp được LacI.",
+        "Vì một lượng nhỏ lactose chuyển thành đồng phân của lactose, liên kết với LacI làm thay đổi cấu hình không gian của protein này.",
+        "Vì lactose liên kết chặt vào vùng O trước khi protein ức chế kịp bám vào."
+      ],
+      "answer": 2,
+      "explanation": "Đồng phân của lactose liên kết với protein ức chế LacI làm thay đổi cấu hình của nó, khiến nó mất khả năng liên kết với operator O, từ đó RNA polymerase tiến hành phiên mã các gene cấu trúc."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Tại sao điều hoà biểu hiện gene có ý nghĩa đặc biệt quan trọng trong việc tiết kiệm năng lượng cho tế bào vi khuẩn <i>E. coli</i>?",
+      "options": [
+        "Vì vi khuẩn <i>E. coli</i> không có khả năng tự tổng hợp ATP.",
+        "Vì tổng hợp protein tiêu tốn rất nhiều năng lượng (ở <i>E. coli</i> chiếm tới $90\\%$ số ATP), điều hoà giúp chỉ tạo sản phẩm khi cần thiết.",
+        "Vì điều hoà gene giúp vi khuẩn ngừng hoàn toàn quá trình tái bản DNA.",
+        "Vì mỗi phân tử protein được tạo ra đều làm giảm một nửa lượng lactose trong môi trường."
+      ],
+      "answer": 1,
+      "explanation": "Tế bào <i>E. coli</i> dùng tới $90\\%$ số ATP để tổng hợp protein; điều hoà gene giúp chỉ tổng hợp đúng sản phẩm, đúng lúc và đúng lượng cần thiết nên tiết kiệm tối đa năng lượng."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Ở sinh vật đa bào nhân thực, từ một hợp tử ban đầu có cùng hệ gene lại có thể phát triển thành cơ thể hoàn chỉnh với nhiều loại tế bào và mô chuyên hoá khác nhau là nhờ cơ chế nào?",
+      "options": [
+        "Mỗi loại tế bào loại bỏ các gene không cần thiết trong quá trình nguyên phân.",
+        "Tốc độ tái bản DNA khác nhau ở các loại tế bào khác nhau.",
+        "Sự điều hoà đóng mở các nhóm gene khác nhau một cách chính xác theo các tín hiệu từ tế bào chất và tế bào xung quanh.",
+        "Quá trình đột biến gene xảy ra có định hướng ở từng cơ quan trong phôi."
+      ],
+      "answer": 2,
+      "explanation": "Các tế bào con có cùng hệ gene nhưng nhận các tín hiệu điều hoà khác nhau nên đóng mở các nhóm gene khác nhau, dẫn đến biệt hoá thành các tế bào chuyên hoá."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Trong cơ thể người, khi một gene <i>proto-oncogene</i> hoạt động quá mức sẽ trở thành loại gene nào gây phân chia tế bào không kiểm soát?",
+      "options": [
+        "Gene gây ung thư (<i>oncogene</i>).",
+        "Gene điều hoà <i>lacI</i>.",
+        "Gene bất hoạt nhiễm sắc thể X.",
+        "Gene chống sốc nhiệt."
+      ],
+      "answer": 0,
+      "explanation": "<i>Proto-oncogene</i> bình thường tạo lượng sản phẩm vừa đủ, nhưng khi hoạt động quá mức sẽ trở thành <i>oncogene</i>, kích hoạt tế bào phân chia không kiểm soát gây ung thư."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Trong y học, thuốc tamoxifen được sản xuất để chữa trị cho những bệnh nhân bị ung thư vú do gene <i>ERα</i> biểu hiện quá mức hoạt động theo cơ chế nào?",
+      "options": [
+        "Cắt bỏ hoàn toàn gene <i>ERα</i> ra khỏi nhiễm sắc thể của tế bào vú.",
+        "Ức chế đặc hiệu thụ thể estrogen alpha (ERα) do gene <i>ERα</i> quy định.",
+        "Kích thích gene <i>PR</i> và <i>RTK</i> biểu hiện mạnh hơn để át chế gene <i>ERα</i>.",
+        "Bổ sung thêm hormone estrogen để làm cạn kiệt năng lượng của tế bào ung thư."
+      ],
+      "answer": 1,
+      "explanation": "Thuốc tamoxifen là chất ức chế đặc hiệu thụ thể ERα, dùng để điều trị bệnh nhân ung thư vú do gene <i>ERα</i> biểu hiện quá mức."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Trong chăn nuôi thuỷ sản, việc sử dụng hormone sinh dục đực (testosterone) xử lí trứng cá rô phi đã thụ tinh nhằm mục đích gì?",
+      "options": [
+        "Tạo ra $100\\%$ cá cái để tăng tốc độ đẻ trứng.",
+        "Làm cá rô phi không cần sử dụng thức ăn giàu protein.",
+        "Tạo ra $100\\%$ cá đực vì cá đực cho nhiều thịt và lớn nhanh hơn, đem lại hiệu quả kinh tế cao.",
+        "Kích thích cá rô phi kháng được tất cả các loại vi khuẩn gây bệnh."
+      ],
+      "answer": 2,
+      "explanation": "Xử lí trứng cá rô phi đã thụ tinh bằng testosterone điều khiển tỉ lệ giới tính tạo $100\\%$ cá đực, giúp nuôi thương phẩm đạt hiệu quả kinh tế cao hơn."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Nếu trong môi trường nuôi cấy vi khuẩn <i>E. coli</i> <strong>không có lactose</strong> nhưng operon <i>lac</i> vẫn hoạt động phiên mã liên tục tạo ra các enzyme phân giải lactose, nguyên nhân có thể do đột biến làm hỏng bộ phận nào?",
+      "options": [
+        "Đột biến làm hỏng hoàn toàn vùng promoter P của operon <i>lac</i>.",
+        "Đột biến làm hỏng vùng vận hành O hoặc hỏng gene điều hoà <i>lacI</i> khiến protein ức chế không gắn được vào O.",
+        "Đột biến làm mất cả ba gene cấu trúc <i>lacZ</i>, <i>lacY</i>, <i>lacA</i>.",
+        "Đột biến làm mất enzyme RNA polymerase của tế bào."
+      ],
+      "answer": 1,
+      "explanation": "Khi vùng O bị hỏng (không gắn được LacI) hoặc gene <i>lacI</i> bị đột biến tạo protein ức chế mất chức năng, RNA polymerase luôn gắn được vào P và phiên mã liên tục dù không có lactose."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Ở vi khuẩn <i>Streptococcus pneumoniae</i>, khi gặp môi trường chứa thuốc kháng sinh, gene <i>CSP</i> được kích hoạt sinh ra protein CSP giúp tế bào dễ nhận các gene từ môi trường bên ngoài. Hệ quả trực tiếp của hiện tượng này là gì?",
+      "options": [
+        "Vi khuẩn nhanh chóng bị tiêu diệt hoàn toàn do mất màng tế bào.",
+        "Vi khuẩn ngừng hoàn toàn quá trình phân chia tế bào.",
+        "Vi khuẩn dễ tiếp nhận các gene kháng thuốc từ bên ngoài và nhanh chóng trở nên kháng thuốc kháng sinh.",
+        "Protein CSP trực tiếp phân giải thuốc kháng sinh thành đường lactose."
+      ],
+      "answer": 2,
+      "explanation": "Protein CSP giúp vi khuẩn dễ dàng tiếp nhận các đoạn DNA/gene từ môi trường (trong đó có gene kháng kháng sinh), làm vi khuẩn nhanh chóng kháng thuốc."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Hiện tượng thức ăn của chuột mẹ mang thai chứa hợp chất giàu nhóm methyl ($-\\text{CH}_3$) như folic acid làm gắn nhóm $-\\text{CH}_3$ vào một số vị trí cytosine của gene, thay đổi kiểu hình đời con mà không làm thay đổi trình tự nucleotide của gene được gọi là gì?",
+      "options": [
+        "Di truyền biểu sinh.",
+        "Đột biến điểm thay thế cặp nucleotide.",
+        "Phiên mã ngược.",
+        "Tái tổ hợp DNA."
+      ],
+      "answer": 0,
+      "explanation": "Sự gắn nhóm methyl ($-\\text{CH}_3$) làm thay đổi sự biểu hiện của gene và có thể di truyền cho thế hệ sau mà không làm thay đổi trình tự nucleotide trong gene gọi là di truyền biểu sinh."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Điều hoà biểu hiện gene",
+      "question": "Ý nghĩa của việc vi khuẩn <i>E. coli</i> tổ chức ba gene <i>lacZ</i>, <i>lacY</i>, <i>lacA</i> nằm liền nhau trong cùng một operon <i>lac</i> có chung vùng điều hoà là gì?",
+      "options": [
+        "Giúp mỗi gene có thể phiên mã độc lập ở ba thời điểm hoàn toàn khác nhau.",
+        "Giúp tế bào đóng mở đồng thời cả ba gene cùng lúc, tạo ra đồng bộ các enzyme cần thiết cho một con đường chuyển hoá (phân giải lactose).",
+        "Giúp tăng kích thước phân tử DNA của vi khuẩn lên gấp ba lần.",
+        "Giúp ngăn chặn hoàn toàn mọi đột biến xảy ra ở ba gene này."
+      ],
+      "answer": 1,
+      "explanation": "Tổ chức theo operon cho phép tế bào điều khiển đóng/mở đồng thời các gene cùng tham gia vào một quá trình sinh lí (vận chuyển và phân giải lactose) chỉ bằng một cơ chế điều hoà chung."
+    }
+  ]
+}

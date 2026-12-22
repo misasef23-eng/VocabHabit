@@ -1,0 +1,263 @@
+{
+  "testId": "SINH12-C2-B06",
+  "grade": "12",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Di truyền nhiễm sắc thể",
+  "title": "Bài 6: Đột biến nhiễm sắc thể",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Đột biến làm thay đổi cấu trúc NST bao gồm bốn dạng cơ bản nào sau đây?",
+      "options": [
+        "Mất đoạn, lặp đoạn, đảo đoạn và chuyển đoạn.",
+        "Thay thế, thêm, mất và đảo cặp nucleotide.",
+        "Thể không, thể một, thể ba và thể bốn.",
+        "Tự đa bội, dị đa bội, lệch bội và đơn bội."
+      ],
+      "answer": 0,
+      "explanation": "Đột biến cấu trúc NST gồm 4 dạng: mất đoạn, lặp đoạn, đảo đoạn và chuyển đoạn."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Trong các dạng đột biến cấu trúc NST, dạng nào <strong>không</strong> làm mất vật chất di truyền và cũng không làm tăng số lượng bản sao của gene, nhưng có thể làm hỏng gene tại điểm đứt hoặc tạo ra gene mới khi ghép nối?",
+      "options": [
+        "Mất đoạn NST.",
+        "Lặp đoạn NST.",
+        "Đảo đoạn NST.",
+        "Thể lệch bội."
+      ],
+      "answer": 2,
+      "explanation": "Đảo đoạn NST thường không làm mất vật chất di truyền, nhưng nếu điểm đứt nằm giữa các gene có thể làm hỏng cả hai gene ở hai đầu đoạn đảo hoặc ghép hai phần tạo gene mới."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Dạng đột biến cấu trúc NST nào làm thay đổi nhóm gene liên kết giữa các NST không tương đồng?",
+      "options": [
+        "Đảo đoạn NST.",
+        "Lặp đoạn NST.",
+        "Mất đoạn NST.",
+        "Chuyển đoạn giữa các NST."
+      ],
+      "answer": 3,
+      "explanation": "Chuyển đoạn giữa các NST đưa một đoạn chứa các gene từ NST này sang NST khác, làm thay đổi nhóm gene liên kết và có thể thay đổi kích thước NST."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Ở người, đột biến làm mất một đoạn vai ngắn của NST số 5 gây ra hội chứng bệnh lí nào sau đây?",
+      "options": [
+        "Hội chứng Down.",
+        "Hội chứng tiếng mèo kêu.",
+        "Hội chứng Klinefelter.",
+        "Hội chứng Turner."
+      ],
+      "answer": 1,
+      "explanation": "Mất đoạn vai ngắn NST số 5 ở người gây hội chứng tiếng mèo kêu (trí tuệ chậm phát triển, đầu nhỏ, khoảng cách giữa hai mắt rộng)."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Ở người, đột biến chuyển đoạn giữa NST số 9 và NST số 22 trong tế bào soma gây ra bệnh lí nào?",
+      "options": [
+        "Hội chứng tiếng mèo kêu.",
+        "Hội chứng Turner.",
+        "Bệnh ung thư bạch cầu (chronic myelogenous leukemia) do tạo ra gene gây ung thư (<i>oncogene</i>).",
+        "Bệnh mù màu đỏ – lục."
+      ],
+      "answer": 2,
+      "explanation": "Chuyển đoạn giữa NST số 9 và số 22 ở tế bào soma tạo ra <i>oncogene</i> gây bệnh ung thư bạch cầu (CML)."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Dạng đột biến cấu trúc NST nào ở tổ tiên chung của người và tinh tinh đã làm dung hợp hai NST tâm mút thành NST tâm giữa (NST số 2 ở người), khiến người có $46$ NST còn tinh tinh có $48$ NST?",
+      "options": [
+        "Mất đoạn NST.",
+        "Đảo đoạn NST.",
+        "Chuyển đoạn NST đặc biệt (dung hợp NST).",
+        "Lặp đoạn NST."
+      ],
+      "answer": 2,
+      "explanation": "Một dạng chuyển đoạn đặc biệt làm dung hợp hai NST tâm mút thành NST tâm giữa tạo nên NST số 2 ở người, làm bộ NST người là $46$ so với $48$ ở tinh tinh."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Trong tiến hoá ở người, dạng đột biến cấu trúc NST nào đã dẫn đến sự hình thành họ gene hemoglobin gồm nhiều gene có chức năng tương tự nhau hoạt động ở các giai đoạn phát triển khác nhau?",
+      "options": [
+        "Đột biến lặp đoạn NST.",
+        "Đột biến mất đoạn NST.",
+        "Đột biến đảo đoạn NST.",
+        "Đột biến lệch bội."
+      ],
+      "answer": 0,
+      "explanation": "Đột biến lặp đoạn tạo thêm bản sao của gene; các bản sao này tích luỹ đột biến qua thời gian hình thành họ gene hemoglobin ở người."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Một người có cặp NST giới tính là XY nhưng NST Y bị mất đoạn đầu vai ngắn thì sẽ biểu hiện kiểu hình giới tính như thế nào?",
+      "options": [
+        "Nam giới bình thường.",
+        "Nữ giới, vì đoạn bị mất chứa gene quy định giới tính nam (<i>SRY</i>).",
+        "Mắc hội chứng Klinefelter.",
+        "Chết ngay từ giai đoạn hợp tử."
+      ],
+      "answer": 1,
+      "explanation": "Gene quy định giới tính nam nằm ở đầu vai ngắn NST Y; mất đoạn này khiến cá thể XY biểu hiện kiểu hình nữ (cơ sở ứng dụng mất đoạn để xác định vị trí gene trên NST)."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Trong chọn giống và phòng trừ sâu hại, các nhà khoa học tạo ra các cá thể côn trùng đực mang đột biến chuyển đoạn hoặc đảo đoạn dị hợp rồi thả vào tự nhiên nhằm mục đích gì?",
+      "options": [
+        "Giúp côn trùng sinh sản nhanh hơn để làm thức ăn cho chim.",
+        "Các cá thể này giảm khoảng $50\\%$ khả năng sinh sản, khi giao phối với cá thể cái bình thường sẽ làm giảm số lượng quần thể côn trùng gây hại.",
+        "Chuyển gene kháng thuốc trừ sâu vào quần thể côn trùng hoang dại.",
+        "Làm tăng kích thước cơ thể của côn trùng gây hại."
+      ],
+      "answer": 1,
+      "explanation": "Cá thể chuyển đoạn dị hợp và đảo đoạn dị hợp thường bị giảm $50\\%$ khả năng sinh sản nên được dùng để kiểm soát, làm giảm mật độ côn trùng gây hại."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Sự thay đổi số lượng của một hoặc một vài cặp NST trong tế bào sinh vật được gọi là gì?",
+      "options": [
+        "Đột biến đa bội.",
+        "Đột biến lệch bội.",
+        "Đột biến điểm.",
+        "Đột biến đảo đoạn."
+      ],
+      "answer": 1,
+      "explanation": "Đột biến lệch bội (dị bội) là sự thay đổi số lượng ở một hoặc một vài cặp NST (như thể ba $2n+1$, thể một $2n-1$, thể không $2n-2$)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Một tế bào sinh giao tử ($2n$) giảm phân bình thường ở giảm phân I, nhưng bị rối loạn không phân li của một cặp NST kép ở một tế bào trong giảm phân II (như Hình 12.2). Các loại giao tử tạo thành từ tế bào này có bộ NST là gì?",
+      "options": [
+        "$2$ giao tử $(n+1)$ và $2$ giao tử $(n-1)$.",
+        "$1$ giao tử $(n+1)$, $1$ giao tử $(n-1)$ và $2$ giao tử bình thường $(n)$.",
+        "$4$ giao tử đều mang bộ NST $(2n)$.",
+        "$2$ giao tử $(n+1)$ và $2$ giao tử bình thường $(n)$."
+      ],
+      "answer": 1,
+      "explanation": "Rối loạn ở giảm phân I tạo $2(n+1)$ và $2(n-1)$; còn rối loạn ở 1 tế bào trong giảm phân II tạo $1(n+1)$, $1(n-1)$ và $2n$."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Ở người, các hội chứng Klinefelter và Turner lần lượt tương ứng với bộ NST giới tính nào sau đây?",
+      "options": [
+        "XXY (Klinefelter) và XO (Turner).",
+        "XO (Klinefelter) và XXY (Turner).",
+        "XXX (Klinefelter) và XYY (Turner).",
+        "XY (Klinefelter) và XX (Turner)."
+      ],
+      "answer": 0,
+      "explanation": "Hội chứng Klinefelter là thể ba XXY ($47$ NST), còn hội chứng Turner là thể một XO ($45$ NST, thiếu một NST giới tính)."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Về mối liên hệ giữa hội chứng Down do thừa NST 21 và tuổi của bố mẹ ở người, nhận định nào sau đây là đúng theo số liệu khoa học trong sách giáo khoa?",
+      "options": [
+        "Tần suất sinh con mắc hội chứng Down phụ thuộc chủ yếu vào tuổi của bố, không liên quan đến tuổi mẹ.",
+        "Mẹ càng lớn tuổi thì tần suất sinh con bị hội chứng Down càng cao (tăng vọt lên $\\frac{1}{46}$ ở tuổi 45); không thấy mối quan hệ với tuổi bố.",
+        "Mọi trường hợp hội chứng Down đều chỉ do đột biến chuyển đoạn giữa NST 21 và 14.",
+        "Tần suất mắc hội chứng Down giảm dần khi người mẹ trên 40 tuổi."
+      ],
+      "answer": 1,
+      "explanation": "Tần suất sinh con mắc hội chứng Down tăng mạnh theo tuổi mẹ (từ $\\frac{1}{2300}$ ở tuổi 20 lên $\\frac{1}{46}$ ở tuổi 45; $35\\%$ trường hợp do rối loạn phân li cặp NST 21 ở giảm phân I của mẹ) và không thấy liên quan đến tuổi bố."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Hoá chất colchicine thường được sử dụng để gây đột biến đa bội nhân tạo ở thực vật hoạt động theo cơ chế nào?",
+      "options": [
+        "Cắt đứt trực tiếp phân tử DNA tại nhiều vị trí ngẫu nhiên.",
+        "Ngăn cản sự hình thành các vi ống tạo nên bộ thoi phân bào, khiến các NST đã nhân đôi không phân li về hai cực.",
+        "Kích thích quá trình trao đổi chéo giữa các NST không tương đồng.",
+        "Hoà tan màng tế bào để hai tế bào lưỡng bội dung hợp vào nhau."
+      ],
+      "answer": 1,
+      "explanation": "Colchicine ngăn cản sự hình thành vi ống của thoi phân bào, làm bộ NST sau khi nhân đôi không phân li và tạo thành tế bào đa bội."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Đột biến đa bội khác nguồn (song lưỡng bội) được hình thành theo cơ chế nào?",
+      "options": [
+        "Rối loạn nguyên phân ở giai đoạn phôi sớm của một loài duy nhất.",
+        "Kết hợp giữa giao tử $2n$ và giao tử $n$ của cùng một loài.",
+        "Lai xa giữa hai loài khác nhau tạo con lai bất thụ ($n_A + n_B$), sau đó xảy ra đa bội hoá tạo cơ thể hữu thụ ($2n_A + 2n_B$).",
+        "Mất đi một nửa số lượng NST trong tế bào sinh dưỡng."
+      ],
+      "answer": 2,
+      "explanation": "Song lưỡng bội hình thành nhờ lai xa giữa hai loài khác nhau kèm theo đa bội hoá bộ NST của con lai (như Hình 12.3c và quá trình hình thành lúa mì lục bội $6n$)."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Tại sao các loại cây ăn quả tam bội ($3n$) như dưa hấu không hạt, nho tam bội hay chuối trồng thường cho quả không hạt?",
+      "options": [
+        "Vì thể tam bội ($3n$) là đa bội lẻ, trong giảm phân các NST khó bắt cặp và phân li đều nên không tạo được giao tử bình thường (bất thụ).",
+        "Vì cây tam bội không có khả năng ra hoa và phát triển quả.",
+        "Vì cây tam bội bị mất hoàn toàn các gene quy định cấu trúc hạt.",
+        "Vì cây tam bội có tốc độ sinh trưởng chậm hơn rất nhiều so với cây lưỡng bội."
+      ],
+      "answer": 0,
+      "explanation": "Thể đa bội lẻ ($3n$) thường bị bất thụ do rối loạn cặp đôi và phân li NST trong giảm phân, không tạo được hạt nhưng quả vẫn phát triển to."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Cơ chế nào sau đây hình thành nên người nam có bộ NST giới tính là XYY?",
+      "options": [
+        "Trứng bất thường (XX) thụ tinh với tinh trùng bình thường (Y).",
+        "Trứng bình thường (X) thụ tinh với tinh trùng bất thường (XY) do rối loạn giảm phân I ở bố.",
+        "Trứng bình thường (X) thụ tinh với tinh trùng bất thường (YY) do cặp NST kép Y không phân li trong giảm phân II ở bố.",
+        "Trứng không có NST giới tính (O) thụ tinh với tinh trùng bình thường (Y)."
+      ],
+      "answer": 2,
+      "explanation": "Tinh trùng mang 2 NST Y (YY) chỉ có thể tạo ra do sự không phân li của 2 chromatid của NST Y trong giảm phân II ở bố; khi thụ tinh với trứng X tạo hợp tử XYY."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Đột biến nhiễm sắc thể",
+      "question": "Loài A có bộ NST lưỡng bội $2n_A = 14$, loài B có bộ NST lưỡng bội $2n_B = 18$. Một cá thể song lưỡng bội được hình thành từ phép lai xa kèm đa bội hoá giữa hai loài này sẽ có số lượng NST trong tế bào sinh dưỡng là bao nhiêu?",
+      "options": [
+        "$16$.",
+        "$32$.",
+        "$28$.",
+        "$36$."
+      ],
+      "answer": 1,
+      "explanation": "Giao tử loài A có $n_A = 7$, giao tử loài B có $n_B = 9$. Hợp tử lai xa có $n_A + n_B = 16$; sau khi đa bội hoá tạo cơ thể song lưỡng bội có $2n_A + 2n_B = 2 \\times 16 = 32$ NST."
+    }
+  ]
+}

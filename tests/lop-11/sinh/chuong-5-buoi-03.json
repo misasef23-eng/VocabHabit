@@ -1,0 +1,67 @@
+{
+  "testId": "SINH11-C5-B03",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 5: Mối quan hệ giữa các quá trình sinh lí và ngành nghề liên quan",
+  "title": "Ôn tập: Một số thuật ngữ trọng tâm Sinh học 11",
+  "date": "2026-12-22",
+  "timeLimitMinutes": 5,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thuật ngữ Sinh học 11",
+      "question": "Theo phần \"Giải thích một số thuật ngữ trong sách\" (SGK Sinh học 11), cân bằng nội môi được hiểu là",
+      "options": [
+        "sự duy trì kích thước cơ thể không đổi suốt đời.",
+        "trạng thái duy trì sự ổn định của môi trường trong cơ thể (nhiệt độ, pH, áp suất thẩm thấu, nồng độ các chất...) giúp tế bào và cơ quan hoạt động bình thường.",
+        "quá trình tiêu hóa hoàn toàn thức ăn trong dạ dày.",
+        "sự cân bằng số lượng cá thể đực và cái trong một quần thể."
+      ],
+      "answer": 1,
+      "explanation": "Cân bằng nội môi đảm bảo các điều kiện lí hóa của dịch ngoại bào (máu, bạch huyết, dịch mô) luôn ổn định trong giới hạn cho phép."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thuật ngữ Sinh học 11",
+      "question": "Thuật ngữ \"hormone\" trong sinh học cơ thể được định nghĩa là",
+      "options": [
+        "chất xúc tác sinh học có bản chất hoàn toàn là lipid dùng để tiêu hóa thức ăn trong ruột.",
+        "hợp chất hữu cơ do cơ thể tiết ra với lượng nhỏ, có tác dụng điều hòa các quá trình sinh lí, sinh trưởng, phát triển và sinh sản ở cơ quan đích.",
+        "các tế bào máu chuyên thực hiện chức năng vận chuyển khí $O_2$.",
+        "các chất thải độc hại cần được thận lọc bỏ ra ngoài qua nước tiểu."
+      ],
+      "answer": 1,
+      "explanation": "Hormone (cả ở thực vật và động vật) là tín hiệu hóa học nội sinh có hoạt tính sinh học mạnh ở nồng độ rất thấp, điều tiết các hoạt động sống."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thuật ngữ Sinh học 11",
+      "question": "Thuật ngữ \"tính toàn năng của tế bào\" dùng để chỉ",
+      "options": [
+        "khả năng tế bào có thể tự di chuyển tự do trong môi trường nước.",
+        "khả năng một tế bào (thường ở thực vật) có thể phân chia và biệt hóa thành một cơ thể hoàn chỉnh khi được nuôi cấy trong môi trường thích hợp.",
+        "khả năng tế bào chống chịu được nhiệt độ sôi $100^\\circ C$.",
+        "khả năng một tế bào đồng thời vừa quang hợp vừa tiêu hóa thịt."
+      ],
+      "answer": 1,
+      "explanation": "Tính toàn năng là cơ sở sinh học của kĩ thuật nuôi cấy mô tế bào thực vật in vitro."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thuật ngữ Sinh học 11",
+      "question": "Thuật ngữ \"quang chu kì\" ở thực vật dùng để chỉ",
+      "options": [
+        "tốc độ vận chuyển dòng mạch gỗ vào ban ngày.",
+        "tương quan độ dài ngày và đêm (chu kì sáng - tối trong 24 giờ) ảnh hưởng đến sự ra hoa và một số quá trình sinh lí khác của thực vật.",
+        "tổng cường độ ánh sáng mặt trời chiếu xuống mặt đất trong 1 năm.",
+        "thời gian từ lúc hạt nảy mầm cho đến khi cây chết đi."
+      ],
+      "answer": 1,
+      "explanation": "Quang chu kì là sự xen kẽ ngày và đêm (thực chất cây cảm nhận độ dài đêm liên tục qua sắc tố phytochrome) giúp điều khiển thời điểm ra hoa thích hợp theo mùa."
+    }
+  ]
+}

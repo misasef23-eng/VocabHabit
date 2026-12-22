@@ -1,0 +1,263 @@
+{
+  "testId": "SINH11-C4-B03",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 4: Sinh sản ở sinh vật",
+  "title": "Bài 26: Thực hành nhân giống vô tính và thụ phấn cho cây",
+  "date": "2026-12-22",
+  "timeLimitMinutes": 22,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Trong bài thực hành giâm cành, nên chọn loại cành nào để đạt tỉ lệ sống và ra rễ cao nhất?",
+      "options": [
+        "Cành non mềm mới nhú ở ngọn.",
+        "Cành bánh tẻ khỏe mạnh, không sâu bệnh.",
+        "Cành già đã khô xơ, rụng hết lá.",
+        "Cành đang mang nhiều nụ hoa và quả chín."
+      ],
+      "answer": 1,
+      "explanation": "Cành bánh tẻ (không quá non dễ thối héo, không quá già khó ra rễ) tích lũy đủ chất dinh dưỡng và hoạt động mô phân sinh tốt."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Chiều dài đoạn cành giâm tiêu chuẩn và góc cắt ở phần gốc cành giâm trong bài thực hành (SGK Sinh học 11) là",
+      "options": [
+        "dài 3–5 cm, cắt ngang góc $90^\\circ$.",
+        "dài 10–15 cm, cắt vát góc $45^\\circ$.",
+        "dài 40–50 cm, cắt vát góc $10^\\circ$.",
+        "dài 20–30 cm, bẻ gãy tự nhiên không dùng dao."
+      ],
+      "answer": 1,
+      "explanation": "Đoạn cành dài 10–15 cm và cắt vát $45^\\circ$ giúp tăng diện tích tiếp xúc với giá thể ẩm, dung dịch hormone và thuận lợi cho rễ bất định mọc ra."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Vì sao khi giâm cành người ta thường cắt bỏ bớt lá trên đoạn cành giâm (chỉ để lại 1–2 lá hoặc cắt bớt nửa phiến lá)?",
+      "options": [
+        "Để cành giâm không thể quang hợp được nữa.",
+        "Để hạn chế sự thoát hơi nước khi cành chưa có rễ hút nước, tránh làm héo chết cành.",
+        "Để tăng diện tích đón nắng trực tiếp vào thân cành.",
+        "Để ngăn côn trùng đẻ trứng lên mặt lá."
+      ],
+      "answer": 1,
+      "explanation": "Khi mới giâm cành chưa có rễ, nếu để quá nhiều lá thì tốc độ thoát hơi nước vượt quá khả năng hút nước sẽ làm cành khô héo."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Trong thực hành giâm cành, dung dịch kích thích ra rễ thường dùng để nhúng gốc cành giâm có chứa nhóm hormone nào?",
+      "options": [
+        "Auxin (như NAA, IBA).",
+        "Ethylene.",
+        "Abscisic acid (ABA).",
+        "Gibberellin nồng độ cao."
+      ],
+      "answer": 0,
+      "explanation": "Auxin nhân tạo (NAA, IBA) có tác dụng kích thích mạnh sự phân hóa và hình thành rễ bất định ở vết cắt cành giâm."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Trong thực hành giâm cành, giá thể cắm cành cần đảm bảo yêu cầu nào sau đây?",
+      "options": [
+        "Đất sét nén thật chặt và ngập úng hoàn toàn trong nước.",
+        "Tơi xốp, thoáng khí, giữ ẩm tốt và sạch mầm bệnh.",
+        "Bón thật nhiều phân đạm vô cơ đậm đặc ngay ngày đầu tiên.",
+        "Khô hoàn toàn để tránh thối gốc cành giâm."
+      ],
+      "answer": 1,
+      "explanation": "Giá thể tơi xốp thoáng khí cung cấp $O_2$ cho hô hấp tế bào vùng vết cắt để hình thành rễ, đồng thời tránh úng thối."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Trong thực hành chiết cành, sau khi khoanh bóc một vòng vỏ rộng khoảng 1,5–2 cm trên cành bánh tẻ, thao tác cần thiết tiếp theo trước khi bó bầu là",
+      "options": [
+        "tưới ngay phân urê đặc vào vết khoanh vỏ.",
+        "cạo sạch lớp tượng tầng (mô phân sinh) bám trên gỗ và để khô vết cắt 1–2 ngày.",
+        "bôi sáp nến kín hoàn toàn vết khoanh vỏ.",
+        "cắt rời ngay cành chiết ra khỏi cây mẹ."
+      ],
+      "answer": 1,
+      "explanation": "Cạo sạch lớp tượng tầng/mạch rây giúp vỏ không liền lại nhanh, ngăn chất hữu cơ đi xuống và kích thích ra rễ; để ráo nhựa tránh nấm mốc thối vết cắt."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Thời gian trung bình để cành chiết (cam, chanh, bưởi...) ra đủ rễ có thể cắt rời đem trồng theo hướng dẫn thực hành SGK là khoảng",
+      "options": [
+        "3–5 ngày.",
+        "7–10 ngày.",
+        "30–45 ngày.",
+        "6–8 tháng."
+      ],
+      "answer": 2,
+      "explanation": "Sau khoảng 30–45 ngày, rễ mọc nhiều ra sát lớp nilon và chuyển từ màu trắng sang màu vàng nâu (rễ già) là thời điểm thích hợp để cắt cành chiết."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Dấu hiệu nhận biết bầu chiết đã sẵn sàng cắt khỏi cây mẹ đem trồng là",
+      "options": [
+        "toàn bộ lá trên cành chiết đã rụng hết.",
+        "lớp đất trong bầu chiết khô cứng hoàn toàn.",
+        "rễ mọc ra nhiều qua bầu đất và chuyển từ màu trắng sang màu vàng nâu.",
+        "vết khoanh vỏ đã liền vỏ trở lại như ban đầu."
+      ],
+      "answer": 2,
+      "explanation": "Rễ chuyển màu vàng nâu (già, cứng cáp hơn rễ non trắng) giúp cây con dễ sống khi tách khỏi cây mẹ."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Trong thực hành chiết cành, mục đích của việc bọc lớp nilon kín bên ngoài bầu đất và buộc chặt hai đầu là",
+      "options": [
+        "ngăn hoàn toàn ánh sáng mặt trời chiếu vào lá trên cành.",
+        "giữ độ ẩm ổn định cho bầu đất và tránh nước mưa rửa trôi giá thể.",
+        "ngăn khí $CO_2$ thoát ra khỏi bầu đất.",
+        "ép cho cành chiết mọc thẳng đứng lên trên."
+      ],
+      "answer": 1,
+      "explanation": "Màng nilon giữ ẩm cho giá thể bó bầu giúp rễ dễ phát sinh và không bị khô chết."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Trong thực hành ghép mắt (ghép cửa sổ hoặc ghép chữ T), thao tác quấn dây nilon sau khi đặt mắt ghép vào gốc ghép cần đảm bảo",
+      "options": [
+        "quấn thật lỏng để nước mưa dễ chảy vào rửa sạch vết ghép.",
+        "quấn chặt vừa đủ để áp sát mô ghép, giữ ẩm, tránh nước lọt vào nhưng không làm dập chồi mắt ghép.",
+        "dùng dây thép siết thật mạnh làm đứt hẳn lớp vỏ gốc ghép.",
+        "không cần quấn dây mà chỉ cần đặt mắt ghép lên rồi phơi nắng."
+      ],
+      "answer": 1,
+      "explanation": "Quấn nilon đúng kĩ thuật giúp cố định mắt ghép áp sát tầng sinh mạch, chống mất nước và ngăn vi khuẩn, nước mưa gây thối vết ghép."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Sau khi ghép mắt khoảng 15–20 ngày, làm thế nào để biết vết ghép đã thành công (mắt ghép sống)?",
+      "options": [
+        "Mắt ghép chuyển sang màu đen và khô teo lại.",
+        "Mắt ghép vẫn còn xanh tươi, căng mọng và bắt đầu bật chồi.",
+        "Gốc ghép bị héo rụng hết lá phía dưới vết ghép.",
+        "Dây nilon tự đứt ra do mắt ghép thối rữa."
+      ],
+      "answer": 1,
+      "explanation": "Mắt ghép xanh tươi sau 15–20 ngày chứng tỏ mô sẹo đã liền và hệ mạch dẫn đã thông suốt."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Khi kiểm tra thấy mắt ghép đã sống và liền sẹo, vì sao cần cắt bỏ phần ngọn (cành) của gốc ghép nằm phía trên vết ghép?",
+      "options": [
+        "Để làm giảm chiều cao của chậu cây cho dễ vận chuyển.",
+        "Để phá bỏ ưu thế ngọn của gốc ghép, tập trung nước và chất dinh dưỡng nuôi mắt ghép bật chồi phát triển.",
+        "Để ngăn gốc ghép tiếp tục hút nước từ đất.",
+        "Để cây ghép chuyển sang sinh sản bằng bào tử."
+      ],
+      "answer": 1,
+      "explanation": "Cắt ngọn gốc ghép giúp loại bỏ nguồn auxin ức chế chồi bên và dồn toàn bộ nhựa nguyên, nhựa luyện cho mắt ghép phát triển thành tán chính."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Trong quá trình chăm sóc cây sau khi ghép thành công, nếu thấy các chồi dại mọc ra từ phần gốc ghép phía dưới vết ghép thì cần xử lí như thế nào?",
+      "options": [
+        "Giữ lại toàn bộ để cây có nhiều cành lá hơn.",
+        "Vặt bỏ thường xuyên để tránh cạnh tranh dinh dưỡng với cành ghép.",
+        "Bón thêm phân đạm riêng cho các chồi dại đó.",
+        "Cắt bỏ cành ghép để nuôi chồi dại phát triển."
+      ],
+      "answer": 1,
+      "explanation": "Chồi mọc từ gốc ghép thường sinh trưởng rất mạnh, nếu không vặt bỏ sẽ hút hết dinh dưỡng làm cành ghép còi cọc hoặc chết."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Ở cây ngô, vì sao cần tiến hành thụ phấn bổ sung để tăng năng suất hạt?",
+      "options": [
+        "Vì cây ngô chỉ có hoa cái mà không có hoa đực.",
+        "Vì bông cờ (hoa đực) thường tung phấn sớm hơn thời điểm bắp phun râu (hoa cái) khoảng 3–4 ngày, hoặc gặp mưa gió làm thụ phấn kém.",
+        "Vì hạt phấn cây ngô quá nặng nên không thể bay trong gió.",
+        "Vì cây ngô bắt buộc phải thụ phấn nhờ ong mật."
+      ],
+      "answer": 1,
+      "explanation": "Sự lệch pha giữa thời điểm tung phấn (sớm hơn 3–4 ngày) và phun râu ở ngô dễ dẫn đến hiện tượng bắp ngô thưa hạt, đầu bắp không có hạt."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Thời điểm tốt nhất trong ngày để tiến hành thụ phấn bổ sung cho cây ngô (hoặc bầu bí) là",
+      "options": [
+        "buổi sáng khoảng 7–9 giờ khi trời khô ráo, nắng nhẹ, phấn đã chín và nở đều.",
+        "buổi trưa nắng gắt 12–14 giờ khi nhiệt độ cao nhất.",
+        "lúc đang có mưa rào lớn để hạt phấn dính chặt hơn.",
+        "nửa đêm 23–1 giờ sáng khi khí khổng đóng kín."
+      ],
+      "answer": 0,
+      "explanation": "Buổi sáng 7–9 giờ độ ẩm vừa phải, hạt phấn chín rộ, sức sống cao và đầu nhụy (râu ngô) tiếp nhận phấn tốt nhất; nắng gắt hoặc mưa làm giảm sức sống hạt phấn."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Râu ngô mà ta nhìn thấy thò ra ở đầu bắp ngô thực chất là bộ phận nào của hoa cái cây ngô?",
+      "options": [
+        "Cánh hoa biến dạng.",
+        "Chỉ nhị kéo dài.",
+        "Vòi nhụy và đầu nhụy của các hoa cái.",
+        "Lá đài bảo vệ bắp ngô."
+      ],
+      "answer": 2,
+      "explanation": "Mỗi sợi râu ngô là vòi nhụy và đầu nhụy nối trực tiếp với một bầu nhụy (noãn) trên lõi bắp ngô; râu nào không nhận được phấn thì hạt tương ứng sẽ bị lép."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Khi thực hiện thụ phấn bổ sung cho ngô bằng phương pháp thủ công, người trồng thường làm cách nào?",
+      "options": [
+        "Cắt bỏ toàn bộ râu ngô rồi rắc đất ẩm lên đầu bắp.",
+        "Thu phấn từ bông cờ vào giấy/phễu rồi rắc đều lên râu ngô, hoặc rung nhẹ bông cờ cho phấn rơi xuống râu.",
+        "Ngâm bông cờ trong nước sôi 10 phút rồi tưới lên bắp ngô.",
+        "Ghép trực tiếp bông cờ vào lõi bắp ngô."
+      ],
+      "answer": 1,
+      "explanation": "Rung nhẹ bông cờ hoặc hứng phấn rắc đều lên chùm râu ngô giúp tăng tỉ lệ noãn được thụ tinh, bắp ngô đầy hạt đến tận đỉnh."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Thực hành SS ở TV",
+      "question": "Trong thực hành nhân giống vô tính, nếu một đoạn cành giâm bị cắm ngược đầu (đầu ngọn xuống đất, đầu gốc lên trên) thì hiện tượng gì xảy ra?",
+      "options": [
+        "Cành vẫn ra rễ ở đầu ngọn và mọc chồi ở đầu gốc bình thường như nhau.",
+        "Cành rất khó sống hoặc không ra rễ được do tính phân cực vận chuyển hormone auxin từ ngọn xuống gốc.",
+        "Cành sẽ phát triển nhanh gấp đôi nhờ tận dụng trọng lực.",
+        "Cành sẽ chuyển thành thân củ dự trữ tinh bột."
+      ],
+      "answer": 1,
+      "explanation": "Thực vật có tính phân cực sinh lí (auxin vận chuyển theo hướng từ ngọn xuống gốc), nên cắm ngược cành làm rối loạn sinh lí, cành khó ra rễ và dễ chết."
+    }
+  ]
+}

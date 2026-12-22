@@ -1,0 +1,431 @@
+{
+  "testId": "SINH11-C2-B02",
+  "grade": "11",
+  "subject": "Sinh",
+  "chapter": "Chương 2: Cảm ứng ở sinh vật",
+  "title": "Bài 15: Cảm ứng ở thực vật",
+  "date": "2026-12-21",
+  "timeLimitMinutes": 38,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Cảm ứng ở thực vật được chia thành hai hình thức lớn nào sau đây?",
+      "options": [
+        "Hướng động (vận động định hướng) và ứng động (vận động cảm ứng).",
+        "Phản xạ không điều kiện và phản xạ có điều kiện.",
+        "Hướng sáng dương và hướng sáng âm.",
+        "Ứng động sinh trưởng và hướng trọng lực."
+      ],
+      "answer": 0,
+      "explanation": "Dựa vào tính định hướng của tác nhân kích thích, cảm ứng ở thực vật chia thành hướng động (kích thích từ một hướng xác định) và ứng động (kích thích không định hướng)."
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Sự khác nhau cơ bản nhất giữa hướng động và ứng động ở thực vật là gì?",
+      "options": [
+        "Hướng động chỉ xảy ra ở rễ, còn ứng động chỉ xảy ra ở hoa.",
+        "Hướng động là phản ứng đối với tác nhân kích thích đến từ một hướng xác định, còn ứng động là phản ứng đối với tác nhân kích thích không có hướng.",
+        "Hướng động không liên quan đến sinh trưởng tế bào, còn ứng động luôn liên quan đến sinh trưởng tế bào.",
+        "Hướng động diễn ra rất nhanh, còn ứng động luôn diễn ra rất chậm."
+      ],
+      "answer": 1,
+      "explanation": "Điểm phân biệt cốt lõi là hướng của tác nhân kích thích: hướng động phụ thuộc hướng kích thích (từ một phía), còn ứng động không phụ thuộc hướng kích thích."
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Khi một bộ phận của cây vận động tránh xa tác nhân kích thích đến từ một phía thì được gọi là gì?",
+      "options": [
+        "Hướng động dương.",
+        "Hướng động âm.",
+        "Ứng động sinh trưởng.",
+        "Ứng động không sinh trưởng."
+      ],
+      "answer": 1,
+      "explanation": "Vận động về phía tác nhân kích thích là hướng động dương; vận động tránh xa tác nhân kích thích là hướng động âm."
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Hình thức hướng động nào sau đây được xem là một trường hợp đặc biệt của hướng hoá?",
+      "options": [
+        "Hướng sáng.",
+        "Hướng nước.",
+        "Hướng trọng lực.",
+        "Hướng tiếp xúc."
+      ],
+      "answer": 1,
+      "explanation": "Nước là một hợp chất hoá học đặc biệt cần thiết cho cây, nên phản ứng rễ mọc về phía nguồn nước (hướng nước dương) là một trường hợp đặc biệt của hướng hoá."
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Hiện tượng nào sau đây là ví dụ về hướng hoá âm ở thực vật?",
+      "options": [
+        "Rễ cây sinh trưởng về phía có nguồn phân bón khoáng trong đất.",
+        "Ống phấn mọc dài hướng về phía noãn khi thụ tinh.",
+        "Rễ cây sinh trưởng uốn cong tránh xa khu vực đất có kim loại nặng hoặc chất độc.",
+        "Ngọn cây mọc cong về phía cửa sổ có ánh sáng."
+      ],
+      "answer": 2,
+      "explanation": "Rễ mọc hướng tới chất khoáng là hướng hoá dương; mọc tránh xa kim loại nặng, chất độc trong đất là hướng hoá âm."
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Khi đặt một chậu cây ở vị trí nằm ngang trong bóng tối một thời gian, sự sinh trưởng của rễ và thân cây sẽ biểu hiện như thế nào?",
+      "options": [
+        "Rễ cong xuống theo chiều trọng lực (hướng trọng lực dương), còn thân cong lên ngược chiều trọng lực (hướng trọng lực âm).",
+        "Cả rễ và thân đều mọc thẳng nằm ngang song song với mặt đất.",
+        "Rễ cong lên trên, còn thân cong xuống dưới.",
+        "Cả rễ và thân đều cong xuống dưới theo chiều trọng lực."
+      ],
+      "answer": 0,
+      "explanation": "Theo Hình 15.5, đỉnh rễ có tính hướng trọng lực dương (mọc xuống), còn chồi đỉnh/thân có tính hướng trọng lực âm (mọc lên)."
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Hiện tượng tua cuốn của cây bầu, bí, mướp hay thân cây thiên lí quấn quanh giàn leo thuộc hình thức cảm ứng nào?",
+      "options": [
+        "Ứng động không sinh trưởng.",
+        "Hướng sáng dương.",
+        "Hướng tiếp xúc.",
+        "Hướng hoá dương."
+      ],
+      "answer": 2,
+      "explanation": "Tua cuốn và thân cây leo phản ứng với tác động cơ học (tiếp xúc) từ một phía của cọc rào, giàn leo là biểu hiện điển hình của hướng tiếp xúc."
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Cơ chế chung của các hình thức hướng động (hướng sáng, hướng trọng lực, hướng nước, hướng hoá) ở thực vật là gì?",
+      "options": [
+        "Sự thay đổi sức trương nước đột ngột ở các tế bào chỗ phình.",
+        "Sự phân bố không đồng đều hàm lượng auxin ở hai phía đối diện của bộ phận đáp ứng dẫn đến tốc độ giãn dài tế bào không đều làm bộ phận đó uốn cong.",
+        "Sự phân chia tế bào đều nhau ở tất cả các phía của thân và rễ.",
+        "Sự truyền xung thần kinh qua các bó mạch gỗ."
+      ],
+      "answer": 1,
+      "explanation": "Tác nhân kích thích một phía làm thay đổi sự phân bố auxin ở hai phía đối diện $\\rightarrow$ tốc độ giãn dài tế bào khác nhau $\\rightarrow$ gây uốn cong cơ quan."
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Trong hiện tượng hướng sáng dương của ngọn cây (Hình 15.8), khi ánh sáng chiếu từ một phía, sự phân bố auxin và tốc độ giãn dài tế bào diễn ra như thế nào?",
+      "options": [
+        "Auxin tập trung nhiều ở phía được chiếu sáng làm tế bào phía sáng giãn dài nhanh hơn.",
+        "Auxin tập trung nhiều ở phía tối (phía không được chiếu sáng) kích thích tế bào phía tối giãn dài nhanh hơn, đẩy ngọn cây uốn cong về phía ánh sáng.",
+        "Auxin phân bố đều hai phía nhưng tế bào phía tối ngừng phân chia.",
+        "Auxin bị phân huỷ hoàn toàn ở phía tối nên tế bào phía tối co ngắn lại."
+      ],
+      "answer": 1,
+      "explanation": "Đây là câu học sinh rất hay nhầm phía! Auxin di chuyển sang phía tối nhiều hơn $\\rightarrow$ kích thích tế bào thân ở phía tối giãn dài nhanh hơn phía sáng $\\rightarrow$ đẩy ngọn cong về phía nguồn sáng."
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Khi đặt cây nằm ngang, auxin tập trung nhiều ở mặt dưới của cả thân và rễ. Vì sao thân lại cong lên trên còn rễ lại cong xuống dưới?",
+      "options": [
+        "Vì ở rễ không có tế bào có khả năng giãn dài.",
+        "Vì tế bào rễ nhạy cảm với auxin cao hơn tế bào thân; nồng độ auxin cao ở mặt dưới rễ gây ức chế giãn dài nhưng lại kích thích sự giãn dài của tế bào thân.",
+        "Vì auxin ở mặt dưới thân là auxin kích thích còn ở mặt dưới rễ là abscisic acid.",
+        "Vì trọng lực chỉ tác động lên rễ mà không tác động lên thân."
+      ],
+      "answer": 1,
+      "explanation": "Câu hỏi mức độ Vận dụng/HSG hay gặp: Rễ rất nhạy cảm với auxin nên nồng độ auxin cao ở mặt dưới rễ gây ức chế giãn dài (mặt trên dài nhanh hơn $\\rightarrow$ rễ cong xuống); ngược lại ở thân nồng độ đó lại kích thích giãn dài (mặt dưới dài nhanh hơn $\\rightarrow$ thân cong lên)."
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Nhóm hiện tượng nào sau đây đều thuộc kiểu ứng động KHÔNG sinh trưởng?",
+      "options": [
+        "Cụp lá ở cây trinh nữ, đóng nắp bắt mồi ở cây bắt ruồi, đóng mở khí khổng ở lá.",
+        "Nở hoa ở cây bồ công anh, ngủ thức của chồi cây bàng theo mùa, tua cuốn leo giàn.",
+        "Cụp lá ở cây trinh nữ, nở hoa ở cây mười giờ, rễ mọc hướng nguồn nước.",
+        "Đóng mở khí khổng, thân mọc hướng sáng, chồi cây phượng rụng lá mùa đông."
+      ],
+      "answer": 0,
+      "explanation": "Ứng động không sinh trưởng là vận động thuận nghịch do biến đổi sức trương nước hoặc lan truyền kích thích dạng sóng (trinh nữ, bắt ruồi, gọng vó, khí khổng)."
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Hiện tượng hoa bồ công anh nở khi có ánh sáng và cụp lại lúc chạng vạng tối thuộc hình thức cảm ứng nào và do cơ chế nào gây ra?",
+      "options": [
+        "Hướng sáng dương, do auxin tập trung về phía tối.",
+        "Ứng động không sinh trưởng, do thay đổi sức trương nước ở cuống hoa.",
+        "Ứng động sinh trưởng (quang ứng động), do sự phân bố lại hormone làm tốc độ sinh trưởng giữa mặt trên và mặt dưới cụm hoa khác nhau.",
+        "Hướng tiếp xúc, do tác động cơ học của gió."
+      ],
+      "answer": 2,
+      "explanation": "Theo Hình 15.10, mặt trên cụm hoa bồ công anh sinh trưởng nhanh hơn mặt dưới làm hoa nở khi có sáng; mặt dưới sinh trưởng nhanh hơn làm hoa đóng lúc tối."
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Hiện tượng chồi cây bàng, cây phượng ngủ nghỉ vào mùa đông (nhiệt độ thấp, ngày ngắn) và thức dậy sinh trưởng vào mùa xuân thuộc loại cảm ứng nào?",
+      "options": [
+        "Hướng nhiệt dương.",
+        "Ứng động sinh trưởng theo chu kì mùa (liên quan đồng hồ sinh học và tương quan hormone).",
+        "Ứng động không sinh trưởng do mất sức trương nước.",
+        "Hướng sáng âm."
+      ],
+      "answer": 1,
+      "explanation": "Sự ngủ, thức của chồi cây theo mùa do tác nhân nhiệt độ, ánh sáng có tính chu kì làm thay đổi tương quan nồng độ các hormone sinh trưởng và ức chế."
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Trong cơ chế cụp lá khi chạm vào cây trinh nữ (Hình 15.9), sự thay đổi sức trương nước diễn ra như thế nào ở chỗ phình của cuống lá?",
+      "options": [
+        "Phía trên chỗ phình mất nước nhiều hơn phía dưới.",
+        "Kích thích hoạt hoá các bơm ion ($K^+, Cl^-$) làm phía dưới chỗ phình mất nước nhiều hơn phía trên, khiến lá cụp xuống.",
+        "Các tế bào ở phía dưới chỗ phình tăng cường phân chia gấp đôi.",
+        "Lớp cutin ở mặt trên lá co rút mạnh kéo lá cụp xuống."
+      ],
+      "answer": 1,
+      "explanation": "Khi bị va chạm, xung kích thích truyền tới chỗ phình làm hoạt hoá bơm ion, nước thoát ra khỏi các tế bào nửa dưới chỗ phình nhiều hơn nửa trên làm chỗ phình xẹp xuống và lá cụp lại."
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Phản ứng đóng nắp bắt mồi rất nhanh của cây bắt ruồi (<i>Dionaea muscipula</i>) hoặc chuyển động lông tuyến ôm mồi của cây gọng vó (<i>Drosera burmannii</i>) được giải thích bằng cơ chế nào?",
+      "options": [
+        "Phân bố lại auxin làm tế bào mặt ngoài giãn dài nhanh.",
+        "Kích thích cơ học được lan truyền dưới dạng sóng trong các tế bào, mô chuyên hoá làm vận động nhanh bộ phận bắt mồi (ứng động không sinh trưởng).",
+        "Quang hợp mạnh tạo ra lượng lớn tinh bột làm nặng lá.",
+        "Sự thay đổi độ dài ngày và đêm theo mùa."
+      ],
+      "answer": 1,
+      "explanation": "Ứng động không sinh trưởng có thể do biến đổi sức trương nước hoặc do kích thích lan truyền dưới dạng sóng (gặp ở cây bắt ruồi, cây gọng vó)."
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Cây gọng vó (<i>Drosera burmannii</i>) thường sống ở vùng đầm lầy nghèo dinh dưỡng. Tập tính bắt và tiêu hoá côn trùng của loài cây này có ý nghĩa sinh thái chính là gì?",
+      "options": [
+        "Thay thế hoàn toàn quá trình quang hợp vì cây không có diệp lục.",
+        "Bổ sung nguồn dinh dưỡng khoáng, đặc biệt là nitrogen mà đất đầm lầy bị thiếu hụt.",
+        "Tự vệ để không bị côn trùng ăn hết rễ.",
+        "Tạo ra nhiệt năng sưởi ấm cho lá vào ban đêm."
+      ],
+      "answer": 1,
+      "explanation": "Theo mục Em có biết Bài 15, cây gọng vó tiết enzyme tiêu hoá con mồi để bổ sung chất dinh dưỡng, đặc biệt là nitrogen ở môi trường đất đầm lầy nghèo đạm."
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Biện pháp làm đất tơi xốp, bón phân và tưới nước xung quanh gốc cây (rải đều hoặc đặt túi lưới quanh gốc) là ứng dụng của những hình thức cảm ứng nào ở thực vật?",
+      "options": [
+        "Hướng hoá dương và hướng nước dương của hệ rễ, giúp kích thích rễ sinh trưởng rộng và sâu để hấp thụ tối đa nước và khoáng.",
+        "Ứng động không sinh trưởng của lá.",
+        "Hướng tiếp xúc của thân cây.",
+        "Hướng sáng âm của rễ."
+      ],
+      "answer": 0,
+      "explanation": "Bón phân và tưới nước quanh gốc tạo gradient khoáng và ẩm kích thích rễ phát triển lan rộng và ăn sâu nhờ tính hướng hoá và hướng nước."
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Trong quy trình làm rau mầm hoặc gieo trồng cây con lấy thân cao, vì sao người ta thường che tối khoảng 2 – 3 ngày đầu khi hạt mới nảy mầm (hoặc gieo với mật độ dày ban đầu)?",
+      "options": [
+        "Để rễ cây không mọc được xuống đất.",
+        "Hạn chế ánh sáng để kích thích thân cây mầm vươn dài nhanh tăng chiều cao (ứng dụng hướng sáng), thân mập và mềm hơn.",
+        "Để lá mầm không thực hiện hô hấp.",
+        "Để cây chuyển sang kiểu ứng động ngủ nghỉ."
+      ],
+      "answer": 1,
+      "explanation": "Khi thiếu sáng giai đoạn đầu nảy mầm, hàm lượng auxin phân bố thúc đẩy thân vươn dài nhanh để tìm nguồn sáng, giúp rau mầm dài và mềm."
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Biện pháp nông nghiệp nào sau đây là ứng dụng hiểu biết về ỨNG ĐỘNG ở thực vật?",
+      "options": [
+        "Làm giàn leo cho bầu, bí, mướp, thiên lí.",
+        "Bón phân lót sâu dưới đất kích thích rễ ăn sâu.",
+        "Bảo quản khoai tây, hạt giống trong kho lạnh, khô, tối để kéo dài thời gian ngủ nghỉ; hoặc xử lí nhiệt độ, ánh sáng thích hợp để điều khiển hoa nở đúng dịp.",
+        "Gieo hạt với mật độ dày lúc nhỏ rồi tỉa thưa khi cây lớn."
+      ],
+      "answer": 2,
+      "explanation": "Làm giàn (hướng tiếp xúc), bón phân (hướng hoá), gieo dày (hướng sáng) là ứng dụng hướng động; điều chỉnh ngủ nghỉ hạt/củ và sự nở hoa là ứng dụng ứng động."
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Khi so sánh ứng động sinh trưởng và ứng động không sinh trưởng, nhận định nào sau đây ĐÚNG?",
+      "options": [
+        "Cả hai đều chỉ xảy ra trong vòng vài giây.",
+        "Ứng động sinh trưởng diễn ra chậm hơn, thường có tính chu kì và liên quan đến sự phân chia/lớn lên không đều của tế bào; ứng động không sinh trưởng diễn ra nhanh, thuận nghịch và không liên quan đến phân chia tế bào.",
+        "Ứng động sinh trưởng chỉ do bơm ion $K^+$, còn ứng động không sinh trưởng do hormone auxin.",
+        "Cả hai đều phụ thuộc vào hướng của tác nhân kích thích."
+      ],
+      "answer": 1,
+      "explanation": "Ứng động sinh trưởng liên quan tốc độ sinh trưởng không đều (chậm, có chu kì); ứng động không sinh trưởng do biến đổi sức trương nước hoặc lan truyền sóng kích thích (nhanh, thuận nghịch)."
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Vì sao khí khổng mở ra vào buổi sáng khi có ánh sáng và đóng lại khi bị hạn hán được xếp vào kiểu ứng động không sinh trưởng?",
+      "options": [
+        "Vì khí khổng luôn mở về phía mặt trời mọc.",
+        "Vì sự đóng mở khí khổng diễn ra thuận nghịch nhờ thay đổi sức trương nước của hai tế bào khí khổng dưới tác động của ánh sáng và stress (không định hướng), không liên quan phân chia tế bào.",
+        "Vì khí khổng chỉ đóng mở theo chu kì mùa đông – mùa xuân.",
+        "Vì hai tế bào khí khổng sinh trưởng dài ra mỗi khi mở."
+      ],
+      "answer": 1,
+      "explanation": "Đóng mở khí khổng là phản ứng thuận nghịch nhờ thay đổi sức trương nước (liên quan bơm ion $K^+$), không định hướng và không liên quan sinh trưởng tế bào."
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Khi cây bị đổ nghiêng trên mặt đất do bão, sau một thời gian phần ngọn cây tự uốn cong mọc thẳng đứng trở lại lên trời. Hiện tượng này chủ yếu là kết quả của:",
+      "options": [
+        "Ứng động không sinh trưởng.",
+        "Hướng trọng lực âm (kết hợp hướng sáng dương) của thân cây.",
+        "Hướng tiếp xúc âm của thân cây.",
+        "Hướng nước dương của ngọn cây."
+      ],
+      "answer": 1,
+      "explanation": "Khi cây đổ nghiêng, thân cây uốn cong mọc ngược chiều trọng lực (hướng trọng lực âm) và hướng về phía ánh sáng (hướng sáng dương) để đứng thẳng lại."
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Trong quá trình thụ tinh ở thực vật có hoa, sự sinh trưởng kéo dài của ống phấn xuyên qua vòi nhụy tiến thẳng đến lỗ noãn là ví dụ của hình thức cảm ứng nào?",
+      "options": [
+        "Hướng sáng dương.",
+        "Hướng hoá dương.",
+        "Ứng động sinh trưởng.",
+        "Hướng trọng lực âm."
+      ],
+      "answer": 1,
+      "explanation": "Ống phấn mọc kéo dài hướng tới các chất hoá học tiết ra từ bầu nhụy và noãn là một ví dụ điển hình của hướng hoá dương."
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Một học sinh cho rằng: \"Tất cả mọi vận động cảm ứng ở thực vật đều có liên quan đến sự sinh trưởng kéo dài của tế bào\". Nhận định này đúng hay sai?",
+      "options": [
+        "Đúng, vì thực vật không có cơ nên chỉ có thể vận động bằng cách lớn lên.",
+        "Sai, vì các ứng động không sinh trưởng (như cụp lá cây trinh nữ, đóng mở khí khổng, bắt mồi ở cây bắt ruồi) diễn ra nhờ biến đổi sức trương nước hoặc lan truyền kích thích, không liên quan đến sinh trưởng tế bào.",
+        "Đúng, trừ quá trình quang hợp ở lá.",
+        "Sai, vì chỉ có hướng động mới không liên quan đến sinh trưởng tế bào."
+      ],
+      "answer": 1,
+      "explanation": "Cảm ứng ở thực vật gồm hai nhóm: có liên quan đến sinh trưởng (hướng động, ứng động sinh trưởng) và không liên quan đến sinh trưởng (ứng động không sinh trưởng)."
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Sự phân biệt nào sau đây giữa cây trinh nữ cụp lá khi bị chạm và hoa mười giờ nở lúc 9–10 giờ sáng là chính xác?",
+      "options": [
+        "Cả hai đều là hướng tiếp xúc.",
+        "Trinh nữ cụp lá là ứng động sinh trưởng; hoa mười giờ nở là ứng động không sinh trưởng.",
+        "Trinh nữ cụp lá là ứng động không sinh trưởng (do mất sức trương nước ở chỗ phình); hoa mười giờ nở là ứng động sinh trưởng (do mặt trên và mặt dưới cánh hoa sinh trưởng không đều).",
+        "Cả hai đều là hướng sáng dương."
+      ],
+      "answer": 2,
+      "explanation": "Cụm lá trinh nữ cụp nhờ giảm sức trương nước (ứng động không sinh trưởng), còn nở hoa ở mười giờ hay bồ công anh do tốc độ sinh trưởng không đều hai mặt cánh hoa (ứng động sinh trưởng)."
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Khi tác nhân kích thích là ánh sáng chiếu đều từ mọi phía xung quanh ngọn cây thì ngọn cây sẽ sinh trưởng như thế nào?",
+      "options": [
+        "Mọc thẳng đứng lên trên do auxin phân bố đều ở các phía của ngọn cây.",
+        "Uốn cong sang trái rồi sang phải liên tục.",
+        "Ngừng sinh trưởng hoàn toàn do không có hướng sáng.",
+        "Uốn cong xuống mặt đất."
+      ],
+      "answer": 0,
+      "explanation": "Khi ánh sáng chiếu đều từ mọi phía (hoặc thẳng từ trên xuống), auxin phân bố đồng đều quanh thân nên tế bào giãn dài đều nhau, ngọn cây mọc thẳng đứng."
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Trong thực tiễn trồng rừng hoặc trồng cây ăn quả, việc tỉa thưa cây khi cây đã lớn nhằm mục đích chính gì liên quan đến cảm ứng?",
+      "options": [
+        "Ngăn cản rễ cây có tính hướng nước.",
+        "Đảm bảo đủ ánh sáng chiếu đều cho cây, tránh hiện tượng cây vươn quá cao, thân mảnh yếu do thiếu sáng và cạnh tranh ánh sáng.",
+        "Kích thích tất cả các cành mọc hướng xuống đất.",
+        "Làm giảm quá trình quang hợp của bộ lá."
+      ],
+      "answer": 1,
+      "explanation": "Gieo dày lúc nhỏ giúp cây mầm vươn cao, nhưng khi lớn cần tỉa thưa để đủ ánh sáng cho quang hợp và thân phát triển cân đối, vững chắc."
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Biện pháp nào sau đây giúp phá vỡ trạng thái ngủ nghỉ của hạt giống, củ giống (như củ khoai tây) để kích thích chúng nhanh nảy mầm?",
+      "options": [
+        "Bảo quản trong kho lạnh ở $4^\\circ C$ và giữ thật khô.",
+        "Xử lí bằng chất ức chế sinh trưởng abscisic acid.",
+        "Cung cấp thêm nước, tăng nhiệt độ môi trường thích hợp và có thể sử dụng chất kích thích sinh trưởng.",
+        "Bọc kín trong túi đen không cho tiếp xúc với không khí."
+      ],
+      "answer": 2,
+      "explanation": "Để đánh thức chồi ngủ, kích thích hạt/củ nảy mầm, cần cung cấp đủ nước, nhiệt độ thuận lợi và dùng chất kích thích sinh trưởng (ứng dụng ứng động)."
+    },
+    {
+      "id": "q29",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Yếu tố nào sau đây KHÔNG phải là tác nhân kích thích thường gây ra cảm ứng ở thực vật?",
+      "options": [
+        "Ánh sáng, nhiệt độ.",
+        "Nước, chất hoá học.",
+        "Trọng lực, tiếp xúc cơ học.",
+        "Sóng âm thanh lời nói của con người."
+      ],
+      "answer": 3,
+      "explanation": "Các tác nhân kích thích chủ yếu gây cảm ứng ở thực vật là ánh sáng, nhiệt độ, nước, hoá chất, trọng lực và tác động cơ học (tiếp xúc)."
+    },
+    {
+      "id": "q30",
+      "type": "mcq",
+      "tag": "Cảm ứng ở thực vật",
+      "question": "Trong Hình 15.10 (hoa bồ công anh), vào lúc chạng vạng tối hoa đóng lại là do sự thay đổi sinh trưởng nào?",
+      "options": [
+        "Mặt trên cụm hoa sinh trưởng nhanh hơn mặt dưới.",
+        "Mặt dưới cụm hoa sinh trưởng nhanh hơn mặt trên, đẩy các cánh hoa khép lại.",
+        "Cả hai mặt đều ngừng sinh trưởng và héo đi.",
+        "Các tế bào mặt dưới bị mất toàn bộ nước."
+      ],
+      "answer": 1,
+      "explanation": "Mặt trên sinh trưởng nhanh hơn mặt dưới làm hoa mở (khi trời sáng); ngược lại mặt dưới sinh trưởng nhanh hơn mặt trên làm hoa khép lại (khi trời tối)."
+    }
+  ]
+}
