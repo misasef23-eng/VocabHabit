@@ -232,6 +232,11 @@ details.card p{color:var(--muted);font-size:.9rem}
 @media (prefers-reduced-motion:reduce){.gbar i{transition:none}}
 .tagb{border:0;background:var(--soft);color:var(--muted);width:34px;height:34px;border-radius:8px;font:inherit;font-weight:800;font-size:1rem;cursor:pointer;line-height:1;flex:0 0 auto}
 .tagb.on{color:var(--accent)}
+button[data-tip]{position:relative}
+button[data-tip]::after{content:attr(data-tip);position:absolute;right:0;bottom:calc(100% + 8px);z-index:20;width:max-content;max-width:min(240px,70vw);padding:6px 10px;border-radius:8px;background:#2b2b2e;color:#fff;font-family:inherit;font-size:.82rem;font-weight:500;line-height:1.35;letter-spacing:normal;text-align:left;white-space:normal;box-shadow:0 4px 14px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(3px);transition:opacity .12s,transform .12s;pointer-events:none}
+button[data-tip]:focus-visible::after{opacity:1;visibility:visible;transform:none}
+@media (hover:hover){button[data-tip]:hover::after{opacity:1;visibility:visible;transform:none}}
+@media (prefers-reduced-motion:reduce){button[data-tip]::after{transition:none}}
 .tagb[aria-expanded="true"]{outline:2px solid var(--accent)}
 .tchips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .tchip{border:1.5px solid var(--line);background:var(--bg);color:var(--text);font:inherit;font-size:.92rem;padding:6px 12px;border-radius:999px;cursor:pointer}
@@ -416,7 +421,7 @@ input[type="checkbox"]{accent-color:var(--accent)}
   <div class="footer-container">
     <div class="footer-brand">
       <h2>VocabHabit</h2>
-      <p>Learn a little. Grow every day.</p>
+      <p>Developed by Misasef</p>
     </div>
     <div class="footer-links">
       <nav class="footer-column" aria-label="Khám phá">
@@ -437,13 +442,13 @@ input[type="checkbox"]{accent-color:var(--accent)}
         <a href="https://www.tiktok.com/@misasef23" target="_blank" rel="noopener noreferrer">Tiktok ↗</a>
         <a href="https://github.com/misasef23-eng" target="_blank" rel="noopener noreferrer">Github ↗</a>
       </nav>
-      <nav class="footer-column" aria-label="Sản phẩm khác">
-        <h3>Sản phẩm khác</h3>
-        <a href="https://misasef23-eng.github.io/Math-Gear/" target="_blank" rel="noopener noreferrer">MathGear ↗</a>
-        <span class="footer-note">Giả lập máy tính Casio fx-580VN X và fx-880BTG, dùng offline.</span>
+      <nav class="footer-column" aria-label="Sản phẩm khác từ Misasef">
+        <h3>Sản phẩm khác từ Misasef</h3>
+        <a href="https://misasef23-eng.github.io/SAMEE-Quiz/" target="_blank" rel="noopener noreferrer">SAMEE Quiz ↗</a>
+        <span class="footer-note">Học tập hiệu quả nhờ lặp lại ngắt quãng.</span>
       </nav>
     </div>
-    <div class="footer-bottom">© 2027 VocabHabit. All rights reserved.</div>
+    <div class="footer-bottom">© 2026 VocabHabit. All rights reserved.</div>
   </div>
 </footer>
 
@@ -817,8 +822,8 @@ mathcs:["Calculus|Giải tích","Linear Algebra|Đại số tuyến tính","Disc
       (function(){var ly=lastYearTotals(),fm=function(n){return n.toLocaleString("vi-VN")};
       if(!ly.v&&!ly.g)return '<p class="sum">Chưa có hoạt động nào trong 12 tháng qua. Học 1 từ để bắt đầu biểu đồ của bạn nhé!</p>';
       return '<p class="sum"><b>'+fm(ly.v)+'</b> từ vựng và <b>'+fm(ly.g)+'</b> bài tập ngữ pháp trong 12 tháng qua</p>'+(st.best?'<p class="rec">Chuỗi học dài nhất: <b>'+st.best+'</b> ngày liên tiếp</p>':'')})()+
-      '<div class="ynav"><button type="button" class="star" id="yprev" aria-label="Năm trước"'+(Y<=yb.min?" disabled":"")+'>◀</button><b>'+Y+'</b>'+
-      '<button type="button" class="star" id="ynext" aria-label="Năm sau"'+(Y>=yb.max?" disabled":"")+'>▶</button></div>'+
+      '<div class="ynav"><button type="button" class="star" id="yprev" aria-label="Năm trước" data-tip="Năm trước"'+(Y<=yb.min?" disabled":"")+'>◀</button><b>'+Y+'</b>'+
+      '<button type="button" class="star" id="ynext" aria-label="Năm sau" data-tip="Năm sau"'+(Y>=yb.max?" disabled":"")+'>▶</button></div>'+
       '<div class="hwrap" id="hwrap">'+h.html+'</div>'+LEGEND+
       '<p class="hnote">'+colorNote(TH)+'</p>'+
       '<div class="msg info" id="hmsg" aria-live="polite">'+tip+'</div>'+
@@ -1738,7 +1743,7 @@ function persist(c){
     var ph=q.toVi?"Nghĩa tiếng Việt (gõ không dấu cũng được)":(zhq?"Gõ pinyin (không cần dấu thanh) hoặc chữ Hán":"Từ tiếng Anh");
     q.tries=0;q.hinted=false;q.phase="ask";q.t0=Date.now();
     $("#quiz").innerHTML='<div class="bar"><i style="width:'+(q.i/q.list.length*100)+'%"></i></div>'+
-      '<div class="card"><div class="meta"><span>'+(q.deck?esc(q.deck.name)+" · ":"")+'Câu '+(q.i+1)+'/'+q.list.length+'</span><span class="r"><span>'+lbl+'</span><button type="button" class="star'+(isFav(c)?' on':'')+'" id="qstar" aria-pressed="'+isFav(c)+'" aria-label="Yêu thích từ này">'+(isFav(c)?'★':'☆')+'</button></span></div>'+
+      '<div class="card"><div class="meta"><span>'+(q.deck?esc(q.deck.name)+" · ":"")+'Câu '+(q.i+1)+'/'+q.list.length+'</span><span class="r"><span>'+lbl+'</span><button type="button" class="star'+(isFav(c)?' on':'')+'" id="qstar" aria-pressed="'+isFav(c)+'" aria-label="Yêu thích từ này" data-tip="'+(isFav(c)?'Bấm để bỏ khỏi yêu thích':'Bấm để thêm vào yêu thích')+'">'+(isFav(c)?'★':'☆')+'</button></span></div>'+
       qh+sndRow(q.toVi)+
       '<form id="f" autocomplete="off"><input type="text" id="ans" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="'+ph+'" aria-label="Câu trả lời">'+
       '<div class="msg" id="msg" aria-live="polite"></div>'+
@@ -2039,7 +2044,7 @@ function addUniq(arr,x){if(arr.indexOf(x)<0)arr.push(x)}
     q.tries=0;q.hinted=false;q.phase="ask";q.t0=Date.now();q.lastTyped="";
     q.choices=makeChoices(c);
     $("#quiz").innerHTML='<div class="bar"><i style="width:'+(q.i/q.list.length*100)+'%"></i></div>'+
-      '<div class="card"><div class="meta"><span>'+(q.deck?esc(q.deck.name)+" · ":"")+'Câu '+(q.i+1)+'/'+q.list.length+'</span><span class="r"><span>'+lbl+'</span><button type="button" class="star'+(isFav(c)?' on':'')+'" id="qstar" aria-pressed="'+isFav(c)+'" aria-label="Yêu thích từ này">'+(isFav(c)?'★':'☆')+'</button></span></div>'+
+      '<div class="card"><div class="meta"><span>'+(q.deck?esc(q.deck.name)+" · ":"")+'Câu '+(q.i+1)+'/'+q.list.length+'</span><span class="r"><span>'+lbl+'</span><button type="button" class="star'+(isFav(c)?' on':'')+'" id="qstar" aria-pressed="'+isFav(c)+'" aria-label="Yêu thích từ này" data-tip="'+(isFav(c)?'Bấm để bỏ khỏi yêu thích':'Bấm để thêm vào yêu thích')+'">'+(isFav(c)?'★':'☆')+'</button></span></div>'+
       '<div class="mseg" id="mctog" role="group" aria-label="Chế độ trả lời">'+
       '<button type="button" data-mc="1" class="'+(mcOn()?"on":"")+'" aria-pressed="'+mcOn()+'">Trắc nghiệm</button>'+
       '<button type="button" data-mc="0" class="'+(!mcOn()?"on":"")+'" aria-pressed="'+(!mcOn())+'">Gõ từ</button></div>'+
@@ -2058,7 +2063,7 @@ function addUniq(arr,x){if(arr.indexOf(x)<0)arr.push(x)}
     $("#qstar").onclick=function(){
       c.fav=!isFav(c);if(!c.fav)delete c.fav;persist(c);updateCount();
       //this.classList.toggle("on",isFav(c));this.innerHTML=starSvg(isFav(c));this.setAttribute("aria-pressed",isFav(c));
-     this.classList.toggle("on",isFav(c));this.textContent=isFav(c)?"★":"☆";this.setAttribute("aria-pressed",isFav(c));
+     this.classList.toggle("on",isFav(c));this.textContent=isFav(c)?"★":"☆";this.setAttribute("aria-pressed",isFav(c));this.dataset.tip=isFav(c)?"Bấm để bỏ khỏi yêu thích":"Bấm để thêm vào yêu thích";
       if($("#ans"))$("#ans").focus();
     };
     $("#mctog").onclick=function(e){
@@ -2225,15 +2230,15 @@ function addUniq(arr,x){if(arr.indexOf(x)<0)arr.push(x)}
     var ul=$("#words");
     document.querySelectorAll("#lfilter button").forEach(function(b){b.classList.toggle("on",b.dataset.f===filt)});
     var rows=[];
-    words.map(function(_,i){return i}).reverse().forEach(function(i){var w=words[i];if((filt==="all"||isFav(w))&&inTopic(w)){rows.push('<li'+(i===hlIdx?' class="hl"':'')+'><div class="w"><b>'+esc(w.en)+'</b><span>'+esc(w.vi)+'</span></div>'+(SND_OK?'<button type="button" class="sndb" data-i="'+i+'" aria-label="Nghe '+esc(w.en)+'">'+ICON+'</button>':'')+'<button class="star'+(isFav(w)?' on':'')+'" data-i="'+i+'" aria-pressed="'+isFav(w)+'" aria-label="Yêu thích '+esc(w.en)+'">'+(isFav(w)?'★':'☆')+'</button><button class="tagb'+(w.tp&&w.tp.length?' on':'')+'" data-i="'+i+'" aria-expanded="'+(tpOpen===i)+'" aria-label="Chủ đề của '+esc(w.en)+'" title="Chủ đề">#</button><button class="del" data-i="'+i+'" aria-label="Xóa '+esc(w.en)+'">×</button></li>');if(tpOpen===i)rows.push(tpanel(w,i))}});
+    words.map(function(_,i){return i}).reverse().forEach(function(i){var w=words[i];if((filt==="all"||isFav(w))&&inTopic(w)){rows.push('<li'+(i===hlIdx?' class="hl"':'')+'><div class="w"><b>'+esc(w.en)+'</b><span>'+esc(w.vi)+'</span></div>'+(SND_OK?'<button type="button" class="sndb" data-i="'+i+'" aria-label="Nghe '+esc(w.en)+'" data-tip="Bấm để nghe phát âm">'+ICON+'</button>':'')+'<button class="star'+(isFav(w)?' on':'')+'" data-i="'+i+'" aria-pressed="'+isFav(w)+'" aria-label="Yêu thích '+esc(w.en)+'" data-tip="'+(isFav(w)?'Bấm để bỏ khỏi yêu thích':'Bấm để thêm vào yêu thích')+'">'+(isFav(w)?'★':'☆')+'</button><button class="tagb'+(w.tp&&w.tp.length?' on':'')+'" data-i="'+i+'" aria-expanded="'+(tpOpen===i)+'" aria-label="Chủ đề của '+esc(w.en)+': '+esc(w.tp&&w.tp.length?w.tp.join(", "):"chưa có")+'" data-tip="'+esc(tipOf(w))+'">#</button><button class="del" data-i="'+i+'" aria-label="Xóa '+esc(w.en)+'" data-tip="Bấm để xóa từ này">×</button></li>');if(tpOpen===i)rows.push(tpanel(w,i))}});
     if(filt==="fav"&&!ftopic){
       DECKS.forEach(function(d){
         d.items.forEach(function(it){
           var st=deckStat[it.k];if(!st||st.fav!==true)return;
           var zh=d.lang==="zh",main=zh?it.zh+(it.py?" ("+it.py+")":""):it.en;
           rows.push('<li><div class="w"><b>'+esc(main)+'</b><span>'+esc(it.vi)+'</span><small class="dkname">'+esc(d.name)+'</small></div>'+
-            (SND_OK?'<button type="button" class="sndb" data-k="'+esc(it.k)+'" aria-label="Nghe '+esc(main)+'">'+ICON+'</button>':'')+
-            '<button class="star on" data-k="'+esc(it.k)+'" aria-pressed="true" aria-label="Bỏ yêu thích '+esc(main)+'">★</button></li>');
+            (SND_OK?'<button type="button" class="sndb" data-k="'+esc(it.k)+'" aria-label="Nghe '+esc(main)+'" data-tip="Bấm để nghe phát âm">'+ICON+'</button>':'')+
+            '<button class="star on" data-k="'+esc(it.k)+'" aria-pressed="true" aria-label="Bỏ yêu thích '+esc(main)+'" data-tip="Bấm để bỏ khỏi yêu thích">★</button></li>');
         });
       });
     }
@@ -2261,6 +2266,7 @@ function addUniq(arr,x){if(arr.indexOf(x)<0)arr.push(x)}
     if(open)$("#en").focus();
   }
   function openAdd(){show("list");setAdd(true)}
+  function tipOf(w){return w.tp&&w.tp.length?"Chủ đề: "+w.tp.join(", "):"Chưa có chủ đề. Bấm để thêm."}
   function topicMsg(t){var m=$("#tmsg");m.hidden=!t;m.textContent=t||""}
   function renderTopicBar(){
     var el=$("#ltopics"),names=topicNames();
