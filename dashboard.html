@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./css/style.css?v=4.9.8" />
+  <link rel="stylesheet" href="./css/style.css?v=4.10.0" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
@@ -114,21 +114,45 @@
 
         <!-- Nội dung báo cáo (chỉ hiện khi có dữ liệu) -->
         <div id="report-content">
-          <div class="summary-strip" id="summary-strip"></div>
+          <!-- Nhận xét của giáo viên -->
+          <div class="note-box empty-note teacher-only" id="note-box">
+            <strong>Nhận xét của giáo viên</strong>
+            <textarea
+              id="teacher-note-input"
+              class="no-print"
+              style="margin-top: 8px;"
+              placeholder="Nhập nhận xét ngắn về điểm mạnh, phần cần ôn lại hoặc bài tập về nhà (sẽ tự động in vào báo cáo PDF)..."
+            ></textarea>
+            <div class="note-print-text" id="teacher-note-print"></div>
+          </div>
 
-          <!-- 1. Cần ôn lại -->
           <section class="report-section">
-            <div class="section-head">
-              <strong>1. Cần ôn lại</strong>
+            <div class="section-head rp-head"><strong>1. Tổng quan</strong></div>
+            <div class="rp-tiles" id="summary-strip"></div>
+          </section>
+
+          <section class="report-section">
+            <div class="section-head rp-head">
+              <strong>2. Chuyên cần</strong>
+              <span class="muted" style="font-size: 12px;">13 tuần gần nhất</span>
+            </div>
+            <div class="heatmap" id="heatmap"></div>
+            <div class="hm-legend">Ít <i class="hm0"></i><i class="hm1"></i><i class="hm2"></i><i class="hm3"></i><i class="hm4"></i> Nhiều</div>
+          </section>
+
+          <!-- Cần ôn lại -->
+          <section class="report-section">
+            <div class="section-head rp-head">
+              <strong>3. Cần ôn lại</strong>
               <span class="muted" style="font-size: 12.5px;">3 chuyên đề sai nhiều nhất</span>
             </div>
             <div id="weak-topics-list" class="topic-bars-list"></div>
           </section>
 
-          <!-- 2. Câu hay sai -->
-          <section class="report-section">
-            <div class="section-head">
-              <strong>2. Câu hay sai</strong>
+          <!-- Câu hay sai -->
+          <section class="report-section no-print">
+            <div class="section-head rp-head">
+              <strong>Câu hay sai</strong>
               <button id="retry-wrong-btn" type="button" class="outline-primary btn-sm student-only hidden">Luyện lại câu sai</button>
             </div>
             <div id="wrong-questions-list" class="wrong-q-list"></div>
@@ -157,10 +181,10 @@
             </div>
           </div>
 
-          <!-- 3. Lịch sử bài làm -->
+          <!-- Lịch sử bài làm -->
           <section class="report-section">
-            <div class="section-head">
-              <strong>3. Lịch sử bài làm</strong>
+            <div class="section-head rp-head">
+              <strong>4. Bài làm gần đây</strong>
               <span class="muted no-print" style="font-size: 12.5px;">Bấm vào từng dòng để xem chi tiết</span>
             </div>
             <div class="table-wrap">
@@ -172,18 +196,8 @@
               </table>
             </div>
           </section>
+          <p class="rp-note">Tỷ lệ đúng = số câu đúng / tổng số câu đã làm. Lịch chuyên cần: mỗi ô là một ngày, ô đậm hơn là làm nhiều câu hơn (1–10, 11–20, 21–40, trên 40). Báo cáo chỉ tính các bài có trong máy này.</p>
 
-          <!-- Nhận xét của giáo viên -->
-          <div class="note-box empty-note teacher-only" id="note-box">
-            <strong>Nhận xét của giáo viên</strong>
-            <textarea
-              id="teacher-note-input"
-              class="no-print"
-              style="margin-top: 8px;"
-              placeholder="Nhập nhận xét ngắn về điểm mạnh, phần cần ôn lại hoặc bài tập về nhà (sẽ tự động in vào báo cáo PDF)..."
-            ></textarea>
-            <div class="note-print-text" id="teacher-note-print"></div>
-          </div>
         </div>
       </div>
     </div>
@@ -238,6 +252,6 @@
     </div>
   </div>
 
-  <script type="module" src="./js/dashboard.js?v=4.9.8"></script>
+  <script type="module" src="./js/dashboard.js?v=4.10.0"></script>
 </body>
 </html>

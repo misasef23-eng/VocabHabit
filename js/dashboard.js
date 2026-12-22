@@ -495,6 +495,26 @@ function renderStudentSummary(filtered, f, range, perStudentTags) {
   summaryWrap.classList.remove('hidden');
 }
 
+// Lịch chuyên cần 13 tuần: ô càng đậm, ngày đó làm càng nhiều câu
+function renderHeatmap(rows) {
+  const perDay = new Map();
+  rows.forEach((r) => {
+    const key = new Date(r.timestamp).toDateString();
+    perDay.set(key, (perDay.get(key) || 0) + Number(r.total || 0));
+  });
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  const day = new Date(today);
+  day.setDate(day.getDate() - ((day.getDay() + 6) % 7) - 12 * 7); // thứ Hai, 12 tuần trước
+  let cells = '';
+  for (; day <= today; day.setDate(day.getDate() + 1)) {
+    const n = perDay.get(day.toDateString()) || 0;
+    const level = n === 0 ? 0 : n <= 10 ? 1 : n <= 20 ? 2 : n <= 40 ? 3 : 4;
+    cells += `<i class="hm${level}" title="${day.toLocaleDateString('vi-VN')}: ${n} câu"></i>`;
+  }
+  document.getElementById('heatmap').innerHTML = cells;
+}
+
 async function renderAnalytics(filtered, f, range, seq) {
   await Promise.all([...new Set(filtered.map((r) => r.testId))].map(getTestData));
   if (seq !== renderSeq) return;
@@ -658,12 +678,22 @@ function render() {
   }
 
   const has = filtered.length > 0;
+  document.getElementById('report-meta').insertAdjacentHTML(
+    'beforeend',
+    `<div><strong>Thời gian:</strong> ${escapeHtml(range.label || 'Tất cả thời gian')}</div>`
+  );
   document.getElementById('empty-report-state').classList.toggle('hidden', has);
   document.getElementById('report-content').classList.toggle('hidden', !has);
   const right = filtered.reduce((n, r) => n + Number(r.score || 0), 0);
   const total = filtered.reduce((n, r) => n + Number(r.total || 0), 0);
-  document.getElementById('summary-strip').textContent =
-    `Đã làm ${filtered.length} bài · đúng ${total ? Math.round((right / total) * 100) : 0}% số câu`;
+  const studyDays = new Set(filtered.map((r) => new Date(r.timestamp).toDateString())).size;
+  document.getElementById('summary-strip').innerHTML = [
+    [filtered.length, 'Bài đã làm'],
+    [`${total ? Math.round((right / total) * 100) : 0}%`, 'Tỷ lệ đúng'],
+    [Math.max(total - right, 0), 'Câu sai'],
+    [studyDays, 'Ngày có học']
+  ].map(([v, label]) => `<div class="rp-tile"><b>${v}</b><span>${label}</span></div>`).join('');
+  renderHeatmap(allRows.filter((r) => rowPass(r, f)));
   document.getElementById('history-thead-row').innerHTML =
     `<th>Ngày</th>${isTeacher() ? '<th>Học sinh</th>' : ''}<th>Bài</th><th>Số câu đúng</th>${isTeacher() ? '<th class="no-print"></th>' : ''}`;
   renderAnalytics(filtered, f, range, seq);

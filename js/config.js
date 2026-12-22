@@ -1,6 +1,6 @@
 export const CONFIG = {
   APP_NAME: 'SAMEE Quiz',
-  VERSION: 'v4.9.8',
+  VERSION: 'v4.10.0',
   STORAGE_MODE: 'local', // 'local' | 'sheets' (sau này đổi thành 'sheets' là chạy Google Sheets)
   API_URL: 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL',
   PUBLIC_URL: '', // Địa chỉ web lớp học (vd: https://ten-ban.github.io/samee-quiz/). Có thể để trống và nhập trong trang Soạn đề.
